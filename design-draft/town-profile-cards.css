@@ -1,0 +1,12 @@
+/* Profile-first listings on town guides */
+.co.town a.town-profile-card{box-sizing:border-box;min-width:0;align-self:stretch;display:flex;flex-direction:column;gap:10px;padding:19px 20px;border:1px solid #c6dce3;border-top:3px solid #008d9e;border-radius:8px;background:#fff;color:#092f4e;text-decoration:none;overflow-wrap:anywhere;scroll-margin-top:185px}
+.co.town a.town-profile-card:hover,.co.town a.town-profile-card:focus-visible{background:#f0fafb;border-color:#007282;box-shadow:0 4px 12px #082c4812}
+.co.town a.town-profile-card:focus-visible{outline:3px solid #006975;outline-offset:3px}
+.co.town .town-profile-card img{display:block;width:100%;height:152px;object-fit:contain;margin:auto}
+.co.town .town-name{font:700 1.38rem/1.18 Georgia,serif;color:#092f4e}
+.co.town .town-kicker{font:700 .83rem/1.35 Arial,sans-serif;color:#006975}
+.co.town .town-open{margin-top:auto;padding-top:6px;font:700 .95rem/1.35 Arial,sans-serif;color:#006975}
+.co.town a.town-profile-card:hover .town-open{text-decoration:underline}
+.co.town .grid:has(>.town-profile-card)>.category{grid-column:1/-1;margin:14px 0 0}
+.co.town .grid:has(>.town-profile-card)>.category h2{margin:0 0 8px}
+.co.town .grid:has(>.town-profile-card)>.category p{margin:0}
