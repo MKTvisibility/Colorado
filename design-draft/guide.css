@@ -96,10 +96,10 @@ html{scroll-padding-top:186px}
 .co .result-card{border-top:1px solid #c5dcdf;padding:14px 0}
 .co .result-meta,.co .search-examples{font-size:.94rem;color:#345362}
 
-.co .badge-story,.co .badge-verified{font:18px/1 Arial,sans-serif;color:#f36d25}
-.co .badge-verified{color:#00a9bc}
-.co .star-key,.co .ll-priority{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:16px 0}
-.co .star-key{font-size:1rem}
+.co .badge-orange,.co .badge-teal{font:18px/1 Arial,sans-serif;color:#f36d25}
+.co .badge-teal{color:#00a9bc}
+.co .ll-priority{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:16px 0}
+
 .co .ll-priority a.primary{background:#be202e;color:white;text-decoration:none}
 .co .ll-priority a.primary:hover{background:#06243a}
 #local-directory{margin:24px 0 48px}
