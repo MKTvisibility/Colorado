@@ -1,0 +1,97 @@
+html{scroll-padding-top:186px}
+.co{padding:clamp(24px,3vw,45px) 0 74px;overflow-wrap:anywhere;font-size:1.08rem;line-height:1.58}
+.co [hidden]{display:none!important}
+.co :where(h1,h2,h3,p){max-width:none}
+.co h1{font-size:clamp(2.25rem,4.6vw,4rem);line-height:1.07;margin:10px 0 22px;color:#06243a}
+.co h2{font-size:clamp(1.7rem,3vw,2.4rem);margin:20px 0 12px}
+.co h3{font-size:1.45rem;margin:7px 0 12px}
+.co :is(.eyebrow, .business-type,.meta,.tag,.art-kicker,.category,.date,.co-crumb,.source-ref){font:700 .92rem/1.5 Arial;color:#006975;margin-bottom:10px}
+.co .eyebrow:before{content:'★';color:#f36d25;margin-right:8px}
+.co .co-crumb{margin-bottom:18px}
+.co a{color:#006975;font-weight:700}
+.co a:hover{color:#03466c;text-decoration:underline}
+.co :is(.co-btn,.business-profile-link,.basic-action,.button,.btn,button,.primary,.place-link){display:inline-block;padding:10px 18px;border:0;border-radius:6px;background:#006975;color:white;font:bold 1rem/1.4 Arial;margin:4px 0;cursor:pointer}
+.co :is(.co-btn,.business-profile-link,.basic-action,.button,.btn,button,.primary,.place-link):hover{color:white;background:#062f52}
+.co :is(.cup .co-btn,.basic-action,button){background:#c8101e}
+.co :is(.hero,.story,.feature,.events,.intro,.wrap,.info,.card,.details,.section,.business-profile,.history,.guide-heading,.town-history,.town-map,.townhero,.master-townhero){display:block;max-width:none;width:auto;color:inherit;margin:0 0 24px;padding:0;background:none;border:0;box-shadow:none;font:inherit}
+.co .story p:first-of-type{font:inherit;color:inherit}
+.co :is(.hero,.guide-heading,.town-title,.master-townhero,.townhero,.lead,.intro) p,.co .lead{font-size:clamp(1.12rem,1.7vw,1.35rem);line-height:1.45;max-width:68ch}
+.co :is(.hero,.guide-heading,.town-title,.townhero){margin:0 0 25px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.co :is(.town-history,.research,.history,.master-story,.basic-source,.source,.help,.note,.article-head,.next,.story)>p,.co.editorial>p,.co.profile>section>p,.co .profile-details>p{max-width:82ch}
+.co .town-history p,.co .master-story p{font-size:1.15rem}
+.co :is(.town-sources,.source-ref,.source-note,.basic-source,.photo-credit,.image-credit,.credit){font-size:.91rem;line-height:1.55;color:#385664;margin:18px 0}
+.co :is(.master-facts,.quick-facts,.benefits){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:18px;margin:22px 0}
+.co .master-facts>div{border-left:3px solid #00a9bc;padding:0 14px}
+.co .master-facts strong,.co .master-facts span{display:block}
+.co .master-facts span{font-size:.9rem}
+.co .cup-layout,.co .story-grid,.co .basic-identity:has(img),.co .profile-details:has(aside),.co .akron-artwork-inner,.co .town-showcase .town-grid,.co .estes-souvenir-inner,.co .town-artwork-inner{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(270px,1fr);align-items:start;gap:clamp(22px,4vw,54px);margin-bottom:30px}
+.co .cup{background:#fafbfc;border:2px solid #dfe4e8;border-radius:14px;box-shadow:0 3px 6px #001d3512;padding:clamp(18px,2vw,30px)}
+.co .cup h2{font-size:clamp(1.7rem,2.3vw,2.05rem);margin:0}
+.co .cup h2:after{display:none}
+.co .cup svg{display:block;width:79%;height:auto;margin:4px auto 20px}
+.co .cup img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:white;margin-bottom:18px}
+.co .cup p{margin:0 0 12px;font-size:1rem}
+.co .cup h3{margin-bottom:3px}
+.co :is(.basic-identity,.story-grid,.akron-artwork-inner,.town-showcase .town-grid,.estes-souvenir-inner,.town-artwork-inner):has(img){grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);align-items:center}
+.co img{max-width:100%;height:auto;object-fit:contain;max-height:480px}
+.co :is(.grid,.business-grid,.category-grid,.event-grid,.cards,.known-grid,.visit-grid,.mkt-highlight-grid,.resources,.story-cards,.regions-grid,.region-grid){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(305px,100%),1fr));gap:26px;margin:20px 0 36px;align-items:start}
+.co :is(.business-card,.card,.event-card,.resource-card,.mkt-highlight-card,.visit-card,.category-card,.resource,.post,.region-card){min-width:0;margin:0;padding:20px 0;border-top:1px solid #bcd5db;display:block;font:inherit}
+.co :is(.business-card,.card,.event-card,.resource-card,.mkt-highlight-card,.visit-card,.category-card,.resource,.post,.region-card) :is(h2,h3){font-size:1.52rem}
+.co :is(.card,.business-card,.mkt-highlight-card,.post) img{width:100%;max-height:310px;aspect-ratio:1.65;object-fit:contain;background:#f6f9fa;margin:0 auto 12px}
+.co .card p,.co .business-card p,.co .event-card p{font-size:1rem;color:inherit}
+.co :is(.business-meta,.details,.place-meta){font-size:.97rem;margin:12px 0;line-height:1.6}
+.co .business-photo:empty,.co .business-links:empty{display:none}
+.co :is(.business-photo,.icon,.business-icon){font-size:2rem}
+.co :is(.cta,.note,.notice,.info,.owner,.next,.location-finder,.search-box,.help){background:#eef8f8;padding:22px clamp(18px,3vw,34px);border-left:4px solid #00a9bc;margin:30px 0}
+.co :is(.cta,.note,.notice,.info,.owner,.next,.location-finder,.search-box,.help)>h2:first-child{margin-top:0}
+.co .info a{display:block;margin:6px 0}
+.co .profile-details aside{grid-column:2;grid-row:1 / span 2;margin:0}
+.co .identity{display:flex;align-items:center;gap:24px;margin-top:20px}
+.co .identity img{width:min(22%,145px);height:auto}
+.co :is(nav,.co-pills,.jump,.nearby-links,.source-links,.actions){display:flex;align-items:center;justify-content:flex-start;gap:10px 18px;flex-wrap:wrap;margin:14px 0 24px;width:auto;background:none;padding:0}
+.co :is(.filters,.master-filters,.jump,.co-pills) a,.co .co-filter nav a{display:inline-block;font:700 .98rem Arial;padding:9px 12px;border:1px solid #bdd9dd;border-radius:5px;background:white}
+.co :is(.filters,.master-filters,.jump,.co-pills) a:hover,.co .co-filter nav a:hover{background:#062f52;color:white}
+.co :is(.map,.town-map,.map-section,.google-map-section){margin:30px 0}
+.co iframe{width:100%;border:0;height:clamp(260px,29vw,385px);display:block;margin:18px 0}
+.co iframe.form-embed{min-height:980px}
+.co .co-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(242px,100%),1fr));gap:0 28px;margin-bottom:32px}
+.co .co-list a{padding:12px 0;border-top:1px solid #c7dce1;font-size:1rem}
+.co .co-filter{margin:26px 0}
+.co .co-filter label{font-weight:bold}
+.co .co-filter nav{gap:7px}
+.co form{display:flex;flex-wrap:wrap;gap:10px;max-width:780px;align-items:center}
+.co input,.co select{font:1rem Arial;padding:14px;border:1px solid #8fabb5;border-radius:5px;width:100%;max-width:640px;min-width:0;background:white;color:#071f30}
+.co .co-filter input{display:block;margin-top:10px}
+.co form input{flex:1 1 240px}
+.co #matches a{display:block;padding:16px 0;border-top:1px solid var(--line);font:700 1.45rem Georgia}
+.co #matches small{display:block;font:normal 1rem Arial;color:#39505e;margin-top:6px}
+.co #status{margin:25px 0}
+@media(max-width:780px){
+.co .cup-layout,.co .story-grid,.co .basic-identity:has(img),.co .profile-details:has(aside),.co .akron-artwork-inner:has(img),.co .town-showcase .town-grid:has(img),.co .estes-souvenir-inner:has(img),.co .town-artwork-inner:has(img){display:block}
+.co .cup{max-width:390px;margin:20px auto}
+.co .profile-details aside{margin:16px 0}
+.co h1{font-size:clamp(2rem,8vw,2.6rem)}
+.co .cup-intro h1{font-size:2.3rem}
+.co .identity{display:block}
+.co .identity img{max-height:80px}
+.co .master-facts{grid-template-columns:1fr 1fr}
+.co .master-facts>div{padding:0 8px}
+.co .story-grid img,.co .basic-identity img{max-height:265px;margin-bottom:14px}
+}
+.co .card:has(h3) .name-panel,.co.profile .name-panel,.co.profile .card-title-art{display:none}
+.co .category-grid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.co a.category{display:flex;align-items:center;gap:14px;margin:0;padding:16px 12px;border-bottom:1px solid #ccdfe4;font-size:1.05rem}
+.co .category span{font-size:1.4rem}
+.co .co-list a:hover{background:#eef8f8}
+.co .town-history.research+.town-history{padding-top:15px;border-top:1px solid var(--line)}
+.co .basic-identity:not(:has(img)){padding-bottom:18px}
+.co .profile-details{margin-bottom:28px}
+.co .card .details{border-left:3px solid #00a9bc;padding-left:14px}
+.co .card .details>div{margin:4px 0}
+.co .town-map .co-btn{margin-bottom:8px}
+
+.co .search-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:16px;width:100%}
+.co .search-label{display:block;font-weight:bold;font-size:1rem}
+.co .result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(256px,100%),1fr));gap:18px;margin-bottom:26px}
+.co .result-card{border-top:1px solid #c5dcdf;padding:14px 0}
+.co .result-meta,.co .search-examples{font-size:.94rem;color:#345362}
