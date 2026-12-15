@@ -240,3 +240,15 @@ main :is(.sp-intro,.sp-finale,.sp-social,.media-cta,.sp-why,.sp-sponsor-value) h
 .ll-bottom a:hover{text-decoration:underline}
 .ll-bottom>p{text-align:center;margin:18px 0;font-size:14px}
 @media(max-width:720px){.ll-bottom .co-links{grid-template-columns:1fr 1fr}.guide-photo span{font-size:12px}.month{min-width:51px;font-size:16px}.d1 .events{padding-left:0;border:0}}
+
+
+/* Creative Partners — compact, responsive, text-first footer */
+.ll-bottom .co-partners{display:grid;grid-template-columns:minmax(92px,.65fr) minmax(180px,1.45fr) 1fr minmax(170px,1.15fr) 1fr 1fr;max-width:1300px;margin:0 auto;padding:13px 12px 14px;gap:12px;align-items:center;color:#fff;text-align:center;box-sizing:border-box}
+.ll-bottom .co-partners-heading{font:700 19px/1.15 Georgia,serif;text-align:left}
+.ll-bottom .co-partners a{display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none;padding:0;line-height:1.2}
+.ll-bottom .co-partners a strong{font:700 clamp(13px,1.3vw,18px)/1.1 Arial,sans-serif;color:var(--partner-color)}
+.ll-bottom .co-partners a:nth-of-type(3) strong{font-size:clamp(12px,1.12vw,16px)}
+.ll-bottom .co-partners a span{font:400 12px/1.2 Arial,sans-serif;color:#e0f0f9}
+.ll-bottom .co-partners a:hover strong,.ll-bottom .co-partners a:focus-visible strong{text-decoration:underline}
+@media(max-width:1050px){.ll-bottom .co-partners{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px}.ll-bottom .co-partners-heading{text-align:center}.ll-bottom .co-partners a strong{font-size:16px}}
+@media(max-width:560px){.ll-bottom .co-partners{grid-template-columns:1fr 1fr;padding:12px 8px;gap:14px 8px}.ll-bottom .co-partners-heading{grid-column:1/-1}.ll-bottom .co-partners a:last-child{grid-column:1/-1}.ll-bottom .co-partners a strong{font-size:15px}.ll-bottom .co-partners a span{font-size:11px}}
