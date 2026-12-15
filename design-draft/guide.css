@@ -109,3 +109,22 @@ html{scroll-padding-top:186px}
 #local-list li{padding:0;margin:0;border-bottom:1px solid #c6dbe2}
 #local-list a{display:block;padding:11px 2px;font-size:1rem;line-height:1.4}
 #local-list a:focus-visible{outline-offset:-2px}
+
+/* Directory expand/collapse controls use unobtrusive text links, not CTA buttons. */
+.co.dc .dc-set > button,
+.co #town-groups .pet-group > button{
+  background:transparent;border:0;border-radius:0;box-shadow:none;
+  color:#006575;font:700 .95rem/1.4 Arial,sans-serif;
+  padding:9px 0;margin:4px 0;min-height:36px;
+  text-decoration:underline;text-underline-offset:4px;
+}
+.co.dc .dc-set > button:hover,
+.co #town-groups .pet-group > button:hover{
+  background:transparent;color:#03466c;text-decoration:underline;
+}
+.co.dc .dc-set > button:focus-visible,
+.co #town-groups .pet-group > button:focus-visible{
+  background:transparent;outline:2px solid #007c8a;outline-offset:3px;
+}
+.co.dc .dc-set > button[hidden],
+.co #town-groups .pet-group > button[hidden]{display:none!important}
