@@ -1,0 +1,61 @@
+.co.profile .tsw-breadcrumb{margin:0 0 14px;font-size:.92rem}
+.co.profile .tsw-intro{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center;gap:clamp(22px,4vw,62px);border-block:1px solid #cfdee4;padding:22px 0 28px}
+.co.profile .tsw-logo{display:block;grid-area:1/2;width:100%;height:auto;aspect-ratio:1;max-width:365px;margin:0 auto;object-fit:contain}
+.co.profile .tsw-tag{font:bold .95rem/1.55 Arial;color:#006975}
+.co.profile .tsw-intro h1{font-size:clamp(2rem,4.45vw,4rem);margin:10px 0 16px}
+.co.profile .tsw-intro p{max-width:54ch;margin:0 0 20px}
+.co.profile .tsw-actions{display:flex;gap:12px;flex-wrap:wrap}
+.co.profile .tsw-actions a{display:inline-flex;justify-content:center;align-items:center;text-align:center;padding:11px 18px;min-height:46px;border-radius:6px;border:2px solid #006975;background:#006975;color:white;font:bold 1rem/1.3 Arial;text-decoration:none}
+.co.profile .tsw-actions a+a{background:white;color:#006975}
+.co.profile .tsw-actions a:is(:hover,:focus-visible){background:#062f52;border-color:#062f52;color:white}
+.co.profile .tsw-story{margin:30px 0}
+.co.profile .tsw-details{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:#f2f8fa;padding:clamp(18px,2.4vw,34px);border-radius:10px;margin-bottom:34px}
+.co.profile .tsw-details h2{margin-top:0;font-size:clamp(1.5rem,2.2vw,2rem)}
+.co.profile .tsw-details ul{padding-left:1.2em;margin:0}
+.co.profile .tsw-details li,.co.profile .tsw-contact p{margin:6px 0}
+.co.profile .tsw-details li::marker{color:#007580}
+.co.profile .tsw-contact{border-left:1px solid #c4dce0;padding-left:30px}
+.co.profile .tsw-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:22px 0 30px}
+.co.profile .tsw-gallery-grid figure{margin:0}
+.co.profile .tsw-gallery-grid a{display:block;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:#f2f8fa}
+.co.profile .tsw-gallery-grid img{display:block;width:100%;height:100%;max-height:none;object-fit:contain;margin:0}
+.co.profile .tsw-gallery-grid figure:last-child img{object-fit:cover}
+.co.profile figcaption{margin:10px 0 0;font-size:.92rem;line-height:1.45;color:#435d6d;text-align:center}
+.co.profile .tsw-source{border-top:1px solid #cfdee4;padding:18px 0;font-size:.92rem;color:#435d6d}
+@media(max-width:800px){
+.co.profile .tsw-details{grid-template-columns:1fr;gap:18px}
+.co.profile .tsw-contact{border-left:0;padding:18px 0 0;border-top:1px solid #c4dce0}
+}
+@media(max-width:680px){
+.co.profile .tsw-intro{grid-template-columns:1fr;gap:18px}
+.co.profile .tsw-logo{grid-area:2/1;max-width:210px}
+.co.profile .tsw-intro h1{font-size:clamp(1.7rem,7.8vw,2.6rem)}
+.co.profile .tsw-gallery-grid{grid-template-columns:1fr;max-width:380px;margin-inline:auto}
+.co.profile .tsw-gallery-grid figure:last-child a{aspect-ratio:4/3}
+}
+@media(max-width:440px){.co.profile .tsw-actions a{width:100%}}
+/* Original logos and photos retain their intrinsic proportions and size. */
+.co.profile .profile-media{grid-area:1/2;margin:0 auto;max-width:min(365px,100%);align-self:center}
+.co.profile :is(.profile-media,.profile-feature) img{display:block;width:auto;height:auto;max-width:100%;max-height:365px;object-fit:contain;margin:auto}
+.co.profile .profile-feature{margin:0;align-self:center}
+.co.profile .profile-feature img{max-height:320px}
+.co.profile .tsw-intro:not(:has(>img,>.profile-media:not([hidden]))){grid-template-columns:minmax(0,1fr)}
+.co.profile .tsw-intro:not(:has(>img,>.profile-media:not([hidden]))) p{max-width:78ch}
+.co.profile .profile-copy{min-width:0}
+.co.profile .tsw-actions a{margin:0;max-width:100%;overflow-wrap:anywhere}
+.co.profile .tsw-details:not(:has(>:nth-child(2))),.co.profile .tsw-details:has(>.profile-feature[hidden]){grid-template-columns:minmax(0,1fr)}
+.co.profile .tsw-intro+.tsw-details{margin-top:28px}
+.co.profile .tsw-details :is(.business-card,.card,.resource){margin:0;padding:0;border:0}
+.co.profile .tsw-details :is(.card-photo,.photo,.business-links):empty{display:none}
+.co.profile .profile-contact h3{font-size:clamp(1.5rem,2.2vw,2rem);margin:0 0 14px}
+.co.profile .profile-contact a{display:block;margin:8px 0}
+.co.profile .profile-feature[hidden]+.profile-contact{padding:0;border:0}
+.co.profile .tsw-details :is(.details,.business-meta,.place-meta,.contact,.profile-info){line-height:1.8}
+.co.profile .tsw-details p{margin:6px 0}
+.co.profile .tsw-story:empty{display:none}
+.co.profile .tsw-tag:empty{display:none}
+.co.profile .tsw-breadcrumb{gap:6px 12px}
+@media(max-width:680px){
+ .co.profile .profile-media{grid-area:2/1;max-width:min(100%,280px)}
+ .co.profile .profile-media img{max-height:210px}
+}
