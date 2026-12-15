@@ -1,0 +1,29 @@
+
+#local-directory .ll-tools{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.ll-tools :is(input,select){display:block;width:100%;height:46px;background:white;border:1px solid #90afbc;border-radius:5px;color:#06243a;font:400 1rem Arial;padding:8px 12px;margin-top:4px;box-sizing:border-box}
+#ll-count{font-size:.94rem;color:#385967;margin:10px 0 20px}
+#town-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 30px;align-items:start}
+#town-groups .ll-photo{display:block;overflow:hidden;border-radius:5px}
+#town-groups img{display:block;width:100%;aspect-ratio:2.2;object-fit:cover;margin:0}
+#town-groups h3{font-size:clamp(1.28rem,1.9vw,1.65rem);line-height:1.12;margin:15px 0 10px;color:#06243a}
+#town-groups ul{margin:0;padding:0;list-style:none}
+#town-groups li{margin:0;padding:0;border-block-start:1px solid #c9dfe5}
+#town-groups li a{display:block;font-size:1rem;line-height:1.38;padding:10px 0;color:#006575;font-weight:700;text-decoration:none}
+#town-groups li a:hover{text-decoration:underline}
+#town-groups button{margin:2px 0 0;background:none;color:#073753;font-size:.95rem;padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#009bb4}
+@media(max-width:950px){#town-groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:630px){#town-groups,#local-directory .ll-tools{grid-template-columns:100%}}
+
+#town-groups .ll-photo{display:block;width:100%;background:#edf6f8}
+#town-groups .ll-photo img{max-height:190px}
+#town-groups li a small{display:block;font-weight:400;color:#415b70;font-size:.92rem}
+#town-groups .pet-group{min-width:0}
+#town-groups li{break-inside:avoid}
+.co .town-jump{display:inline-block;margin:0 0 18px;font-weight:bold}
+#local-directory .ll-tools:has(select option:only-child){grid-template-columns:1fr}
+#local-directory .ll-tools label:has(select option:only-child){display:none}
+#town-groups li.start-service:before{content:attr(data-service);display:block;color:#435c6a;font:700 .86rem/1.4 Arial;padding:12px 0 0}
+#town-groups li a{padding:7px 0 11px}
+#local-directory .dc-links{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;background:#edf7f8;padding:12px 16px;margin:16px 0;border-radius:5px;font:600 1rem/1.5 Arial}
+#local-directory .dc-links button{background:none;color:#006575;text-decoration:underline;padding:5px}
+#local-directory .ll-tools>*{min-width:0}
