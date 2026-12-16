@@ -36,7 +36,7 @@ if(!field)return
 field.value=new URLSearchParams(location.search).get('q')||''
 const results=document.getElementById('matches'),status=document.getElementById('status')
 status.textContent='Loading guides…'
-fetch('directory.json').then(r=>r.json()).then(data=>{
+fetch('directory.json?v=20261216-longmont').then(r=>r.json()).then(data=>{
 const render=()=>{
  const q=norm(field.value),words=q.split(/\s+/)
  results.replaceChildren()
@@ -48,7 +48,7 @@ const render=()=>{
  status.textContent=found.length?found.length+' result'+(found.length===1?'':'s'):'No matches. Try fewer words.'
  for(const [url,title,group] of found){
  const a=document.createElement('a'),b=document.createElement('small')
- a.href=url;a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group;a.append(b);results.append(a)
+ a.href=url;if(url.startsWith('https://lovinglongmont.com/')){a.target='_blank';a.rel='noopener noreferrer'}a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group+(url.startsWith('https://lovinglongmont.com/')?' · Loving Longmont':'');a.append(b);results.append(a)
  }
 }
  field.addEventListener('input',render);render()
