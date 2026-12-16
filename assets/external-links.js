@@ -13,8 +13,9 @@
     } catch { return false; }
   };
   function update(a) {
-    if (!external(a) || a.hasAttribute("data-open-same-tab")) return;
-    if (a.target !== '_blank') a.target = '_blank';
+    if (!external(a)) return;
+    const desiredTarget = a.hasAttribute("data-open-same-tab") ? "_self" : "_blank";
+    if (a.target !== desiredTarget) a.target = desiredTarget;
     const rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
     if (!rel.some(x => x.toLowerCase() === 'noopener')) a.setAttribute('rel', [...rel, 'noopener'].join(' '));
   }
