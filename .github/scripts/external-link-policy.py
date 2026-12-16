@@ -44,8 +44,9 @@ class Rewriter(HTMLParser):
             return
         raw = self.get_starttag_text()
         result = raw
-        if values.get('target') != '_blank':
-            result = set_attr(result, 'target', '_blank')
+        desired_target = '_self' if 'data-open-same-tab' in values else '_blank'
+        if values.get('target') != desired_target:
+            result = set_attr(result, 'target', desired_target)
         rel = (values.get('rel') or '').split()
         if 'noopener' not in [x.lower() for x in rel]:
             result = set_attr(result, 'rel', ' '.join(rel + ['noopener']))
