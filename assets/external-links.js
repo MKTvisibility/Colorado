@@ -13,7 +13,7 @@
     } catch { return false; }
   };
   function update(a) {
-    if (!external(a)) return;
+    if (!external(a) || a.hasAttribute("data-open-same-tab")) return;
     if (a.target !== '_blank') a.target = '_blank';
     const rel = (a.getAttribute('rel') || '').split(/\s+/).filter(Boolean);
     if (!rel.some(x => x.toLowerCase() === 'noopener')) a.setAttribute('rel', [...rel, 'noopener'].join(' '));
