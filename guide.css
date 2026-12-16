@@ -128,3 +128,6 @@ html{scroll-padding-top:186px}
 }
 .co.dc .dc-set > button[hidden],
 .co #town-groups .pet-group > button[hidden]{display:none!important}
+
+/* Verified business directory marks */
+.d1 .badge-teal{color:#00a9bc;font:18px/1 Arial,sans-serif;margin-right:.15em}
