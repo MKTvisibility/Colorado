@@ -8,3 +8,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 - Keep edits scoped, preserve approved layouts and shared behavior, and review relevant diffs before publishing. Use Git history for rollback and review rather than replacing files blindly.
 - Loving Longmont is the dedicated Longmont guide. `longmont.html` already offers both a new-tab link and an intentional same-tab fallback. Preserve that exception; verify current behavior before claiming automatic opening works.
 - Retain the existing directory and regional navigation rather than splitting into separate sites; keep archived content out of active discovery.
+
+2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
