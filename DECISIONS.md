@@ -1,0 +1,10 @@
+# Technical decisions — MKT Colorado
+
+Public, durable technical decisions only. For each new entry record date, decision, reason and affected files. Do not include confidential plans or business strategy.
+
+## 2026-12-19 — shared lightweight project memory
+- Keep instructions in `AGENTS.md` and reference files in the root so authorized collaborators can share the same versioned technical context; no third-party memory service is required.
+- Preserve the existing external-link rule and enforcement workflow. Approved explicit same-tab exceptions must stay intact; preserve existing rel values.
+- Keep edits scoped, preserve approved layouts and shared behavior, and review relevant diffs before publishing. Use Git history for rollback and review rather than replacing files blindly.
+- Loving Longmont is the dedicated Longmont guide. `longmont.html` already offers both a new-tab link and an intentional same-tab fallback. Preserve that exception; verify current behavior before claiming automatic opening works.
+- Retain the existing directory and regional navigation rather than splitting into separate sites; keep archived content out of active discovery.
