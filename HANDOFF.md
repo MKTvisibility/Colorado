@@ -1,12 +1,8 @@
 # Current technical handoff — MKT Colorado
 
-Date: 2026-12-19
+Date: 2026-12-21
 
-- Initialized shared technical project-memory files: `AGENTS.md`, `PROJECT.md`, `DECISIONS.md`, `TODO.md`, `CHANGELOG.md`, `HANDOFF.md` and `CLAUDE.md`.
-- Preserved the existing external-link instructions; documented currently observed site paths and safe collaboration rules.
-- Scope: documentation only; no runtime files or website behavior intentionally changed. No new service or paid dependency added.
-- Next session: read the instructions, check the latest branch state and specific authorized request, then update the relevant memory files after meaningful work. No confidential plans are stored here.
-
-Replace this short handoff after meaningful work with date, scope, affected paths, validation performed/not performed, remaining checks, and any authorized non-confidential next step.
-
-2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
+- Added the Paragon Glass profile and its Greenwood Village, Front Range and statewide Home & Garden directory links, search data and sitemap links.
+- The five profile photos use official-site image URLs verified to load on the source page. External website links open in new tabs. Phone and service information were checked against the official site; business hours omitted.
+- Profile and directory links and data were validated in source. Confirm the published desktop/mobile page and remote images after deployment.
+- Existing analytics and link policy were preserved. The GA4 contact event validation from the previous handoff remains outstanding.
