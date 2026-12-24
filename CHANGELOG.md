@@ -22,3 +22,4 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Added MKT Visibility services overview, with a free Loving Colorado Life directory listing and separately quoted optional marketing services.
 - Linked from the homepage, directory, About, Contact, site map, and search index.
 - Owner approved releasing the rebrand; keep the current domain and redirect configuration unchanged.
+- Corrected the legacy footer automation after it overwrote the approved footer during publication; its existing trigger now reapplies the current approved footer rather than the old design.
