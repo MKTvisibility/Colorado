@@ -12,3 +12,8 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-21
 - Added a confirmed Greenwood Village window glass replacement profile, official website image references, Home & Garden category, local and regional listings, search index and sitemaps. No business hours added.
+
+## 2026-12-24 — Loving Colorado Life brand draft
+- Rebranded public-facing pages, search copy, shared banner, coffee-support art and favicon. Kept archived and design-draft pages unchanged.
+- Updated About and footer partner attribution; retained existing listing data, URLs, integrations and stable internal site identifiers.
+- Draft only: domain cutover and live deployment require explicit approval.

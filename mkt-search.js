@@ -1,4 +1,4 @@
-/* MKT Colorado statewide discovery search */
+/* Loving Colorado Life statewide discovery search */
 window.MKT_SEARCH_INDEX=[
 {name:'Two Scents Worth Oils and Incense',town:'Castle Rock',type:'business',category:'Shopping, Makers & Creators',keywords:'incense essential fragrance oils bottle burners gifts',url:'two-scents-worth-oils-and-incense.html'},
 

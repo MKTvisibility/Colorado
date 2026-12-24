@@ -10,3 +10,7 @@ Public, durable technical decisions only. For each new entry record date, decisi
 - Retain the existing directory and regional navigation rather than splitting into separate sites; keep archived content out of active discovery.
 
 2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
+
+## 2026-12-24 — Community brand and staged domain cutover
+- Visitor-facing identity is Loving Colorado Life. The existing MKT Colorado internal data placement key remains unchanged for compatibility.
+- Keep CNAME, canonical URLs, sitemap and existing service URLs on the current domain until the authorized domain cutover. MKT Visibility remains a creative partner.
