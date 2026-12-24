@@ -17,3 +17,8 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Rebranded public-facing pages, search copy, shared banner, coffee-support art and favicon. Kept archived and design-draft pages unchanged.
 - Updated About and footer partner attribution; retained existing listing data, URLs, integrations and stable internal site identifiers.
 - Draft only: domain cutover and live deployment require explicit approval.
+
+## 2026-12-24 — Services page and approved rebrand release
+- Added MKT Visibility services overview, with a free Loving Colorado Life directory listing and separately quoted optional marketing services.
+- Linked from the homepage, directory, About, Contact, site map, and search index.
+- Owner approved releasing the rebrand; keep the current domain and redirect configuration unchanged.

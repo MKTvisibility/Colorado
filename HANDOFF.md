@@ -11,3 +11,6 @@ Date: 2026-12-21
 - Draft branding changed across active HTML, search text and shared artwork; existing directory identifiers and archived files preserved.
 - Existing domain, canonical/sitemap URLs, GA4, payment, contact, store and social links unchanged. External social/profile account changes and domain migration deferred.
 - Source checks: valid directory JSON, no diff whitespace errors, unchanged Longmont intentional same-tab link. Browser rendering still needs verification before deployment.
+
+- Added mkt-visibility-services.html and linked it from the homepage, About, Contact, directory, site map and search. Free listing uses existing contact intake; paid services link to partner quote form.
+- Domain migration, external social profiles, and cross-site references remain separate tasks. Before reporting live publication, verify deployment at the current domain.
