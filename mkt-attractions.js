@@ -1,4 +1,4 @@
-/* Supplemental Loving Colorado Life attraction search entries. Loaded after mkt-search.js. */
+/* Supplemental MKT Colorado attraction search entries. Loaded after mkt-search.js. */
 (function(){
  if(!window.MKT_SEARCH_INDEX) window.MKT_SEARCH_INDEX=[];
  const additions=[

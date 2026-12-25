@@ -14,3 +14,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 ## 2026-12-24 — Community brand and staged domain cutover
 - Visitor-facing identity is Loving Colorado Life. The existing MKT Colorado internal data placement key remains unchanged for compatibility.
 - Keep CNAME, canonical URLs, sitemap and existing service URLs on the current domain until the authorized domain cutover. MKT Visibility remains a creative partner.
+
+## 2026-12-24 — Restore statewide brand
+- MKT Colorado is again the public statewide brand; the mktcolorado.com canonical domain remains unchanged. Loving Longmont is separate. Keep the MKT Visibility services page and free listing intake.

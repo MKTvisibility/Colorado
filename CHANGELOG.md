@@ -23,3 +23,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Linked from the homepage, directory, About, Contact, site map, and search index.
 - Owner approved releasing the rebrand; keep the current domain and redirect configuration unchanged.
 - Corrected the legacy footer automation after it overwrote the approved footer during publication; its existing trigger now reapplies the current approved footer rather than the old design.
+
+## 2026-12-24 — Restore MKT Colorado branding
+- Reinstated the original MKT Colorado name, star wordmark, banner and coffee artwork across active pages and search. Retained the new services page, free listing links, existing domain and integrations.

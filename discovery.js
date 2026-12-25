@@ -1,4 +1,4 @@
-/* Loving Colorado Life statewide discovery search */
+/* MKT Colorado statewide discovery search */
 window.MKT_SEARCH_INDEX=[
 {name:'Two Scents Worth Oils and Incense',town:'Castle Rock',type:'business',category:'Shopping, Makers & Creators',keywords:'incense essential fragrance oils bottle burners gifts',url:'two-scents-worth-oils-and-incense.html'},
 
@@ -38,7 +38,7 @@ window.MKT_SEARCH_INDEX=[
 {name:'Glenwood Caverns Adventure Park',town:'Glenwood Springs',type:'place',category:'Amusement Parks, Caves, Adventure Parks',keywords:'mountaintop theme park cave cavern gondola rides roller coaster adventure family kids',url:'profile-glenwood-caverns-adventure-park.html'}
 ];
 window.MKTSearch=(function(){function n(s){return(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}function search(q,town,cat,cost){let terms=n(q).split(/\s+/).filter(Boolean),t=n(town),c=n(cat),co=n(cost);return window.MKT_SEARCH_INDEX.map(x=>{let hay=n([x.name,x.town,x.category,x.keywords].join(' '));if(t&&n(x.town)!==t)return null;if(c&&!n(x.category).includes(c))return null;if(co&&n(x.cost)!==co)return null;let score=terms.reduce((s,z)=>s+(hay.includes(z)?8:0),0)+(t?20:0)+(c?12:0);return score?{...x,score}:null}).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,30)}return{search};})();
-/* Supplemental Loving Colorado Life attraction search entries. Loaded after mkt-search.js. */
+/* Supplemental MKT Colorado attraction search entries. Loaded after mkt-search.js. */
 (function(){
  if(!window.MKT_SEARCH_INDEX) window.MKT_SEARCH_INDEX=[];
  const additions=[
@@ -61,4 +61,4 @@ window.MKTSearch=(function(){function n(s){return(s||'').toLowerCase().normalize
  const existing=new Set(window.MKT_SEARCH_INDEX.map(x=>x.url));
  additions.forEach(x=>{if(!existing.has(x.url))window.MKT_SEARCH_INDEX.push(x)});
 })();
-document.getElementById('discoveryForm').addEventListener('submit',function(e){e.preventDefault();var q=document.getElementById('discoveryQuery').value.trim(),town=document.getElementById('searchTown').value.trim(),cat=document.getElementById('searchCategory').value,cost=document.getElementById('searchCost').value;var results=MKTSearch.search(q,town,cat,cost),box=document.getElementById('searchResults');if(!results.length){box.innerHTML='<div class="no-results"><strong>No close matches yet.</strong><br>Loving Colorado Life is still growing. Try fewer words, remove a filter, or search a nearby town.</div>';return}box.innerHTML='<h2>Best Matches</h2><div class="result-grid">'+results.map(function(r){return '<a class="result-card" href="'+r.url+'"><div class="result-meta">'+r.town+' • '+r.category+'</div><h3>'+(r.name==='Sunflower Farm'?"<span class=\"badge-teal\" aria-hidden=\"true\">★</span>&nbsp;":'')+r.name+'</h3><p>View this '+r.type+' on Loving Colorado Life</p></a>'}).join('')+'</div>';});
+document.getElementById('discoveryForm').addEventListener('submit',function(e){e.preventDefault();var q=document.getElementById('discoveryQuery').value.trim(),town=document.getElementById('searchTown').value.trim(),cat=document.getElementById('searchCategory').value,cost=document.getElementById('searchCost').value;var results=MKTSearch.search(q,town,cat,cost),box=document.getElementById('searchResults');if(!results.length){box.innerHTML='<div class="no-results"><strong>No close matches yet.</strong><br>MKT Colorado is still growing. Try fewer words, remove a filter, or search a nearby town.</div>';return}box.innerHTML='<h2>Best Matches</h2><div class="result-grid">'+results.map(function(r){return '<a class="result-card" href="'+r.url+'"><div class="result-meta">'+r.town+' • '+r.category+'</div><h3>'+(r.name==='Sunflower Farm'?"<span class=\"badge-teal\" aria-hidden=\"true\">★</span>&nbsp;":'')+r.name+'</h3><p>View this '+r.type+' on MKT Colorado</p></a>'}).join('')+'</div>';});

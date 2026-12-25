@@ -15,3 +15,6 @@ Date: 2026-12-21
 - Added mkt-visibility-services.html and linked it from the homepage, About, Contact, directory, site map and search. Free listing uses existing contact intake; paid services link to partner quote form.
 - Domain migration, external social profiles, and cross-site references remain separate tasks. Before reporting live publication, verify deployment at the current domain.
 - Legacy footer automation must preserve the current ll-bottom footer, including the coffee support graphic and new services link.
+
+## 2026-12-24 — MKT Colorado restoration
+- Restored pre-rebrand artwork and identity, preserving the subsequent services and footer workflow changes. Source validation includes directory JSON, retained canonical URLs, branding and archived Longmont behavior. Live deployment and browser visual checks remain to be verified.
