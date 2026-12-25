@@ -26,3 +26,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-24 — Restore MKT Colorado branding
 - Reinstated the original MKT Colorado name, star wordmark, banner and coffee artwork across active pages and search. Retained the new services page, free listing links, existing domain and integrations.
+
+## 2026-12-25 — Event maintenance
+- Updated confirmed dates in the annual guide, added four annual-event listings and a selected dated local-business/attraction events section using the existing event cards and filter. Replaced two expired homepage promotions while retaining the four-item layout.
+- Existing styles, header/footer, analytics and navigation preserved; date-expiry logic applies only to dated cards. Sources are linked from the new listings.

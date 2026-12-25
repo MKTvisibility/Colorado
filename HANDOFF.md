@@ -18,3 +18,7 @@ Date: 2026-12-21
 
 ## 2026-12-24 — MKT Colorado restoration
 - Restored pre-rebrand artwork and identity, preserving the subsequent services and footer workflow changes. Source validation includes directory JSON, retained canonical URLs, branding and archived Longmont behavior. Live deployment and browser visual checks remain to be verified.
+
+## 2026-12-25 — Event maintenance
+- Updated `events.html` and `index.html` with dated local events and confirmed annual dates; annual entries remain as planning records, not expired dated listings. Existing event-grid/filter and four-item homepage section retained.
+- Source validation: card tag counts matched and page header/footer markup unchanged. Confirm Pages deployment and live desktop/mobile rendering after publication.
