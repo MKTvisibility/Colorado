@@ -28,3 +28,5 @@ Date: 2026-12-21
 - Existing domain, canonical URLs, sitemap, social/store/payment/email endpoints and Longmont handoff intentionally preserved; confirm the new domain connection before cutover. Verify Pages deployment and desktop/mobile presentation.
 
 - Refined the coffee-support button to match the approved navy/gold/red identity; removed its old white backing. Existing dimensions and payment URL unchanged. Check the newly deployed graphic after the cache refresh.
+
+- Owner preferred original Loving Longmont coffee artwork style (white interior, orange outline, transparent exterior). Replaced the navy concept accordingly; payment URL/dimensions unchanged.
