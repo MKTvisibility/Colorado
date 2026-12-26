@@ -51,3 +51,6 @@ Date: 2026-12-21
 
 ## 2026-12-26 — Town mug art batch
 - Added Cheraw, Cheyenne Wells, Chimney Rock, Chipita Park, Chivington. Source check: original markup retained, new portrait assets and town-specific request links; live desktop/mobile rendering and Printify template fit not yet confirmed.
+
+## 2026-12-26 — Town mug art batch
+- Added Clark, Clifton, Climax, Coalmont, Collbran. Source check: original markup retained, new portrait assets and town-specific request links; live desktop/mobile rendering and Printify template fit not yet confirmed.
