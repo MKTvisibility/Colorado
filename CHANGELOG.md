@@ -49,3 +49,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Added the existing original Burlington flat watercolor artwork to its town page request card; preserved shop cards on other towns.
 
 - Added original flat mug-request artwork and cards for Arriba, Bethune, Brush and Buena Vista; no existing product cards changed.
+
+## 2026-12-26 — Portrait mug art
+- Replaced Arriba, Buena Vista and Elbert flat mug artwork with portrait watercolor designs; existing Tally URLs retained.

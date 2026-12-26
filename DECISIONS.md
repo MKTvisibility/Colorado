@@ -27,3 +27,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-26 — Made-to-request town mugs
 - Use flat original town artwork in the existing cup layout only for towns with no completed cup; keep existing product cards and purchase links. Request links open the shared Tally form in a new tab and pass the town and artwork reference. No payment at request time.
+
+## 2026-12-26 — Portrait mug art
+- Use portrait flat print artwork on white with navy script town names and gold accents for missing mugs. Retain original PNG files separately and use optimized WebP copies for public request cards.
