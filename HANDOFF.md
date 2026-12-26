@@ -81,3 +81,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Conejos. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+
+2026-12-26 — Added portrait cup request artwork/cards for Conifer. Existing product cards preserved; Tally prefill includes town and artwork URL.
