@@ -22,5 +22,5 @@ For all website pages and templates in this repository:
 
 - Do not publish business hours. Keep directory/profile facts verified and preserve existing star/story/video indicators; change an indicator only with supporting evidence.
 - Preserve approved owner/video panel positioning and readable story widths; keep faces visible in image crops.
-- Maintain the dedicated Loving Longmont handoff: external links ordinarily open a new tab; the intentionally same-tab fallback in `longmont.html` (`data-open-same-tab`, `target="_self"`) is an explicit exception. Do not remove it or restore archived duplicate listings without approval.
+- Link all Longmont town-guide navigation directly to `https://lovinglongmont.com/` in a new tab. Maintain the dedicated Loving Longmont handoff: external links ordinarily open a new tab; the intentionally same-tab fallback in `longmont.html` (`data-open-same-tab`, `target="_self"`) is an explicit exception. Do not remove it or restore archived duplicate listings without approval.
 - During event maintenance remove past events from active listings without changing unrelated layout or requested homepage count.

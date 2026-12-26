@@ -39,3 +39,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Replaced the Loving Colorado coffee-support artwork with a navy, gold, white and red version with clearer lettering. Removed the obsolete white CSS backing; button dimensions, footer placement and payment URL unchanged.
 
 - Restored the familiar Loving Longmont-style coffee artwork at the owner's direction, with the Loving Colorado subtitle and only the outside corners transparent. The obsolete white backdrop remains removed.
+
+## 2026-12-26 — Direct Longmont town navigation
+- Updated 73 live HTML pages linking to the statewide Longmont town page and the search directory entry to point directly to https://lovinglongmont.com/ in a new tab. Preserved individual profile redirects, the old town page, art, layouts, and archives.

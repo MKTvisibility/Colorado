@@ -21,3 +21,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 ## 2026-12-25 — Loving Colorado identity
 - Public statewide identity is Loving Colorado; the masthead uses the approved gold peaks and red heart wordmark, with the existing banner photos, navy background, gold divider and tagline intact.
 - Retain the current CNAME, canonical URLs, sitemap, service links and stable data identifiers until a verified domain cutover. Archived and design-draft material remains unchanged.
+
+## 2026-12-26 — Loving Longmont navigation
+- Links intended to navigate to the Longmont town guide point directly to https://lovinglongmont.com/ and open in a new tab. The legacy statewide town page and individual profile handoffs remain intact.

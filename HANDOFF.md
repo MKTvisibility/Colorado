@@ -30,3 +30,6 @@ Date: 2026-12-21
 - Refined the coffee-support button to match the approved navy/gold/red identity; removed its old white backing. Existing dimensions and payment URL unchanged. Check the newly deployed graphic after the cache refresh.
 
 - Owner preferred original Loving Longmont coffee artwork style (white interior, orange outline, transparent exterior). Replaced the navy concept accordingly; payment URL/dimensions unchanged.
+
+## 2026-12-26 — Direct Loving Longmont links
+- Scanned active HTML, JS and JSON for links to longmont.html; 73 HTML pages and the search data now use the dedicated site's homepage. Updated the search cache version. Existing individual listing handoffs and the old town page were retained. Source changes validated; check Pages deployment and actual browser navigation after rollout.
