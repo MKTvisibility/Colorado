@@ -66,3 +66,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Commerce City. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+
+2026-12-26 — Added portrait cup request artwork/cards for Colorado City. Existing product cards preserved; Tally prefill includes town and artwork URL.
