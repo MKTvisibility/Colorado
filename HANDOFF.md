@@ -33,3 +33,6 @@ Date: 2026-12-21
 
 ## 2026-12-26 — Direct Loving Longmont links
 - Scanned active HTML, JS and JSON for links to longmont.html; 73 HTML pages and the search data now use the dedicated site's homepage. Updated the search cache version. Existing individual listing handoffs and the old town page were retained. Source changes validated; check Pages deployment and actual browser navigation after rollout.
+
+## 2026-12-26 — Elbert mug request pilot
+- Added the Elbert design and request card; verified the source shows the new link and local asset. Remaining towns without mugs still need their own researched artwork and request cards; do not use generic placeholder images. Confirm live rendering and form prefill after Pages deployment.

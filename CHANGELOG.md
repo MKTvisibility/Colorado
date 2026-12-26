@@ -42,3 +42,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-26 — Direct Longmont town navigation
 - Updated 73 live HTML pages linking to the statewide Longmont town page and the search directory entry to point directly to https://lovinglongmont.com/ in a new tab. Preserved individual profile redirects, the old town page, art, layouts, and archives.
+
+## 2026-12-26 — Town cup requests
+- Added original flat Elbert artwork and a request card with the town and design reference passed to the shared Tally form. Existing mug cards unchanged.

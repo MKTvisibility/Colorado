@@ -24,3 +24,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-26 — Loving Longmont navigation
 - Links intended to navigate to the Longmont town guide point directly to https://lovinglongmont.com/ and open in a new tab. The legacy statewide town page and individual profile handoffs remain intact.
+
+## 2026-12-26 — Made-to-request town mugs
+- Use flat original town artwork in the existing cup layout only for towns with no completed cup; keep existing product cards and purchase links. Request links open the shared Tally form in a new tab and pass the town and artwork reference. No payment at request time.
