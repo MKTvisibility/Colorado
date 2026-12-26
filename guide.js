@@ -36,7 +36,7 @@ if(!field)return
 field.value=new URLSearchParams(location.search).get('q')||''
 const results=document.getElementById('matches'),status=document.getElementById('status')
 status.textContent='Loading guides…'
-fetch('directory.json?v=20261218-leffler').then(r=>r.json()).then(data=>{
+fetch('directory.json?v=20261226-local-profiles').then(r=>r.json()).then(data=>{
 const render=()=>{
  const q=norm(field.value),words=q.split(/\s+/)
  results.replaceChildren()
@@ -48,7 +48,7 @@ const render=()=>{
  status.textContent=found.length?found.length+' result'+(found.length===1?'':'s'):'No matches. Try fewer words.'
  for(const [url,title,group] of found){
  const a=document.createElement('a'),b=document.createElement('small')
- a.href=url;if(url.startsWith('https://lovinglongmont.com/')){a.target='_blank';a.rel='noopener noreferrer'}a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group+(url.startsWith('https://lovinglongmont.com/')?' · Loving Longmont':'');a.append(b);results.append(a)
+ const community=url.startsWith('https://lovinglongmont.com/')?'Loving Longmont':url.startsWith('https://mktvisibility.github.io/LovingEstesPark/')?'Loving Estes Park':url.startsWith('https://mktvisibility.github.io/LovingDenver/')?'Loving Denver':'';a.href=url;if(community){a.target='_blank';a.rel='noopener noreferrer'}a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group+(community?' · '+community:'');a.append(b);results.append(a)
  }
 }
  field.addEventListener('input',render);render()
