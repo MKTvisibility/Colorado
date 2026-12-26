@@ -36,3 +36,5 @@ Date: 2026-12-21
 
 ## 2026-12-26 — Elbert mug request pilot
 - Added the Elbert design and request card; verified the source shows the new link and local asset. Remaining towns without mugs still need their own researched artwork and request cards; do not use generic placeholder images. Confirm live rendering and form prefill after Pages deployment.
+
+- First batch now includes Elbert, Burlington, Arriba, Bethune, Brush and Buena Vista. The request form lists 275 towns without product cards based on the December 26 directory scan; 269 still need artwork and cards. Original AI artworks are illustrative composites, not literal historic photographs. Source and form links checked; verify live layout and form prefill after deployment.

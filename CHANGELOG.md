@@ -47,3 +47,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Added original flat Elbert artwork and a request card with the town and design reference passed to the shared Tally form. Existing mug cards unchanged.
 
 - Added the existing original Burlington flat watercolor artwork to its town page request card; preserved shop cards on other towns.
+
+- Added original flat mug-request artwork and cards for Arriba, Bethune, Brush and Buena Vista; no existing product cards changed.
