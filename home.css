@@ -259,3 +259,11 @@ main :is(.sp-intro,.sp-finale,.sp-social,.media-cta,.sp-why,.sp-sponsor-value) h
 
 /* Compact white branding row on desktop; match the Colorado community network. */
 @media(min-width:961px){.lln-header .lln-brandrow{padding-block:9px;min-height:0}.lln-header .lln-wordmark{line-height:1.14}.lln-header .lln-search input{padding:8px 14px!important;line-height:1.45!important}.lln-header .lln-search button{padding:9px 15px;min-height:42px}}
+
+
+/* Keep related listings visually separate from the business profile. */
+main.co.profile > h2:has(+ :is(.cards,.grid,.business-grid)),
+main.co.profile > :is(.related,.related-businesses,.related-listings,.more-businesses),
+main.co.profile > section:has(> h2 + .cards) {
+  margin-top:clamp(52px,5vw,72px);
+}
