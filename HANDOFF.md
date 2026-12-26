@@ -102,3 +102,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Cripple Creek. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+
+2026-12-26 — Added portrait cup request artwork/cards for Crook. Existing product cards preserved; Tally prefill includes town and artwork URL.
