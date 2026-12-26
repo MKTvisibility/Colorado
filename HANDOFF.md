@@ -45,3 +45,6 @@ Date: 2026-12-21
 
 ## 2026-12-26 — Town mug art batch
 - Added Buford, Byers, Calhan, Campo, Cañon City. Source check: original markup retained, new portrait assets and town-specific request links; live desktop/mobile rendering and Printify template fit not yet confirmed.
+
+## 2026-12-26 — Town mug art batch
+- Added Carbondale, Cascade, Cedaredge, Centennial, Central City. Source check: original markup retained, new portrait assets and town-specific request links; live desktop/mobile rendering and Printify template fit not yet confirmed.
