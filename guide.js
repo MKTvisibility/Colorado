@@ -36,7 +36,7 @@ if(!field)return
 field.value=new URLSearchParams(location.search).get('q')||''
 const results=document.getElementById('matches'),status=document.getElementById('status')
 status.textContent='Loading guides…'
-fetch('directory.json?v=20261226-local-profiles').then(r=>r.json()).then(data=>{
+fetch('directory.json?v=20261226-all-towns').then(r=>r.json()).then(data=>{
 const render=()=>{
  const q=norm(field.value),words=q.split(/\s+/)
  results.replaceChildren()
