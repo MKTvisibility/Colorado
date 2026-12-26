@@ -86,3 +86,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Copper Mountain. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+
+2026-12-26 — Added portrait cup request artwork/cards for Cortez. Existing product cards preserved; Tally prefill includes town and artwork URL.
