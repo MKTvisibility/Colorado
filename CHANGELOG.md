@@ -59,3 +59,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-26 — Town mug art batch
 - Added portrait flat watercolor mug request art and Tally-linked cards for Carbondale, Cascade, Cedaredge, Centennial, Central City. Existing product cards unchanged.
+
+## 2026-12-26 — Town mug art batch
+- Added portrait flat watercolor mug request art and Tally-linked cards for Cheraw, Cheyenne Wells, Chimney Rock, Chipita Park, Chivington. Existing product cards unchanged.
