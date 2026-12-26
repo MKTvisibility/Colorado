@@ -265,5 +265,5 @@ main :is(.sp-intro,.sp-finale,.sp-social,.media-cta,.sp-why,.sp-sponsor-value) h
 main.co.profile > h2:has(+ :is(.cards,.grid,.business-grid)),
 main.co.profile > :is(.related,.related-businesses,.related-listings,.more-businesses),
 main.co.profile > section:has(> h2 + .cards) {
-  margin-top:clamp(52px,5vw,72px);
+  margin-top:clamp(72px,7vw,104px);
 }
