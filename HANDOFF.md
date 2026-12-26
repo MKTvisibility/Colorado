@@ -42,3 +42,6 @@ Date: 2026-12-21
 ## 2026-12-26 — Portrait mug art
 - Source checked: portrait dimensions, matching image paths, existing request links preserved; live Pages deployment and desktop/mobile visual check pending.
 - All five previously wide made-to-request mug designs now portrait. Burlington artwork already portrait. Verify live deployment and request cards on desktop/mobile.
+
+## 2026-12-26 — Town mug art batch
+- Added Buford, Byers, Calhan, Campo, Cañon City. Source check: original markup retained, new portrait assets and town-specific request links; live desktop/mobile rendering and Printify template fit not yet confirmed.

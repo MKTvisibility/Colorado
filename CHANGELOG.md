@@ -53,3 +53,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 ## 2026-12-26 — Portrait mug art
 - Replaced Arriba, Buena Vista and Elbert flat mug artwork with portrait watercolor designs; existing Tally URLs retained.
 - Replaced Bethune and Brush mug artwork with portrait designs and corrected alt text; request form links unchanged.
+
+## 2026-12-26 — Town mug art batch
+- Added portrait flat watercolor mug request art and Tally-linked cards for Buford, Byers, Calhan, Campo, Cañon City. Existing product cards unchanged.
