@@ -95,3 +95,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Conifer. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+
+2026-12-26 — Added portrait cup request artwork/cards for Cowdrey. Existing product cards preserved; Tally prefill includes town and artwork URL.
