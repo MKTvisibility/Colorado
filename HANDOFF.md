@@ -26,3 +26,5 @@ Date: 2026-12-21
 ## 2026-12-25 — Loving Colorado rebrand
 - Statewide identity changed to Loving Colorado; exact approved option 5 logo in the existing masthead layout, main wordmark retains red star. Coffee graphic uses the new name and its existing payment destination.
 - Existing domain, canonical URLs, sitemap, social/store/payment/email endpoints and Longmont handoff intentionally preserved; confirm the new domain connection before cutover. Verify Pages deployment and desktop/mobile presentation.
+
+- Refined the coffee-support button to match the approved navy/gold/red identity; removed its old white backing. Existing dimensions and payment URL unchanged. Check the newly deployed graphic after the cache refresh.
