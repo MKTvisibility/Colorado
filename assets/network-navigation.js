@@ -10,7 +10,7 @@
     link.rel='stylesheet'; link.href=assetURL.href; link.dataset.mktNetworkCss='true'; document.head.append(link);
   }
   const sites=[
-    {id:'colorado',label:'MKT Colorado · statewide hub',url:'https://mktcolorado.com/'},
+    {id:'colorado',label:'Loving Colorado · statewide hub',url:'https://mktcolorado.com/'},
     {id:'longmont',label:'Loving Longmont',url:'https://lovinglongmont.com/'},
     {id:'denver',label:'Loving Denver',url:'https://mktvisibility.github.io/LovingDenver/'},
     {id:'estes',label:'Loving Estes Park',url:'https://mktvisibility.github.io/LovingEstesPark/'}
@@ -26,7 +26,7 @@
     const header=document.querySelector('header.lln-header');
     if(!header)return;
     const text=header.querySelector('.lln-wordmark,.wordmark')?.textContent?.toLowerCase()||'';
-    const current=text.includes('loving longmont')?'longmont':text.includes('loving estes park')?'estes':text.includes('loving denver')?'denver':text.includes('mkt colorado')?'colorado':null;
+    const current=text.includes('loving longmont')?'longmont':text.includes('loving estes park')?'estes':text.includes('loving denver')?'denver':(text.includes('mkt colorado')||text.includes('loving colorado'))?'colorado':null;
     if(!current)return;
     const root=new URL('../',script.src).href;
     let bar=header.querySelector('.mkt-network-bar');
@@ -65,10 +65,10 @@
       const photos=banner?.querySelector('svg.mkt-makers-photos');
       if(banner&&photos){
         const copy=document.createElement('div');copy.className='mkt-mast-copy';
-        copy.innerHTML='<a class="mkt-mast-brand" href="index.html" aria-label="Colorado Communities"></a><div class="mkt-mast-tagline"><span>Discover the People</span><span>Behind the Places</span></div>';
+        copy.innerHTML='<a class="mkt-mast-brand" href="index.html" aria-label="Loving Colorado"></a><div class="mkt-mast-tagline"><span>Discover the People</span><span>Behind the Places</span></div>';
         const visual=document.createElement('div');visual.className='mkt-mast-visual';
         const strip=photos.cloneNode(true);strip.removeAttribute('class');strip.setAttribute('preserveAspectRatio','xMidYMid slice');visual.append(strip);
-        banner.className='mkt-network-community-mast';banner.removeAttribute('role');banner.setAttribute('aria-label','Colorado Communities — Discover the People Behind the Places');banner.replaceChildren(copy,visual);
+        banner.className='mkt-network-community-mast';banner.removeAttribute('role');banner.setAttribute('aria-label','Loving Colorado — Discover the People Behind the Places');banner.replaceChildren(copy,visual);
       }
     }
     // Use the approved Colorado Communities wordmark on each network masthead.
@@ -77,8 +77,8 @@
       brand.href=current==='colorado'?root:'https://mktcolorado.com/';
       if(current==='colorado'){brand.removeAttribute('target');brand.removeAttribute('rel')}
       else{brand.target='_blank';brand.rel='noopener noreferrer'}
-      brand.setAttribute('aria-label',current==='colorado'?'Colorado Communities — MKT Colorado home':'Colorado Communities — Visit MKT Colorado (opens in a new tab)');
-      const logo=document.createElement('img');logo.src=new URL('colorado-communities-logo.webp',script.src).href;logo.alt='Colorado Communities';logo.width=820;logo.height=344;brand.replaceChildren(logo);
+      brand.setAttribute('aria-label',current==='colorado'?'Loving Colorado home':'Colorado Communities — Visit Loving Colorado (opens in a new tab)');
+      const logo=document.createElement('img');logo.src=new URL(current==='colorado'?'loving-colorado-logo.webp':'colorado-communities-logo.webp',script.src).href;logo.alt=current==='colorado'?'Loving Colorado':'Colorado Communities';logo.width=820;logo.height=344;brand.replaceChildren(logo);
     });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();

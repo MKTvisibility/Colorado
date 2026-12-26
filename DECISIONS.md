@@ -17,3 +17,7 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-24 — Restore statewide brand
 - MKT Colorado is again the public statewide brand; the mktcolorado.com canonical domain remains unchanged. Loving Longmont is separate. Keep the MKT Visibility services page and free listing intake.
+
+## 2026-12-25 — Loving Colorado identity
+- Public statewide identity is Loving Colorado; the masthead uses the approved gold peaks and red heart wordmark, with the existing banner photos, navy background, gold divider and tagline intact.
+- Retain the current CNAME, canonical URLs, sitemap, service links and stable data identifiers until a verified domain cutover. Archived and design-draft material remains unchanged.

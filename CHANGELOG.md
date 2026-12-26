@@ -30,3 +30,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 ## 2026-12-25 — Event maintenance
 - Updated confirmed dates in the annual guide, added four annual-event listings and a selected dated local-business/attraction events section using the existing event cards and filter. Replaced two expired homepage promotions while retaining the four-item layout.
 - Existing styles, header/footer, analytics and navigation preserved; date-expiry logic applies only to dated cards. Sources are linked from the new listings.
+
+## 2026-12-25 — Loving Colorado branding
+- Updated the statewide public page titles, site name, navigation, search copy and footer; installed the selected logo and updated the coffee-support graphic. Retained the existing masthead photo strip, layout, analytics, links and business content.
+- Domain cutover is pending; the existing deployment URLs remain in place. No archives or design-draft files changed.

@@ -1,6 +1,6 @@
-# MKT Colorado — technical project map
+# Loving Colorado — technical project map
 
-Public website: https://mktcolorado.com/
+Public website: https://mktcolorado.com/ (Loving Colorado branding; new domain pending cutover)
 Repository: `MKTvisibility/Colorado` · default branch: `main`.
 
 Statewide guide to Colorado towns, independent businesses, makers, experiences and local stories.
