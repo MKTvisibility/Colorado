@@ -114,3 +114,7 @@ Date: 2026-12-21
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Dacono, Crestone. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+## 2026-12-26 — Centennial mobile service listing
+- Added `profile-nissy-locksmith.html` and corresponding directory, category, search and sitemap entries. Official business phone and email checked; mobile service area only. Logo and photo can be added upon receipt of owner-supplied assets.
+- Source checks: unique search entry, canonical profile path, profile links and contact links; live Pages rendering remains to be checked after deployment.

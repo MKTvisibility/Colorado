@@ -30,3 +30,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-26 — Portrait mug art
 - Use portrait flat print artwork on white with navy script town names and gold accents for missing mugs. Retain original PNG files separately and use optimized WebP copies for public request cards.
+
+## 2026-12-26 — Mobile service-area businesses
+- For service-area directory listings, omit the street address when requested, retain city and coverage area, and offer phone, email and official website links. No hours or directions to private locations.

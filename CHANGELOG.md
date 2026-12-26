@@ -125,3 +125,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Added portrait cup request artwork/cards for Dacono, Crestone. Existing product cards preserved; Tally prefill includes town and artwork URL.
+
+## 2026-12-26 — Centennial mobile service listing
+- Added a confirmed mobile locksmith profile and linked it from the Centennial town guide, directory, statewide Home & Garden category, regional directory fallback, search index and sitemaps. No public street address or business hours included.
