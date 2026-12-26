@@ -128,3 +128,4 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-26 — Centennial mobile service listing
 - Added a confirmed mobile locksmith profile and linked it from the Centennial town guide, directory, statewide Home & Garden category, regional directory fallback, search index and sitemaps. No public street address or business hours included.
+- Added the residential service illustration from the business's official website to the profile, stored locally with source attribution and descriptive alt text.
