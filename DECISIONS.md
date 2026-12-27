@@ -43,3 +43,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-26 — Vivid request-only artwork revisions
 - Use the Aspen and La Salle vivid palette for new and revised unmade cup designs; preserve existing landmark composition, completed product assets and current town homepage shop section. Retain old image URLs for earlier requests and point current image and Tally links to the new vivid asset.
+
+## 2026-12-26 — Verify business operating status
+- Check the official About page and current contact/store pages or announcements before adding listings. Exclude permanently closed stores or businesses that cannot be verified as currently operating in the listed capacity. Preserve no-hours and no-duplicate policies.

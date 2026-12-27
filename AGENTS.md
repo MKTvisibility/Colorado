@@ -24,3 +24,5 @@ For all website pages and templates in this repository:
 - Preserve approved owner/video panel positioning and readable story widths; keep faces visible in image crops.
 - Link all Longmont town-guide navigation directly to `https://lovinglongmont.com/` in a new tab. Maintain the dedicated Loving Longmont handoff: external links ordinarily open a new tab; the intentionally same-tab fallback in `longmont.html` (`data-open-same-tab`, `target="_self"`) is an explicit exception. Do not remove it or restore archived duplicate listings without approval.
 - During event maintenance remove past events from active listings without changing unrelated layout or requested homepage count.
+
+- Before adding a business, check its official About page, contact/store pages and current announcements for closure, relocation or changes to service availability. A working website alone does not establish that a business is open. Verify the public email and current local operations; skip uncertain listings and avoid duplicates.
