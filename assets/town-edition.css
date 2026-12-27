@@ -73,3 +73,6 @@ header[data-community-town] .lln-main .cr-nav-panel{min-width:275px}.lln-header[
 @media(max-width:630px){.town-edition-directory #town-groups,.town-edition-directory #town-groups:has(.pet-group[hidden]){grid-template-columns:1fr}.town-edition-directory #town-groups h3{min-height:0}}
 
 .cr-mini-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}.cr-mini-grid .cr-home-media{aspect-ratio:1.6}.cr-mini-grid h3{font-size:19px}.lln-header[data-community-town] .cr-nav-panel{max-height:min(60vh,500px);overflow:auto;overscroll-behavior:contain}.town-edition-detail .town-local-content h2:first-child{margin-top:0}@media(max-width:620px){.cr-mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Responsive image dimensions override the intrinsic HTML height attributes. */
+.cr-welcome-photo img,.cr-home-feature>a>img{height:auto;max-height:100%;}
+.town-edition-directory #town-groups .ll-photo img{width:100%;height:auto;}
