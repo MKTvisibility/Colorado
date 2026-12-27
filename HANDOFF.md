@@ -136,3 +136,8 @@ Date: 2026-12-21
 ## 2026-12-26 — Skunk Draggin’ profile correction
 - Removed demo-site links and corrected photo attribution. Use the band's own verified Facebook and YouTube links. Added a responsive YouTube-hosted player for the supplied highlight reel, with a direct YouTube fallback; no video files copied.
 - Confirm inline player availability and mobile layout on live Pages deployment; external playback remains controlled by YouTube.
+
+
+## 2026-12-26 — Skunk Draggin’ profile artwork
+- Replaced the duplicate heading with the supplied red transparent wordmark and the intro image with the supplied concert-hall artwork, positioned to keep the winged skunk and guitar visible. Retained the original stage photo in the gallery. No demo-site links added.
+- Original artwork copied without alteration; layout uses scoped responsive CSS. Verify the live page at desktop and mobile sizes after deployment.
