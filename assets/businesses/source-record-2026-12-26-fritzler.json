@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Fritzler Farm Park",
+    "profile": "profile-la-salle-fritzler-farm-park.html",
+    "website": "https://www.fritzlerfarmpark.com/",
+    "source": "https://www.fritzlerfarmpark.com/contact-us",
+    "public_email": "info@fritzlermaze.com",
+    "assets": [
+      {
+        "path": "assets/businesses/la-salle-fritzler-farm-park-photo.jpg",
+        "url": "https://static.wixstatic.com/media/cd717b_82e11d70211e45bc802321504697b06c~mv2.jpg/v1/fill/w_1000,h_666,al_c,q_85/cd717b_82e11d70211e45bc802321504697b06c~mv2.jpg"
+      },
+      {
+        "path": "assets/businesses/la-salle-fritzler-farm-park-logo.png",
+        "url": "https://static.wixstatic.com/media/3100fb_30ac548783ac490db82dbcd63b4899d5~mv2.png/v1/fit/w_320,h_320,al_c,q_85/3100fb_30ac548783ac490db82dbcd63b4899d5~mv2.png"
+      }
+    ]
+  }
+]
