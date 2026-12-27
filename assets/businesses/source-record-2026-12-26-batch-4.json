@@ -1,0 +1,243 @@
+[
+  {
+    "name": "Quiet Bear Art",
+    "profile": "profile-silverton-quiet-bear-art.html",
+    "website": "https://www.quietbearart.com/",
+    "source": "https://www.quietbearart.com/contact",
+    "public_email": "kenwebb@quietbearart.com",
+    "assets": [
+      {
+        "path": "assets/businesses/silverton-quiet-bear-art-photo.webp",
+        "ok": true,
+        "size": 112704,
+        "original": [
+          832,
+          960
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/5e8fe3acc47c4d2032f2a2a2/1587769449523-77W2Z07W46XTJZ661OYH/Wind+Dancer.jpg"
+      }
+    ]
+  },
+  {
+    "name": "The 9318 Collective",
+    "profile": "profile-silverton-the-9318-collective.html",
+    "website": "https://www.the9318collective.com/",
+    "source": "https://www.the9318collective.com/contact",
+    "public_email": "hello@the9318collective.com",
+    "assets": [
+      {
+        "path": "assets/businesses/silverton-the-9318-collective-photo.webp",
+        "ok": true,
+        "size": 93842,
+        "original": [
+          2500,
+          3333
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/5f2479e94e54f04343d5de08/aa19b746-5503-48f3-a322-1b4ab3947c78/Collective+Storefront.jpeg"
+      },
+      {
+        "path": "assets/businesses/silverton-the-9318-collective-logo.webp",
+        "ok": true,
+        "size": 45890,
+        "original": [
+          1500,
+          1125
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/5f2479e94e54f04343d5de08/1607985382907-WWF98MIDXB5QI6DCCGBY/9318+Collective+Logo+Color.jpg?format=1500w"
+      }
+    ]
+  },
+  {
+    "name": "Firechild Ceramic Arts",
+    "profile": "profile-nederland-firechild-ceramic-arts.html",
+    "website": "https://firechild.art/",
+    "source": "https://firechild.art/about",
+    "public_email": "kristin@firechild.art",
+    "assets": [
+      {
+        "path": "assets/businesses/nederland-firechild-ceramic-arts-photo.webp",
+        "ok": true,
+        "size": 130508,
+        "original": [
+          2500,
+          1945
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/67fc659fcd0a127af66c6df0/2d0f2cf5-6864-4499-b24a-5fec0d9d4c31/IMG_0038.jpeg"
+      },
+      {
+        "path": "assets/businesses/nederland-firechild-ceramic-arts-logo.webp",
+        "ok": true,
+        "size": 2822,
+        "original": [
+          350,
+          126
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/67fc659fcd0a127af66c6df0/96a98f1e-4aeb-4575-b4d7-ff67e5d93128/firechildArt-logo-web-sm.png?format=1500w"
+      }
+    ]
+  },
+  {
+    "name": "Train Cars Coffee & Kava",
+    "profile": "profile-nederland-train-cars-coffee-kava.html",
+    "website": "https://www.traincarscoffeeandkava.com/",
+    "source": "https://www.traincarscoffeeandkava.com/",
+    "public_email": "info@traincarscoffeeandkava.com",
+    "assets": [
+      {
+        "path": "assets/businesses/nederland-train-cars-coffee-kava-photo.webp",
+        "ok": true,
+        "size": 93328,
+        "original": [
+          2500,
+          1667
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/655e73d75058b9586272853f/bc1f6227-06b1-48fa-a342-444000c6dfcd/PullmanMain.jpg"
+      },
+      {
+        "path": "assets/businesses/nederland-train-cars-coffee-kava-logo.webp",
+        "ok": true,
+        "size": 64864,
+        "original": [
+          1500,
+          1500
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/655e73d75058b9586272853f/76c3be97-e3e5-4f2a-ad1c-91837bafb680/TCCK_Final_Logo.png"
+      }
+    ]
+  },
+  {
+    "name": "Precision Peaks",
+    "profile": "profile-leadville-precision-peaks.html",
+    "website": "https://www.precisionpeaks.com/",
+    "source": "https://www.precisionpeaks.com/our-process",
+    "public_email": "info@precisionpeaks.com",
+    "assets": [
+      {
+        "path": "assets/businesses/leadville-precision-peaks-photo.webp",
+        "ok": true,
+        "size": 37548,
+        "original": [
+          1000,
+          625
+        ],
+        "url": "https://images.squarespace-cdn.com/content/65d3af2b779b990dfc0be4f7/6b4c22d9-29b4-424a-8685-5e9a099899a7/gold-dust-peak-playful-landscape-2000.webp?content-type=image%2Fwebp&format=1000w"
+      },
+      {
+        "path": "assets/businesses/leadville-precision-peaks-logo.webp",
+        "ok": true,
+        "size": 10572,
+        "original": [
+          438,
+          269
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/65d3af2b779b990dfc0be4f7/1708371831673-3D3UZU5NCDPB74Z7ILR7/precision.gif?format=1500w"
+      }
+    ]
+  },
+  {
+    "name": "Fire On the Mountain",
+    "profile": "profile-leadville-fire-on-the-mountain.html",
+    "website": "https://www.firemountainleadville.com/",
+    "source": "https://www.firemountainleadville.com/contact",
+    "public_email": "leadvilleyarn@yahoo.com",
+    "assets": [
+      {
+        "path": "assets/businesses/leadville-fire-on-the-mountain-photo.webp",
+        "ok": true,
+        "size": 108750,
+        "original": [
+          2500,
+          1874
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/533dda6ae4b023316212d845/7bc17dd0-5b8a-4ed6-bf33-814d27486b94/IMG_0027.jpg"
+      },
+      {
+        "path": "assets/businesses/leadville-fire-on-the-mountain-logo.webp",
+        "ok": true,
+        "size": 36358,
+        "original": [
+          600,
+          601
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/533dda6ae4b023316212d845/bcdd1a6d-2554-4b43-a34e-6ab1aaac3320/Artboard+3.png?format=1500w"
+      }
+    ]
+  },
+  {
+    "name": "Little Wren Creative Studio",
+    "profile": "profile-louisville-little-wren-creative-studio.html",
+    "website": "https://littlewrencreativestudio.com/",
+    "source": "https://littlewrencreativestudio.com/",
+    "public_email": "littlewrenclay@gmail.com",
+    "assets": [
+      {
+        "path": "assets/businesses/louisville-little-wren-creative-studio-photo.webp",
+        "ok": true,
+        "size": 41530,
+        "original": [
+          1680,
+          420
+        ],
+        "url": "https://img1.wsimg.com/isteam/ip/33861607-62e1-46ea-b772-5db76bb7a319/ols/little%20wren%20banner%20etsy.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Co Clay – Melissa Beckwith Designs",
+    "profile": "profile-louisville-co-clay.html",
+    "website": "https://www.coclay.com/",
+    "source": "https://www.coclay.com/contact",
+    "public_email": "melissabeckwith@gmail.com",
+    "assets": [
+      {
+        "path": "assets/businesses/louisville-co-clay-photo.webp",
+        "ok": true,
+        "size": 83746,
+        "original": [
+          1282,
+          945
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/550c4b0ae4b090fd990ba13a/1706898838998-B3221XJ2EHTC2KXY5EZL/Clay_lr_5.png"
+      },
+      {
+        "path": "assets/businesses/louisville-co-clay-logo.webp",
+        "ok": true,
+        "size": 12094,
+        "original": [
+          1500,
+          300
+        ],
+        "url": "https://images.squarespace-cdn.com/content/v1/550c4b0ae4b090fd990ba13a/1427210696111-VDPIS20RCINKMVFDNVMQ/MBD_clay_logo_horiz300.png?format=1500w"
+      }
+    ]
+  },
+  {
+    "name": "Creative Framing and Art Gallery",
+    "profile": "profile-louisville-creative-framing-art-gallery.html",
+    "website": "https://creativeframingartgallery.com/",
+    "source": "https://creativeframingartgallery.com/contact/",
+    "public_email": "info@creativeframingartgallery.com",
+    "assets": [
+      {
+        "path": "assets/businesses/louisville-creative-framing-art-gallery-photo.webp",
+        "ok": true,
+        "size": 50520,
+        "original": [
+          500,
+          628
+        ],
+        "url": "https://creativeframingartgallery.com/wp-content/uploads/2019/02/IMG_6458-e1548279405150.jpg"
+      },
+      {
+        "path": "assets/businesses/louisville-creative-framing-art-gallery-logo.webp",
+        "ok": true,
+        "size": 9194,
+        "original": [
+          250,
+          75
+        ],
+        "url": "https://creativeframingartgallery.com/wp-content/uploads/2019/02/cfag_logo.png"
+      }
+    ]
+  }
+]
