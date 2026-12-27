@@ -70,3 +70,7 @@ body .bio-upright-scene .bio-copy p{color:#253640}
  body .author-page #story.bio-upright-scene{margin:42px auto}
  body .author-page #story.bio-upright-scene .author-story-video{float:none;width:100%;margin:0}
 }
+
+/* The bio had an older full-width video rule; constrain it to the actual right page. */
+@media(min-width:1100px){body .author-page #story.bio-upright-scene .author-story-video video{width:min(100%,18.5vw);max-height:none}}
+@media(max-width:1099px){body .author-page #story.bio-upright-scene .author-story-video video{width:min(100%,300px);max-height:none}}
