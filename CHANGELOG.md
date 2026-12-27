@@ -151,3 +151,9 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Display the Skunk Draggin’ wordmark in black on the profile using a scoped CSS filter, preserving transparency and the original artwork.
+
+
+## 2026-12-26 — Loving Castle Rock expansion
+- Expanded Castle Rock home and filterable business directory with dedicated history, things to do, events and community pages; retained existing mug, band and shopping profiles.
+- Applied town header, local search and navigation to Castle Rock profiles; added six independent businesses using official website and published business contact information, with locally hosted images/logo files for five.
+- Registered new pages in statewide category listings, directory search and both sitemaps. No business hours, confirmation stars or outreach added for new profiles.

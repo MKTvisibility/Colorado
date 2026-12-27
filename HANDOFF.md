@@ -144,3 +144,9 @@ Date: 2026-12-21
 
 
 2026-12-26 — Display the Skunk Draggin’ wordmark in black on the profile using a scoped CSS filter, preserving transparency and the original artwork.
+
+
+## 2026-12-26 — Loving Castle Rock
+- Local home: castle-rock.html; directory: castle-rock-directory.html; four new community subpages and six profile-castle-rock-* listings. Local header/footer preserve statewide links and town switcher.
+- Images for Arts On Fire, Jay Norris Art, The Emporium, Bearded Man Coffee and No Cow Bakery downloaded from official sites and stored under images/castle-rock/. John Neumeier Art’s site blocked direct image downloads; text-only profile uses verified official pages.
+- No new business was owner-confirmed. Existing badges and the Skunk Draggin’ YouTube embed and black transparent wordmark retained. Check GitHub Pages deployment and desktop/mobile layout after publication.
