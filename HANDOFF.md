@@ -121,3 +121,8 @@ Date: 2026-12-21
 
 
 2026-12-26 — Added La Salle portrait cup request artwork/card, with 1907 depot and railroad/agricultural heritage. Tally prefill includes town and artwork URL.
+
+
+## 2026-12-26 — Skunk Draggin’ band profile
+- Added `profile-skunk-draggin.html`, local Castle Rock listings, statewide entertainment and music listings, search data and sitemaps. Public band Facebook, YouTube and booking contact verified. No unconfirmed badges or business hours added.
+- Source links, canonical URL and directory entries checked; confirm the published page after deployment.
