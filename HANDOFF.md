@@ -223,3 +223,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Town directory photo-card categories now span the directory and display up to three cards per desktop row, two on tablets, and one on narrow screens; existing filtering and text-only category layouts preserved. Source checked against the Cañon City directory markup and filter script. Local Chromium executable unavailable; verify deployed rendering and filtering.
+
+
+2026-12-26 — Retired the John Neumeier Art listing at the site owner's request. Removed directory, community and things-to-do references, statewide makers and businesses entries, search data and sitemap entries; old profile redirects to Castle Rock's directory. Checked the affected source references and listing count; confirm deployment.
