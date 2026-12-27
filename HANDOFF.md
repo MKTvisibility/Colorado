@@ -141,3 +141,6 @@ Date: 2026-12-21
 ## 2026-12-26 — Skunk Draggin’ profile artwork
 - Replaced the duplicate heading with the supplied red transparent wordmark and the intro image with the supplied concert-hall artwork, positioned to keep the winged skunk and guitar visible. Retained the original stage photo in the gallery. No demo-site links added.
 - Original artwork copied without alteration; layout uses scoped responsive CSS. Verify the live page at desktop and mobile sizes after deployment.
+
+
+2026-12-26 — Display the Skunk Draggin’ wordmark in black on the profile using a scoped CSS filter, preserving transparency and the original artwork.
