@@ -217,3 +217,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Crowley. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
+
+
+2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Cripple Creek. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
