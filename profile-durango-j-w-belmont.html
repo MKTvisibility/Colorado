@@ -45,6 +45,9 @@ body .author-page #story>p{max-width:88ch}
  body .author-page #books.book-hero h1{font:700 clamp(32px,6vw,48px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:7px 0 12px}
  body .author-page #books.book-hero .author-story-video{width:100%;float:none;margin:0}
  body .author-page #books.book-hero .author-story-video video{width:min(100%,300px)}
+ /* In the stacked layout, lead with the video and separate the description below. */
+ body .author-page #books.book-hero>.author-story-video{grid-column:1;grid-row:1;border-top:0;padding-top:0;border-bottom:1px solid #d0bc96;padding-bottom:20px}
+ body .author-page #books.book-hero>.bio-copy{grid-column:1;grid-row:2}
 }
 
 /* Book cover next to the author story, with follow-up sections in parallel. */
