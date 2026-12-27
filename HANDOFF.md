@@ -208,3 +208,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Crook. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
+
+
+2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Colorado City. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
