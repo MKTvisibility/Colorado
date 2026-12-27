@@ -221,3 +221,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Copper Mountain. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
+
+
+2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Crowley. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
