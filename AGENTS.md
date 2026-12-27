@@ -26,3 +26,5 @@ For all website pages and templates in this repository:
 - During event maintenance remove past events from active listings without changing unrelated layout or requested homepage count.
 
 - Before adding a business, check its official About page, contact/store pages and current announcements for closure, relocation or changes to service availability. A working website alone does not establish that a business is open. Verify the public email and current local operations; skip uncertain listings and avoid duplicates.
+
+- Verify the official website opens securely via HTTPS and is functional before adding a listing. Do not classify bot blocks or isolated timeout errors as a permanent outage; confirm website configuration errors or closure before removal.

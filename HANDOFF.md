@@ -226,3 +226,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Retired the John Neumeier Art listing at the site owner's request. Removed directory, community and things-to-do references, statewide makers and businesses entries, search data and sitemap entries; old profile redirects to Castle Rock's directory. Checked the affected source references and listing count; confirm deployment.
+
+
+2026-12-26 — Retired Campfire Ranch on the Taylor, Woolsey's Food Center, and Miss Bea Havin listings after verified website availability issues. Removed relevant directory, category, community, search and sitemap references; old profile URLs redirect to their town directories. No removal for timeouts or access-denied responses alone. Source checks passed; confirm Pages deployment.
