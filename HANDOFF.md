@@ -196,3 +196,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Retired the by elke listing: Boulder home and directory, statewide businesses and shopping, directory.json, both sitemap forms, and noindex handoff at old profile URL. Checked source references, directory count and search JSON; confirm live deployment and visual rendering. Future listings require official About and current operating-status checks.
+
+
+2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Dacono. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.

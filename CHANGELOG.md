@@ -203,3 +203,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Retired the by elke retail listing from Loving Boulder and statewide directory, search and sitemap. Its former profile URL redirects to the Boulder directory. Added operating-status verification requirement.
+
+
+2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Dacono. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
