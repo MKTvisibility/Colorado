@@ -140,3 +140,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-26 — Skunk Draggin’ photos and performance link
 - Copied six provided band website image assets into `images/skunk-draggin/` unchanged; added attributed stage/rehearsal gallery, wordmark, profile hero/social preview and the Castle Rock listing thumbnail. Added direct link to the supplied performance video.
+
+
+## 2026-12-26 — Skunk Draggin’ profile correction
+- Removed demo-site links and corrected photo attribution. Use the band's own verified Facebook and YouTube links. Added a responsive YouTube-hosted player for the supplied highlight reel, with a direct YouTube fallback; no video files copied.
