@@ -220,3 +220,6 @@ Date: 2026-12-21
 
 
 2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Cripple Creek. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
+
+
+2026-12-26 — Town directory photo-card categories now span the directory and display up to three cards per desktop row, two on tablets, and one on narrow screens; existing filtering and text-only category layouts preserved. Source checked against the Cañon City directory markup and filter script. Local Chromium executable unavailable; verify deployed rendering and filtering.

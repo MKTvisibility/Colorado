@@ -76,3 +76,12 @@ header[data-community-town] .lln-main .cr-nav-panel{min-width:275px}.lln-header[
 /* Responsive image dimensions override the intrinsic HTML height attributes. */
 .cr-welcome-photo img,.cr-home-feature>a>img{height:auto;max-height:100%;}
 .town-edition-directory #town-groups .ll-photo img{width:100%;height:auto;}
+
+/* Business cards fill the category row rather than stacking inside a category column. */
+.town-edition-directory #town-groups > .pet-group:has(> ul > li > .community-business-card){grid-column:1/-1;}
+.town-edition-directory #local-directory[data-active-category]:not([data-active-category=""]) #town-groups:has(> .pet-group:not([hidden]) > ul > li > .community-business-card){grid-template-columns:minmax(0,1fr);}
+.town-edition-directory #town-groups > .pet-group > ul:has(> li > .community-business-card){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;}
+.town-edition-directory #town-groups > .pet-group > ul > li:has(> .community-business-card){min-width:0;margin:0;}
+.town-edition-directory #town-groups > .pet-group > ul > li > a.community-business-card{height:100%;box-sizing:border-box;}
+@media(max-width:900px){.town-edition-directory #town-groups > .pet-group > ul:has(> li > .community-business-card){grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:630px){.town-edition-directory #town-groups > .pet-group > ul:has(> li > .community-business-card){grid-template-columns:minmax(0,1fr);}}

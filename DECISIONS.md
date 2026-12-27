@@ -46,3 +46,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-26 — Verify business operating status
 - Check the official About page and current contact/store pages or announcements before adding listings. Exclude permanently closed stores or businesses that cannot be verified as currently operating in the listed capacity. Preserve no-hours and no-duplicate policies.
+
+
+2026-12-26 — Town directory photo-card categories now span the directory and display up to three cards per desktop row, two on tablets, and one on narrow screens; existing filtering and text-only category layouts preserved.
