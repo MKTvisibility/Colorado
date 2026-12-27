@@ -164,3 +164,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Updated each town directory and created 1,232 dedicated town history, things-to-do, events and community pages from existing content; local navigation, category filters, shared shop link and red Explore Colorado action stay separate from statewide browsing.
 - Moved 81 existing town mug/product/artwork request panels and the Castle Rock mug into consistent homepage shop sections. Existing product and Tally links retained; towns without cup assets omit the section.
 - Retained original history/source material, existing listing links and badges, local legacy anchors where practicable, GA4, and external-link policy. Thin local event/community pages are noindex,follow; indexable local pages added to sitemap, all new pages to internal search and site map.
+
+
+2026-12-26 — Upgraded request-only artwork to vivid watercolor colors: Cotopaxi. Original site assets retained for earlier requests; current home card and Tally URL use new vivid WebP. Product listings and town layouts unchanged.
