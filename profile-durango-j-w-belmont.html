@@ -17,7 +17,38 @@
 .author-page #story .author-story-video{float:left;width:min(31%,280px);margin:4px clamp(18px,3vw,34px) 16px 0}
 .author-page #story .author-story-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:5px;background:#000}
 @media(max-width:680px){.author-page #story .author-story-video{float:none;width:min(100%,280px);margin:0 auto 20px}}
-</style><link rel="stylesheet" href="assets/network-navigation.css?v=20261225-communities" data-mkt-network-css="true"><script defer src="assets/network-navigation.js?v=20261225-loving-colorado-links" data-mkt-network-loader="true"></script><link rel="stylesheet" href="assets/author-upright-scene.css?v=20261227-upright-2"></head><body class="d1">
+</style><link rel="stylesheet" href="assets/network-navigation.css?v=20261225-communities" data-mkt-network-css="true"><script defer src="assets/network-navigation.js?v=20261225-loving-colorado-links" data-mkt-network-loader="true"></script><link rel="stylesheet" href="assets/author-upright-scene.css?v=20261227-upright-2"><style>
+/* Only this author profile uses the book as its main masthead. */
+body .co.author-page{padding-top:0}
+body .author-page .book-hero{margin-top:0;margin-bottom:30px}
+body .author-page .book-hero .book-kicker{font:800 12px/1.35 Arial,sans-serif;color:#006975;letter-spacing:.1em;text-transform:uppercase;margin:0 0 .5em}
+body .author-page .book-hero .book-byline{font-weight:700;color:#092c40;margin:0 0 .55em}
+body .author-page .book-hero .book-amazon{display:block;background:#007c85;border:0;border-radius:5px;color:#fff;text-align:center;text-decoration:none;font:800 15px/1.4 Arial,sans-serif;margin:12px 0 5px;padding:11px 12px;min-height:44px}
+body .author-page .book-hero .book-amazon:hover{background:#005d65;color:#fff}
+body .author-page .book-hero .affiliate-disclosure{display:block;font:400 11px/1.35 Arial,sans-serif;color:#394951}
+body .author-page .book-hero figcaption{font:400 12px/1.34 Arial,sans-serif;margin:9px 0 0}
+body .author-page .author-intro h2{font-size:clamp(2.25rem,4.6vw,4rem);line-height:1.07;margin:10px 0 22px;color:#06243a}
+body .author-page #story{display:block}
+body .author-page #story>p{max-width:88ch}
+@media(min-width:1100px){
+ body .author-page #books.book-hero{width:100vw;margin:0 calc(50% - 50vw) 30px;padding:4.8vw 22.2vw 5.2vw;aspect-ratio:2/1}
+ body .author-page #books.book-hero .book-kicker{font-size:clamp(10px,.85vw,16px)}
+ body .author-page #books.book-hero h1{font:700 clamp(30px,3.15vw,70px)/1.05 Georgia,serif;letter-spacing:-.04em;color:#092c40;margin:.2vw 0 .6vw}
+ body .author-page #books.book-hero .bio-copy p:not(.book-kicker){font:400 clamp(12px,1.03vw,22px)/1.32 Georgia,serif;margin:.5vw 0 0}
+ body .author-page #books.book-hero .bio-copy .book-byline{font-weight:700}
+ body .author-page #books.book-hero .book-amazon{font-size:clamp(12px,1vw,21px);padding:.6vw .7vw;min-height:0;margin:.8vw 0 .3vw}
+ body .author-page #books.book-hero .affiliate-disclosure{font-size:clamp(10px,.77vw,16px)}
+ body .author-page #books.book-hero .author-story-video{float:none;width:100%;margin:0}
+ body .author-page #books.book-hero .author-story-video video{width:min(100%,17.3vw);max-height:none}
+ body .author-page #books.book-hero figcaption{font-size:clamp(10px,.83vw,16px);line-height:1.25;margin:.55vw 0 0}
+}
+@media(max-width:1099px){
+ body .author-page #books.book-hero{display:grid;grid-template-columns:1fr;width:100%;gap:24px;margin:16px auto 28px;padding:25px clamp(18px,5vw,36px);border:6px solid #173c52;border-radius:10px;background:linear-gradient(90deg,#e6d3b3,#fbf5e7 8%,#fbf5e7 92%,#e6d3b3);box-shadow:0 4px 15px #241a1640;aspect-ratio:auto}
+ body .author-page #books.book-hero h1{font:700 clamp(32px,6vw,48px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:7px 0 12px}
+ body .author-page #books.book-hero .author-story-video{width:100%;float:none;margin:0}
+ body .author-page #books.book-hero .author-story-video video{width:min(100%,300px)}
+}
+</style></head><body class="d1">
 <header class="ll-live-header lln-header" data-navigation-version="20261016">
 <div class="lln-brandrow"><a class="lln-brand" href="index.html" aria-label="Loving Colorado home"><span class="lln-wordmark">Loving Colorado<span class="lln-heart" aria-hidden="true">★</span></span></a><form class="lln-search" action="search.html" role="search"><label class="lln-sr" for="lln-search">Search Loving Colorado</label><input id="lln-search" name="q" type="search" placeholder="Search Loving Colorado"><button type="submit" aria-label="Search">Search</button><div class="results" aria-live="polite"></div></form><div class="lln-utility"><a target="_blank" rel="noreferrer" href="about.html">About</a><a target="_blank" rel="noreferrer" href="contact.html">Contact</a><a target="_blank" rel="noreferrer noopener" href="https://www.facebook.com/share/14o86J3YFEB/?mibextid=wwXIfr">Facebook</a></div></div>
 <button class="lln-toggle" type="button" aria-expanded="false" aria-controls="lln-main" aria-label="Menu" hidden>☰</button><nav class="lln-main" id="lln-main" aria-label="Main navigation"><a href="index.html">Home</a>
@@ -27,24 +58,29 @@
 <a href="things-to-do.html">Things to Do</a>
 <a href="events.html">Events</a>
 <a class="lln-business-nav-link" href="contact.html#claim-listing">Claim Your Business</a><a href="https://mkt-colorado.printify.me/" target="_blank" rel="noopener">Shop Now</a></nav></header>
-<section class="mkt-network-community-mast" aria-label="Loving Colorado — Discover the People Behind the Places"><div class="mkt-mast-copy"><a class="mkt-mast-brand colorado-communities-brand" href="index.html" aria-label="Loving Colorado home"><img src="assets/loving-colorado-logo.webp" alt="Loving Colorado" width="820" height="344"></a><div class="mkt-mast-tagline"><span>Discover the People</span><span>Behind the Places</span></div></div><div class="mkt-mast-visual"><svg preserveAspectRatio="xMidYMid slice" viewBox="840 208 1332 273" width="1332" height="273" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><image href="assets/headers/meet-the-makers-source.webp" width="2172" height="724"/></svg></div></section><main class="co profile author-page" id="main">
-<nav class="co-crumb" aria-label="Breadcrumb"><a href="towns.html">Colorado A–Z</a> / <a href="durango.html">Durango</a> / J. W. Belmont</nav>
-<section class="author-intro"><figure><img src="assets/authors/j-w-belmont.webp" alt="Portrait of author J. W. Belmont" width="850" height="638" decoding="async"></figure>
-<div><p class="meta">Durango, Colorado · Author · Dark Epic Fantasy</p><h1>J. W. Belmont</h1><p class="lead">Colorado husband, father, musician and lifelong fantasy enthusiast. J. W. Belmont brings to life worlds of ancient magic, heartfelt relationships and second chances.</p>
-<div class="author-actions"><a class="co-btn" href="#books">Explore His Books</a><a href="https://www.facebook.com/share/1E4hWACWXC/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Follow on Facebook</a></div></div></section>
-<section class="author-section upright-author-scene bio-upright-scene" id="story"><div class="bio-copy"><h2>Meet the Author</h2>
-<p>I’m J.W. Belmont, a Colorado husband, father of two boys, musician, and lifelong fantasy nerd. For well over a decade, I carried characters and stories around in my head but convinced myself I couldn’t write a book. My imagination grew through movies, video games, comics, and childhood adventures with my toys. I was always asking, “What if?” Yet whenever I sat down to write, I struggled to put those ideas into words.</p>
-<p>Then my wife sent me a picture of herself as a fairy. She had always inspired my poetry, and that picture sparked a paragraph. The paragraph became chapters, and eventually, those chapters became my first published novel, <em>Eryndor: The Lost Song</em>.</p>
-<p>Writing became a way to share the world I’d imagined for years—and to challenge something I’d long believed about myself. My children were a big reason I kept going. Someday, when they doubt their own abilities, I want to show them that book and say, “I thought I couldn’t, too.”</p>
-<p>I’m still learning, discovering my voice, and finding out just how many stories I have to tell.</p></div>
-<figure class="author-story-video"><video controls playsinline preload="metadata" width="720" height="1280" poster="https://external.cdn.signal.is/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1IjoiaHR0cHM6Ly9zMy5hbWF6b25hd3MuY29tL3NpZ25hbC1wcm9kLTAxL2JvdHMvNmFlZTVlMGJlYjg3Y2ViNzMxMzI0YTdhLzAxYTJhNDI2LTE4ZTktNzFkMS04MjJlLTNhNmM5ZjI5ZjgxNSIsInYiOnRydWV9.ZMfgUU4bM1qS0k7DE089w2vYF0QufeVQYHO--BkB4mU?width=768&amp;format=webp" aria-label="Can Petergren Save the Lost Song? — Eryndor video"><source src="https://d2k000xfhitl0u.cloudfront.net/6aee5e0beb87ceb731324a7a%2Fout_01a2b3e5-ff49-7197-a0ec-553e05ac682f.mp4" type="video/mp4">Your browser does not support embedded video.</video></figure></section>
-<section class="author-section" id="books"><h2>Books by J. W. Belmont</h2><article class="author-book"><figure><a href="https://a.co/d/0fiCG6fy" target="_blank" rel="noopener noreferrer"><img src="assets/authors/eryndor-the-lost-song.webp" alt="Eryndor: The Lost Song book cover, featuring an ancient tree" width="660" height="990" loading="lazy"></a></figure><div>
-<h3>Eryndor: The Lost Song</h3><p class="meta">Dark epic fantasy · Adult fiction</p>
+<main class="co profile author-page" id="main">
+<section class="author-section upright-author-scene bio-upright-scene book-hero" id="books" aria-labelledby="book-title">
+<div class="bio-copy"><p class="book-kicker">Dark epic fantasy · Adult fiction</p><h1 id="book-title">Eryndor: The Lost Song</h1><p class="book-byline">By J. W. Belmont</p>
 <p>Wolf, a wandering warrior, finds the woman he loves—only to discover she has forgotten him. As they struggle to understand the connection that still draws them together, an old enemy rises from Umbryth, threatening everything they might reclaim.</p>
 <p>Alongside a sharp-tongued troll, unlikely friends, and two mischievous boys with wings, Wolf must confront his own destructive power and decide what he is willing to sacrifice to protect others.</p>
 <p>Blending ancient magic, visceral battles, irreverent humor, and heartfelt relationships, <em>Eryndor: The Lost Song</em> explores belonging, second chances, and the courage it takes to keep choosing love in a world threatened by fear and hatred.</p>
-<div class="author-note"><p><strong>Reader content note:</strong> Intended primarily for adults; contains graphic fantasy violence, brutal battles and gruesome injuries. Not intended for children. Parents and guardians should review content before recommending it to readers under 18.</p></div>
-<p>Available in Kindle, paperback and hardcover editions.</p><a class="co-btn" href="https://a.co/d/0fiCG6fy" target="_blank" rel="noopener noreferrer" data-book="Eryndor: The Lost Song">Buy Now on Amazon</a></div></article></section>
+
+<p>Available in Kindle, paperback and hardcover editions.</p>
+<a class="co-btn book-amazon" href="https://link.amazon/B02b16uK9" target="_blank" rel="sponsored noopener noreferrer" data-book="Eryndor: The Lost Song">Buy Now on Amazon</a>
+<small class="affiliate-disclosure">As an Amazon Associate, we earn from qualifying purchases.</small>
+</div>
+<figure class="author-story-video"><video controls playsinline preload="metadata" width="720" height="1280" poster="https://external.cdn.signal.is/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1IjoiaHR0cHM6Ly9zMy5hbWF6b25hd3MuY29tL3NpZ25hbC1wcm9kLTAxL2JvdHMvNmFlZTVlMGJlYjg3Y2ViNzMxMzI0YTdhLzAxYTJhNDI2LTE4ZTktNzFkMS04MjJlLTNhNmM5ZjI5ZjgxNSIsInYiOnRydWV9.ZMfgUU4bM1qS0k7DE089w2vYF0QufeVQYHO--BkB4mU?width=768&amp;format=webp" aria-label="Can Petergren Save the Lost Song? — Eryndor video"><source src="https://d2k000xfhitl0u.cloudfront.net/6aee5e0beb87ceb731324a7a%2Fout_01a2b3e5-ff49-7197-a0ec-553e05ac682f.mp4" type="video/mp4">Your browser does not support embedded video.</video><figcaption><strong>Featured mini-drama: <em>Eryndor: The Lost Song</em></strong><br><strong>Reader content note:</strong> Intended primarily for adults; contains graphic fantasy violence, brutal battles and gruesome injuries. Not intended for children. Parents and guardians should review content before recommending it to readers under 18.</figcaption></figure>
+</section>
+<nav class="co-crumb" aria-label="Breadcrumb"><a href="towns.html">Colorado A–Z</a> / <a href="durango.html">Durango</a> / J. W. Belmont</nav>
+<section class="author-intro"><figure><img src="assets/authors/j-w-belmont.webp" alt="Portrait of author J. W. Belmont" width="850" height="638" decoding="async"></figure>
+<div><p class="meta">Durango, Colorado · Author · Dark Epic Fantasy</p><h2>J. W. Belmont</h2><p class="lead">Colorado husband, father, musician and lifelong fantasy enthusiast. J. W. Belmont brings to life worlds of ancient magic, heartfelt relationships and second chances.</p>
+<div class="author-actions"><a class="co-btn" href="#books">Explore His Books</a><a href="https://www.facebook.com/share/1E4hWACWXC/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Follow on Facebook</a></div></div></section>
+<section class="author-section" id="story"><h2>Meet the Author</h2>
+<p>I’m J.W. Belmont, a Colorado husband, father of two boys, musician, and lifelong fantasy nerd. For well over a decade, I carried characters and stories around in my head but convinced myself I couldn’t write a book. My imagination grew through movies, video games, comics, and childhood adventures with my toys. I was always asking, “What if?” Yet whenever I sat down to write, I struggled to put those ideas into words.</p>
+<p>Then my wife sent me a picture of herself as a fairy. She had always inspired my poetry, and that picture sparked a paragraph. The paragraph became chapters, and eventually, those chapters became my first published novel, <em>Eryndor: The Lost Song</em>.</p>
+<p>Writing became a way to share the world I’d imagined for years—and to challenge something I’d long believed about myself. My children were a big reason I kept going. Someday, when they doubt their own abilities, I want to show them that book and say, “I thought I couldn’t, too.”</p>
+<p>I’m still learning, discovering my voice, and finding out just how many stories I have to tell.</p></section>
+<section class="author-section" id="book-cover"><h2>Books by J. W. Belmont</h2><article class="author-book"><figure><a href="https://link.amazon/B02b16uK9" target="_blank" rel="sponsored noopener noreferrer"><img src="assets/authors/eryndor-the-lost-song.webp" alt="Eryndor: The Lost Song book cover, featuring an ancient tree" width="660" height="990" loading="lazy"></a></figure></article></section>
 <section class="author-section"><h2>The Inspiration Behind Eryndor</h2>
 <p>The first spark was a picture of my wife as a fairy, but the imagination behind <em>The Lost Song</em> had been growing for most of my life. Movies, comics, and games such as Final Fantasy, Diablo, Halo, and even Doom encouraged me to imagine different worlds, abilities, and possibilities.</p>
 <p>My wife inspired the words that finally opened the door. My family gave me reasons to keep writing. Beneath the magic and battles, this is a deeply personal story about love, finding where you belong, and protecting the people who make a place feel like home.</p></section>
