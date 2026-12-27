@@ -157,3 +157,10 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Expanded Castle Rock home and filterable business directory with dedicated history, things to do, events and community pages; retained existing mug, band and shopping profiles.
 - Applied town header, local search and navigation to Castle Rock profiles; added six independent businesses using official website and published business contact information, with locally hosted images/logo files for five.
 - Registered new pages in statewide category listings, directory search and both sitemaps. No business hours, confirmation stars or outreach added for new profiles.
+
+
+## 2026-12-26 — Local town editions
+- Rebuilt Loving Castle Rock and 308 other internal town homepages with a shared, concise Loving Longmont-inspired layout; preserved the stand-alone town sites and existing business profiles.
+- Updated each town directory and created 1,232 dedicated town history, things-to-do, events and community pages from existing content; local navigation, category filters, shared shop link and red Explore Colorado action stay separate from statewide browsing.
+- Moved 81 existing town mug/product/artwork request panels and the Castle Rock mug into consistent homepage shop sections. Existing product and Tally links retained; towns without cup assets omit the section.
+- Retained original history/source material, existing listing links and badges, local legacy anchors where practicable, GA4, and external-link policy. Thin local event/community pages are noindex,follow; indexable local pages added to sitemap, all new pages to internal search and site map.

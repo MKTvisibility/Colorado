@@ -33,3 +33,9 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-26 — Mobile service-area businesses
 - For service-area directory listings, omit the street address when requested, retain city and coverage area, and offer phone, email and official website links. No hours or directions to private locations.
+
+
+## 2026-12-26 — Town-edition layout and mug panels
+- The user approved a Loving Longmont-inspired local homepage pattern across the internal town guides, with town-specific navigation to separate history, things-to-do, events, community and directory pages. Keep statewide navigation in the network bar and make Explore Colorado red. Keep the shared Shop Now destination.
+- New or existing town mugs and made-to-request artwork use `section.cr-home-shop#town-cup` on the town homepage, not the old right-side cup sidebar. Use the correct existing product/request link and local artwork; omit the section when no design exists. Preserve accurate distinction between product and request-only artwork.
+- Use verified existing town photos/history/listings; do not invent local events or business facts. Full search and listings live in the dedicated town directory; homepages show a short preview. Do not duplicate profiles, modify owner confirmation/story stars or change the stand-alone Loving Longmont/Denver/Estes Park sites as part of this template rollout.

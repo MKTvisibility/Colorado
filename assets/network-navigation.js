@@ -48,6 +48,17 @@
         if(label==='MKT Colorado · statewide hub')a.textContent='Loving Colorado · statewide hub';
       }
     });
+    // Main navigation of internal community guides is local. Statewide destinations remain in the network bar.
+    if(header.dataset.communityTown){
+      const mainNav=header.querySelector('.lln-main');
+      if(mainNav){
+        for(const a of mainNav.querySelectorAll(':scope > a[href]')){
+          const href=a.getAttribute('href');
+          if((href==='towns.html'&&a.textContent.trim()==='Colorado A–Z')||(href==='events.html'&&a.textContent.trim()==='Colorado Events'))a.remove();
+          else if(a.textContent.trim()==='Businesses'&&href===header.dataset.communityTown+'-directory.html')a.textContent='Local Directory';
+        }
+      }
+    }
     const picker=bar.querySelector('details');
     if(picker){
       const panel=picker.querySelector('.mkt-network-menu');

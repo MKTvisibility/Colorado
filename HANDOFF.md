@@ -150,3 +150,10 @@ Date: 2026-12-21
 - Local home: castle-rock.html; directory: castle-rock-directory.html; four new community subpages and six profile-castle-rock-* listings. Local header/footer preserve statewide links and town switcher.
 - Images for Arts On Fire, Jay Norris Art, The Emporium, Bearded Man Coffee and No Cow Bakery downloaded from official sites and stored under images/castle-rock/. John Neumeier Art’s site blocked direct image downloads; text-only profile uses verified official pages.
 - No new business was owner-confirmed. Existing badges and the Skunk Draggin’ YouTube embed and black transparent wordmark retained. Check GitHub Pages deployment and desktop/mobile layout after publication.
+
+
+## 2026-12-26 — Town edition layout
+- The 309 internal towns with dedicated directories now use the same local navigation (Home, Local Directory, Things to Do, History, Events, Community, Claim Your Business, Shop Now). Castle Rock profiles also use this header; stand-alone Longmont/Denver/Estes Park sites were not redesigned.
+- Generic town home structure: `main.town-edition-home`, shared styles `assets/town-edition.css`, directory at {slug}-directory.html, history/events/things-to-do/community at their own {slug}-{section}.html paths. Town-specific existing cup assets and sale/request links go in `section.cr-home-shop#town-cup` before the final explore or join sections; omit the shop panel if no cup artwork exists. Do not restore the old cup sidebar or duplicate the complete category directory on the homepage. Add new listings to the town directory and optionally update the homepage featured links. No new event dates fabricated.
+- Castle Rock uses licensed local photos: downtown photo Wesbroncos1 CC0; landmark photo Xnatedawgx CC BY-SA 4.0 with credit and license links on pages. Other town homepages use existing local history/available business imagery, not invented location images.
+- All generated page source was checked for canonical paths, local links, balanced main tags and duplicate IDs; local browser preview could not launch because its binary was unavailable. Verify public visual rendering and filter behavior after deployment.

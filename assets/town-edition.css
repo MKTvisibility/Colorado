@@ -1,0 +1,75 @@
+/* Shared Loving town edition; no styles applied to statewide or stand-alone town sites. */
+.town-edition-home,.cr-home{width:min(1160px,92%);margin:0 auto;padding:clamp(24px,3vw,42px) 0 50px;color:#082c45;overflow-wrap:anywhere}
+.town-edition-home .ll-home-guide,.cr-home .ll-home-guide{padding:0 0 32px;margin:0 0 30px;border-bottom:1px solid #cbdce1}
+.cr-welcome .ll-home-guide__layout{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;gap:clamp(22px,4vw,54px)}
+.cr-welcome .ll-home-guide__title{font:700 clamp(29px,3vw,43px)/1.15 Georgia,serif;letter-spacing:-.025em;text-wrap:balance;max-width:19ch;margin:0 0 19px}
+.cr-welcome .ll-home-guide__description{font-size:clamp(16px,1.45vw,19px);line-height:1.55;max-width:46ch;color:#3b5262;margin:0 0 23px}
+.cr-welcome-photo,.cr-welcome-story{min-width:0;margin:0}
+.cr-welcome-photo img{width:100%;display:block;aspect-ratio:1.67;object-fit:cover;object-position:center;border-radius:5px}
+.cr-welcome-photo.portrait img{object-fit:contain;background:#eef5f5}
+.cr-welcome-photo figcaption{font-size:12px;color:#536d79;margin:5px 0 0}
+.cr-welcome-photo figcaption a{text-decoration:underline;text-underline-offset:2px}
+.cr-welcome-story{padding:clamp(22px,3.5vw,44px);border:1px solid #d7e6e9;border-left:4px solid #009bb4;border-radius:5px;background:#eef7f8}
+.cr-welcome-story h2{font-size:clamp(25px,2.5vw,34px);line-height:1.15;margin:0 0 13px}.cr-welcome-story p{margin:0 0 16px;line-height:1.55}
+.cr-home-feature,.cr-home-events,.cr-home-business,.cr-home-row>div{min-width:0}
+.cr-feature-split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,3vw,36px);align-items:start;margin:0 0 30px}
+.cr-home-feature{border:1px solid #d7e4e7;border-radius:6px;overflow:hidden;background:white}
+.cr-home-feature>a{display:block;text-decoration:none;color:inherit}
+.cr-home-feature>a>img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center;margin:0;border-radius:0}
+.cr-feature-copy{padding:20px 22px}.cr-feature-copy h2{font-size:clamp(25px,2.6vw,35px);margin:7px 0 10px}
+.cr-feature-copy p{margin:0 0 12px}.cr-home-feature>a:hover h2,.cr-home-business:hover h3{color:#006975;text-decoration:underline}
+.cr-home-events{background:#eaf6f7;border-radius:5px;padding:clamp(20px,2.7vw,32px)}
+.cr-home-events h2{font-size:clamp(25px,2.6vw,34px);margin:0 0 12px}
+.cr-home-events p{margin-bottom:13px;line-height:1.5}
+.cr-event-row{display:block;padding:14px 0;border-top:1px solid #cbdfe3;color:#10354c;text-decoration:none}
+.cr-event-row strong{display:block;font-size:16px;color:#0b354c}.cr-event-row span{display:block;font-size:14px;line-height:1.45;color:#45606c;margin-top:4px}
+.cr-event-row:hover strong{text-decoration:underline}
+.cr-text-link{display:inline-block;font-weight:700;color:#006975;text-decoration:none;font-size:15px;line-height:1.45}
+.cr-text-link:hover{text-decoration:underline}
+.cr-home-categories{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;border-block:1px solid #cbdce1;margin:0 0 32px;padding:15px 0;font-size:15px}
+.cr-home-categories a{padding:6px 0;font-weight:700;color:#006975}
+.cr-home-band{margin:0 0 30px;padding:0 0 28px;border-bottom:1px solid #cbdce1}
+.cr-home-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 24px;flex-wrap:wrap;margin:0 0 17px}.cr-home-row h2{margin:0;font-size:clamp(29px,3vw,39px)}
+.cr-home-row .ey{margin-bottom:7px}.cr-home-row .cr-text-link{margin-bottom:3px}
+.cr-home-businesses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,22px)}
+.cr-home-business{display:block;text-decoration:none;color:#10354c;min-width:0}.cr-home-media{display:flex;align-items:center;justify-content:center;aspect-ratio:1.65;overflow:hidden;border-radius:5px;background:#f2f6f6;margin:0 0 12px}
+.cr-home-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:0}
+.cr-home-media.logo img,.cr-home-media.portrait img{object-fit:contain;object-position:center;padding:8px}
+.cr-home-business h3{font:700 clamp(19px,1.65vw,23px)/1.17 Georgia,serif;letter-spacing:-.01em;text-wrap:balance;margin:0 0 6px}
+.cr-home-business p{font-size:14px;line-height:1.5;margin:0;color:#425c68}
+.cr-town-directory-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 20px;margin:13px 0}
+.cr-town-directory-preview a{display:block;padding:8px 0;border-top:1px solid #d7e4e7;color:#006975;font-weight:700;font-size:15px}
+.cr-home-shop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,50px);padding:clamp(16px,2.3vw,26px);border-radius:7px;background:#eaf6f7;margin:0 0 30px;overflow:hidden}
+.cr-home-shop>a:first-child,.cr-home-shop>.cr-shop-art{display:flex;align-items:center;justify-content:center;min-width:0;background:#fff;border-radius:5px;overflow:hidden}
+.cr-home-shop img{display:block;width:100%;height:clamp(220px,29vw,365px);object-fit:contain;background:#fff;margin:0}
+.cr-home-shop h2{font-size:clamp(29px,3.25vw,44px);line-height:1.12;margin:0 0 18px;max-width:18ch}
+.cr-home-shop h2::after{content:"";display:block;width:140px;height:8px;border-top:4px solid #009bb4;border-radius:50%;margin-top:10px;transform:rotate(-1deg)}
+.cr-home-shop p{line-height:1.6;margin:0 0 20px;max-width:44ch}
+.cr-home-shop .button-red,.cr-home-join .button-red,.cr-welcome .button-red{display:inline-block;background:#c8101e;color:#fff;border-radius:5px;font-weight:700;text-decoration:none;padding:12px 20px;line-height:1.35}
+.cr-home-shop .button-red{background:#062f52}.cr-home-shop .button-red:hover,.cr-home-join .button-red:hover,.cr-welcome .button-red:hover{background:#a70d19}
+.cr-home-explore{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:0 0 30px;padding:0 0 24px;border-bottom:1px solid #cbdce1}
+.cr-home-explore article{min-width:0}.cr-home-explore h2{font-size:clamp(24px,2vw,30px);margin:0 0 10px}.cr-home-explore p{margin-bottom:8px}
+.cr-home-join{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 0 0;border-top:1px solid #cbdce1}.cr-home-join h2{font-size:clamp(24px,2.7vw,31px);margin:0 0 7px}.cr-home-join p{margin:0}
+header[data-community-town] .lln-main .cr-nav-panel{min-width:275px}.lln-header[data-community-town] .lln-main .lln-drop:last-of-type .cr-nav-panel{left:0;right:auto}
+@media(min-width:1181px){header[data-community-town] .lln-main{gap:0;flex-wrap:wrap;padding:0 14px}header[data-community-town] .lln-main>a,header[data-community-town] .lln-main summary{padding-inline:clamp(12px,1.65vw,24px)}}
+@media(max-width:1180px){header[data-community-town] .lln-main .cr-nav-panel{min-width:0}}
+@media(max-width:900px){.cr-welcome .ll-home-guide__layout,.cr-feature-split{grid-template-columns:1fr}.cr-welcome .ll-home-guide__title{max-width:25ch}.cr-welcome .ll-home-guide__description{max-width:62ch}.cr-home-businesses{grid-template-columns:repeat(2,minmax(0,1fr))}.cr-home-shop{gap:20px}.cr-home-shop img{height:260px}}
+@media(max-width:620px){.cr-home-shop,.cr-home-explore{grid-template-columns:1fr}.cr-home-shop img{height:260px}.cr-home-business h3{font-size:18px}.cr-home-business p{font-size:13px}.cr-home-categories{justify-content:flex-start;column-gap:18px}.cr-home-events{padding:20px}.cr-town-directory-preview{grid-template-columns:1fr}.cr-home-join{align-items:flex-start}.cr-welcome .ll-home-guide__title{font-size:31px}}
+/* Local directory alignment, including filtered category links. */
+.town-edition-directory #town-groups{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:28px 21px}
+.town-edition-directory #town-groups:has(.pet-group[hidden]){grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr))}
+.town-edition-directory #town-groups .pet-group{min-width:0}
+.town-edition-directory #town-groups .ll-photo img{aspect-ratio:1.9;object-fit:cover}
+.town-edition-directory #town-groups a.community-business-card img{object-fit:contain;background:#f3f7f7}
+.town-edition-directory #town-groups h3{font-size:clamp(20px,1.7vw,25px);min-height:2.2em}
+.town-edition-directory #local-directory[data-active-category]:not([data-active-category=""]) #town-groups{grid-template-columns:minmax(0,460px)}
+.town-edition-directory #town-groups a.community-business-card{height:auto}
+.town-edition-directory #town-groups .community-business-photo img{max-height:none}
+.town-edition-detail .town-edition-links{display:flex;gap:10px 20px;align-items:center;flex-wrap:wrap;padding:15px 0;margin:25px 0;border-block:1px solid #dae6e8}
+.town-edition-detail .town-edition-links a{color:#006975}
+.town-edition-detail .local-event-empty,.town-edition-detail .cr-map-link{background:#eef8f8;padding:22px;border-radius:5px;margin:24px 0}
+.town-edition-detail .town-local-content{max-width:100%;margin-top:25px}.town-edition-detail .town-local-content img{max-height:350px;object-fit:contain}.town-edition-detail .town-local-content iframe{max-width:100%}
+.town-edition-detail .town-local-content .town-profile-card{max-width:100%;overflow-wrap:anywhere}.town-edition-detail .town-local-content .town-profile-card img{max-height:190px;max-width:230px;object-fit:contain}
+@media(max-width:630px){.town-edition-directory #town-groups,.town-edition-directory #town-groups:has(.pet-group[hidden]){grid-template-columns:1fr}.town-edition-directory #town-groups h3{min-height:0}}
+
+.cr-mini-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px}.cr-mini-grid .cr-home-media{aspect-ratio:1.6}.cr-mini-grid h3{font-size:19px}.lln-header[data-community-town] .cr-nav-panel{max-height:min(60vh,500px);overflow:auto;overscroll-behavior:contain}.town-edition-detail .town-local-content h2:first-child{margin-top:0}@media(max-width:620px){.cr-mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
