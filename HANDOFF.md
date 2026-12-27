@@ -118,3 +118,6 @@ Date: 2026-12-21
 ## 2026-12-26 — Centennial mobile service listing
 - Added `profile-nissy-locksmith.html` and corresponding directory, category, search and sitemap entries. Official business phone and email checked; mobile service area only. Added the requested residential service illustration from the official website, saved locally and attributed. Logo and additional business photos can be added when supplied.
 - Source checks: unique search entry, canonical profile path, profile links and contact links; live Pages rendering remains to be checked after deployment.
+
+
+2026-12-26 — Added La Salle portrait cup request artwork/card, with 1907 depot and railroad/agricultural heritage. Tally prefill includes town and artwork URL.
