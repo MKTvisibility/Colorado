@@ -126,3 +126,8 @@ Date: 2026-12-21
 ## 2026-12-26 — Skunk Draggin’ band profile
 - Added `profile-skunk-draggin.html`, local Castle Rock listings, statewide entertainment and music listings, search data and sitemaps. Public band Facebook, YouTube and booking contact verified. No unconfirmed badges or business hours added.
 - Source links, canonical URL and directory entries checked; confirm the published page after deployment.
+
+
+## 2026-12-26 — Skunk Draggin’ photos and performance link
+- Copied six provided band website image assets into `images/skunk-draggin/` unchanged; added attributed stage/rehearsal gallery, wordmark, profile hero/social preview and the Castle Rock listing thumbnail. Added direct link to the supplied performance video.
+- Asset blob SHAs matched original images; source markup checked. Verify live rendering on desktop and mobile after Pages deployment.
