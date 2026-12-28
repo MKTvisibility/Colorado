@@ -7328,7 +7328,44 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1881",
+          "1887",
+          "1910s",
+          "1924",
+          "1940s",
+          "1955",
+          "1960s",
+          "1995",
+          "2012"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0002-0006-0002",
+          "https://climaxmolybdenum.com/our-products/mo-news/051012",
+          "https://5008.sydneyplus.com/HistoryColorado_ArgusNet_Final/Portal/Portal.aspx?component=AAFG&record=afa54b57-2c2c-40b9-9320-e3b07b22fc05",
+          "https://www.leadville-co.gov/media/5281#page=20"
+        ],
+        "status": "Researched milestone timeline and historical photo; deployment and interaction QA pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork preserved; matching mockup prepared; supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/climax-cup-artwork.webp",
+        "mockup": "assets/town-mugs/climax-mug.webp",
+        "printMasterLibrary": "libfile_de9279af3a208191abbca0e0ce03d1b4",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Researched pass prepared; live and final QA pending",
+        "newProfiles": 1,
+        "events": 3,
+        "remaining": "Former company town; no current independent storefronts or maker studios verified, two existing Leadville makers linked; three nearby events explicitly labeled. Desktop and mobile verification, supplier fit and physical proof pending."
+      }
     },
     {
       "town": "coal-creek",
