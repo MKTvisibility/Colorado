@@ -262,3 +262,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 ## 2026-12-28 — Town homepage editorial standard
 - Updated 365 legacy town homepages plus Denver and Estes Park folder homepages to the Loving Longmont/Durango editorial order: introduction and spotlight, community story and events, categories, town cup, local maker cards, CoveScapes and contribution links. Preserved Durango’s approved content and existing URLs/redirects.
 - Reused existing local listings, photographs, town cup art, links and history text. Towns without verified content show accurate contribution or custom-design states; no invented businesses, events or products.
+
+- Agate: replaced the inaccessible hotlinked ranch image with the web-size photograph already used on its existing business profile; added attributed 2012 Agate town photography under CC BY-SA 3.0.
