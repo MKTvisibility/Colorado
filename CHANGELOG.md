@@ -342,3 +342,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28 — Bonanza: sourced restoration story, licensed town photograph, eleven history milestones, three official public place profiles, nearby calendars, regional event and original town mug. Updated statewide search and directories; source only, visual QA pending.
 
 - 2026-12-28 — Bond: source-backed railroad-school article, two licensed historical/local photos, nine Longmont-style history milestones, organizer-confirmed festival, three independent local business listings and one public recreation listing, existing mug retained. Updated statewide search/directory and repaired stale profile descriptions from Blue River and Bonanza. Visual QA pending.
+
+- 2026-12-28: Boone research pass: 6 town guides, 3 verified local farm profiles, historic depot, timeline, licensed depot photograph, original cup and illustrative mug, official regional event dates, 4 statewide index additions. Next: Boulder. Visual and production verification outstanding.

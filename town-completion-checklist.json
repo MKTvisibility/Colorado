@@ -3023,7 +3023,13 @@
           }
         ],
         "mug": "Existing bond-cup.webp and Printify SKU link retained. Existing user Library artwork Bond_Colorado_Printify_Artwork.png (libfile_f85d123cf17c8191a7b145fc49cebee9). Product and visual match/print fit not verified.",
-        "status": "Three local businesses verified from readable first-party HTTPS sources, plus a nearby public recreation area. Colorado River Guides address uses the first-party site (18231 CO-131); its public email is from official state tourism listing. Colorado River Runs is physically in Radium; not duplicated as Bond. Copper Spur Ranch official site could not be opened directly; deferred. Colorado River Center may overlap with Rancho/other operators; deferred until independence/current activity confirmed. No independently verified local artist/maker found. No permission established for business logo/photos; text cards until authorized. Existing product link and mockup preserved; Library contains Bond_Colorado_Printify_Artwork.png, but visual matching, product availability and print-provider template fit remain unverified. Desktop/mobile QA pending."
+        "status": "Three local businesses verified from readable first-party HTTPS sources, plus a nearby public recreation area. Colorado River Guides address uses the first-party site (18231 CO-131); its public email is from official state tourism listing. Colorado River Runs is physically in Radium; not duplicated as Bond. Copper Spur Ranch official site could not be opened directly; deferred. Colorado River Center may overlap with Rancho/other operators; deferred until independence/current activity confirmed. No independently verified local artist/maker found. No permission established for business logo/photos; text cards until authorized. Existing product link and mockup preserved; Library contains Bond_Colorado_Printify_Artwork.png, but visual matching, product availability and print-provider template fit remain unverified. Desktop/mobile QA pending.",
+        "deployment": {
+          "commit": "54404251504e13138ff24541d83c7d640018e9ce",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -3073,7 +3079,96 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "boone-depot-story",
+        "storySources": [
+          "https://npgallery.nps.gov/GetAsset/ae3a17f9-b942-4309-95a2-1768a245760f",
+          "https://www.historycolorado.org/taxonomy/term/622",
+          "https://commons.wikimedia.org/wiki/File:Boone_Santa_Fe_Railroad_Depot.JPG"
+        ],
+        "photo": {
+          "path": "assets/towns/boone-santa-fe-depot-2012.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Boone_Santa_Fe_Railroad_Depot.JPG",
+          "license": "CC BY-SA 3.0",
+          "credit": "Jeffrey Beall, 2012, resized, same license"
+        },
+        "eventDatesVerified": 0,
+        "nearbyEventDatesVerified": 3,
+        "eventSources": [
+          "https://pueblolibrary.libnet.info/events",
+          "https://www.pueblozoo.org/zoopeeps",
+          "https://pueblomemorialhall.com/event/nevan-castaneda-as-elvis-the-tribute-2/pueblo-memorial-hall/pueblo-colorado/",
+          "https://www.puebloconventioncenter.com/event/forever-her-boy-mother-and-son-dance/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-boone-three-sisters-farm-dairy.html",
+            "source": "https://www.threesistersfarmanddairy.com/",
+            "contactSource": "https://www.threesistersfarmanddairy.com/",
+            "kind": "Local farm, classes & flowers",
+            "email": "threesistersfarm7r@yahoo.com",
+            "emailSource": "https://www.threesistersfarmanddairy.com/"
+          },
+          {
+            "path": "profile-boone-larga-vista-ranch-dairy.html",
+            "source": "https://largavistaranch.com/",
+            "contactSource": "https://largavistaranch.com/contact/",
+            "kind": "Family farm & ranch",
+            "email": "farmerswiley@gmail.com",
+            "emailSource": "https://www.colorado.com/businesses/larga-vista-ranch"
+          },
+          {
+            "path": "profile-boone-rocking-jar-ranch.html",
+            "source": "https://rockingjarranch.com/",
+            "contactSource": "https://rockingjarranch.com/contact",
+            "kind": "Local cattle ranch",
+            "email": null,
+            "emailSource": "https://rockingjarranch.com/contact"
+          },
+          {
+            "path": "profile-boone-santa-fe-depot.html",
+            "source": "https://www.historycolorado.org/taxonomy/term/622",
+            "contactSource": "https://npgallery.nps.gov/GetAsset/ae3a17f9-b942-4309-95a2-1768a245760f",
+            "kind": "Historic landmark",
+            "email": null,
+            "emailSource": "https://npgallery.nps.gov/GetAsset/ae3a17f9-b942-4309-95a2-1768a245760f"
+          }
+        ],
+        "mug": "Original assets/town-mugs/boone-cup-artwork.png (1122 × 1402 PNG; 300 DPI metadata) and illustrative lifestyle mockup assets/town-mugs/boone-mug.png; request only, template fit and sale availability not verified.",
+        "status": "No dated Boone events confirmed; nearby Pueblo events explicitly labeled. Business imagery permissions, mug production-template fit, live desktop/mobile appearance and map rendering pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1850s",
+          "1862",
+          "1863",
+          "1876",
+          "1881",
+          "1888",
+          "1906",
+          "1913",
+          "1916",
+          "1956",
+          "1968",
+          "1996",
+          "1997"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/GetAsset/ae3a17f9-b942-4309-95a2-1768a245760f",
+          "https://www.historycolorado.org/taxonomy/term/622",
+          "https://www.cml.org/docs/default-source/municipal-directory/cml_directory_2024_5_20.pdf#page=35",
+          "https://commons.wikimedia.org/wiki/File:Boone_Santa_Fe_Railroad_Depot.JPG",
+          "https://pueblorailway.org/the-museum/",
+          "https://pueblohistory.org/library/",
+          "https://pcclddigitalcollection.contentdm.oclc.org/digital/about",
+          "https://www.loc.gov/item/2015632774/"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "boulder",

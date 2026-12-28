@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "boone",
-  "completedResearchPasses": 31,
+  "next": "boulder",
+  "completedResearchPasses": 32,
   "towns": [
     {
       "town": "Agate",
@@ -495,6 +495,28 @@
       "artwork": "Bond_Colorado_Printify_Artwork.png (existing user Library source)",
       "mug": "bond-cup.webp",
       "followUp": "Three local businesses verified from readable first-party HTTPS sources, plus a nearby public recreation area. Colorado River Guides address uses the first-party site (18231 CO-131); its public email is from official state tourism listing. Colorado River Runs is physically in Radium; not duplicated as Bond. Copper Spur Ranch official site could not be opened directly; deferred. Colorado River Center may overlap with Rancho/other operators; deferred until independence/current activity confirmed. No independently verified local artist/maker found. No permission established for business logo/photos; text cards until authorized. Existing product link and mockup preserved; Library contains Bond_Colorado_Printify_Artwork.png, but visual matching, product availability and print-provider template fit remain unverified. Desktop/mobile QA pending."
+    },
+    {
+      "town": "Boone",
+      "status": "First research pass; six guides enriched with three farms, a historic depot, source-backed timeline, story, regional events and original mug",
+      "story": "boone-community.html#boone-depot-story",
+      "eventDatesVerified": 0,
+      "nearbyEventDatesVerified": 3,
+      "eventSources": [
+        "https://pueblolibrary.libnet.info/events",
+        "https://www.pueblozoo.org/zoopeeps",
+        "https://pueblomemorialhall.com/event/nevan-castaneda-as-elvis-the-tribute-2/pueblo-memorial-hall/pueblo-colorado/",
+        "https://www.puebloconventioncenter.com/event/forever-her-boy-mother-and-son-dance/"
+      ],
+      "newProfiles": [
+        "profile-boone-three-sisters-farm-dairy.html",
+        "profile-boone-larga-vista-ranch-dairy.html",
+        "profile-boone-rocking-jar-ranch.html",
+        "profile-boone-santa-fe-depot.html"
+      ],
+      "artwork": "assets/town-mugs/boone-cup-artwork.png",
+      "mug": "assets/town-mugs/boone-mug.png",
+      "followUp": "No dated Boone events confirmed; nearby Pueblo events explicitly labeled. Business imagery permissions, mug production-template fit, live desktop/mobile appearance and map rendering pending."
     }
   ]
 }
