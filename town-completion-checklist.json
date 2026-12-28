@@ -5272,7 +5272,14 @@
         },
         "pending": [
           "Mobile QA, desktop layout checks on all pages after nav fix, direct external HTTP/source verification of existing profiles, business photos permissions, print fit."
-        ]
+        ],
+        "routeChecks": {
+          "date": "2026-12-28",
+          "total": 25,
+          "http200": 25,
+          "redirects": 0,
+          "commit": "d324e37d06d5366999881b94eccacced22606fe4"
+        }
       }
     },
     {
@@ -5294,7 +5301,137 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "byers-community.html#rural-future",
+        "storySources": [
+          "https://files.arapahoeco.gov/your_county/county_departments/public_works_and_development/divisions/planning_and_land_development/long_range_planning/byers_subarea_plan.php",
+          "https://files.arapahoeco.gov/news_detail_T13_R1713.php",
+          "https://files.arapahoeco.gov/Public%20Works_Development/planning_land%20development/Long%20Range%20Planning/ByersAppendixHistory.pdf?t=202510021529280",
+          "https://files.arapahoeco.gov/Public%20Works_Development/planning_land%20development/Byers%20SubArea%20Plan.pdf#page=8",
+          "https://files.arapahoeco.gov/Public%20Works_Development/planning_land%20development/Long%20Range%20Planning/Byers%20Open%20House%2020231113.pdf#page=12"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-byers-may-farms.html",
+            "source": "https://mayfarms.com/contact/",
+            "publicEmail": "customerservice@mayfarms.com",
+            "kind": "Family farm & event venue",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-byers-trinity-acres.html",
+            "source": "https://www.trinity-acres.farm/",
+            "publicEmail": "pumpkinpatch@trinity-acres.farm",
+            "kind": "Seasonal farm & pumpkin patch",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-byers-ebert-family-farm.html",
+            "source": "https://www.ebertfarms.com/contact/",
+            "publicEmail": "farmers@ebertfarms.com",
+            "kind": "Family farm & local food",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-byers-shooters-bar-grill.html",
+            "source": "https://www.shootersbargrill.com/about/",
+            "publicEmail": null,
+            "kind": "Independent restaurant",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-byers-los-3-garcias.html",
+            "source": "https://www.los3garciasrestaurants.com/contact-us",
+            "publicEmail": "3GarciasBrothers@gmail.com",
+            "kind": "Family-owned Mexican restaurant",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-byers-gustafson-rodeo-photography.html",
+            "source": "https://gustafsonphoto.com/contact/",
+            "publicEmail": "jerry@gustafsonphoto.com",
+            "kind": "Rodeo photographs & books",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-byers-kelver-library.html",
+            "source": "https://arapahoelibraries.org/locations/KE/",
+            "publicEmail": "aa@arapahoelibraries.org",
+            "kind": "Library & community resources",
+            "independent": false,
+            "httpsResponse": 200
+          }
+        ],
+        "eventDatesVerified": 4,
+        "eventSources": [
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b0ed8142c76170041d01b83",
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eefb7821b6e002c0d6a4b",
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eef9a821b6e002c0d6a3d",
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b0ee132a2cc91003a517885",
+          "https://arapahoelibraries.bibliocommons.com/v2/events"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/byers-welcome-sign.jpg",
+            "credit": "Jeffrey Beall, February 17, 2017",
+            "source": "https://commons.wikimedia.org/wiki/File:Byers,_Colorado.JPG",
+            "license": "CC BY 4.0",
+            "changes": "Resized preview"
+          },
+          {
+            "path": "assets/towns/byers-farmland.jpg",
+            "credit": "Lance Cheung / USDA, July 21, 2012",
+            "source": "https://commons.wikimedia.org/wiki/File:Aerial_views_of_drought_affected_Colorado_(9309).jpg",
+            "license": "Public domain",
+            "changes": "Resized preview"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/byers-cup-artwork.webp",
+          "preview": "assets/town-mugs/byers-mug.png",
+          "status": "Existing town-specific artwork, matching generated illustrative mug mockup; production-template fit and original high-resolution artwork pending.",
+          "originalLibraryFile": {
+            "name": "Byers, Colorado Railroad Heritage Poster.png",
+            "id": "libfile_859d5ca3998c81918a5721d5b4cd8b3a",
+            "status": "Original identified in Library; exact correspondence and production-template fit pending."
+          }
+        },
+        "status": "Prepared six local pages and seven sourced profiles, two licensed local photographs, four dated library events. Business image permissions pending; text-only profiles until authorized visuals available. Deploy and desktop/mobile QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1866",
+          "1870",
+          "1873",
+          "1889",
+          "c. 1900",
+          "c. 1910",
+          "1930",
+          "1930",
+          "1974",
+          "2023",
+          "2025",
+          "2026"
+        ],
+        "sources": [
+          "https://files.arapahoeco.gov/Public%20Works_Development/planning_land%20development/Long%20Range%20Planning/ByersAppendixHistory.pdf?t=202510021529280",
+          "https://files.arapahoeco.gov/Public%20Works_Development/planning_land%20development/Byers%20SubArea%20Plan.pdf#page=8",
+          "https://files.arapahoeco.gov/Public%20Works_Development/planning_land%20development/Long%20Range%20Planning/Byers%20Open%20House%2020231113.pdf#page=12",
+          "https://files.arapahoeco.gov/your_county/county_departments/public_works_and_development/divisions/planning_and_land_development/long_range_planning/byers_subarea_plan.php",
+          "https://files.arapahoeco.gov/news_detail_T13_R1713.php"
+        ],
+        "status": "Prepared; live timeline and full-width map verification pending."
+      }
     },
     {
       "town": "calhan",
