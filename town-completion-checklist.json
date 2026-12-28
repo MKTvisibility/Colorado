@@ -5494,7 +5494,118 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "calhan-community.html#fair-history",
+        "storySources": [
+          "https://www.elpasocountyfair.com/p/about/history",
+          "https://npgallery.nps.gov/GetAsset/d6462b9a-b294-4b59-a302-06d0db04235b",
+          "https://www.elpasocountyfair.com/events"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-calhan-moe-acres.html",
+            "source": "https://www.moeacresfarm.com/",
+            "publicEmail": "moeacresfiber@gmail.com",
+            "kind": "Family farm & fiber processing",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-calhan-bijou-blooms.html",
+            "source": "https://www.bijoubloomsff.com/about",
+            "publicEmail": "bijoubloomsff@gmail.com",
+            "kind": "Family flower farm",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-calhan-heritage-belle-farms.html",
+            "source": "https://www.heritagebellefarms.com/",
+            "publicEmail": "HeritageBelleFarms@gmail.com",
+            "kind": "Family livestock & fiber farm",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-calhan-schubert-farms.html",
+            "source": "https://schubert-farms.com/contact/",
+            "publicEmail": "schubertfarmsinfo@gmail.com",
+            "kind": "Seasonal family farm",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-calhan-artillery-farm.html",
+            "source": "https://artilleryfarm.com/contact-us/",
+            "publicEmail": "chuckduray@yahoo.com",
+            "kind": "Local beef farm",
+            "independent": true,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-calhan-library.html",
+            "source": "https://ppld.org/calhan-library",
+            "publicEmail": null,
+            "kind": "Library & community resources",
+            "independent": false,
+            "httpsResponse": 200
+          }
+        ],
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://ppld.librarymarket.com/event/silver-key-service-extension-540960",
+          "https://ppld.librarymarket.com/event/storytime-581145",
+          "https://ppld.librarymarket.com/event/storytime-581146",
+          "https://ppld.librarymarket.com/events",
+          "https://www.elpasocountyfair.com/events"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/calhan-depot.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Calhan_Rock_Island_Railroad_Depot.JPG",
+            "credit": "ERoss99, October 30, 2012",
+            "license": "CC BY-SA 3.0"
+          },
+          {
+            "path": "assets/towns/calhan-paint-mines.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:2020-09-07_at_the_Calhan_Paint_Mines_-_187.jpg",
+            "credit": "Mark Byzewski, September 7, 2020",
+            "license": "CC BY 2.0"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/calhan-cup-artwork.webp",
+          "preview": "assets/town-mugs/calhan-mug.png",
+          "status": "Existing original-design web preview (1122x1402), matching illustrative generated mug mockup. Production-template fit and full-resolution artwork pending."
+        },
+        "status": "Staged for deployment; preserve six existing profiles and three distinct legacy editorial stories; five new independent businesses and one public library; three verified dated events. Photo rights for business-specific images and print proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "c. 7000 BCE",
+          "1888",
+          "1895",
+          "1904",
+          "1905",
+          "1906–07",
+          "1910",
+          "1929",
+          "1932",
+          "1966",
+          "1993"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/GetAsset/d6462b9a-b294-4b59-a302-06d0db04235b",
+          "https://parks.elpasoco.com/parks-and-recreation/paint-mines-interpretive-park/",
+          "https://www.elpasocountyfair.com/p/about/history",
+          "https://holydormition.net/about-us/"
+        ],
+        "status": "Staged: live map and desktop/mobile verification pending."
+      }
     },
     {
       "town": "campo",
