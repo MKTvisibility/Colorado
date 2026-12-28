@@ -56,3 +56,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 
 2026-12-28 — Standardized the LovingColorado.org logo for all community mastheads through the shared navigator and the legacy logo asset; corrected the editorial town homepage full-width section to avoid horizontal scrolling. Durango desktop menu remains a single row and mobile menu collapsible. Verify post-deploy at desktop and phone widths.
+
+2026-12-28 — Town editorial shop displays use the matching town's own artwork on the featured mug, not Longmont's. Reuse existing town artwork where available; if missing, create and retain the matching print PNG before publishing the display. Keep artwork and lifestyle mockup distinct, and use the existing custom-order form for an unpublished design.

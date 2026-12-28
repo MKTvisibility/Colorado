@@ -252,3 +252,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-28 — Standardized the LovingColorado.org logo for all community mastheads through the shared navigator and the legacy logo asset; corrected the editorial town homepage full-width section to avoid horizontal scrolling. Durango desktop menu remains a single row and mobile menu collapsible. Verify post-deploy at desktop and phone widths.
+
+2026-12-28 — Added Durango-specific souvenir mug print artwork and a matching lifestyle preview; town shop requests use the existing custom cup form with Durango and its design image prefilled. No new Printify product is claimed live.
