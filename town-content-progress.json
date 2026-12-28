@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "cheyenne-wells",
-  "completedResearchPasses": 58,
+  "next": "chimney-rock",
+  "completedResearchPasses": 59,
   "towns": [
     {
       "town": "Agate",
@@ -1530,6 +1530,87 @@
       ],
       "published": "71ca847566987e6c7475c658c295be741c277d2a",
       "followUp": "23 direct routes/assets HTTP 200; 13 town/profile desktop pages no horizontal overflow at 1348px, masthead shadow and brand observed, 3 homepage and 6 calendar events, both licensed photos and mug loaded, directory filters returned 4 food/drink and 1 farm listing, 2007 timeline button worked, Google map full 1348px immediately before footer, community image float right and prose max-width none; profile story prose max-width none. Mobile visual QA, authorized local maker photos/logos, owner confirmation, supplier print fit/physical proof pending. Two different historic farm photos depict the same farmhouse."
+    },
+    {
+      "town": "Cheyenne Wells",
+      "status": "Initial research pass published; five business profiles and two museums, two community stories, nine school events, existing original mug artwork and new matching mockup; source-backed history",
+      "story": "cheyenne-wells-community.html#telephone-museum-story",
+      "storySources": [
+        "https://ourjourney.info/project/mountain-states-telephone-telegraph-museum/",
+        "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/40s/Bell-Laboratories-Record-1946-07.pdf#page=13",
+        "https://www.cheyennesd.net/apps/events/2026/11/23/59056117/?id=1"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0002-0016-0001",
+        "https://ourjourney.info/project/cheyenne-county/",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/88000758_text",
+        "https://ourjourney.info/project/mountain-states-telephone-telegraph-museum/",
+        "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/40s/Bell-Laboratories-Record-1946-07.pdf#page=13",
+        "https://www.colorado.com/cheyenne-wells/attractions-entertainment/museums/cheyenne-wells-old-jail-museum",
+        "https://www.co.cheyenne.co.us/",
+        "https://www.historycolorado.org/taxonomy/term/462"
+      ],
+      "newProfiles": [
+        "profile-cheyenne-wells-petersen-smith-hardware.html",
+        "profile-cheyenne-wells-cheyenne-wells-lumber.html",
+        "profile-cheyenne-wells-my-little-slice-of-heaven.html",
+        "profile-cheyenne-wells-cheyenne-wells-grocery.html",
+        "profile-cheyenne-wells-c-k-oil.html",
+        "profile-cheyenne-wells-old-jail-museum.html",
+        "profile-cheyenne-wells-telephone-telegraph-museum.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Petersen/Smith Hardware",
+          "url": "https://www.doitbest.com/petersen-smith-hardware/about-us/",
+          "status": "Official HTTPS HTTP 200; public phone; no public email found on checked official page"
+        },
+        {
+          "name": "Cheyenne Wells Lumber",
+          "url": "https://www.acehardware.com/store-details/16924",
+          "status": "Official HTTPS HTTP 200; public phone; no public email found on checked official page"
+        },
+        {
+          "name": "My Little Slice of Heaven",
+          "url": "https://www.brownfuneraldirectors.com/local-florist",
+          "status": "Supporting sources; no owner-operated official site verified; public phone, public vendor-directory email"
+        },
+        {
+          "name": "Cheyenne Wells Grocery",
+          "url": "https://www.cheyennesd.net/apps/events/2026/11/23/59056117/?id=1",
+          "status": "Supporting sources; no owner-operated official site verified; public phone; no public email found"
+        },
+        {
+          "name": "C & K Oil",
+          "url": "https://www.autoyas.com/US/Cheyenne-Wells/222538904271795/C%26K-Oil",
+          "status": "Supporting sources; no owner-operated official site verified; public phone; no public email found"
+        },
+        {
+          "name": "Cheyenne Wells Old Jail Museum",
+          "url": "https://www.colorado.com/cheyenne-wells/attractions-entertainment/museums/cheyenne-wells-old-jail-museum",
+          "status": "Regional/state tourism or historical source, museum access to confirm; no separate official museum website verified"
+        },
+        {
+          "name": "Mountain States Telephone & Telegraph Museum",
+          "url": "https://ourjourney.info/project/mountain-states-telephone-telegraph-museum/",
+          "status": "Regional/state tourism or historical source, museum access to confirm; no separate official museum website verified"
+        }
+      ],
+      "eventDatesVerified": 9,
+      "eventSources": [
+        "https://www.cheyennesd.net/apps/events/2027/1/?id=0",
+        "https://www.cheyennesd.net/apps/events/2027/2/?id=0"
+      ],
+      "mugArtwork": "assets/town-mugs/cheyenne-wells-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/cheyenne-wells-mug.webp",
+      "printMasterLibrary": "libfile_c57182f27c3c81919b255db8469faf3d",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Cheyenne_County_Colorado_Jail_Center_Front.jpg",
+        "https://commons.wikimedia.org/wiki/File:Cheyenne_Wells,_Colorado.jpg",
+        "https://commons.wikimedia.org/wiki/File:Cheyenne_County_Courthouse_July_2020.jpg"
+      ],
+      "published": "6a7343ec2692bd064f7688e6f829f8683cf2c160",
+      "followUp": "25 direct pages and assets HTTP 200; all 13 town/profile desktop pages at 1348px have no horizontal overflow; single navigation row, homepage masthead shadow and LovingColorado.org logo; 3 home and 9 calendar events; 1600px jail/aerial photos and 1536px mug loaded; directory categories Home & Garden and Travel & Outdoors each returned 2; timeline 1946 button selected; Google Maps iframe full 1348px immediately before footer; community story image floats right and prose max-width none, profile prose max-width none. Mobile visual QA, owner confirmation, authorized business-specific images and logos, official websites for three storefront/service listings and mug print fit/physical proof remain. Coffee storefront not currently accessible; Silver Bead and bakery identity require verification; not published. Existing print artwork preserved; tiny railroad sign needs supplier preflight."
     }
   ]
 }

@@ -6962,16 +6962,27 @@
           "https://www.worldradiohistory.com/Archive-Bell-Laboratories-Record/40s/Bell-Laboratories-Record-1946-07.pdf#page=13",
           "https://www.historycolorado.org/taxonomy/term/462"
         ],
-        "status": "Staged; live timeline/map verification pending"
+        "status": "Live desktop 1946 timeline button selected; 11 milestones, full 1348px Google map immediately before footer"
       },
       "mugEvidence": {
-        "status": "Existing original artwork preserved; matching illustrative mockup staged, print size and physical proof pending",
+        "status": "Existing original artwork preserved; matching illustrative mockup live, 1536px loaded. Print-template fit and physical proof pending",
         "artwork": "assets/town-mugs/cheyenne-wells-cup-artwork.webp",
         "mockup": "assets/town-mugs/cheyenne-wells-mug.webp",
         "printMasterLibrary": "libfile_c57182f27c3c81919b255db8469faf3d",
         "nativePixels": "1122×1402",
         "dpi": 300,
         "note": "Artwork supplier template fit and small railroad sign detail require print preflight; native size approximately 3.74 × 4.67 inches."
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; desktop and direct HTTP QA passed; full verification pending",
+        "commit": "6a7343ec2692bd064f7688e6f829f8683cf2c160",
+        "newProfiles": 7,
+        "events": 9,
+        "httpRoutesAndAssets": 25,
+        "desktopPagesChecked": 13,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Home & Garden 2; Travel & Outdoors 2",
+        "remaining": "25 direct pages and assets HTTP 200; all 13 town/profile desktop pages at 1348px have no horizontal overflow; single navigation row, homepage masthead shadow and LovingColorado.org logo; 3 home and 9 calendar events; 1600px jail/aerial photos and 1536px mug loaded; directory categories Home & Garden and Travel & Outdoors each returned 2; timeline 1946 button selected; Google Maps iframe full 1348px immediately before footer; community story image floats right and prose max-width none, profile prose max-width none. Mobile visual QA, owner confirmation, authorized business-specific images and logos, official websites for three storefront/service listings and mug print fit/physical proof remain. Coffee storefront not currently accessible; Silver Bead and bakery identity require verification; not published. Existing print artwork preserved; tiny railroad sign needs supplier preflight."
       }
     },
     {
