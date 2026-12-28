@@ -6556,7 +6556,45 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1894",
+          "1901",
+          "1904",
+          "1905",
+          "1907",
+          "1909",
+          "1913",
+          "1980",
+          "1990",
+          "2018",
+          "2022",
+          "2024"
+        ],
+        "sources": [
+          "https://www.cedaredgecolorado.com/58/Our-Town",
+          "https://www.pioneertown.org/historic-walking-tour",
+          "https://www.pioneertown.org/stolte-shed",
+          "https://www.pioneertown.org/about",
+          "https://www.gmaec.org/about-gmaec",
+          "https://www.gmaec.org/general-7"
+        ],
+        "status": "Staged; deployment and timeline interaction pending"
+      },
+      "mugEvidence": {
+        "artwork": "assets/town-mugs/cedaredge-cup-artwork.webp",
+        "existingLibraryPoster": "libfile_19b6dec5a40881918ccd8913dafb255a",
+        "mockup": "assets/town-mugs/cedaredge-mug.webp",
+        "status": "Existing original design; new illustrative mockup. Production template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Prepared first research pass; live checks pending",
+        "newProfiles": 7,
+        "events": 4
+      }
     },
     {
       "town": "centennial",
