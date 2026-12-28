@@ -65,3 +65,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ### 2026-12-28 — Shared town homepage design
 Use Durango (and Loving Longmont) as the editorial design reference for every Loving Colorado town homepage. Use `assets/town-home-editorial.css` and `.te-home` sections in the established order; preserve each town’s own authored history, known listings, calendar and artwork. Keep directories, histories, events and profiles as functional dedicated pages. If a local asset or listing is missing, show an honest text/contribution state and do not use another town’s cup or invent business facts. Keep legacy page URLs and redirects intact.
+
+## 2026-12-28 — town content enrichment
+- Work alphabetically, preserving current town-home editorial structure and existing verified content. Use `town-content-progress.json` as cumulative progress ledger; separately record verified dated public events and source links, leave event dates blank rather than inventing them, and retain existing mug art before creating original town-specific designs. Clearly label illustrative mockups and never represent custom-request items as stocked products.

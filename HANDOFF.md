@@ -254,3 +254,6 @@ Date: 2026-12-21
 All 368 identified town homepages now use the shared editorial stylesheet (367 converted, Durango already approved). Existing Longmont handoff and Denver/Estes Park legacy redirects are unchanged. Towns still lacking listings or artwork need incremental local research and actual print-ready designs; their homepage states explicitly request contributions/designs. Dedicated detail and profile pages remain intact. Static checks cover section presence, duplicate IDs and internal main-content routes; live browser checks are required after deployment.
 
 Agate's home and Mayberry profile now share a locally served version of the existing official farm photograph; the history story uses an attributed Wikimedia Commons image (ERoss99, CC BY-SA 3.0). Desktop Agate verified 2026-12-28; the original source photo did not load until replaced.
+
+## 2026-12-28 — town content pass 1
+- Agate, Aguilar, Akron researched; next Alamosa. Ledger: `town-content-progress.json`. Keep checking official event sources as new dates appear and add additional verified local business profiles when available. Aguilar artwork and mockup stored under `assets/town-mugs/`. Custom order is an inquiry; confirm print-provider template fit before fulfillment.

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-28",
+  "order": "Alphabetical by town",
+  "next": "Alamosa",
+  "completedResearchPasses": 3,
+  "towns": [
+    {
+      "town": "Agate",
+      "status": "Reviewed; story and event sources added; no additional independent business confirmed",
+      "story": "agate-community.html#school-community",
+      "existingMug": "assets/town-mugs/agate-mug.webp",
+      "eventDatesVerified": 0,
+      "eventSources": [
+        "https://www.agateschools.net/events/"
+      ],
+      "followUp": "Seek publicly posted local events and additional verified businesses."
+    },
+    {
+      "town": "Aguilar",
+      "status": "Reviewed; new business, story, history, calendar sources, cup preview and artwork added",
+      "story": "aguilar-community.html#main-street-story",
+      "newProfiles": [
+        "profile-aguilar-computer-cowboy.html"
+      ],
+      "mug": "assets/town-mugs/aguilar-mug.webp",
+      "artwork": "assets/town-mugs/aguilar-cup-artwork.webp",
+      "eventDatesVerified": 0,
+      "eventSources": [
+        "https://www.aguilarhistory.org/calendar",
+        "https://www.aguilarco.us/"
+      ],
+      "followUp": "No dated future events verified; confirm production-template fit before fulfillment; more business sourcing if available."
+    },
+    {
+      "town": "Akron",
+      "status": "Reviewed; new story and official fair calendar source added; existing business listings and cup preserved",
+      "story": "akron-community.html#roundup-story",
+      "eventDatesVerified": 0,
+      "eventSources": [
+        "https://ecroundup.com/"
+      ],
+      "followUp": "Check next fair dates and add further independently verified business profiles as available."
+    }
+  ]
+}

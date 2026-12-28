@@ -264,3 +264,8 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Reused existing local listings, photographs, town cup art, links and history text. Towns without verified content show accurate contribution or custom-design states; no invented businesses, events or products.
 
 - Agate: replaced the inaccessible hotlinked ranch image with the web-size photograph already used on its existing business profile; added attributed 2012 Agate town photography under CC BY-SA 3.0.
+
+## 2026-12-28 — alphabetical town content pass 1
+- Agate, Aguilar and Akron: added original, source-linked community stories, verified event organizer links, and two credited historical photos. No future event dates verified; no expired dates presented as upcoming.
+- Aguilar: added one researched business profile, local and statewide directory/search/sitemap links, and town-specific original mug design and mockup with custom-order form.
+- Preserved approved town-home design, existing listings, existing products and external-link policy. See `town-content-progress.json` for remaining work.
