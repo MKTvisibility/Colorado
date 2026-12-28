@@ -285,3 +285,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - Aspen research pass prepared for deployment. Continue Atwood next (verify inventory order). Historical Society works in browser but shell is blocked; Explore Books contact appears in the indexed official site and business listing but live browser challenge remains unresolved. Do not mark complete yet.
 
 - Atwood prepared. Next Ault. No upcoming town-specific dates verified. Baseggio family pumpkin patch confirmed 2026 seasonal operation, 2027 dates pending; official social link from tourism source. Existing old listings kept with explicit verification caveats, no removals. Browser/device verification pending until executor returns.
+
+- 2026-12-28 — Ault alphabetical research pass: source-backed library story and licensed town photo, seven history milestones and mug sidebar, official calendar, four new official-site profiles and five retained/reviewed existing listings. Atwood deployment and external-link checks passed; current browser unavailable, live visual QA and print source verification pending. Next: Aurora.

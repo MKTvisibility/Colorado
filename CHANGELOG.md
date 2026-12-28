@@ -297,3 +297,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28: Aspen research pass: original Wheeler Opera House story and licensed photo, three verified dates, Longmont-style history timeline and mug sidebar, town navigation and official contact review for ten existing profiles. Recorded live Arvada desktop and route QA; mobile/device and production artwork validation remain pending.
 
 - 2026-12-28: Atwood research pass: sourced Advocate newspaper community story, licensed streetscape photo, Longmont-style history timeline, honest regional calendar, Baseggio seasonal farm profile and directory indexes, evidence notes on ten existing profiles. Aspen 17 HTTP200 routes/assets validated; visual browser QA deferred after disconnect.
+
+- 2026-12-28 — Ault alphabetical research pass: source-backed library story and licensed town photo, seven history milestones and mug sidebar, official calendar, four new official-site profiles and five retained/reviewed existing listings. Atwood deployment and external-link checks passed; current browser unavailable, live visual QA and print source verification pending. Next: Aurora.

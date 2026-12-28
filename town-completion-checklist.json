@@ -992,7 +992,13 @@
           }
         ],
         "mug": "Existing published Printify product 34601055 and existing preview retained; production source not yet checked",
-        "status": "Prepared for deployment; live visual QA pending; no new unsupported listings."
+        "status": "Prepared for deployment; live visual QA pending; no new unsupported listings.",
+        "deployment": {
+          "commit": "2a8e8293db4e1e92b9685968752fb07806db02a2",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "webPublicRouteCheck": "Web retrieval could not access public URLs; actual desktop/mobile route verification pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1030,7 +1036,74 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "ault-library-story",
+        "storySources": [
+          "https://northernplainspl.org/about-your-library/",
+          "https://northernplainspl.org/"
+        ],
+        "photo": {
+          "path": "assets/towns/ault-town.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ault,_Colorado.JPG",
+          "license": "CC BY-SA 3.0",
+          "credit": "Jeffrey Beall, August 2012, Wikimedia resized derivative, same license"
+        },
+        "eventDatesVerified": 0,
+        "officialCalendars": [
+          "https://www.aultcolorado.gov/Calendar",
+          "https://northernplainspl.org/activities/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-ault-fineline-woodworking.html",
+            "source": "https://www.fineline-woodworking.com/",
+            "contactSource": "https://www.fineline-woodworking.com/contact/",
+            "email": "flwoodworking@aol.com"
+          },
+          {
+            "path": "profile-ault-heartwoods-studio.html",
+            "source": "https://www.heartwoodsfarmstead.com/",
+            "contactSource": "https://www.heartwoodsfarmstead.com/contact/",
+            "email": "studiosatheartwoods@gmail.com"
+          },
+          {
+            "path": "profile-ault-gone-for-good-noco.html",
+            "source": "https://gfgnocothrift.com/",
+            "contactSource": "https://gfgnocothrift.com/",
+            "email": null
+          },
+          {
+            "path": "profile-ault-ault-pizza-plus.html",
+            "source": "https://www.aultpizzaplus.com/",
+            "contactSource": "https://www.aultpizzaplus.com/",
+            "email": null
+          }
+        ],
+        "profileReview": "Existing parks verified on official town site; El Centenario official website found; Blooms & Heirlooms third-party listing only, official site inaccessible, call before visit.",
+        "mug": "Existing Printify product 34602568 and preview retained; production source fit not yet verified.",
+        "status": "Source review completed; browser/visual, business imagery and print file verification pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1869",
+          "1893",
+          "1898",
+          "1904",
+          "1919",
+          "1937",
+          "2001"
+        ],
+        "sources": [
+          "https://history.weld.gov/County-150/Weld-County-Towns/Incorporated-Towns-of-Weld-County",
+          "https://www.aultcolorado.gov/history",
+          "https://northernplainspl.org/about-your-library/"
+        ],
+        "status": "Source markup prepared, live and mobile QA pending. Conflicting incorporation years explicitly noted."
+      }
     },
     {
       "town": "aurora",
