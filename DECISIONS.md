@@ -77,3 +77,5 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 - 2026-12-28 — Comprehensive Loving Colorado town completion checklist: `town-completion-checklist.json` tracks all 368 town homepages, subpages, directory profiles, navigation, artwork, source verification and live QA. Research-pass status remains distinct from full completion. Loving Longmont is the read-only design reference.
 
 - 2026-12-28 — Use full available content width for town subpage introductions and article paragraphs. Float editorial history-story figures beside the prose at desktop sizes and stack them at narrow widths, retaining captions and intentional card/hero layouts.
+
+- 2026-12-28 — Alma and Almont research pass: original community stories, credited Wikimedia town photos, current event sources, new Kiki’s Peak Produce and Almont Resort profiles, directory and search links. Existing mug previews retained. Kiki’s seasonal status is noted; official site was accessible through web search but automated direct requests returned HTTP 406. Full layout, imagery rights, print assets and live QA remain pending.

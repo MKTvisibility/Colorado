@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Alma",
-  "completedResearchPasses": 5,
+  "next": "Antonito",
+  "completedResearchPasses": 7,
   "towns": [
     {
       "town": "Agate",
@@ -66,6 +66,34 @@
         "https://www.theoldgallery.org/events-calender/list/?hide_subsequent_recurrences=1&tribe-bar-date=2027-01-01"
       ],
       "followUp": "Refresh upcoming events and research additional independent businesses and directory photos."
+    },
+    {
+      "town": "Alma",
+      "status": "Research pass: source-backed community story, credited town photograph, verified upcoming event links and one additional local business profile; existing town mug product retained",
+      "story": "alma-community.html#alma-foundation-story",
+      "eventDatesVerified": 1,
+      "eventSources": [
+        "https://townofalma.com/event-calendars/"
+      ],
+      "newProfiles": [
+        "profile-alma-kikis-peak-produce.html"
+      ],
+      "followUp": "Check existing directory listings, authorized business imagery and desktop/mobile rendering; confirm mug print source. Official Kiki’s site available in web index; automation requests returned HTTP 406. Seasonal closure noted."
+    },
+    {
+      "town": "Almont",
+      "status": "Research pass: source-backed community story, credited town photograph, verified upcoming event links and one additional local business profile; existing town mug product retained",
+      "story": "almont-community.html#almont-river-confluence-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://travelcrestedbutte.com/events-calendar/root-down-dance-series-gypsy-jazz-social-club/",
+        "https://travelcrestedbutte.com/events-calendar/root-down-dance-series-opal-moon-band/",
+        "https://travelcrestedbutte.com/events-calendar/root-down-dance-series-scott-stewart-and-the-country-club/"
+      ],
+      "newProfiles": [
+        "profile-almont-resort.html"
+      ],
+      "followUp": "Check existing directory listings, authorized business imagery and desktop/mobile rendering; confirm mug print source. "
     }
   ]
 }
