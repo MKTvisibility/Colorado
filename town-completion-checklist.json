@@ -7157,10 +7157,10 @@
           "https://kiowacountyindependent.com/lifestyles/long-time-gone/3584-long-time-gone-abcs-of-railroad-towns-in-kiowa-county",
           "https://spl.cde.state.co.us/artemis/gaserials/ga414k62internet/ga414k622019internet.pdf#page=6"
         ],
-        "status": "Staged; live verification pending."
+        "status": "Live desktop: 2007 selected; 11 milestones; full 1348px Google map immediately before footer."
       },
       "mugEvidence": {
-        "status": "Existing original art preserved; matching mockup staged; print proof pending",
+        "status": "Existing original art and matching mockup live; 1536px mockup loaded; print fit and proof pending",
         "artwork": "assets/town-mugs/chivington-cup-artwork.webp",
         "mockup": "assets/town-mugs/chivington-mug.webp",
         "printMasterLibrary": "libfile_5639f186e19481919af70513336d6648",
@@ -7169,9 +7169,15 @@
         "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Staged; live QA pending",
+        "status": "Initial researched pass published; desktop and direct HTTP QA passed; final QA pending",
+        "commit": "df726f657e917184af8feea9235fc07f76fd7dad",
         "newProfiles": 1,
-        "events": 3
+        "events": 3,
+        "httpRoutesAndAssets": 21,
+        "desktopPagesChecked": 7,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors 1",
+        "remaining": "21 direct public pages/assets HTTP 200; seven town/profile desktop pages fit 1348px viewport without horizontal overflow, single-row navigation; LovingColorado.org logo 820px and masthead shadow observed; 1600px Chivington photos and 1536px matching mug loaded; history 11 milestones, 2007 selected, Google map 1348px directly before footer; directory Travel & Outdoors returned 1 historic site; community and public historic site figures float right at 480px, prose max-width none. Three dated regional Eads school sports events from official district calendar, no confirmed Chivington-specific dates; organizer admission/schedule confirmation advised. No verified operating independent storefronts in Chivington; three nearby Eads businesses linked to official sources, not represented as Chivington listings. Country Elegance official sites differ about physical opening, verify local storefront availability; no private ranch listings added. Mobile visual QA not performed: local Chromium executable missing. Supplier print fit/physical proof and authorized specific business imagery pending."
       }
     },
     {

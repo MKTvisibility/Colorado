@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "chivington",
-  "completedResearchPasses": 61,
+  "next": "clark",
+  "completedResearchPasses": 62,
   "towns": [
     {
       "town": "Agate",
@@ -1726,6 +1726,63 @@
       ],
       "published": "2d7f0eb8bdc50dc9c44d4b1320b73a7dfbda18b8",
       "followUp": "29 direct routes/assets HTTP 200; nine desktop town/profile pages fit 1348px viewport with single-row navigation; LovingColorado.org masthead and shadow observed; home panorama 1800px, postcard 802px and matching mug 1536px loaded; community figure floats right at 480px, full-width prose on community and profiles; history timeline 1997 selected with 12 milestones, Google Maps 1348px immediately before footer; Travel & Outdoors filter one listing. Four verified nearby Cascade library events; Chipita Park Association 2027 dates not yet confirmed. Mobile visual QA, owner confirmation, authorized business-specific images/logos and print supplier fit/physical proof pending. Former B&B no longer operating omitted; nearby listings linked without duplicates."
+    },
+    {
+      "town": "Chivington",
+      "status": "Initial research pass published: one public historic site profile, regional railroad and remembrance stories, three dated nearby school events and official calendars, history and matching mug",
+      "story": "chivington-community.html#railroad-story",
+      "storySources": [
+        "https://kiowacountyindependent.com/lifestyles/long-time-gone/3584-long-time-gone-abcs-of-railroad-towns-in-kiowa-county",
+        "https://spl.cde.state.co.us/artemis/gaserials/ga414k62internet/ga414k622019internet.pdf#page=6",
+        "https://www.nps.gov/sand/learn/timeline.htm"
+      ],
+      "historySources": [
+        "https://www.nps.gov/sand/learn/timeline.htm",
+        "https://www.nps.gov/sand/index.htm",
+        "https://kiowacountyindependent.com/lifestyles/long-time-gone/3584-long-time-gone-abcs-of-railroad-towns-in-kiowa-county",
+        "https://spl.cde.state.co.us/artemis/gaserials/ga414k62internet/ga414k622019internet.pdf#page=6"
+      ],
+      "newProfiles": [
+        "profile-chivington-sand-creek-national-historic-site.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Sand Creek Massacre National Historic Site",
+          "url": "https://www.nps.gov/sand/index.htm",
+          "status": "Official public National Park Service site; not commercial business"
+        },
+        {
+          "name": "F&J Country Elegance",
+          "url": "https://fnjcountryelegance.com/",
+          "status": "Nearby Eads, external official link; further profile work scheduled in Eads pass"
+        },
+        {
+          "name": "Kiowa County Independent",
+          "url": "https://www.kiowacountyindependent.com/contact",
+          "status": "Nearby Eads, external official link; further profile work scheduled in Eads pass"
+        },
+        {
+          "name": "Kiowa County Press",
+          "url": "https://kiowacountypress.net/about-us",
+          "status": "Nearby Eads, external official link; further profile work scheduled in Eads pass"
+        }
+      ],
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.eadseagles.org/",
+        "https://www.nps.gov/sand/planyourvisit/calendar.htm"
+      ],
+      "mugArtwork": "assets/town-mugs/chivington-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/chivington-mug.webp",
+      "printMasterLibrary": "libfile_5639f186e19481919af70513336d6648",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Chivington,_Colorado.JPG",
+        "https://commons.wikimedia.org/wiki/File:Chivington,_Colorado_2007.jpg",
+        "https://commons.wikimedia.org/wiki/File:Rush_Creek_(Colorado).JPG",
+        "https://www.nps.gov/sand/index.htm"
+      ],
+      "published": "df726f657e917184af8feea9235fc07f76fd7dad",
+      "followUp": "21 direct public pages/assets HTTP 200; seven town/profile desktop pages fit 1348px viewport without horizontal overflow, single-row navigation; LovingColorado.org logo 820px and masthead shadow observed; 1600px Chivington photos and 1536px matching mug loaded; history 11 milestones, 2007 selected, Google map 1348px directly before footer; directory Travel & Outdoors returned 1 historic site; community and public historic site figures float right at 480px, prose max-width none. Three dated regional Eads school sports events from official district calendar, no confirmed Chivington-specific dates; organizer admission/schedule confirmation advised. No verified operating independent storefronts in Chivington; three nearby Eads businesses linked to official sources, not represented as Chivington listings. Country Elegance official sites differ about physical opening, verify local storefront availability; no private ranch listings added. Mobile visual QA not performed: local Chromium executable missing. Supplier print fit/physical proof and authorized specific business imagery pending."
     }
   ]
 }
