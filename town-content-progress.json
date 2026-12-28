@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Aurora",
-  "completedResearchPasses": 14,
+  "next": "avon",
+  "completedResearchPasses": 15,
   "towns": [
     {
       "town": "Agate",
@@ -191,6 +191,24 @@
         "profile-ault-ault-pizza-plus.html"
       ],
       "followUp": "No dates verified from first-party sources. Blooms & Heirlooms official website inaccessible; operation pending confirmation. Browser connection unavailable, mobile and desktop visual QA pending. Authorized business images and mug production art fit pending."
+    },
+    {
+      "town": "Aurora",
+      "status": "Research pass: historic Fox restoration story, licensed photograph, nine history milestones, three upcoming event dates/entries, four new independent maker/retailer profiles, six existing profiles updated, existing town mug retained",
+      "story": "aurora-community.html#aurora-fox-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.stanleymarketplace.com/all-events/noon-years-eve-celebration",
+        "https://www.stanleymarketplace.com/all-events/new-years-eve-live-music-with-darcy-nelson",
+        "https://www.stanleymarketplace.com/all-events/nye-hors-doeuvre-class"
+      ],
+      "newProfiles": [
+        "profile-aurora-friend-assembly.html",
+        "profile-aurora-howe-ceramics.html",
+        "profile-aurora-monica-fine-art.html",
+        "profile-aurora-trunk-nouveau.html"
+      ],
+      "followUp": "Mobile and desktop browser QA, authorized business photos and mug production file still pending. Dates auto-expire."
     }
   ]
 }

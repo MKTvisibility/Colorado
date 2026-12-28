@@ -1083,7 +1083,13 @@
         ],
         "profileReview": "Existing parks verified on official town site; El Centenario official website found; Blooms & Heirlooms third-party listing only, official site inaccessible, call before visit.",
         "mug": "Existing Printify product 34602568 and preview retained; production source fit not yet verified.",
-        "status": "Source review completed; browser/visual, business imagery and print file verification pending."
+        "status": "Source review completed; browser/visual, business imagery and print file verification pending.",
+        "deployment": {
+          "commit": "c3953d586a0f1ffe6f581bac9d07068be7e0cbd9",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Live browser unavailable; individual desktop/mobile review pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1124,7 +1130,116 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "aurora-fox-story",
+        "storySources": [
+          "https://www.aurorafoxartscenter.org/history-of-the-fox",
+          "https://www.auroragov.org/common/pages/DisplayFile.aspx?itemId=18073364#page=1",
+          "https://www.auroracohistoricalsociety.org/historic-sites/"
+        ],
+        "photo": {
+          "path": "assets/towns/aurora-fox.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aurora_Fox_Arts_Center.jpg",
+          "license": "CC BY-SA 3.0",
+          "credit": "Xnatedawgx, March 2009; source and license shown."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.stanleymarketplace.com/all-events/noon-years-eve-celebration",
+          "https://www.stanleymarketplace.com/all-events/new-years-eve-live-music-with-darcy-nelson",
+          "https://www.stanleymarketplace.com/all-events/nye-hors-doeuvre-class"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-aurora-friend-assembly.html",
+            "source": "https://friendassembly.com/studio",
+            "contactSource": "https://friendassembly.com/adult-classes",
+            "email": "hello@friendassembly.com"
+          },
+          {
+            "path": "profile-aurora-howe-ceramics.html",
+            "source": "https://www.howeceramics.com/",
+            "contactSource": "https://www.howeceramics.com/",
+            "email": "lhowe@howeceramics.com"
+          },
+          {
+            "path": "profile-aurora-monica-fine-art.html",
+            "source": "https://monicafineart.us/",
+            "contactSource": "https://monicafineart.us/contact/",
+            "email": "monica@monicafineart.us"
+          },
+          {
+            "path": "profile-aurora-trunk-nouveau.html",
+            "source": "https://trunknouveau.com/",
+            "contactSource": "https://www.stanleymarketplace.com/vendors/shopping-trunk-nouveau",
+            "email": null
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-aurora-annette.html",
+            "website": "https://www.annettescratchtotable.com/",
+            "contactSource": "https://www.annettescratchtotable.com/visit-annette",
+            "email": "info@annettescratchtotable.com"
+          },
+          {
+            "path": "profile-aurora-miette-et-chocolat.html",
+            "website": "https://mietteetchocolat.com/",
+            "contactSource": "https://mietteetchocolat.com/pages/contact-us",
+            "email": "orders@mietteetchocolat.com"
+          },
+          {
+            "path": "profile-aurora-stanley-marketplace.html",
+            "website": "https://www.stanleymarketplace.com/",
+            "contactSource": "https://www.stanleymarketplace.com/visit",
+            "email": "info@stanleymarketplace.com"
+          },
+          {
+            "path": "profile-aurora-aurora-fox-arts-center.html",
+            "website": "https://www.aurorafoxartscenter.org/",
+            "contactSource": "https://www.visitaurora.com/directory/the-aurora-fox-arts-center-landmarks/",
+            "email": "foxbox@auroragov.org"
+          },
+          {
+            "path": "profile-aurora-aurora-history-museum.html",
+            "website": "https://www.auroragov.org/things_to_do/aurora_history_museum/visit_the_ahmhs",
+            "contactSource": "https://www.auroragov.org/things_to_do/aurora_history_museum/visit_the_ahmhs",
+            "email": "museum@auroragov.org"
+          },
+          {
+            "path": "profile-aurora-aurora-reservoir.html",
+            "website": "https://www.auroragov.org/cms/one.aspx?pageId=16394009",
+            "contactSource": "https://www.auroragov.org/cms/one.aspx?pageId=16394009",
+            "email": null
+          }
+        ],
+        "mug": "Existing Printify product 34603382 and existing preview retained; production source pending.",
+        "status": "Source markup ready, desktop/mobile visual QA and image permissions pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1870",
+          "1883",
+          "1891",
+          "1893",
+          "1907",
+          "1946",
+          "1954",
+          "1985",
+          "2016"
+        ],
+        "sources": [
+          "https://www.auroragov.org/things_to_do/aurora_history_museum/aurora_history/aurora_timeline",
+          "https://www.aurorafoxartscenter.org/history-of-the-fox",
+          "https://www.stanleymarketplace.com/history",
+          "https://www.auroracohistoricalsociety.org/historic-sites/"
+        ],
+        "status": "Source markup ready; live/mobil QA pending."
+      }
     },
     {
       "town": "avon",
