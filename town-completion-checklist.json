@@ -7588,7 +7588,53 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1891",
+          "c. 1900",
+          "1903",
+          "1908",
+          "1910",
+          "1916",
+          "1920",
+          "1959",
+          "1991",
+          "1995",
+          "2021"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0004-0006-0004",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=68",
+          "https://www.thecloverpatch.com/our-story",
+          "https://cpw.state.co.us/sites/default/files/dam/m3yuwypak2/vega-state-park-brochure.pdf#page=2",
+          "https://mesacountylibraries.org/aboutus/history/"
+        ],
+        "status": "Live desktop timeline and full-width Mesa County Google map verified with cache-busting."
+      },
+      "mugEvidence": {
+        "status": "Existing original artwork preserved; 300 DPI master saved; matching 1536px mockup visually verified; supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/collbran-cup-artwork.webp",
+        "mockup": "assets/town-mugs/collbran-mug.webp",
+        "printMasterLibrary": "libfile_4e741db948a481919881627e5a8ff001",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native 3.74×4.67 inches; original front graphic, not supplier wrap template; fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop browser QA passed with cache-busting, final QA pending",
+        "commit": "a0e4381efa0935c9fed6951caf29c89775373cfd",
+        "newProfiles": 8,
+        "events": 2,
+        "localEventsVerified": 2,
+        "browserRoutesChecked": 14,
+        "desktopPagesChecked": 14,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors: 4 listings",
+        "remaining": "14 live town/profile pages opened with cache-busting after deployment delay; all 1348px desktop width, no horizontal overflow, one-row 53.64px nav, masthead shadow, three licensed photos at 600–720px, matching 1536px mug visually loaded in shop. Eleven timeline milestones, 1991 button selected; county-specific map 1348px directly before footer. Community and illustrated profiles float photo right and prose max-width none; directory category 12 returned four listings. Six independent local-area businesses plus public library and nearby state park; four confirmed public emails and two direct official dated library events. Six owner business cards use text until authorized business photos/logos are available. Downtown image shows historic bank in 2005, not current branch location. Canonical homepage still cached old in browser (cache-busting renders updated), direct canonical route and HTTP checks, mobile QA, owner confirmation, higher-res local imagery and physical print fit/proof outstanding."
+      }
     },
     {
       "town": "colorado-city",

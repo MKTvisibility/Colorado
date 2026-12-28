@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "collbran",
-  "completedResearchPasses": 68,
+  "next": "colorado-city",
+  "completedResearchPasses": 69,
   "towns": [
     {
       "town": "Agate",
@@ -2218,6 +2218,95 @@
       ],
       "published": "48a717dda29fec0a911cc621cafbb876fe7f48cb",
       "followUp": "Eight live town/profile pages opened using deployment cache-busting queries; all fit 1348px desktop viewport with single-row 53.64px navigation, masthead shadow, no horizontal overflow. Two licensed Wikimedia photos loaded at 1280px, matching 1536px mockup displayed. Eight timeline milestones, 1947 selection works, county-specific map 1348px immediately before footer. Community and both profiles float article photo right with unrestricted prose; Travel & Outdoors filter returned two listings. Two public heritage profiles, no independent business in Cokedale confirmed; four clearly labeled nearby Trinidad businesses (one existing internal profile, three official websites), two dated nearby library events and no future Cokedale dates confirmed. Museum tourism source and public contact email verified; both event pages, Curly’s and Purgatoire official websites opened; Corazón source indexed and linked by creative district, live title undefined; final link checks pending. Incorporation sources disagree (1948/1949), explicitly explained. Direct HTTP status capture, canonical path caching recheck, mobile visual QA, local copies of licensed images, owner photos and supplier template fit/print proof outstanding."
+    },
+    {
+      "town": "Collbran",
+      "status": "Initial research pass published: six independent local-area businesses, two public resources, two local event dates, eleven history milestones, preserved original mug with new matching mockup",
+      "story": "collbran-community.html#library-community-story",
+      "storySources": [
+        "https://mesacountylibraries.org/aboutus/history/",
+        "https://sah-archipedia.org/essays/CO-01-0004-0006-0004",
+        "https://mesacountylibraries.org/aboutus/hours/collbran-branch/"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0004-0006-0004",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=68",
+        "https://www.thecloverpatch.com/our-story",
+        "https://cpw.state.co.us/sites/default/files/dam/m3yuwypak2/vega-state-park-brochure.pdf#page=2",
+        "https://mesacountylibraries.org/aboutus/history/"
+      ],
+      "newProfiles": [
+        "profile-collbran-tall-tail-llama-ranch.html",
+        "profile-collbran-hilltop-highland-farm.html",
+        "profile-collbran-brandis-kitchen.html",
+        "profile-collbran-clover-patch-guesthouse.html",
+        "profile-collbran-salt-creek-ranch.html",
+        "profile-collbran-black-buzzard-ranch.html",
+        "profile-collbran-collbran-branch-library.html",
+        "profile-collbran-vega-state-park.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Tall Tail Llama Ranch and Fiber Arts",
+          "url": "https://talltaillamas.com/",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "Hilltop Highland Farm",
+          "url": "https://www.hilltophighlandfarm.com/",
+          "email": "hilltophighlandfarm@gmail.com",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "Brandi’s Kitchen",
+          "url": "https://brandiskitchen.co/",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "The Clover Patch Guesthouse",
+          "url": "https://www.thecloverpatch.com/",
+          "email": "cloverpatchcollbran@gmail.com",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "Salt Creek Ranch",
+          "url": "https://www.saltcreekranchco.com/",
+          "email": "info@saltcreekranchco.com",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "Black Buzzard Ranch",
+          "url": "https://blackbuzzardranch.com/",
+          "email": "blackbuzzardranch@gmail.com",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "Collbran Branch Library",
+          "url": "https://mesacountylibraries.org/aboutus/hours/collbran-branch/",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        },
+        {
+          "name": "Vega State Park",
+          "url": "https://cpw.state.co.us/state-parks/vega-state-park",
+          "status": "First-party official website researched; owner confirmation and final direct link audit pending."
+        }
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://mesacountylibraries.libcal.com/event/15938782",
+        "https://mesacountylibraries.libcal.com/event/15938783"
+      ],
+      "mugArtwork": "assets/town-mugs/collbran-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/collbran-mug.webp",
+      "printMasterLibrary": "libfile_4e741db948a481919881627e5a8ff001",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:DSCN3546_downtowncollbran_e_600.jpg",
+        "https://commons.wikimedia.org/wiki/File:DSCN3545_downtowncollbran_e_600.jpg",
+        "https://commons.wikimedia.org/wiki/File:Aspen_Forest_at_Vega_Reservoir_-_panoramio.jpg"
+      ],
+      "published": "a0e4381efa0935c9fed6951caf29c89775373cfd",
+      "followUp": "14 live town/profile pages opened with cache-busting after deployment delay; all 1348px desktop width, no horizontal overflow, one-row 53.64px nav, masthead shadow, three licensed photos at 600–720px, matching 1536px mug visually loaded in shop. Eleven timeline milestones, 1991 button selected; county-specific map 1348px directly before footer. Community and illustrated profiles float photo right and prose max-width none; directory category 12 returned four listings. Six independent local-area businesses plus public library and nearby state park; four confirmed public emails and two direct official dated library events. Six owner business cards use text until authorized business photos/logos are available. Downtown image shows historic bank in 2005, not current branch location. Canonical homepage still cached old in browser (cache-busting renders updated), direct canonical route and HTTP checks, mobile QA, owner confirmation, higher-res local imagery and physical print fit/proof outstanding."
     }
   ]
 }
