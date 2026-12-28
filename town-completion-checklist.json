@@ -7942,7 +7942,57 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1833",
+          "1854",
+          "1855",
+          "1856",
+          "1859",
+          "1861",
+          "1863",
+          "c. 1879",
+          "1926",
+          "1948",
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "sources": [
+          "https://pubs.usgs.gov/imap/2745/report.pdf#page=24",
+          "https://sah-archipedia.org/buildings/CO-01-CN13",
+          "https://sangreheritage.org/conejos-county/",
+          "https://sah-archipedia.org/buildings/CO-01-CN01",
+          "https://www.coloradopreservation.org/endangered-place/lafayette-head-home-ute-indian-agency/",
+          "https://www.ologp.com/about-us.html",
+          "https://www.coloradojudicial.gov/courts/trial-courts/conejos-county?language=en",
+          "https://www.cpr.org/2026/07/12/adobe-labyrinth-conejos-san-luis-valley/"
+        ],
+        "status": "Committed; public deployment and desktop/mobile interaction verification pending."
+      },
+      "mugEvidence": {
+        "status": "Original classic and vivid artwork preserved, exact-pixel 300 DPI PNG masters saved, matching illustrative WebP mockups committed; live verification and supplier wrap fit pending.",
+        "artwork": "assets/town-mugs/conejos-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/conejos-mug.webp",
+        "printMasterLibrary": "libfile_cbd3d2641fac8191b5e66bdc2ea15a3d",
+        "alternateArtwork": "assets/town-mugs/conejos-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/conejos-classic-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_17bee500bce88191ae1c9f3ef62eddf6",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Committed, public deployment still pending",
+        "commit": "9918c7e06b6e2fd4ea6e2daa5b4ad29aabc8909d",
+        "newProfiles": 4,
+        "events": 3,
+        "localEventsVerified": 0,
+        "browserRoutesChecked": 0,
+        "remaining": "Live canonical routes, desktop/mobile QA, map/timeline interaction, image crops, independent local businesses, supplier fit. Four village civic/heritage profiles; four separately labeled existing Antonito-area businesses, three nearby organizer-listed events; no current dates confirmed within Conejos itself."
+      }
     },
     {
       "town": "conifer",
