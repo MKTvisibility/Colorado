@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "beulah",
-  "completedResearchPasses": 25,
+  "next": "black-hawk",
+  "completedResearchPasses": 26,
   "towns": [
     {
       "town": "Agate",
@@ -383,6 +383,24 @@
         "profile-bethune-warrior-aviation.html"
       ],
       "followUp": "Two active local agricultural companies verified on official secure sites. No padding with nearby businesses. Janie's Monograms official domains unreachable; Farmer Gavin public producer page appears old, no current direct website; Cure Brothers government employment listing is not a public customer site; historic private ranches not presented as visitor businesses. Existing artwork preview and request form retained, not claimed as a finished mug mockup or verified print file. Browser desktop/mobile QA, licensed business images and production art verification pending."
+    },
+    {
+      "town": "Beulah",
+      "status": "Research pass: mountain park history/recovery story and licensed archival photograph, eight milestones, three organizer-dated events, four new independent businesses, three existing profiles updated, town mug retained.",
+      "story": "beulah-community.html#beulah-mountain-park-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.beulah.town/connections/90018-beulah-wellness-inititative/events/2026/12/29/672789/lets-do-lunch-returns/",
+        "https://www.beulah.town/connections/77419-beulah-educational-support-team/events/2027/1/3/680780/recycling-3/",
+        "https://www.beulah.town/connections/90018-beulah-wellness-inititative/events/2027/1/5/672790/lets-do-lunch-returns/"
+      ],
+      "newProfiles": [
+        "profile-beulah-beulah-valley-pottery.html",
+        "profile-beulah-black-bear-forge.html",
+        "profile-beulah-bill-crane-photography.html",
+        "profile-beulah-the-pines.html"
+      ],
+      "followUp": "Four additional independent local businesses with secure official websites; existing three profiles retained and updated. No unauthorized business imagery copied; source-backed business imagery, print production file and desktop/mobile live visual QA pending. Park remains closed, historical photograph expressly pre-fire. Existing product link retained; no claim of confirmed stock."
     }
   ]
 }

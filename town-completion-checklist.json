@@ -2420,7 +2420,13 @@
           }
         ],
         "mug": "Existing town-specific artwork preview and made-to-order request form; mockup/print file not verified.",
-        "status": "Two active local agricultural companies verified on official secure sites. No padding with nearby businesses. Janie's Monograms official domains unreachable; Farmer Gavin public producer page appears old, no current direct website; Cure Brothers government employment listing is not a public customer site; historic private ranches not presented as visitor businesses. Existing artwork preview and request form retained, not claimed as a finished mug mockup or verified print file. Browser desktop/mobile QA, licensed business images and production art verification pending."
+        "status": "Two active local agricultural companies verified on official secure sites. No padding with nearby businesses. Janie's Monograms official domains unreachable; Farmer Gavin public producer page appears old, no current direct website; Cure Brothers government employment listing is not a public customer site; historic private ranches not presented as visitor businesses. Existing artwork preview and request form retained, not claimed as a finished mug mockup or verified print file. Browser desktop/mobile QA, licensed business images and production art verification pending.",
+        "deployment": {
+          "commit": "989000ccfd7d63c630757b3a16293aead1902fb0",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2466,7 +2472,78 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "beulah-mountain-park-story",
+        "storySources": [
+          "https://www.pueblo.us/3153/Pueblo-Mountain-Park",
+          "https://pueblocounty.gov/sites/default/files/2022-10/PuebloRegionalComprehensivePlan_Sept22_R.pdf#page=154",
+          "https://sah-archipedia.org/essays/CO-01-0002-0002-0002"
+        ],
+        "photo": {
+          "path": "assets/towns/beulah-horseshoe-lodge-2020.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Horseshoe_Lodge_at_Pueblo_Mountain_Park.JPG",
+          "license": "CC BY 4.0",
+          "credit": "Jeffrey Beall, June 2020, pre-fire photograph, resized."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.beulah.town/connections/90018-beulah-wellness-inititative/events/2026/12/29/672789/lets-do-lunch-returns/",
+          "https://www.beulah.town/connections/77419-beulah-educational-support-team/events/2027/1/3/680780/recycling-3/",
+          "https://www.beulah.town/connections/90018-beulah-wellness-inititative/events/2027/1/5/672790/lets-do-lunch-returns/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-beulah-beulah-valley-pottery.html",
+            "source": "https://beulahvalleypottery.com/",
+            "contactSource": "https://beulahvalleypottery.com/eventview.php",
+            "email": "sumi@beulahvalleypottery.com"
+          },
+          {
+            "path": "profile-beulah-black-bear-forge.html",
+            "source": "https://www.blackbearforge.com/",
+            "contactSource": "https://www.blackbearforge.com/about",
+            "email": "switz@mindspring.com"
+          },
+          {
+            "path": "profile-beulah-bill-crane-photography.html",
+            "source": "https://billcranephotography87.com/",
+            "contactSource": "https://www.beulah.town/services",
+            "email": null
+          },
+          {
+            "path": "profile-beulah-the-pines.html",
+            "source": "https://thepinesofbeulah.com/",
+            "contactSource": "https://www.beulah.town/stay",
+            "email": null
+          }
+        ],
+        "mug": "Existing town-specific preview and Printify product link retained; print file and current stock not verified.",
+        "status": "Four additional independent local businesses with secure official websites; existing three profiles retained and updated. No unauthorized business imagery copied; source-backed business imagery, print production file and desktop/mobile live visual QA pending. Park remains closed, historical photograph expressly pre-fire. Existing product link retained; no claim of confirmed stock."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1860",
+          "1869",
+          "Early 1870s",
+          "1876",
+          "1897",
+          "1920",
+          "1930s",
+          "2026"
+        ],
+        "sources": [
+          "https://pueblocounty.gov/sites/default/files/2022-10/PuebloRegionalComprehensivePlan_Sept22_R.pdf#page=154",
+          "https://beulahhistoricalsociety.org/beulah-cemetery",
+          "https://www.pueblo.us/3153/Pueblo-Mountain-Park",
+          "https://sah-archipedia.org/essays/CO-01-0002-0002-0002",
+          "https://dotsoncabin.org/visit"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "black-hawk",
