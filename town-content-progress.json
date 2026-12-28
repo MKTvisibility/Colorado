@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "coal-creek",
-  "completedResearchPasses": 65,
+  "next": "coalmont",
+  "completedResearchPasses": 66,
   "towns": [
     {
       "town": "Agate",
@@ -2031,6 +2031,64 @@
       ],
       "published": "4df7e04f1e1ef49004c8e560f15f17a0ab69bd4a",
       "followUp": "20 live public routes/assets returned direct HTTP 200, including seven Climax pages and three linked existing Leadville pages. All seven desktop pages fit 1348px width with single-row 53.6px navigation and no horizontal overflow; LovingColorado.org logo and masthead shadow observed. Nine history milestones; 1960s selected, full 1348px Google map directly before footer. Directory Travel & Outdoors filter returns one public attraction. Community and Fremont Pass profile photos float right, prose max-width none. Three licensed/public-domain photos and matching 1536px mug mockup loaded. No active independent storefronts or maker studios verified at former townsite, no new local businesses fabricated; linked two existing Leadville maker profiles and three clearly identified nearby dated events. Both maker sites returned 200. Twelve of 18 source/website URLs returned 200; SAH timed out, USGS and Colorado Tourism Office and museum pages returned HTTP403, History Colorado catalog HTTP503; indexed source records support content; manual link QA and mobile visual QA pending. Supplier fit and physical mug proof pending."
+    },
+    {
+      "town": "Coal Creek",
+      "status": "Initial research pass published: one local maker, two public resources, two nearby existing makers, one nearby dated event, nine history milestones, matching mug",
+      "story": "coal-creek-community.html#mining-town-story",
+      "storySources": [
+        "https://townofcoalcreek.net/about-us",
+        "https://fremontheritage.com/wp-content/uploads/2023/04/Coal-Camps-Online.pdf#page=9",
+        "https://townofcoalcreek.net/news-detail?item_id=27333"
+      ],
+      "historySources": [
+        "https://townofcoalcreek.net/about-us",
+        "https://fremontheritage.com/wp-content/uploads/2023/04/Coal-Camps-Online.pdf#page=9",
+        "https://www.loc.gov/item/sanborn00974_001/",
+        "https://townofcoalcreek.net/news-detail?item_id=27333"
+      ],
+      "newProfiles": [
+        "profile-coal-creek-wild-spark-studio.html",
+        "profile-coal-creek-black-diamond-park.html",
+        "profile-coal-creek-town-hall.html"
+      ],
+      "nearbyExistingProfiles": [
+        "profile-florence-blue-spruce-gallery.html",
+        "profile-florence-the-globe-antiques.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Wild Spark Studio",
+          "url": "https://www.wildsparkstudio.com/",
+          "status": "HTTPS 200; business email from official website, brand assets not yet authorized",
+          "email": "info@wildsparkstudio.com"
+        },
+        {
+          "name": "Black Diamond Park",
+          "url": "https://townofcoalcreek.net/parks-and-recreation",
+          "status": "HTTPS 200"
+        },
+        {
+          "name": "Coal Creek Town Hall",
+          "url": "https://townofcoalcreek.net/about-us",
+          "status": "HTTPS 200"
+        }
+      ],
+      "eventDatesVerified": 1,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://townofcoalcreek.net/calendar-of-events",
+        "https://www.eventbrite.com/e/2027-fedc-annual-membership-meeting-banquet-registration-2005661344071"
+      ],
+      "mugArtwork": "assets/town-mugs/coal-creek-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/coal-creek-mug.webp",
+      "printMasterLibrary": "libfile_2eec8ebf65788191aac02c27dc117c6e",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Coal_Creek,_Fremont_County,_Colorado.JPG",
+        "https://www.loc.gov/item/sanborn00974_001/"
+      ],
+      "published": "1e1a7e9570b3d73cf964b6a5361b428c02e89dff",
+      "followUp": "23 direct HTTP 200 routes/assets; nine town/profile pages fit 1348px desktop with single-row 53.64px navigation, no horizontal overflow and masthead shadow. Nine timeline milestones; 1907 selection works; original full-width map observed before footer, refined county-specific map query in follow-up commit pending live QA. Shopping filter returns 1 listing; community and town hall stories float right with unrestricted prose. Town photo and Sanborn map are credited CC BY 4.0 and public domain; matching 1536px mug mockup loaded. One local independent maker, two public-place profiles, two nearby existing Florence makers, one nearby dated event; no future local dates confirmed, official calendar linked. Nine of ten checked external URLs returned 200 including maker website and public email published; LOC landing page returned 403 to direct checker but metadata and image retrieved via official LOC. Owner authorization for business photos, mobile visual QA, final links and supplier template fit/physical proof pending."
     }
   ]
 }

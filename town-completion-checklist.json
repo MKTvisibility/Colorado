@@ -7392,7 +7392,50 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1860",
+          "1870s",
+          "1878",
+          "1882",
+          "1893",
+          "1907",
+          "1908",
+          "1964",
+          "2025"
+        ],
+        "sources": [
+          "https://townofcoalcreek.net/about-us",
+          "https://fremontheritage.com/wp-content/uploads/2023/04/Coal-Camps-Online.pdf#page=9",
+          "https://www.loc.gov/item/sanborn00974_001/",
+          "https://townofcoalcreek.net/news-detail?item_id=27333"
+        ],
+        "status": "Live desktop timeline and full-width Google map; county-specific refinement committed, pending live check."
+      },
+      "mugEvidence": {
+        "status": "Original art preserved; matching 1536px mockup live; supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/coal-creek-cup-artwork.webp",
+        "mockup": "assets/town-mugs/coal-creek-mug.webp",
+        "printMasterLibrary": "libfile_2eec8ebf65788191aac02c27dc117c6e",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop and direct HTTP QA passed; final QA pending",
+        "commit": "1e1a7e9570b3d73cf964b6a5361b428c02e89dff",
+        "newProfiles": 3,
+        "events": 1,
+        "localEventsVerified": 0,
+        "httpRoutesAndAssets": 23,
+        "desktopPagesChecked": 9,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Shopping: 1 listing",
+        "remaining": "23 direct HTTP 200 routes/assets; nine town/profile pages fit 1348px desktop with single-row 53.64px navigation, no horizontal overflow and masthead shadow. Nine timeline milestones; 1907 selection works; original full-width map observed before footer, refined county-specific map query in follow-up commit pending live QA. Shopping filter returns 1 listing; community and town hall stories float right with unrestricted prose. Town photo and Sanborn map are credited CC BY 4.0 and public domain; matching 1536px mug mockup loaded. One local independent maker, two public-place profiles, two nearby existing Florence makers, one nearby dated event; no future local dates confirmed, official calendar linked. Nine of ten checked external URLs returned 200 including maker website and public email published; LOC landing page returned 403 to direct checker but metadata and image retrieved via official LOC. Owner authorization for business photos, mobile visual QA, final links and supplier template fit/physical proof pending."
+      }
     },
     {
       "town": "coalmont",
