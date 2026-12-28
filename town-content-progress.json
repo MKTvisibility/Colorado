@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "cheraw",
-  "completedResearchPasses": 56,
+  "next": "cherry-hills-village",
+  "completedResearchPasses": 57,
   "towns": [
     {
       "town": "Agate",
@@ -1383,6 +1383,71 @@
       ],
       "published": "d383e897635d425882b96303b38fce076f4a6a6e",
       "followUp": "All 22 direct routes/assets HTTP 200; 12 guide/profile desktop layouts no horizontal overflow, directory shopping filter shows 2, timeline 1932 clicked, map full width immediately before footer, story floats/prose verified. Mobile visual QA, owner-approved images/logos, print fit and physical proof pending. Greyson & Leigh now Idaho Springs; Dutch Central vacated downtown shop; Golden Rose now Black Hawk; Eureka Street Popcorn online storefront password protected, omitted rather than misrepresenting."
+    },
+    {
+      "town": "Cheraw",
+      "status": "Initial research pass published; three new profiles, two community stories, nine official school home games, illustrated mug mockup and source-backed history",
+      "story": "cheraw-community.html#diner-story",
+      "storySources": [
+        "https://coloradoproud.com/business/?bid=business_profile_613",
+        "https://www.coloradonewsyourway.com/post/cheraw-s-frontier-diner-welcomes-film-crew-from-america-eats-tv-show",
+        "https://americasbestrestaurants.com/rests/colorado/frontier-diner",
+        "https://collinsfamilyfarmsllc.com/about.html",
+        "https://www.crexi.com/properties/2200392/colorado-213-grand-ave"
+      ],
+      "historySources": [
+        "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/195498",
+        "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111924internet.pdf#page=188",
+        "https://history.denverlibrary.org/sites/history/files/JW_Directory.pdf#page=1123",
+        "https://en.wikipedia.org/wiki/Cheraw,_Colorado",
+        "https://gameo.org/index.php?title=East_Holbrook_Mennonite_Church_%28Cheraw%2C_Colorado%2C_USA%29",
+        "https://gameo.org/index.php?title=Emmanuel_Mennonite_Church_%28La_Junta%2C_Colorado%2C_USA%29",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=60",
+        "https://commons.wikimedia.org/wiki/File:Cheraw,_Colorado.JPG",
+        "https://www.nps.gov/beol/index.htm"
+      ],
+      "newProfiles": [
+        "profile-cheraw-frontier-diner.html",
+        "profile-cheraw-collins-family-farms.html",
+        "profile-cheraw-phillips-communications.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Frontier Diner",
+          "url": "https://www.facebook.com/profile.php?id=100051090263516",
+          "status": "HTTP 200 Facebook page linked by America’s Best Restaurants; Facebook title generic/log-in limited; Colorado Proud business entry and 2026 state economic report corroborate; current operator/ownership not confirmed"
+        },
+        {
+          "name": "Collins Family Farms LLC",
+          "url": "https://collinsfamilyfarmsllc.com/about.html",
+          "status": "HTTP 200 official website; public business email; nearby farm explicitly identified La Junta mailing address"
+        },
+        {
+          "name": "Phillips Communications",
+          "url": "https://phillipscommunications.net/",
+          "status": "HTTP 200 business website, also named in 2026 town economic report; public phone, no email found"
+        }
+      ],
+      "eventDatesVerified": 9,
+      "eventSources": [
+        "https://www.cheraw.k12.co.us/en-US",
+        "https://cheraw.k12.co.us/en-US/athletics-cc4779e3/high-school-boys-basketball-bc1bba54",
+        "https://docs.google.com/document/d/1aIH76tq2ymghQ5QQSgmHL6-7iqZivmV7YHLnpv04tWg/edit?usp=sharing",
+        "https://www.nfhsnetwork.com/events/cheraw-high-school-cheraw-co/gam1b562d2a57",
+        "https://www.nfhsnetwork.com/events/cheraw-high-school-cheraw-co/gam45ce1bab2f",
+        "https://www.nfhsnetwork.com/events/cheraw-high-school-cheraw-co/gam83bea084b9",
+        "https://www.nfhsnetwork.com/events/cheraw-high-school-cheraw-co/gam6788d6a456",
+        "https://www.nfhsnetwork.com/events/cheraw-high-school-cheraw-co/gambac28adaac"
+      ],
+      "mugArtwork": "assets/town-mugs/cheraw-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/cheraw-mug.webp",
+      "printMasterLibrary": "libfile_6fb3a94a77d881918c53e08bd05d8325",
+      "originalArtworkLibrary": "libfile_b87d26cca6988191a5546f5199a86da5",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Cheraw,_Colorado.JPG"
+      ],
+      "published": "8983aeb62e662f9f8ad43d2170604d36623de1bb",
+      "followUp": "18 direct routes/assets HTTP 200; nine town/profile desktop pages no horizontal overflow at 1348px, header branding and shadow observed, 3 homepage events/9 events on calendar, images loaded, directory category 5 returned one near-Cheraw farm, 1925 timeline button worked, Google map full 1348px immediately before footer, story figure float right and prose max-width none. Mobile visual QA, distinct authorized photos/logos, supplier print fit/physical proof, owner confirmation; duplicate historic town photo used for spotlight/story and identified as town photo rather than diner. Diner listed for sale in 2026, owner current status not confirmed; brochure and official town site 403, municipal league directory linked instead. No duplicate Cheraw Cafe, no separate Junction Burgers profile."
     }
   ]
 }
