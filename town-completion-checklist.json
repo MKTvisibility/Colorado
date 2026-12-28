@@ -2216,7 +2216,13 @@
           }
         ],
         "mug": "Existing Printify product 34612141 and preview retained; print file QA pending.",
-        "status": "Source markup ready; desktop/mobile visual QA, authorized business imagery and mug print-production verification pending. Petal and Herb Farm public email not confirmed; no private addresses published. LaZyB Acres and other candidates deferred without reachable official sites. Regional photo labeled as landscape, not artwork; no artwork reproduced."
+        "status": "Source markup ready; desktop/mobile visual QA, authorized business imagery and mug print-production verification pending. Petal and Herb Farm public email not confirmed; no private addresses published. LaZyB Acres and other candidates deferred without reachable official sites. Regional photo labeled as landscape, not artwork; no artwork reproduced.",
+        "deployment": {
+          "commit": "89f43a64cb49558a1dee0a6b97e63463b9c0e9de",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2257,7 +2263,102 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "berthoud-bimson-story",
+        "storySources": [
+          "https://berthoudhistoricalsociety.org/museum-history/",
+          "https://berthoudhistoricalsociety.org/ltv-pioneer-museum/",
+          "https://berthoudhistoricalsociety.org/business/"
+        ],
+        "photo": {
+          "path": "assets/towns/berthoud-bimson-shop.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bimson_Blacksmith_Shop_(Little_Thompson_Valley_Pioneer_Museum)_(8081375695).jpg",
+          "license": "CC BY-SA 2.0",
+          "credit": "Jeffrey Beall, September 2012; resized under same license."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.berthoudcommunitylibrary.org/events-classes",
+          "https://citystarbrewing.com/event/hoss-and-the-hangman-3/",
+          "https://berthoudmainstreet.org/downtown-berthoud-events/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-berthoud-david-norrie-studios.html",
+            "source": "https://www.davidnorrie.com/",
+            "contactSource": "https://www.davidnorrie.com/",
+            "email": "david@davidnorrie.com"
+          },
+          {
+            "path": "profile-berthoud-vilona-onyx.html",
+            "source": "https://vilonaonyx.com/",
+            "contactSource": "https://vilonaonyx.com/policies/contact-information",
+            "email": "Vilonaonyx@gmail.com"
+          },
+          {
+            "path": "profile-berthoud-little-hollow-land-collective.html",
+            "source": "https://www.littlehollowflowers.com/",
+            "contactSource": "https://www.littlehollowflowers.com/",
+            "email": "littlehollowflowers@gmail.com"
+          },
+          {
+            "path": "profile-berthoud-front-range-flower-farm.html",
+            "source": "https://www.frontrangeflowerfarm.com/",
+            "contactSource": "https://www.frontrangeflowerfarm.com/",
+            "email": "roosgreengarden@gmail.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-berthoud-fickel-park.html",
+            "source": "https://www.berthoud.org/Facilities/Facility/Details/Fickel-Park-2",
+            "contactSource": "https://www.berthoud.org/Facilities/Facility/Details/Fickel-Park-2",
+            "email": "information@berthoud.org"
+          },
+          {
+            "path": "profile-berthoud-little-thompson-valley-pioneer-museum.html",
+            "source": "https://berthoudhistoricalsociety.org/ltv-pioneer-museum/",
+            "contactSource": "https://berthoudhistoricalsociety.org/about/",
+            "email": "bhs@berthoudhistoricalsociety.org"
+          },
+          {
+            "path": "profile-berthoud-mccarty-fickel-home-museum.html",
+            "source": "https://berthoudhistoricalsociety.org/mccarty-fickel-home-museum/",
+            "contactSource": "https://berthoudhistoricalsociety.org/about/",
+            "email": "bhs@berthoudhistoricalsociety.org"
+          }
+        ],
+        "mug": "Existing Printify product 34612457 and preview retained; print file QA pending.",
+        "status": "Source markup ready; browser desktop/mobile QA, authorized business imagery and mug print-production verification pending. Existing Tidy Books spotlight/profile preserved, no Loving Longmont changes. Private flower farm addresses omitted. Cobblestone Corner official about page indexed but returned no readable content on direct check; deferred. Chocolate Walk date verified on Main Street’s 2027 calendar; linked calendar because separate event detail page still displays older date."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1875",
+          "1877",
+          "1883–1884",
+          "1888",
+          "1893",
+          "1894",
+          "1916",
+          "1932",
+          "1976",
+          "1978",
+          "2008"
+        ],
+        "sources": [
+          "https://berthoudhistoricalsociety.org/business-2-6/",
+          "https://berthoudhistoricalsociety.org/wp-content/uploads/2020/09/Berthoud-History-Primer_Printable_FINAL.pdf",
+          "https://berthoudhistoricalsociety.org/museum-history/",
+          "https://berthoudhistoricalsociety.org/mfh-museum/",
+          "https://berthoudhistoricalsociety.org/business-2-2/",
+          "https://berthoudhistoricalsociety.org/business-2-3/"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "bethune",

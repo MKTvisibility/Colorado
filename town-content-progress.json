@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "berthoud",
-  "completedResearchPasses": 23,
+  "next": "bethune",
+  "completedResearchPasses": 24,
   "towns": [
     {
       "town": "Agate",
@@ -350,6 +350,24 @@
         "profile-bennett-tuffs-ranch.html"
       ],
       "followUp": "Source markup ready; desktop/mobile visual QA, authorized business imagery and mug print-production verification pending. Petal and Herb Farm public email not confirmed; no private addresses published. LaZyB Acres and other candidates deferred without reachable official sites. Regional photo labeled as landscape, not artwork; no artwork reproduced."
+    },
+    {
+      "town": "Berthoud",
+      "status": "Research pass: historic blacksmith and museum story with licensed photograph, 11 history milestones, three organizer-dated events, four new independent makers/farms, three existing local profiles refreshed, Tidy Books retained, existing mug retained.",
+      "story": "berthoud-community.html#berthoud-bimson-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.berthoudcommunitylibrary.org/events-classes",
+        "https://citystarbrewing.com/event/hoss-and-the-hangman-3/",
+        "https://berthoudmainstreet.org/downtown-berthoud-events/"
+      ],
+      "newProfiles": [
+        "profile-berthoud-david-norrie-studios.html",
+        "profile-berthoud-vilona-onyx.html",
+        "profile-berthoud-little-hollow-land-collective.html",
+        "profile-berthoud-front-range-flower-farm.html"
+      ],
+      "followUp": "Source markup ready; browser desktop/mobile QA, authorized business imagery and mug print-production verification pending. Existing Tidy Books spotlight/profile preserved, no Loving Longmont changes. Private flower farm addresses omitted. Cobblestone Corner official about page indexed but returned no readable content on direct check; deferred. Chocolate Walk date verified on Main Street’s 2027 calendar; linked calendar because separate event detail page still displays older date."
     }
   ]
 }
