@@ -7134,7 +7134,45 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1825",
+          "1864",
+          "1887",
+          "1889",
+          "1950",
+          "1998",
+          "1999",
+          "2000",
+          "2007",
+          "2014",
+          "2015"
+        ],
+        "sources": [
+          "https://www.nps.gov/sand/learn/timeline.htm",
+          "https://www.nps.gov/sand/index.htm",
+          "https://kiowacountyindependent.com/lifestyles/long-time-gone/3584-long-time-gone-abcs-of-railroad-towns-in-kiowa-county",
+          "https://spl.cde.state.co.us/artemis/gaserials/ga414k62internet/ga414k622019internet.pdf#page=6"
+        ],
+        "status": "Staged; live verification pending."
+      },
+      "mugEvidence": {
+        "status": "Existing original art preserved; matching mockup staged; print proof pending",
+        "artwork": "assets/town-mugs/chivington-cup-artwork.webp",
+        "mockup": "assets/town-mugs/chivington-mug.webp",
+        "printMasterLibrary": "libfile_5639f186e19481919af70513336d6648",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Staged; live QA pending",
+        "newProfiles": 1,
+        "events": 3
+      }
     },
     {
       "town": "clark",
