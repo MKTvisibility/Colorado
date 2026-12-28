@@ -2520,7 +2520,13 @@
           }
         ],
         "mug": "Existing town-specific preview and Printify product link retained; print file and current stock not verified.",
-        "status": "Four additional independent local businesses with secure official websites; existing three profiles retained and updated. No unauthorized business imagery copied; source-backed business imagery, print production file and desktop/mobile live visual QA pending. Park remains closed, historical photograph expressly pre-fire. Existing product link retained; no claim of confirmed stock."
+        "status": "Four additional independent local businesses with secure official websites; existing three profiles retained and updated. No unauthorized business imagery copied; source-backed business imagery, print production file and desktop/mobile live visual QA pending. Park remains closed, historical photograph expressly pre-fire. Existing product link retained; no claim of confirmed stock.",
+        "deployment": {
+          "commit": "a27264263f872adc4630c89f4b5b6640ddb3d990",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2564,7 +2570,94 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "gregory-street-story",
+        "storySources": [
+          "https://www.cityofblackhawk.org/1195/History",
+          "https://www.gilpinhistory.org/black-hawk",
+          "https://discoverblackhawk.com/the-hard-district",
+          "https://www.loc.gov/item/97503990/"
+        ],
+        "photo": {
+          "path": "assets/towns/black-hawk-1882-lithograph.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_Hawk,_Colo.,_1882-Looking_south_east_LCCN97503990.tif",
+          "license": "Public domain",
+          "credit": "Beck & Pauli / Library of Congress, 1882 lithograph, resized."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://dudetalkdinners.org/communities/co/gilpin/",
+          "https://discoverblackhawk.com/winter-wonderland",
+          "https://discoverblackhawk.com/events"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-black-hawk-litwood-artisan-friends.html",
+            "source": "https://litwoodcreations.com/",
+            "contactSource": "https://litwoodcreations.com/about-us/",
+            "email": "LitWoodCreations@gmail.com"
+          },
+          {
+            "path": "profile-black-hawk-ted-garcia-fine-art.html",
+            "source": "https://tedgarcia.com/",
+            "contactSource": "https://tedgarcia.com/",
+            "email": "ted@tedgarcia.com"
+          },
+          {
+            "path": "profile-black-hawk-rocky-mountain-threadworks.html",
+            "source": "https://rockymountainthreadworks.com/",
+            "contactSource": "https://rockymountainthreadworks.com/about/",
+            "email": "RockyMountainThreadworks@gmail.com"
+          },
+          {
+            "path": "profile-black-hawk-independent-mountain-jewelry.html",
+            "source": "https://www.independentmountainjewelryco.com/shop",
+            "contactSource": "https://www.independentmountainjewelryco.com/about",
+            "email": "hello@sparkle-stone.com"
+          },
+          {
+            "path": "profile-black-hawk-junction-hill-bakery.html",
+            "source": "https://www.jhbaked.com/",
+            "contactSource": "https://www.jhbaked.com/",
+            "email": "jhbaked@gmail.com"
+          },
+          {
+            "path": "profile-black-hawk-native-jeeps.html",
+            "source": "https://jeeptourscolorado.com/",
+            "contactSource": "https://jeeptourscolorado.com/contact/",
+            "email": "info@JeepToursColorado.com"
+          }
+        ],
+        "mug": "Existing town-specific mug preview and Printify product link retained; print file and current stock not verified.",
+        "status": "Four independent creative makers, bakery and outdoor tour operator with readable official secure sites; outlying postal-area makers described as Black Hawk area, no private addresses. Existing town mug preview/product retained, no claim of stock. Hi-Heat & Sweets official site still says coming soon despite tourism listing; deferred. Hearts & Legends and Mountain Poppy lack verified readable standalone official sites, social links inaccessible; Copper Kitchen official checkout inaccessible; Jen Molo Pottery domain inaccessible. Business images not copied without authorization; Threadworks and jewelry site explicitly reserve rights. Browser visual QA, print source and authorized business imagery pending; city visitor calendar and organizer pages linked for events."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1859",
+          "1860",
+          "1863",
+          "1864",
+          "1872",
+          "1882",
+          "1890",
+          "1975",
+          "1978",
+          "1990",
+          "1991"
+        ],
+        "sources": [
+          "https://www.cityofblackhawk.org/1195/History",
+          "https://www.gilpinhistory.org/black-hawk",
+          "https://www.loc.gov/item/97503990/",
+          "https://www.loc.gov/item/co0285/",
+          "https://www.cityofblackhawk.org/media/10311#page=104"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "blanca",

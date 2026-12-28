@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "black-hawk",
-  "completedResearchPasses": 26,
+  "next": "blanca",
+  "completedResearchPasses": 27,
   "towns": [
     {
       "town": "Agate",
@@ -401,6 +401,26 @@
         "profile-beulah-the-pines.html"
       ],
       "followUp": "Four additional independent local businesses with secure official websites; existing three profiles retained and updated. No unauthorized business imagery copied; source-backed business imagery, print production file and desktop/mobile live visual QA pending. Park remains closed, historical photograph expressly pre-fire. Existing product link retained; no claim of confirmed stock."
+    },
+    {
+      "town": "Black Hawk",
+      "status": "Research pass: Gregory Street makers and preservation story with public-domain 1882 panorama, eleven history milestones, three organizer-dated events, six independent profiles, formerly empty directory populated, existing mug kept.",
+      "story": "black-hawk-community.html#gregory-street-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://dudetalkdinners.org/communities/co/gilpin/",
+        "https://discoverblackhawk.com/winter-wonderland",
+        "https://discoverblackhawk.com/events"
+      ],
+      "newProfiles": [
+        "profile-black-hawk-litwood-artisan-friends.html",
+        "profile-black-hawk-ted-garcia-fine-art.html",
+        "profile-black-hawk-rocky-mountain-threadworks.html",
+        "profile-black-hawk-independent-mountain-jewelry.html",
+        "profile-black-hawk-junction-hill-bakery.html",
+        "profile-black-hawk-native-jeeps.html"
+      ],
+      "followUp": "Four independent creative makers, bakery and outdoor tour operator with readable official secure sites; outlying postal-area makers described as Black Hawk area, no private addresses. Existing town mug preview/product retained, no claim of stock. Hi-Heat & Sweets official site still says coming soon despite tourism listing; deferred. Hearts & Legends and Mountain Poppy lack verified readable standalone official sites, social links inaccessible; Copper Kitchen official checkout inaccessible; Jen Molo Pottery domain inaccessible. Business images not copied without authorization; Threadworks and jewelry site explicitly reserve rights. Browser visual QA, print source and authorized business imagery pending; city visitor calendar and organizer pages linked for events."
     }
   ]
 }
