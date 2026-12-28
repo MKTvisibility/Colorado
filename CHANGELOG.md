@@ -247,3 +247,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-28 — Durango editorial town-home pilot
 - Matched Loving Longmont’s editorial homepage section order using an opt-in town stylesheet, with a local business spotlight, existing author story, verified events, statewide shop, maker cards, CoveScapes and a free profile CTA. Added four researched independent Durango listings with official-site photos and contact information, directory and statewide search links. No confirmation badges assigned to new listings. Other town homepages unchanged. Durango-specific merchandise not listed in the current shop, so the statewide collection is linked.
+
+2026-12-28 — Added the Open Theory Cove introduction link alongside the other two links on Michelle Skolyak's author profile. Replaced the shop card's two-image collage with a single original lifestyle illustration referencing the Mountain Soul hoodie, Wolf Haven start page and personalized journal.

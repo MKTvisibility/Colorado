@@ -238,3 +238,5 @@ Date: 2026-12-21
 ## 2026-12-28 — Durango editorial town-home pilot
 - Matched Loving Longmont’s editorial homepage section order using an opt-in town stylesheet, with a local business spotlight, existing author story, verified events, statewide shop, maker cards, CoveScapes and a free profile CTA. Added four researched independent Durango listings with official-site photos and contact information, directory and statewide search links. No confirmation badges assigned to new listings. Other town homepages unchanged. Durango-specific merchandise not listed in the current shop, so the statewide collection is linked.
 - Check the published Durango homepage, mobile responsive layout, links and profile images; expand only verified local content to subsequent towns.
+
+2026-12-28 — Michelle author profile: three introduction buttons stay on one row; the sixth card uses the optimized square assets/authors/michelle/otc-lifestyle.webp. Original book assets and links retained. Verify deployed desktop and mobile rendering.
