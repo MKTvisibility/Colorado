@@ -6738,7 +6738,44 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1859",
+          "1861–62",
+          "1869",
+          "1872",
+          "1874",
+          "1878",
+          "1932",
+          "1947",
+          "1991",
+          "2027"
+        ],
+        "sources": [
+          "https://www.gilpinhistory.org/central-city",
+          "https://www.chhs.colostate.edu/dm/programs-and-degrees/galleries-libraries-and-laboratories/architectural-virtual-library/central-city-buildings/",
+          "https://centralcityopera.org/history/",
+          "https://centralcityopera.org/on-this-day-in-cco-history-july-16-1932/",
+          "https://www.gilpinarts.org/",
+          "https://centralcityopera.org/2027-festival/",
+          "https://www.gilpinhistory.org/washington-hall"
+        ],
+        "status": "Prepared; live QA pending"
+      },
+      "mugEvidence": {
+        "artwork": "assets/town-mugs/central-city-cup-artwork.webp",
+        "printMasterLibrary": "libfile_a8d6266eda3c8191a9e962e92034a893",
+        "mockup": "assets/town-mugs/central-city-mug.webp",
+        "status": "Preserved existing 1122×1402 artwork; PNG with 300 DPI metadata (3.74 × 4.67 in native); illustrative mockup; supplier sizing and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Staged; live QA pending",
+        "newProfiles": 6,
+        "events": 3
+      }
     },
     {
       "town": "cheraw",
