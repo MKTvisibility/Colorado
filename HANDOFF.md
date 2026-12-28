@@ -291,3 +291,8 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28 — Aurora research pass: Fox Arts Center community story, CC BY-SA photo, nine timeline milestones, three official upcoming events, four new local maker/retailer profiles, six existing listings enriched, existing mug retained. Ault GitHub Pages and external-link checks passed. Browser visual QA, authorized maker imagery and provider print-source checks pending. Next: avon.
 
 - 2026-12-28 — Avon research pass: lettuce-by-rail story, licensed Nottingham Lake photo, six-milestone history, 3 dated events, 3 new independent shops plus art guild profile, 6 existing profiles retained/enriched, existing mug retained. Aurora Pages and external-link checks passed. Browser and media/print-source QA pending. Next: bailey.
+
+
+### 2026-12-28 — Bailey research pass
+- Bailey: community park preservation article with CC BY-SA 4.0 downtown image; eight source-backed historical milestones; three calendar entries (one first-party, two partner-calendar listings requiring organizer confirmation); four new local profiles and four existing ones enriched. Existing Bailey mug preview/product kept.
+- Avon Pages build and external link checks completed successfully (4a17c4027178f44991c662019f646c343c117116). Browser QA, photo permissions and print artwork verification remain pending. Next: Basalt.

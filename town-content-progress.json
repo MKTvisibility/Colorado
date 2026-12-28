@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bailey",
-  "completedResearchPasses": 16,
+  "next": "basalt",
+  "completedResearchPasses": 17,
   "towns": [
     {
       "town": "Agate",
@@ -226,6 +226,25 @@
         "profile-avon-vail-valley-art-guild.html"
       ],
       "followUp": "Snow Barber Shop standalone official website not confirmed; third-party and visitor guide links retained with note. Browser mobile and desktop QA and licensed business imagery pending; production mug file fit pending."
+    },
+    {
+      "town": "Bailey",
+      "status": "Research pass: community park preservation story, licensed downtown photo, eight dated historical milestones, one organizer-published seasonal event and two dated library events from a community resource calendar, four additional local businesses, four existing profiles updated; town mug retained.",
+      "story": "bailey-community.html#bailey-mcgraw-story",
+      "eventDatesVerified": 1,
+      "communityCalendarDates": 2,
+      "eventSources": [
+        "https://www.parkparents.org/event/lego-time/2027-01-04/",
+        "https://www.parkparents.org/event/story-time-2/2027-01-04/",
+        "https://aspenpeakcellars.com/"
+      ],
+      "newProfiles": [
+        "profile-bailey-tatanka-ska-designs.html",
+        "profile-bailey-chill-squirrel-trading-company.html",
+        "profile-bailey-drive-trophies-gifts.html",
+        "profile-bailey-aspen-peak-cellars.html"
+      ],
+      "followUp": "Library event dates from Park Parents community calendar; confirm directly with library. DRIVE's website is working but current order availability and contact email unconfirmed. Fun & Funky official website could not be retrieved; omitted pending verification. Mobile/desktop QA, authorized business images, print source fit pending."
     }
   ]
 }

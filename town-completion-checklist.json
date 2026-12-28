@@ -1344,7 +1344,13 @@
           }
         ],
         "mug": "Existing Printify product 34603882 and preview retained; source production template fit pending.",
-        "status": "Source markup and source-backed content verified; desktop/mobile/authorized business media/print file QA pending."
+        "status": "Source markup and source-backed content verified; desktop/mobile/authorized business media/print file QA pending.",
+        "deployment": {
+          "commit": "4a17c4027178f44991c662019f646c343c117116",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1384,7 +1390,103 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "bailey-mcgraw-story",
+        "storySources": [
+          "https://parkcountyhistoricalsociety.snappages.site/tour-mcgraw-park",
+          "https://www.parkcountyco.gov/386/Bailey-Area"
+        ],
+        "photo": {
+          "path": "assets/towns/bailey-downtown.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:KIMG0019-bailey.jpg",
+          "license": "CC BY-SA 4.0",
+          "credit": "Jcs-colo, March 2015; resized."
+        },
+        "eventDatesVerified": 1,
+        "communityCalendarDates": 2,
+        "eventSources": [
+          "https://www.parkparents.org/event/lego-time/2027-01-04/",
+          "https://www.parkparents.org/event/story-time-2/2027-01-04/",
+          "https://aspenpeakcellars.com/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-bailey-tatanka-ska-designs.html",
+            "source": "https://tatankaskadesigns.com/",
+            "contactSource": "https://tatankaskadesigns.com/",
+            "email": "jennie@tatankaskadesigns.com"
+          },
+          {
+            "path": "profile-bailey-chill-squirrel-trading-company.html",
+            "source": "https://chillsquirrel.com/",
+            "contactSource": "https://parkcountycreativealliance.org/chill-squirrel/",
+            "email": "ChillSquirrel2@gmail.com"
+          },
+          {
+            "path": "profile-bailey-drive-trophies-gifts.html",
+            "source": "https://drivetrophiesandgifts.com/",
+            "contactSource": "https://drivetrophiesandgifts.com/",
+            "email": null,
+            "note": "Official website reachable; current availability and public email not verified."
+          },
+          {
+            "path": "profile-bailey-aspen-peak-cellars.html",
+            "source": "https://aspenpeakcellars.com/",
+            "contactSource": "https://aspenpeakcellars.square.site/",
+            "email": "info@aspenpeakcellars.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-bailey-off-the-rails.html",
+            "source": "https://offtherails.coffee/",
+            "contactSource": "https://offtherails.coffee/team/",
+            "email": "connect.offtherails@gmail.com"
+          },
+          {
+            "path": "profile-bailey-the-sasquatch-outpost.html",
+            "source": "https://www.sasquatchoutpost.com/home",
+            "contactSource": "https://www.sasquatchoutpost.com/home",
+            "email": "info@sasquatchoutpost.com"
+          },
+          {
+            "path": "profile-bailey-bailey-area-historic-sites.html",
+            "source": "https://www.parkcountyco.gov/386/Bailey-Area",
+            "contactSource": "https://www.parkcountyco.gov/386/Bailey-Area",
+            "email": null
+          },
+          {
+            "path": "profile-bailey-mcgraw-memorial-park.html",
+            "source": "https://parkcountyhistoricalsociety.snappages.site/tour-mcgraw-park",
+            "contactSource": "https://parkcountyhistoricalsociety.snappages.site/tour-mcgraw-park",
+            "email": null
+          }
+        ],
+        "mug": "Existing Printify product 34605605 and preview retained; production artwork source and template fit pending.",
+        "status": "Source markup prepared; browser QA, authorized business imagery, confirmed library dates and print production QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1864",
+          "1878",
+          "1900",
+          "1906",
+          "1969",
+          "1973",
+          "1992",
+          "2015"
+        ],
+        "sources": [
+          "https://parkcountyhistoricalsociety.snappages.site/tour-mcgraw-park",
+          "https://parkcountyhistoricalsociety.snappages.site/store",
+          "https://www.parkcountyco.gov/386/Bailey-Area"
+        ],
+        "status": "Source markup ready; live visual check pending."
+      }
     },
     {
       "town": "basalt",
