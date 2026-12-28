@@ -1,0 +1,991 @@
+[
+  {
+    "name": "Macdonald Book Shop",
+    "category": "Books & Games",
+    "website": "https://macdonaldbookshop.com/",
+    "email": "macdonaldbooks@aol.com",
+    "story": "The Macdonald family’s story began with J. Edward and Jessica Macdonald returning to Estes Park with their daughters in 1907. They purchased a log cabin from the Forest Service the next year, and books were originally sold through their mercantile. In 1928, books and school supplies moved into the family’s front parlor. The shop expanded over the years; granddaughter Paula Steige later ran it for more than fifty years. The historic cabin continues to connect readers with Estes Park’s past.",
+    "about": "https://macdonaldbookshop.com/our-story/",
+    "contact": "https://www.visitestespark.com/listings/macdonald-book-shop/5037/",
+    "mkt": "profile-macdonald-book-shop.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/macdonald-book-shop-logo.webp",
+      "url": "https://macdonaldbookshop.com/wp-content/uploads/2021/04/inkwell-logo-150x150.png",
+      "width": 150,
+      "height": 150,
+      "source_page": "https://macdonaldbookshop.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/macdonald-book-shop-photo.webp",
+      "url": "https://macdonaldbookshop.com/wp-content/uploads/2025/09/cropped-website-option.jpg",
+      "width": 1000,
+      "height": 289,
+      "source_page": "https://macdonaldbookshop.com/"
+    },
+    "slug": "macdonald-book-shop"
+  },
+  {
+    "name": "Aspen & Evergreen Gallery",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.aspenandevergreen.com/",
+    "email": "info@aspenandevergreen.com",
+    "story": "This downtown gallery brings together art and artisan-made goods with a Colorado connection. Its collection offers a way to discover local creativity through artwork and gifts rather than a conventional souvenir selection.",
+    "about": "https://www.aspenandevergreen.com/",
+    "contact": "https://www.aspenandevergreen.com/",
+    "mkt": "profile-aspen-evergreen-gallery.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/aspen-evergreen-gallery-logo.webp",
+      "url": "https://static.wixstatic.com/media/836ee1_1d4a0ca522c4466a92ce0888895fc670~mv2.jpg/v1/fill/w_709,h_95,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/aspen_evergreen_logo.jpg",
+      "width": 709,
+      "height": 95,
+      "source_page": "https://www.aspenandevergreen.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/aspen-evergreen-gallery-photo.webp",
+      "url": "https://static.wixstatic.com/media/836ee1_85c9c3a16d7c4a1087a869c3d9d6e8fb~mv2_d_2794_1668_s_2.jpg/v1/fill/w_2500,h_1492,al_c/836ee1_85c9c3a16d7c4a1087a869c3d9d6e8fb~mv2_d_2794_1668_s_2.jpg",
+      "width": 2500,
+      "height": 1492,
+      "source_page": "https://www.aspenandevergreen.com/"
+    },
+    "slug": "aspen-evergreen-gallery"
+  },
+  {
+    "name": "Earthwood Collections",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.earthwoodgalleries.com/",
+    "email": "info@earthwoodcollections.com",
+    "story": "Earthwood celebrates American-made fine art and craft in downtown Estes Park. Its gallery displays varied work including pottery, paintings, jewelry, photography, art glass and metalwork, giving visitors opportunities to discover individual makers.",
+    "about": "https://www.earthwoodgalleries.com/earthwood-collections/",
+    "contact": "https://www.visitestespark.com/listings/earthwood-collections/130/",
+    "mkt": "profile-earthwood-collections.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/earthwood-collections-logo.webp",
+      "url": "https://www.earthwoodgalleries.com/product_images/treelogoweb1_1398372293__76662.jpg",
+      "width": 250,
+      "height": 100,
+      "source_page": "https://www.earthwoodgalleries.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/earthwood-collections-photo.webp",
+      "url": "https://cdn10.bigcommerce.com/s-qnmpt/product_images/uploaded_images/extec2024front53sm.jpg",
+      "width": 2448,
+      "height": 2448,
+      "source_page": "https://www.earthwoodgalleries.com/earthwood-collections/"
+    },
+    "slug": "earthwood-collections"
+  },
+  {
+    "name": "Mountain Blown Glass",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://mountainblownglass.net/",
+    "email": "mountainblownglass@gmail.com",
+    "story": "Dave Clifton began Mountain Blown Glass in a private studio set up in a detached garage in the early 2000s. From there, he traveled to show his work around Colorado. Today the family-operated business introduces visitors to glassmaking through finished pieces, specialty glasswork and an opportunity to experience the craft.",
+    "about": "https://mountainblownglass.net/about-us/",
+    "contact": "https://mountainblownglass.net/contact-us/",
+    "mkt": "profile-mountain-blown-glass.html",
+    "location": null,
+    "slug": "mountain-blown-glass"
+  },
+  {
+    "name": "Patterson Glassworks Studio & Gallery",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.glassworksofestespark.com/",
+    "email": "pattersonglassworks@gmail.com",
+    "story": "Glass artist Garth Mudge opened the original Glassworks in 1986. After relocating from Moraine Avenue to West Elkhorn Avenue in the early 1990s, it continued to introduce visitors to live glassblowing and give aspiring artists a place to learn. Gerald Patterson began volunteering in 1997 and became the owner in late 2012, carrying the studio’s tradition forward.",
+    "about": "https://www.glassworksofestespark.com/about",
+    "contact": "https://www.glassworksofestespark.com/about",
+    "mkt": "profile-patterson-glassworks-studio-gallery.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/patterson-glassworks-studio-gallery-photo.webp",
+      "url": "https://static.wixstatic.com/media/899a9e_19e48d8b5df145e38123d4c1243a85d4%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/899a9e_19e48d8b5df145e38123d4c1243a85d4%7Emv2.jpg",
+      "width": 1773,
+      "height": 1330,
+      "source_page": "https://www.glassworksofestespark.com/"
+    },
+    "slug": "patterson-glassworks-studio-gallery"
+  },
+  {
+    "name": "Inspired Art Experiences",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.inspiredartexperiences.com/",
+    "email": "inspiredartexperiences@gmail.com",
+    "story": "Inspired Art Experiences makes creative activities approachable through classes, studio sessions and take-home art kits. Its projects span techniques such as acrylic pouring, collage and metal embossing, providing visitors and residents with ways to make their own art.",
+    "about": "https://www.inspiredartexperiences.com/",
+    "contact": "https://www.inspiredartexperiences.com/service-page/inspired-studio-pass-full-day",
+    "mkt": "profile-inspired-art-experiences.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/inspired-art-experiences-logo.webp",
+      "url": "https://static.wixstatic.com/media/cfc7f3_caf5842bc5744b8a9835f27b3748c9cd~mv2.png/v1/fill/w_224,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Inspired%20logo%20for%20aprons_edited_edited_p.png",
+      "width": 224,
+      "height": 68,
+      "source_page": "https://www.inspiredartexperiences.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/inspired-art-experiences-photo.webp",
+      "url": "https://static.wixstatic.com/media/cfc7f3_76575aac79f64ef882db75fb2e11fab8%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/cfc7f3_76575aac79f64ef882db75fb2e11fab8%7Emv2.jpg",
+      "width": 1773,
+      "height": 1330,
+      "source_page": "https://www.inspiredartexperiences.com/"
+    },
+    "slug": "inspired-art-experiences"
+  },
+  {
+    "name": "Memories Old Time Portraits",
+    "category": "Professional Services",
+    "website": "https://memoriesoldtimeportraits.com/",
+    "email": "memoriesofestespark@gmail.com",
+    "story": "For more than three decades, Memories Old Time Portraits has offered visitors an unusual way to remember their trip to the mountains. The studio invites families and friends to dress in period costumes and pose for a photograph inspired by the Old West.",
+    "about": "https://memoriesoldtimeportraits.com/?page_id=16",
+    "contact": "https://memoriesoldtimeportraits.com/?page_id=16",
+    "mkt": "profile-memories-old-time-portraits.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/memories-old-time-portraits-photo.webp",
+      "url": "https://i0.wp.com/memoriesoldtimeportraits.com/wp-content/uploads/2023/11/motp-scaled.jpg?fit=828%2C1024&ssl=1",
+      "width": 828,
+      "height": 1024,
+      "source_page": "https://memoriesoldtimeportraits.com/"
+    },
+    "slug": "memories-old-time-portraits"
+  },
+  {
+    "name": "The Ore Cart Rock Shop",
+    "category": "Shopping & Gifts",
+    "website": "https://orecart.com/",
+    "email": "info@orecart.com",
+    "story": "The Ore Cart is a family-run rock shop that has occupied the same Estes Park location since 1972. Its collection brings together minerals, rocks and related items, giving casual visitors and serious collectors a chance to explore natural treasures.",
+    "about": "https://orecart.com/about/",
+    "contact": "https://www.visitestespark.com/listings/the-ore-cart-rock-shop/308/",
+    "mkt": "profile-the-ore-cart-rock-shop.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/the-ore-cart-rock-shop-logo.webp",
+      "url": "https://orecart.com/wp-content/uploads/2023/05/logo-orecart-website.png",
+      "width": 752,
+      "height": 585,
+      "source_page": "https://orecart.com/"
+    },
+    "slug": "the-ore-cart-rock-shop"
+  },
+  {
+    "name": "The Taffy Shop",
+    "category": "Food & Drink",
+    "website": "https://originaltaffyshop.com/",
+    "email": "info@thetaffyshop.com",
+    "story": "The Taffy Shop has made saltwater taffy in downtown Estes Park since 1935. Its candy is still prepared in small batches using the longstanding recipe, with adjustments made for local conditions. The shop’s enduring tradition has become part of many families’ visits to town.",
+    "about": "https://originaltaffyshop.com/",
+    "contact": "https://originaltaffyshop.com/weddings---special-orders.php",
+    "mkt": "profile-the-taffy-shop.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/the-taffy-shop-photo.webp",
+      "url": "https://originaltaffyshop.com/resources/2026%2091st%20year%20banner%20with%20seal.jpg.cropped790x250o0%2C0s790x250.jpg",
+      "width": 790,
+      "height": 250,
+      "source_page": "https://originaltaffyshop.com/"
+    },
+    "slug": "the-taffy-shop"
+  },
+  {
+    "name": "Laura’s Fine Candies",
+    "category": "Food & Drink",
+    "website": "https://laurasestespark.com/",
+    "email": "eric@laurasestespark.com",
+    "story": "Laura’s is a family-owned Estes Park confectionery whose candy-making tradition dates to 1970. Its team continues making gourmet sweets in small batches with copper kettles and wooden paddles. The business has expanded into shipping its confections to customers beyond the mountains.",
+    "about": "https://laurasestespark.com/",
+    "contact": "https://www.visitestespark.com/listings/lauras-fine-candies/246/",
+    "mkt": "profile-laura-s-fine-candies.html",
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/lauras-fine-candies-photo.webp",
+      "url": "https://laurasestespark.com/cdn/shop/files/Lauras_Website_Headers_Images_StoreFront_v2_1200x.png?v=1614732861",
+      "width": 1200,
+      "height": 416,
+      "source_page": "https://laurasestespark.com/"
+    },
+    "slug": "lauras-fine-candies"
+  },
+  {
+    "name": "Estes Village",
+    "category": "Shopping & Gifts",
+    "website": "https://estesvillageshop.com/",
+    "email": "villageestes@gmail.com",
+    "story": "Estes Village offers gifts and souvenirs inspired by Colorado and the mountain community. Its downtown shop showcases a mix of handcrafted items, distinctive keepsakes and Colorado-themed finds.",
+    "about": "https://estesvillageshop.com/",
+    "contact": "https://estesvillageshop.com/",
+    "mkt": "profile-estes-village.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/estes-village-logo.webp",
+      "url": "https://estesvillageshop.com/estesvillagelogo.png",
+      "width": 447,
+      "height": 447,
+      "source_page": "https://estesvillageshop.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/estes-village-photo.webp",
+      "url": "https://estesvillageshop.com/hero.jpg",
+      "width": 1200,
+      "height": 798,
+      "source_page": "https://estesvillageshop.com/"
+    },
+    "slug": "estes-village"
+  },
+  {
+    "name": "The Christmas Shoppe",
+    "category": "Shopping & Gifts",
+    "website": "https://thechristmasshops.com/",
+    "email": "alltheelves@thechristmasshops.com",
+    "story": "A family-owned holiday business established in 1969 grew from a small Christmas shop into two Estes Park stores. It specializes in ornaments, nutcrackers, collectible villages, clocks and holiday pieces that can become part of a family’s own traditions.",
+    "about": "https://thechristmasshops.com/pages/a-christmas-tradition-since-1969",
+    "contact": "https://thechristmasshops.com/pages/faq",
+    "mkt": "profile-the-christmas-shoppe.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/the-christmas-shoppe-logo.webp",
+      "url": "https://thechristmasshops.com/cdn/shop/files/No_BG_Logo.png?v=1732069058&width=320",
+      "width": 320,
+      "height": 96,
+      "source_page": "https://thechristmasshops.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/the-christmas-shoppe-photo.webp",
+      "url": "https://thechristmasshops.com/cdn/shop/files/ab8c0994-5ee7-4a3d-92e1-9880fa8437ad_832x448.png?v=1736972909",
+      "width": 832,
+      "height": 448,
+      "source_page": "https://thechristmasshops.com/"
+    },
+    "slug": "the-christmas-shoppe"
+  },
+  {
+    "name": "Nana’s Christmas Cottage",
+    "category": "Shopping & Gifts",
+    "website": "https://thechristmasshops.com/",
+    "email": "alltheelves@thechristmasshops.com",
+    "story": "Nana’s Christmas Cottage is one of the two destinations in the family-owned Christmas shopping business in Estes Park. The wider business has served holiday shoppers since 1969, offering ornaments, seasonal collectibles and gifts for people building their own Christmas traditions.",
+    "about": "https://thechristmasshops.com/pages/a-christmas-tradition-since-1969",
+    "contact": "https://www.visitestespark.com/listings/nanas-christmas-cottage/417/",
+    "mkt": "profile-nana-s-christmas-cottage.html",
+    "location": null,
+    "slug": "nanas-christmas-cottage"
+  },
+  {
+    "name": "Fun City",
+    "category": "Things to Do",
+    "website": "https://www.funcityofestes.com/",
+    "email": "funcityofestes@gmail.com",
+    "story": "Fun City offers family entertainment against the backdrop of Estes Park’s mountains. Its attractions include go-karts and other amusement activities suited to a day out together.",
+    "about": "https://www.funcityofestes.com/",
+    "contact": "https://www.funcityofestes.com/",
+    "mkt": "profile-fun-city.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/fun-city-logo.webp",
+      "url": "https://user-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_limit,fl_lossy,h_630,w_1200,f_auto,q_auto/49448/FunCityLogo_RGB_quxveg.png",
+      "width": 200,
+      "height": 149,
+      "source_page": "https://www.funcityofestes.com/"
+    },
+    "slug": "fun-city"
+  },
+  {
+    "name": "Ride-A-Kart & Cascade Creek Mini Golf",
+    "category": "Things to Do",
+    "website": "https://rideakart.com/",
+    "email": "info@rideakart.com",
+    "story": "This family-owned attraction traces its history to 1959 and describes itself as a third-generation operation. Visitors can share classic family entertainment experiences such as go-karts and miniature golf.",
+    "about": "https://rideakart.centeredgeonline.com/",
+    "contact": "https://www.visitestespark.com/listings/ride-a-kart-%26-cascade-creek-mini-golf/8108/",
+    "mkt": "profile-ride-a-kart-cascade-creek-mini-golf.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/ride-a-kart-cascade-creek-mini-golf-logo.webp",
+      "url": "https://rideakart.com/wp-content/uploads/2022/02/logo-r1-lg-1.png",
+      "width": 500,
+      "height": 141,
+      "source_page": "https://rideakart.com/"
+    },
+    "slug": "ride-a-kart-cascade-creek-mini-golf"
+  },
+  {
+    "name": "WildSide 4x4 Tours",
+    "category": "Travel & Outdoors",
+    "website": "https://www.wildside4x4tours.com/",
+    "email": "wildside4x4tours@gmail.com",
+    "story": "WildSide offers guided vehicle tours for people exploring the mountain scenery around Estes Park. Its local guides provide a way to experience routes and landscapes beyond a typical downtown visit. Guests can contact the business directly for tour options.",
+    "about": "https://www.wildside4x4tours.com/",
+    "contact": "https://www.wildside4x4tours.com/contactus",
+    "mkt": "profile-wildside-4x4-tours.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/wildside-4x4-tours-logo.webp",
+      "url": "https://static.wixstatic.com/media/c490c5_d1928f965e5942f9a752b319348f8829~mv2.png/v1/fill/w_258,h_118,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo43%2520(7)_edited_edited.png",
+      "width": 258,
+      "height": 118,
+      "source_page": "https://www.wildside4x4tours.com/"
+    },
+    "slug": "wildside-4x4-tours"
+  },
+  {
+    "name": "Mustang Mountain Coaster",
+    "category": "Things to Do",
+    "website": "https://www.mustangmountaincoaster.com/",
+    "email": "ride@mustangmountaincoaster.com",
+    "story": "Mustang Mountain Coaster offers a mountain-coaster experience in Estes Park. The attraction combines the scenery of the high country with a recreational ride, providing another way for visitors to enjoy the mountain setting.",
+    "about": "https://www.mustangmountaincoaster.com/",
+    "contact": "https://www.visitestespark.com/listings/mustang-mountain-coaster/6199/",
+    "mkt": "profile-mustang-mountain-coaster.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/mustang-mountain-coaster-logo.webp",
+      "url": "https://www.mustangmountaincoaster.com/wp-content/uploads/2023/10/MMC-Logo.png",
+      "width": 1285,
+      "height": 766,
+      "source_page": "https://www.mustangmountaincoaster.com/"
+    },
+    "slug": "mustang-mountain-coaster"
+  },
+  {
+    "name": "Sombrero Stables",
+    "category": "Travel & Outdoors",
+    "website": "https://www.sombrero.com/",
+    "email": "sales@sombrero.com",
+    "story": "Sombrero Stables offers horseback riding in the Estes Park area. Its guided rides create an opportunity to explore the mountain landscape on horseback and enjoy a different perspective of Colorado’s outdoors.",
+    "about": "https://www.sombrero.com/",
+    "contact": "https://www.sombrero.com/contact-us",
+    "mkt": "profile-sombrero-stables.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/sombrero-stables-logo.webp",
+      "url": "https://static.wixstatic.com/media/ea88ef_5fd140531cdd47f091481d2fc50a6f14~mv2.png/v1/fill/w_297,h_106,al_c,q_85,usm_2.00_1.00_0.00,enc_avif,quality_auto/imageonline-co-invertedimage.png",
+      "width": 297,
+      "height": 106,
+      "source_page": "https://www.sombrero.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/sombrero-stables-photo.webp",
+      "url": "https://static.wixstatic.com/media/ea88ef_79fe229381734798b30e000d5cfb778a~mv2.jpg/v1/fill/w_1280,h_406,al_c/ea88ef_79fe229381734798b30e000d5cfb778a~mv2.jpg",
+      "width": 1280,
+      "height": 406,
+      "source_page": "https://www.sombrero.com/"
+    },
+    "slug": "sombrero-stables"
+  },
+  {
+    "name": "National Park Gateway Stables",
+    "category": "Travel & Outdoors",
+    "website": "https://www.skhorses.com/",
+    "email": "jessi@skhorses.com",
+    "story": "Located near the Fall River entrance to Rocky Mountain National Park, National Park Gateway Stables offers horseback riding in the surrounding landscape. Its location makes it a fitting starting point for a mountain riding experience.",
+    "about": "https://www.skhorses.com/",
+    "contact": "https://www.visitestespark.com/listings/national-park-gateway-stables/7470/",
+    "mkt": "profile-national-park-gateway-stables.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/national-park-gateway-stables-logo.webp",
+      "url": "https://skhorses.com/images/npgs-logo-white.png",
+      "width": 452,
+      "height": 87,
+      "source_page": "https://skhorses.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/national-park-gateway-stables-photo.webp",
+      "url": "https://skhorses.com/images/slider1/team-shot.jpg",
+      "width": 1183,
+      "height": 787,
+      "source_page": "https://skhorses.com/"
+    },
+    "slug": "national-park-gateway-stables"
+  },
+  {
+    "name": "Estes Park Aerial Tramway",
+    "category": "Things to Do",
+    "website": "https://estestram.com/",
+    "email": "info@estestram.com",
+    "story": "The Estes Park Aerial Tramway gives visitors a different view of the mountain valley from above. This longstanding local destination connects the town with a scenic overlook on Prospect Mountain.",
+    "about": "https://estestram.com/",
+    "contact": "https://www.visitestespark.com/listings/estes-park-aerial-tramway/510/",
+    "mkt": "profile-estes-park-aerial-tram.html",
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/estes-park-aerial-tramway-logo.webp",
+      "url": "https://estestram.com/img/estestram-160.webp",
+      "width": 160,
+      "height": 205,
+      "source_page": "https://estestram.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/estes-park-aerial-tramway-photo.webp",
+      "url": "https://estestram.com/img/view.webp",
+      "width": 4031,
+      "height": 3023,
+      "source_page": "https://estestram.com/"
+    },
+    "slug": "estes-park-aerial-tramway"
+  },
+  {
+    "name": "Cinnamon’s Bakery",
+    "category": "Food & Drink",
+    "website": "https://cinnamonsestespark.com/",
+    "email": "brian@cinnamonsestespark.com",
+    "story": "Cinnamon’s opened in 2016 with a focus on fresh cinnamon rolls. The Estes Park bakery welcomes both local residents and visitors seeking a warm, freshly made treat.",
+    "about": "https://cinnamonsestespark.com/",
+    "contact": "https://cinnamonsestespark.com/estes-park-cinnamon-s-bakery-locations",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/cinnamons-bakery-logo.webp",
+      "url": "https://static.spotapps.co/website_images/ab_websites/103772_website/logo_new.png",
+      "width": 400,
+      "height": 399,
+      "source_page": "https://cinnamonsestespark.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/cinnamons-bakery-photo.webp",
+      "url": "https://static.spotapps.co/spots/06/f90bbcc0a74e29af016fac87f40d18/full",
+      "width": 800,
+      "height": 800,
+      "source_page": "https://cinnamonsestespark.com/"
+    },
+    "slug": "cinnamons-bakery"
+  },
+  {
+    "name": "The Spice Rack",
+    "category": "Food & Drink",
+    "website": "https://thespicerack.co/",
+    "email": "thespicerack.co@gmail.com",
+    "story": "Andrea Baran founded The Spice Rack to bring an artistic, French-inspired approach to baking in Estes Park. The bakery makes its dough on site and offers both sweet and savory pastries along Highway 66.",
+    "about": "https://thespicerack.co/estes-park-the-spice-rack-about",
+    "contact": "https://thespicerack.co/estes-park-the-spice-rack-about",
+    "mkt": null,
+    "location": null,
+    "slug": "the-spice-rack"
+  },
+  {
+    "name": "The Notchtop Bakery & Cafe",
+    "category": "Food & Drink",
+    "website": "https://www.thenotchtop.com/",
+    "email": "notchtopestespark@gmail.com",
+    "story": "The Notchtop is a local Estes Park bakery and cafe serving breakfast and lunch. It also offers catering for gatherings, providing another way for residents and visitors to enjoy its food.",
+    "about": "https://www.thenotchtop.com/",
+    "contact": "https://www.thenotchtop.com/contact-us",
+    "mkt": null,
+    "location": null,
+    "slug": "the-notchtop-bakery-cafe"
+  },
+  {
+    "name": "Avant Garde Aleworks",
+    "category": "Food & Drink",
+    "website": "https://avantgardealeworks.com/",
+    "email": "info@avantgardealeworks.com",
+    "story": "Established in 2019, this family-founded Estes Park brewery began with an idea for a welcoming gathering place built around creative brewing and community. Its offerings include rotating craft beers alongside a taproom and patio that bring people together.",
+    "about": "https://avantgardealeworks.com/about",
+    "contact": "https://avantgardealeworks.com/",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/avant-garde-aleworks-logo.webp",
+      "url": "https://avantgardealeworks.com/assets/img/brand/avant-garde-client-logo-white-300.webp",
+      "width": 300,
+      "height": 324,
+      "source_page": "https://avantgardealeworks.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/avant-garde-aleworks-photo.webp",
+      "url": "https://avantgardealeworks.com/assets/img/ingested/email-uid-805-20260617/imperial-stout-mountain-hero.webp",
+      "width": 1600,
+      "height": 1164,
+      "source_page": "https://avantgardealeworks.com/"
+    },
+    "slug": "avant-garde-aleworks"
+  },
+  {
+    "name": "Peak to Peak Stitching",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.peaktopeakstitching.com/",
+    "email": "info@peaktopeakstitching.com",
+    "story": "The idea for Peak to Peak Stitching grew out of the owner’s travels and the difficulty of finding quilting or yarn projects that captured a particular destination. The Estes Park shop brings that idea to life with mountain-inspired fabric, yarn, patterns and ready-to-make kits, helping stitchers turn a visit to the Rockies into something they can create at home.",
+    "about": "https://www.peaktopeakstitching.com/about-us.htm",
+    "contact": "https://www.peaktopeakstitching.com/contact-us.htm",
+    "mkt": null,
+    "location": "363 E. Elkhorn Avenue, second floor, Estes Park",
+    "logo": {
+      "path": "assets/businesses/peak-to-peak-stitching-logo.webp",
+      "url": "https://media.rainpos.com/12315/228x119_Peak_to_Peak_Two_Color_20260622133521png.png",
+      "width": 228,
+      "height": 119,
+      "source_page": "https://www.peaktopeakstitching.com/about-us.htm"
+    },
+    "photo": {
+      "url": "https://media.rainpos.com/12315/IMG_1433.png",
+      "source_page": "https://www.peaktopeakstitching.com/",
+      "width": 550,
+      "height": 550,
+      "path": "assets/businesses/peak-to-peak-stitching-photo.webp"
+    },
+    "slug": "peak-to-peak-stitching"
+  },
+  {
+    "name": "Inkwell & Brew",
+    "category": "Food & Drink",
+    "website": "https://www.inkwellbrew.com/",
+    "email": "info@inkwellbrew.com",
+    "story": "Kevin and Anastacia created a space for people who appreciate making things slowly and thoughtfully. Inkwell & Brew pairs specialty coffee and tea with a curated selection of fountain pens, handmade papers, cards and journals. Their approach connects two everyday rituals: writing by hand and taking time over a well-prepared cup of coffee.",
+    "about": "https://www.inkwellbrew.com/home",
+    "contact": "https://www.inkwellbrew.com/home",
+    "mkt": null,
+    "location": "150 E. Elkhorn Avenue, Estes Park",
+    "logo": {
+      "path": "assets/businesses/inkwell-brew-logo.webp",
+      "url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdAKCdQ0WfNi-RafGu70wMawQIJEV2M8ragrNIk0IAUXtDzSmBa_rjgbbEtERGw-DvaqBnWOvRUfJdMJNS1QfkJw8QJq7Bj3l1JJhM7rj6w0kdo2xdEyY0W6vsCAmJghe4xcQycC88JnHI6YuDBQlpDALl_I8muXLyv5PiXnfVoYJmP5k3_W-d36j_k=w16383",
+      "width": 540,
+      "height": 417,
+      "source_page": "https://www.inkwellbrew.com/"
+    },
+    "photo": {
+      "url": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQefWJ3LNRNarBd8JA_4T5S9k0sHvHpPlffS0LPzK2J75ZYH_UHuR9T1B7pLECauDtAvBHlK-S93gs_p_Unyv2UJCyyHF2mtjzDPjRIiHV0ZUwiWMUN8Mnoz1vTBqtiOnrRJHU98JHDktZXME5u9-fwyU7Vz4O_rqEcDKe_WZTqZvUxk85SIJ2RfWsYj4cEPi5rYeVkYD3uJ5GMg2u5zeMd-uYhQD4fgOFbpVSTK=w1280",
+      "source_page": "https://www.inkwellbrew.com/home",
+      "width": 556,
+      "height": 556,
+      "path": "assets/businesses/inkwell-brew-photo.webp"
+    },
+    "slug": "inkwell-brew"
+  },
+  {
+    "name": "Kind Coffee",
+    "category": "Food & Drink",
+    "website": "https://www.kindcoffee.com/",
+    "email": "info@kindcoffee.com",
+    "story": "Kind Coffee grew from the Estes Park Coffee Company, which began roasting in 1998. As demand for its beans increased, the business expanded its roasting operation and adopted the Kind Coffee name in October 2002 to reflect its values. The team supports nonprofit organizations and local causes through donations, time and coffee.",
+    "about": "https://www.kindcoffee.com/pages/about-us",
+    "contact": "https://www.visitestespark.com/listings/kind-coffee/224/",
+    "mkt": null,
+    "location": "470 E. Elkhorn Avenue, Estes Park",
+    "logo": {
+      "path": "assets/businesses/kind-coffee-logo.webp",
+      "url": "https://www.kindcoffee.com/cdn/shop/files/christmas_for_SHOPIFY_1_1000x.png?v=1762138881",
+      "width": 540,
+      "height": 110,
+      "source_page": "https://www.kindcoffee.com/"
+    },
+    "photo": {
+      "url": "https://www.kindcoffee.com/cdn/shop/files/IMG_8146_1400x.jpg?v=1796527800",
+      "source_page": "https://www.kindcoffee.com/",
+      "width": 1100,
+      "height": 733,
+      "path": "assets/businesses/kind-coffee-photo.webp"
+    },
+    "slug": "kind-coffee"
+  },
+  {
+    "name": "Mountain Berry Bakery",
+    "category": "Food & Drink",
+    "website": "https://mountainberrybakery.com/",
+    "email": "mountainberrybakery@gmail.com",
+    "story": "Vicki brought more than 25 years of private-chef and catering experience to Mountain Berry Bakery, which she started as a wholesale baking business in 2023. She later opened a retail location on the Estes Park Riverwalk, sharing handmade scones, rolls, cakes, pies and desserts directly with the community.",
+    "about": "https://mountainberrybakery.com/",
+    "contact": "https://mountainberrybakery.com/contact",
+    "mkt": null,
+    "location": "400 B E. Elkhorn Avenue, Estes Park",
+    "logo": {
+      "path": "assets/businesses/mountain-berry-bakery-logo.webp",
+      "url": "https://mountainberrybakery.com/images/logo.webp",
+      "width": 540,
+      "height": 302,
+      "source_page": "https://mountainberrybakery.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/mountain-berry-bakery-photo.webp",
+      "url": "https://mountainberrybakery.com/images/vicki-fireplace.jpg",
+      "width": 800,
+      "height": 1019,
+      "source_page": "https://mountainberrybakery.com/"
+    },
+    "slug": "mountain-berry-bakery"
+  },
+  {
+    "name": "River Walk Café",
+    "category": "Food & Drink",
+    "website": "https://riverwalkestes.com/",
+    "email": "riverwalkcafe7@gmail.com",
+    "story": "Next to the Historic Park Theatre on Moraine Avenue, River Walk Café serves locally roasted coffee, house-made pastries, paninis and breakfast and lunch dishes. The café brings together French-inspired bakery treats, sandwiches and boba drinks in a relaxed downtown gathering place, and also offers catering.",
+    "about": "https://riverwalkestes.com/estes-park-river-walk-cafe-about",
+    "contact": "https://riverwalkestes.com/estes-park-river-walk-cafe-about",
+    "mkt": null,
+    "location": "132 Moraine Avenue, Estes Park",
+    "logo": {
+      "path": "assets/businesses/river-walk-caf-logo.webp",
+      "url": "https://static.spotapps.co/website_images/ab_websites/154539_website_v1/logo_new.png",
+      "width": 299,
+      "height": 300,
+      "source_page": "https://riverwalkestes.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/river-walk-caf-photo.webp",
+      "url": "https://static.spotapps.co/website_images/ab_websites/154539_website_v1/about_page_left.jpg",
+      "width": 1100,
+      "height": 827,
+      "source_page": "https://riverwalkestes.com/"
+    },
+    "slug": "river-walk-caf"
+  },
+  {
+    "name": "Dianka Designs / Mystic Mountain Gallery",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.diankadesigns.com/",
+    "email": "diankadesigns@gmail.com",
+    "story": "Since 1997, Dianka Designs has created nature-inspired and eco-conscious jewelry and art. The small studio’s Estes Park storefront, Mystic Mountain Gallery & Gifts, showcases its collections, including designs featuring butterflies, animal-inspired pieces and mountain themes. The family studio aims to share work that brings joy while reflecting its connection to nature.",
+    "about": "https://www.diankadesigns.com/about-us/",
+    "contact": "https://www.diankadesigns.com/about-us/",
+    "mkt": null,
+    "location": "410 E. Elkhorn Avenue, Estes Park",
+    "photo": {
+      "path": "assets/businesses/dianka-designs-mystic-mountain-gallery-photo.webp",
+      "url": "https://cdn11.bigcommerce.com/s-0xqo35/images/stencil/1280w/carousel/46/PhotoRoom-20240124_161451.png?c=2",
+      "width": 1100,
+      "height": 825,
+      "source_page": "https://www.diankadesigns.com/"
+    },
+    "slug": "dianka-designs-mystic-mountain-gallery"
+  },
+  {
+    "name": "Bear & Bee Makers’ Studio & Boutique",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.bearandbeeinspired.com/",
+    "email": "info@bearandbeeinspired.com",
+    "story": "Bear & Bee is a woman-owned, family-operated studio founded around the joy of making art together. Its hands-on Art Bar offers projects in multiple mediums, while workshops bring in guest artists. The boutique features work from local creators, and the business also operates a pottery studio on Moraine Avenue.",
+    "about": "https://www.bearandbeeinspired.com/makersstudio-boutique",
+    "contact": "https://www.bearandbeeinspired.com/",
+    "mkt": null,
+    "location": "541 Big Thompson Avenue, Suite 201, Estes Park",
+    "photo": {
+      "url": "https://static.wixstatic.com/media/cb5829_b722d2c60018490186acc3b5c60518fd~mv2.jpg",
+      "source_page": "https://www.bearandbeeinspired.com/makersstudio-boutique",
+      "width": 909,
+      "height": 1100,
+      "path": "assets/businesses/bear-bee-makers-studio-boutique-photo.webp"
+    },
+    "logo": {
+      "url": "https://static.wixstatic.com/media/cb5829_72d7181066f344499b3252ae5cf2096b~mv2.png",
+      "source_page": "https://www.bearandbeeinspired.com/makersstudio-boutique",
+      "width": 1100,
+      "height": 1100,
+      "path": "assets/businesses/bear-bee-makers-studio-boutique-logo.webp"
+    },
+    "slug": "bear-bee-makers-studio-boutique"
+  },
+  {
+    "name": "Driftwood Tattoo & Piercing Studio",
+    "category": "Professional Services",
+    "website": "https://www.driftwoodtattoostudio.com/",
+    "email": "driftwoodtattoostudio@gmail.com",
+    "story": "Driftwood opened in 2023 with a mission to create a welcoming custom body-art studio in Estes Park. Its owner, Ian, also volunteers with the Glen Haven Fire Department, and the studio emphasizes an inclusive environment for its clients. The team offers tattoo artistry in a range of styles and professional piercing services.",
+    "about": "https://www.driftwoodtattoostudio.com/blank-1",
+    "contact": "https://www.driftwoodtattoostudio.com/blank-1",
+    "mkt": null,
+    "location": "343 S. Saint Vrain Avenue, Unit 1, Estes Park",
+    "slug": "driftwood-tattoo-piercing-studio"
+  },
+  {
+    "name": "Images of Rocky Mountain National Park",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.imagesofrmnp.com/",
+    "email": "gallery@imagesofrmnp.com",
+    "story": "Landscape photographer Erik Stensland explores Rocky Mountain National Park in the early morning to capture its lakes, peaks and changing light. His downtown Estes Park gallery brings those photographs together in a collection of prints, books and other products, with new work introduced regularly.",
+    "about": "https://www.imagesofrmnp.com/page/EstesParkGallery/",
+    "contact": "https://www.visitestespark.com/listings/images-of-rmnp/836/",
+    "mkt": null,
+    "location": "203 Park Lane, Estes Park",
+    "photo": {
+      "path": "assets/businesses/images-of-rocky-mountain-national-park-photo.webp",
+      "url": "https://www.imagesofrmnp.com/images/xl/gallery-front17.jpg",
+      "width": 1100,
+      "height": 367,
+      "source_page": "https://www.imagesofrmnp.com/page/EstesParkGallery/"
+    },
+    "slug": "images-of-rocky-mountain-national-park"
+  },
+  {
+    "name": "Estes Park Mountain Shop",
+    "category": "Travel & Outdoors",
+    "website": "https://www.estesparkmountainshop.com/",
+    "email": "info@estesparkmountainshop.com",
+    "story": "Established in 1986, Estes Park Mountain Shop has built a specialty outdoor retail business around the activities available in the surrounding mountains. Its range includes equipment, clothing, rentals and instruction, helping visitors and residents prepare for hiking, climbing, camping and seasonal adventures.",
+    "about": "https://www.estesparkmountainshop.com/about",
+    "contact": "https://www.visitestespark.com/listings/estes-park-mountain-shop/8903/",
+    "mkt": null,
+    "location": "2050 Big Thompson Avenue, Estes Park",
+    "logo": {
+      "path": "assets/businesses/estes-park-mountain-shop-logo.webp",
+      "url": "https://static.wixstatic.com/media/22d565_3c71529b86c04b049cc5ee837b7958aa~mv2.png/v1/fill/w_131,h_60,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/22d565_3c71529b86c04b049cc5ee837b7958aa~mv2.png",
+      "width": 131,
+      "height": 60,
+      "source_page": "https://www.estesparkmountainshop.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/estes-park-mountain-shop-photo.webp",
+      "url": "https://static.wixstatic.com/media/22d565_555b5ba1200c46d89c14243f7d832136%7Emv2_d_4200_2804_s_4_2.jpg/v1/fit/w_2500,h_1330,al_c/22d565_555b5ba1200c46d89c14243f7d832136%7Emv2_d_4200_2804_s_4_2.jpg",
+      "width": 1100,
+      "height": 734,
+      "source_page": "https://www.estesparkmountainshop.com/"
+    },
+    "slug": "estes-park-mountain-shop"
+  },
+  {
+    "name": "Elements of Touch Wellness Spa",
+    "category": "Professional Services",
+    "website": "https://www.elementsoftouchestespark.com/",
+    "email": "estesriverretreat@gmail.com",
+    "story": "Elements of Touch has served Estes Park residents and visitors since 1992. The family-run boutique spa offers individualized massage, body care and skin-care services in a quiet riverside setting, with a focus on a personal experience for individuals, couples and small groups.",
+    "about": "https://www.elementsoftouchestespark.com/about-us/",
+    "contact": "https://www.elementsoftouchestespark.com/spa-policies/",
+    "mkt": null,
+    "location": "477 Pine River Lane, Estes Park",
+    "logo": {
+      "url": "https://www.elementsoftouchestespark.com/wp-content/uploads/2024/03/elements-oftouch-logowhite-trans-071-1.png",
+      "source_page": "https://www.elementsoftouchestespark.com/about-us/",
+      "width": 471,
+      "height": 213,
+      "path": "assets/businesses/elements-of-touch-wellness-spa-logo.webp"
+    },
+    "photo": {
+      "url": "https://i0.wp.com/www.elementsoftouchestespark.com/wp-content/uploads/2021/02/spa-waiting-room-1.jpg?resize=241%2C300&ssl=1",
+      "source_page": "https://www.elementsoftouchestespark.com/about-us/",
+      "width": 241,
+      "height": 300,
+      "path": "assets/businesses/elements-of-touch-wellness-spa-photo.webp"
+    },
+    "slug": "elements-of-touch-wellness-spa"
+  },
+  {
+    "name": "Glacier Lily Beauty & Boutique",
+    "category": "Professional Services",
+    "website": "https://glacierlilybeauty.com/",
+    "email": "hello@glacierlilybeauty.com",
+    "story": "Glacier Lily Beauty brings salon services, self-care and boutique shopping together in Lower Stanley Village. Its team provides hair, nails, skin-care and wedding beauty services, while the shop offers fashion, accessories and beauty products. Stacey’s vision is to make the salon a welcoming community space as well as a place for appointments.",
+    "about": "https://glacierlilybeauty.com/team",
+    "contact": "https://glacierlilybeauty.com/contact",
+    "mkt": null,
+    "location": "513 Big Thompson Avenue, Unit 102, Estes Park",
+    "logo": {
+      "path": "assets/businesses/glacier-lily-beauty-boutique-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/64e90f821c9ee151b8efcd07/3491a3e3-b5c3-4af4-8486-d16c9d01f09b/GL+NEW+LOGO+ALL+BLACKv1.png?content-type=image%2Fpng",
+      "width": 540,
+      "height": 214,
+      "source_page": "https://glacierlilybeauty.com/"
+    },
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/64e90f821c9ee151b8efcd07/0820e873-df27-41de-9286-85005ef37e6a/IMG_7567.jpeg",
+      "source_page": "https://glacierlilybeauty.com/team",
+      "width": 733,
+      "height": 1100,
+      "path": "assets/businesses/glacier-lily-beauty-boutique-photo.webp"
+    },
+    "slug": "glacier-lily-beauty-boutique"
+  },
+  {
+    "name": "Kirks Flyshop & Mountain Adventures",
+    "category": "Travel & Outdoors",
+    "website": "https://www.kirksflyshop.com/",
+    "email": "kirksflyshop@aol.com",
+    "story": "Founded by the Bien family in 2002, Kirks Flyshop is an independent, family-operated Estes Park outfitter. Alongside its fishing and outdoor equipment, the business offers guided fly-fishing, hiking and other mountain adventures, drawing on the family’s knowledge of the area to help people explore the outdoors.",
+    "about": "https://www.kirksflyshop.com/about-us/",
+    "contact": "https://www.visitestespark.com/listings/kirks-flyshop/1453/",
+    "mkt": null,
+    "location": "230 E. Elkhorn Avenue, Estes Park",
+    "photo": {
+      "path": "assets/businesses/kirks-flyshop-mountain-adventures-photo.webp",
+      "url": "https://www.kirksflyshop.com/wp-content/uploads/2023/04/Estes-Park-fly-fishing-trips.png",
+      "width": 1000,
+      "height": 750,
+      "source_page": "https://www.kirksflyshop.com/"
+    },
+    "slug": "kirks-flyshop-mountain-adventures"
+  },
+  {
+    "name": "Estes Angler",
+    "category": "Travel & Outdoors",
+    "website": "https://estesangler.com/",
+    "email": "info@estesangler.com",
+    "story": "Estes Angler combines a local fishing shop with guiding services for fly-fishing and conventional fishing. Its guides work with people of different ages and experience levels on waters around Estes Park, including local lakes and streams. The shop offers equipment and supplies for people preparing for time on the water.",
+    "about": "https://estesangler.com/",
+    "contact": "https://estesangler.com/contact-us/",
+    "mkt": null,
+    "location": "338 W. Riverside Drive, Estes Park",
+    "logo": {
+      "path": "assets/businesses/estes-angler-logo.webp",
+      "url": "https://estesangler.com/wp-content/uploads/2016/04/estes-angler-sm.png",
+      "width": 103,
+      "height": 56,
+      "source_page": "https://estesangler.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/estes-angler-photo.webp",
+      "url": "https://estesangler.com/wp-content/uploads/2016/04/guided-fishing-leader.jpg",
+      "width": 1100,
+      "height": 448,
+      "source_page": "https://estesangler.com/"
+    },
+    "slug": "estes-angler"
+  },
+  {
+    "name": "Trading Post of the Rockies",
+    "category": "Shopping & Gifts",
+    "website": "https://www.tradingpostoftherockies.com/",
+    "email": "sales@tradingpostoftherockies.com",
+    "story": "The Trading Post of the Rockies is a gift shop near the Big Thompson River with a collection inspired by mountain life and Southwestern craftsmanship. Its range includes jewelry, pottery, brightly colored metal artwork, leather goods, rustic home accessories and regional souvenirs.",
+    "about": "https://www.tradingpostoftherockies.com/about/",
+    "contact": "https://www.tradingpostoftherockies.com/contact/",
+    "mkt": null,
+    "location": "450 Moraine Avenue, Estes Park",
+    "logo": {
+      "path": "assets/businesses/trading-post-of-the-rockies-logo.webp",
+      "url": "https://www.tradingpostoftherockies.com/wp-content/uploads/2024/08/trading-post-logo.webp",
+      "width": 540,
+      "height": 283,
+      "source_page": "https://www.tradingpostoftherockies.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/trading-post-of-the-rockies-photo.webp",
+      "url": "https://www.tradingpostoftherockies.com/wp-content/uploads/2025/03/View-recent-photos.jpg",
+      "width": 645,
+      "height": 496,
+      "source_page": "https://www.tradingpostoftherockies.com/"
+    },
+    "slug": "trading-post-of-the-rockies"
+  },
+  {
+    "name": "Sky Pond Photography & Video Productions",
+    "category": "Professional Services",
+    "website": "https://www.skypondphotovideo.com/",
+    "email": "skypondphotovideo@gmail.com",
+    "story": "Alexander Ho discovered nature photography during his studies in natural resources and the environment at the University of Michigan. After making Estes Park his home in 1999, his work expanded from landscape photography into portraits, weddings, commercial imagery and video. Sky Pond also participates in 1% for the Planet, reflecting its connection to the mountain environment.",
+    "about": "https://skypondphotovideo.com/about/",
+    "contact": "https://skypondphotovideo.com/contact-us/",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "url": "https://skypondphotovideo.com/wp-content/uploads/2019/02/SkyPondLogoV4-318x318-V2.jpg",
+      "source_page": "https://skypondphotovideo.com/about/",
+      "width": 318,
+      "height": 318,
+      "path": "assets/businesses/sky-pond-photography-video-productions-logo.webp"
+    },
+    "slug": "sky-pond-photography-video-productions"
+  },
+  {
+    "name": "Joseph Hemphill Photography",
+    "category": "Professional Services",
+    "website": "https://www.josephhemphill.com/",
+    "email": "info@josephhemphill.com",
+    "story": "Based in Estes Park, Joseph Hemphill offers on-location and adventure photography for portraits, weddings and special events across Colorado. His approach is centered on bringing his camera to the location where a client’s story is unfolding, whether that is in the mountains or at a planned gathering.",
+    "about": "https://www.josephhemphill.com/",
+    "contact": "https://www.josephhemphill.com/",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/6841bb6d64892f21226fa29b/7cf49ffc-f007-4018-a19e-844db5ee24f6/WatermarkPhoto.ai.png?format=1500w",
+      "source_page": "https://www.josephhemphill.com/",
+      "width": 1100,
+      "height": 619,
+      "path": "assets/businesses/joseph-hemphill-photography-logo.webp"
+    },
+    "slug": "joseph-hemphill-photography"
+  },
+  {
+    "name": "Geoff Clark",
+    "category": "Musicians & Bands",
+    "website": "https://www.gclarkguitar.com/",
+    "email": "gclarkguitar@gmail.com",
+    "story": "Geoff Clark grew up in a musical family in southern Louisiana, where he encountered a wide variety of musical traditions. Now living in Estes Park, the guitarist and songwriter draws on Americana, Irish folk, alternative country and rock in solo performances across Colorado and beyond.",
+    "about": "https://www.gclarkguitar.com/bio",
+    "contact": "https://www.gclarkguitar.com/bio",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "logo": {
+      "path": "assets/businesses/geoff-clark-logo.webp",
+      "url": "https://static.wixstatic.com/media/0e4a4f_7c0df37b9b75410cb69e6fdead1da650~mv2.jpg",
+      "source_page": "https://www.gclarkguitar.com/",
+      "width": 540,
+      "height": 269
+    },
+    "slug": "geoff-clark"
+  },
+  {
+    "name": "Jason Lenz",
+    "category": "Musicians & Bands",
+    "website": "https://www.jasonlenzmusic.com/",
+    "email": "jasonlenzmusic@gmail.com",
+    "story": "Jason Lenz was raised by musicians and first learned tuba before expanding his skills to bass and other instruments. After years of professional musical service, he established his performance practice in Estes Park. His solo sets build layered arrangements in real time through live looping, incorporating guitar, bass, percussion, vocals and improvisation.",
+    "about": "https://www.jasonlenzmusic.com/bio",
+    "contact": "https://www.jasonlenzmusic.com/",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "jason-lenz"
+  },
+  {
+    "name": "Jon Pickett",
+    "category": "Musicians & Bands",
+    "website": "https://jonpickettmusic.com/",
+    "email": "nomadjonny@yahoo.com",
+    "story": "Originally from Dayton, Ohio, Jon Pickett moved to Estes Park and developed a music career alongside his interests in environmental education and outdoor recreation. A songwriter, guitarist and upright bassist, he is a founding member of the bluegrass group Chain Station and also performs solo acoustic originals and imaginative covers.",
+    "about": "https://jonpickettmusic.com/bio",
+    "contact": "https://jonpickettmusic.com/contact",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "jon-pickett"
+  },
+  {
+    "name": "Greg Miles Art",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.gregmilesart.com/",
+    "email": "Greg@GregMilesArt.com",
+    "story": "Greg Miles grew up on the Texas Gulf Coast and began drawing at a young age. After taking up painting in 1997, he left his work as a chef to pursue art and music. Now based in Estes Park, he creates watercolor and mixed-media work, performs music and teaches watercolor workshops.",
+    "about": "https://www.gregmilesart.com/about",
+    "contact": "https://www.gregmilesart.com/",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "greg-miles-art"
+  },
+  {
+    "name": "John Long – Blue Gate Garden & Studio",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.jklongart.com/",
+    "email": "jklongart@gmail.com",
+    "story": "Third-generation artist John Long works at Blue Gate Garden and Studio in Estes Park. The rhythms of the mountains and changing seasons inform his abstract paintings and calligraphy. His process emphasizes intuition, and his acrylic work has been exhibited in Colorado and other cities around the United States.",
+    "about": "https://www.jklongart.com/about-the-artist",
+    "contact": "https://www.estesparkarttour.com/johnlong",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "john-long-blue-gate-garden-studio"
+  },
+  {
+    "name": "Deedee Hampton",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.deedeehamptonart.com/",
+    "email": "deedeehamptonart@gmail.com",
+    "story": "Deedee Hampton creates narrative paintings and playful animal-inspired pieces. Her symbolic imagery explores personal stories and broader cultural experiences, while the animals she encounters around her Rocky Mountain home inform another series. Her creative practice also spans clay, mosaics and other mixed media.",
+    "about": "https://www.deedeehamptonart.com/biography",
+    "contact": "https://www.estesparkarttour.com/deedeehampton",
+    "mkt": null,
+    "location": "Estes Park, Colorado",
+    "slug": "deedee-hampton"
+  },
+  {
+    "name": "Lost Penny",
+    "category": "Musicians & Bands",
+    "website": "https://www.lostpennyband.com/",
+    "email": "lostpennyband@gmail.com",
+    "story": "Lost Penny began when mandolin player Erin Dahlby and guitarist Nadine met at a bluegrass jam in Estes Park. After singing together, the duo continued collaborating and expanded into a string band. Vocal harmonies, original folk and Americana songwriting, bluegrass and inventive covers are at the heart of the group, which performs in several lineup configurations.",
+    "about": "https://www.lostpennyband.com/about",
+    "contact": "https://www.lostpennyband.com/",
+    "mkt": null,
+    "location": "Formed in Estes Park, Colorado",
+    "slug": "lost-penny"
+  }
+]

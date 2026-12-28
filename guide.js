@@ -48,7 +48,7 @@ const render=()=>{
  status.textContent=found.length?found.length+' result'+(found.length===1?'':'s'):'No matches. Try fewer words.'
  for(const [url,title,group] of found){
  const a=document.createElement('a'),b=document.createElement('small')
- const community=url.startsWith('https://lovinglongmont.com/')?'Loving Longmont':url.startsWith('https://mktvisibility.github.io/LovingEstesPark/')?'Loving Estes Park':url.startsWith('https://mktvisibility.github.io/LovingDenver/')?'Loving Denver':'';a.href=url;if(community){a.target='_blank';a.rel='noopener noreferrer'}a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group+(community?' · '+community:'');a.append(b);results.append(a)
+ const community=url.startsWith('https://lovinglongmont.com/')?'Loving Longmont':url.startsWith('https://lovingcolorado.org/estes-park/')?'Loving Estes Park':url.startsWith('https://lovingcolorado.org/denver/')?'Loving Denver':'';a.href=url;if(new URL(url,location.href).origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group+(community?' · '+community:'');a.append(b);results.append(a)
  }
 }
  field.addEventListener('input',render);render()

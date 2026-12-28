@@ -13,6 +13,9 @@
     } catch { return false; }
   };
   function update(a) {
+    const raw=a.getAttribute('href')||'';
+    const migrated=raw.replace(/^https?:\/\/mktvisibility\.github\.io\/LovingDenver\//i,'https://lovingcolorado.org/denver/').replace(/^https?:\/\/mktvisibility\.github\.io\/LovingEstesPark\//i,'https://lovingcolorado.org/estes-park/').replace(/^https?:\/\/(?:www\.)?lovingdenver\.com\//i,'https://lovingcolorado.org/denver/').replace(/^https?:\/\/(?:www\.)?lovingestespark\.com\//i,'https://lovingcolorado.org/estes-park/');
+    if(migrated!==raw){a.setAttribute('href',migrated);if(!external(a)){a.removeAttribute('target');a.removeAttribute('data-open-same-tab')}}
     if (!external(a)) return;
     const desiredTarget = a.hasAttribute("data-open-same-tab") ? "_self" : "_blank";
     if (a.target !== desiredTarget) a.target = desiredTarget;

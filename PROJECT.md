@@ -1,12 +1,13 @@
 # Loving Colorado — technical project map
 
-Public website: https://mktcolorado.com/ (Loving Colorado branding; new domain pending cutover)
+Public website: https://lovingcolorado.org/
 Repository: `MKTvisibility/Colorado` · default branch: `main`.
 
 Statewide guide to Colorado towns, independent businesses, makers, experiences and local stories.
 
 ## Key paths (not exhaustive)
 
+- `denver/` and `estes-park/`: migrated standalone town guides with local pages and assets; legacy `.html` routes and former GitHub Pages paths redirect individually.
 - `index.html`: homepage; `towns.html`, `regions.html`, town HTML files: geographic navigation.
 - `businesses.html`, `directory.json`, `profile-*.html`: business directory and profiles; `directory-layout.css/js`, `business-profile.css/js`, `town-directory.css/js`, `town-profile-cards.css`: presentation.
 - `events.html`: events; `home.css`, `guide.css/js`, `routes.js`, `discovery.js`, `mkt-search.js`: shared presentation/navigation/discovery.

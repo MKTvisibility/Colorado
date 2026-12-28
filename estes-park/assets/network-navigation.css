@@ -1,0 +1,48 @@
+
+/* Shared MKT Colorado community-network navigation — 2026-12-25. */
+.lln-header .mkt-network-bar{background:#072d43;color:#fff;font:13px/1.35 Arial,Helvetica,sans-serif;position:relative;z-index:20;width:100%;padding:0;margin:0}
+.mkt-network-bar .mkt-network-inner{width:min(1200px,calc(100% - 48px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:6px 0;min-height:38px}
+.lln-header .mkt-network-bar a{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+.lln-header .mkt-network-bar a:hover{text-decoration:underline;text-underline-offset:3px}
+.mkt-network-bar .mkt-network-brand{letter-spacing:.02em}
+.mkt-network-bar .mkt-network-links{display:flex;align-items:center;justify-content:flex-end;gap:18px}
+.mkt-network-bar .mkt-network-picker{position:relative;margin:0;padding:0;border:none;background:none}
+.mkt-network-bar .mkt-network-picker summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;background:#234e64;border:1px solid #ffffff50;border-radius:4px;padding:5px 10px;font:700 13px/1.35 Arial,Helvetica,sans-serif;color:white;white-space:nowrap;margin:0}
+.mkt-network-bar .mkt-network-picker summary::-webkit-details-marker{display:none}
+.mkt-network-bar .mkt-network-picker summary::after{content:none}
+.mkt-network-bar .mkt-network-menu{position:absolute;right:0;top:calc(100% + 5px);min-width:220px;max-width:calc(100vw - 20px);padding:5px;background:#fff;color:#082f50;border:1px solid #d6e2e7;border-radius:5px;box-shadow:0 10px 28px #072d4330;z-index:2000}
+.lln-header .mkt-network-bar .mkt-network-menu a{display:block;color:#082f50;padding:10px 12px;font:600 13px/1.35 Arial,Helvetica,sans-serif;white-space:normal;border-radius:3px}
+.lln-header .mkt-network-bar .mkt-network-menu a:hover,.lln-header .mkt-network-bar .mkt-network-menu a[aria-current]{background:#eaf1f5;text-decoration:none}
+.mkt-network-bar .mkt-network-menu a[aria-current]::after{content:" ✓";font-weight:bold}
+.mkt-network-community-mast{display:grid;grid-template-columns:minmax(350px,39%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:clamp(118px,11.5vw,180px);align-items:stretch;background:#062b40;color:#fff;overflow:hidden;border-bottom:1px solid #d8e4e4;margin:0;padding:0}
+.mkt-network-community-mast .mkt-mast-copy{min-width:0;min-height:0;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(12px,1.4vw,23px);padding:clamp(12px,1.5vw,25px);align-items:center}
+.mkt-network-community-mast .mkt-mast-brand{display:block;color:#fff;text-decoration:none;border-right:2px solid #e5b74d;padding:8px clamp(10px,1.3vw,22px) 8px 0;text-align:center;font:700 clamp(29px,3.05vw,46px)/1.02 Georgia,serif}
+.mkt-network-community-mast .mkt-mast-brand span{display:block;font:700 clamp(10px,1.15vw,17px)/1.2 Arial,sans-serif;letter-spacing:.07em;margin:5px 0 0;color:#fff;text-transform:uppercase}
+.mkt-network-community-mast .mkt-mast-tagline{font:700 clamp(19px,2vw,32px)/1.13 Georgia,serif;letter-spacing:-.015em;color:#fff}
+.mkt-network-community-mast .mkt-mast-tagline span{display:block}
+.mkt-network-community-mast .mkt-mast-visual{height:100%;min-height:0;overflow:hidden}
+.mkt-network-community-mast .mkt-mast-visual img{display:block;height:100%;min-height:0;width:100%;max-width:none;aspect-ratio:auto;object-fit:cover;object-position:center 44%;border-radius:0;margin:0}
+@media(max-width:800px){.lln-header:has(.mkt-network-bar){--lln-mobile-header-space:225px}.mkt-network-bar .mkt-network-inner{width:calc(100% - 30px);gap:8px}.mkt-network-bar .mkt-network-links{gap:10px}.mkt-network-community-mast{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}.mkt-network-community-mast .mkt-mast-copy{padding:13px 18px;min-height:92px;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);gap:15px}.mkt-network-community-mast .mkt-mast-brand{font-size:clamp(29px,5.8vw,42px)}.mkt-network-community-mast .mkt-mast-brand span{font-size:clamp(10px,2.5vw,15px)}.mkt-network-community-mast .mkt-mast-tagline{font-size:clamp(19px,4.2vw,28px)}.mkt-network-community-mast .mkt-mast-visual{height:auto}.mkt-network-community-mast .mkt-mast-visual img{height:auto;aspect-ratio:4/1;object-fit:cover;object-position:center 44%}}
+@media(max-width:360px){.mkt-network-bar .mkt-network-inner{width:calc(100% - 22px);gap:6px}.mkt-network-bar .mkt-network-links{gap:7px}.mkt-network-bar .mkt-network-picker summary{font-size:12px;padding:5px 7px}.lln-header .mkt-network-bar a{font-size:12px}}
+
+/* Keep Longmont's existing footer and fit the fifth creative partner. */
+.ll-bottom .partners.partners-text:has(.mkt-network-mtn){grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 10px}
+.ll-bottom .partners.partners-text:has(.mkt-network-mtn) h2{grid-column:1/-1}
+.ll-bottom .partners.partners-text:has(.mkt-network-mtn) .partner-name-long{white-space:normal}
+.ll-bottom .partners.partners-text:has(.mkt-network-mtn) a[href="https://mktvisibility.com"] .partner-description{white-space:normal}
+.ll-bottom .partners.partners-text .mkt-network-mtn .partner-name{color:#f1bca2}
+@media(max-width:800px){.ll-bottom .partners.partners-text:has(.mkt-network-mtn){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.ll-bottom .partners.partners-text:has(.mkt-network-mtn){grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Approved Colorado Communities mountains-and-heart logo, consistent across the network. */
+.mkt-network-community-mast .mkt-mast-copy,.community-mast .community-mast-copy{grid-template-columns:minmax(0,.95fr) minmax(0,1.55fr)}
+.mkt-network-community-mast .colorado-communities-brand,.community-mast .colorado-communities-brand{display:flex;align-items:center;justify-content:center;min-width:0;padding:6px clamp(9px,1.15vw,18px) 6px 0;line-height:1}
+.mkt-network-community-mast .colorado-communities-brand img,.community-mast .colorado-communities-brand img{display:block;width:100%;height:auto;max-width:205px;max-height:none;object-fit:contain;aspect-ratio:820/344;mix-blend-mode:lighten;border-radius:0;margin:0}
+.mkt-network-community-mast .mkt-mast-visual svg{display:block;width:100%;height:100%;overflow:hidden}
+@media(max-width:800px){.mkt-network-community-mast .mkt-mast-copy,.community-mast .community-mast-copy{grid-template-columns:minmax(0,.95fr) minmax(0,1.55fr)}.mkt-network-community-mast .mkt-mast-visual svg{height:auto;aspect-ratio:4.88}}
+
+/* Searchable directory of all Colorado communities. */
+.mkt-network-menu{width:min(340px,calc(100vw - 32px));max-height:none;overflow:visible;padding:8px;box-sizing:border-box}.mkt-town-search{display:block;width:100%;box-sizing:border-box;border:1px solid #91b5bf;border-radius:4px;padding:9px 10px;font:400 16px/1.2 Arial;background:#fff;color:#103449;margin:0 0 6px}.mkt-town-list{max-height:min(55vh,400px);overflow-y:auto;overscroll-behavior:contain}.mkt-town-list a[hidden],.mkt-town-empty[hidden]{display:none!important}.mkt-town-empty{color:#385967;font:400 14px Arial;padding:10px}.mkt-town-list a:focus-visible{outline:2px solid #009bb4;outline-offset:-2px}
+
+/* A town’s main navigation stays local; the statewide hub is a prominent separate action. */
+.lln-header .mkt-network-bar .mkt-network-links>a{display:inline-flex;align-items:center;justify-content:center;padding:5px 12px;min-height:30px;background:#c8101e;border:1px solid #d92632;color:#fff;border-radius:5px;text-decoration:none;line-height:1.25}.lln-header .mkt-network-bar .mkt-network-links>a:hover,.lln-header .mkt-network-bar .mkt-network-links>a:focus-visible{background:#a70d19;text-decoration:none;color:#fff}.lln-header .mkt-network-bar .mkt-network-links>a:focus-visible{outline:2px solid white;outline-offset:2px}@media(max-width:400px){.lln-header .mkt-network-bar .mkt-network-links>a{padding:5px 7px;font-size:12px}.lln-header .mkt-network-bar .mkt-network-inner{gap:6px}.lln-header .mkt-network-links{gap:6px}}

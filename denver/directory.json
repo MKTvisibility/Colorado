@@ -1,0 +1,811 @@
+[
+  {
+    "name": "Elitch Gardens Theme & Water Park",
+    "category": "Things to Do",
+    "website": "https://elitchgardens.com/",
+    "email": "info@elitchgardens.com",
+    "story": "Elitch Gardens is one of Denver’s classic family attractions, with rides and a water park near downtown. Its roots in the city stretch back to 1890. Today it combines amusement rides, entertainment and water attractions in one destination.",
+    "about": "https://elitchgardens.com/",
+    "contact": "https://elitchgardens.com/contact/",
+    "mkt": "profile-elitch-gardens-theme-water-park.html",
+    "location": "Denver",
+    "logo": {
+      "path": "assets/businesses/elitch-gardens-theme-water-park-logo.webp",
+      "url": "https://elitchgardens.com/wp-content/uploads/2022/01/logo.png",
+      "width": 241,
+      "height": 207,
+      "source_page": "https://elitchgardens.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/elitch-gardens-theme-water-park-photo.webp",
+      "url": "https://elitchgardens.com/wp-content/uploads/2024/12/group-by-waterfall.jpg",
+      "width": 1000,
+      "height": 838,
+      "source_page": "https://elitchgardens.com/"
+    },
+    "slug": "elitch-gardens-theme-water-park"
+  },
+  {
+    "name": "Lakeside Amusement Park",
+    "category": "Things to Do",
+    "website": "https://www.lakesideamusementpark.com/",
+    "email": "website@lakesideamusementpark.com",
+    "story": "This historic amusement park just northwest of Denver offers traditional rides and family outings. Its distinctive vintage attractions include the Cyclone roller coaster and a miniature train. It is included here as a nearby Denver-area destination.",
+    "about": "https://www.lakesideamusementpark.com/",
+    "contact": "https://www.lakesideamusementpark.com/Contact.html",
+    "mkt": "profile-lakeside-amusement-park.html",
+    "location": "Lakeside • Denver area",
+    "photo": {
+      "path": "assets/businesses/lakeside-amusement-park-photo.webp",
+      "url": "https://www.lakesideamusementpark.com/assets/images/acrosslake-854x332.jpg",
+      "width": 854,
+      "height": 332,
+      "source_page": "https://www.lakesideamusementpark.com/"
+    },
+    "slug": "lakeside-amusement-park"
+  },
+  {
+    "name": "West Side Books & Curios",
+    "category": "Books & Games",
+    "website": "https://westsidebooks.com/",
+    "email": "info@westsidebooks.com",
+    "story": "In the Highlands neighborhood, West Side Books has been serving readers since 1997. The independent bookshop helps people find new reads through personal recommendations and a selection that reflects its neighborhood. It also offers ways to purchase audiobooks and books through independent bookselling platforms.",
+    "about": "https://westsidebooks.com/about-us",
+    "contact": "https://westsidebooks.com/contact-us",
+    "mkt": null,
+    "location": "Highlands",
+    "slug": "west-side-books-curios"
+  },
+  {
+    "name": "The Bookies Bookstore",
+    "category": "Books & Games",
+    "website": "https://thebookies.com/",
+    "email": "info@thebookies.com",
+    "story": "Sue Lubeck started The Bookies in 1971 with a vision of making books exciting for Denver’s children. Its roots in education and young readers have grown into a community bookstore for all ages. The shop moved to its South Holly Street home in 2024, continuing the work of helping readers discover their next favorite book.",
+    "about": "https://thebookies.com/about-us/from-basement-to-bookstore",
+    "contact": "https://thebookies.com/contact-hours",
+    "mkt": null,
+    "location": "South Holly Street",
+    "slug": "the-bookies-bookstore"
+  },
+  {
+    "name": "I Heart Denver Store",
+    "category": "Shopping & Gifts",
+    "website": "https://iheartdenverstore.com/",
+    "email": "contact@iheartdenver.info",
+    "story": "Designer Samuel Schimek started I Heart Denver in 2011 to test whether a small downtown shop could give Colorado creatives a sustainable way to sell their work. The store now brings together goods from Colorado artists, designers and creative businesses, offering a direct way for visitors to support local creativity.",
+    "about": "https://iheartdenverstore.com/about",
+    "contact": "https://iheartdenverstore.com/contact",
+    "mkt": null,
+    "location": "Downtown Denver",
+    "logo": {
+      "path": "assets/businesses/i-heart-denver-store-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a4985ae32601ea2c08a7817/1514936026752-ELQT5JMIR8HDDBW001WP/IHD_transparentLong_logo.png",
+      "width": 1192,
+      "height": 140,
+      "source_page": "https://iheartdenverstore.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/i-heart-denver-store-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a4985ae32601ea2c08a7817/1684605699638-GGSH47IO04Q84LDZHKNI/image-asset.jpeg",
+      "width": 1440,
+      "height": 1440,
+      "source_page": "https://iheartdenverstore.com/"
+    },
+    "slug": "i-heart-denver-store"
+  },
+  {
+    "name": "Abstract",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.abstractdenver.com/",
+    "email": "hello@abstractdenver.com",
+    "story": "Abstract connects Denver’s art and streetwear scenes through clothing, original artwork, accessories and creative collaborations. Its Denver locations include the Santa Fe arts district and Dairy Block, where visitors can discover designs shaped by local artists and culture.",
+    "about": "https://www.abstractdenver.com/",
+    "contact": "https://www.abstractdenver.com/",
+    "mkt": null,
+    "location": "Santa Fe Arts District & Dairy Block",
+    "slug": "abstract"
+  },
+  {
+    "name": "Deiter’s Chocolates",
+    "category": "Food & Drink",
+    "website": "https://deiterschocolates.com/",
+    "email": "liza@deiterschocolates.com",
+    "story": "A chocolate shop has served the University of Denver neighborhood at this location for decades. When the owner of Dietrich’s Chocolates retired, a new team bought the business, renovated the shop and developed Deiter’s, combining familiar favorites with new ideas. Handmade truffles and small-batch chocolates remain at the center of its work.",
+    "about": "https://deiterschocolates.com/pages/about-us",
+    "contact": "https://deiterschocolates.com/pages/about-us",
+    "mkt": null,
+    "location": "University of Denver neighborhood",
+    "logo": {
+      "path": "assets/businesses/deiters-chocolates-logo.webp",
+      "url": "https://deiterschocolates.com/cdn/shop/files/DC_FULL_Blue-Teal.webp?v=1729631446&width=600",
+      "width": 500,
+      "height": 284,
+      "source_page": "https://deiterschocolates.com/"
+    },
+    "slug": "deiters-chocolates"
+  },
+  {
+    "name": "Cultura Craft Chocolate",
+    "category": "Food & Drink",
+    "website": "https://www.culturachocolate.com/",
+    "email": "info@culturachocolate.com",
+    "story": "Denver native Damaris Ronkanen began Cultura in 2016 as a way to explore and honor Mexican heritage through bean-to-bar chocolate. She opened a community café in Westwood in 2020. When the pandemic exposed gaps in local business support, she also founded Hecho en Westwood, helping connect entrepreneurs and preserve the neighborhood’s cultural identity.",
+    "about": "https://www.culturachocolate.com/our-story.html",
+    "contact": "https://www.culturachocolate.com/",
+    "mkt": null,
+    "location": "Westwood",
+    "logo": {
+      "path": "assets/businesses/cultura-craft-chocolate-logo.webp",
+      "url": "https://www.culturachocolate.com/uploads/9/9/4/9/9949864/cultura-logo_orig.png",
+      "width": 792,
+      "height": 548,
+      "source_page": "https://www.culturachocolate.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/cultura-craft-chocolate-photo.webp",
+      "url": "https://www.culturachocolate.com/uploads/9/9/4/9/9949864/ccc-11-17-18-21_1.jpg",
+      "width": 800,
+      "height": 530,
+      "source_page": "https://www.culturachocolate.com/"
+    },
+    "slug": "cultura-craft-chocolate"
+  },
+  {
+    "name": "Queen City Collective Coffee",
+    "category": "Food & Drink",
+    "website": "https://queencitycollectivecoffee.com/",
+    "email": "info@queencityroasting.com",
+    "story": "Brothers Scott, Luke and Eric Byington founded Queen City around the idea that every cup links the grower to the person drinking it. They focus on direct relationships with coffee producers and sharing those connections through roasting and cafés in Denver.",
+    "about": "https://queencitycollectivecoffee.com/pages/about",
+    "contact": "https://queencitycollectivecoffee.com/pages/contact",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/queen-city-collective-coffee-logo.svg",
+      "url": "https://queencitycollectivecoffee.com/cdn/shop/t/191/assets/qc-logo.svg?v=144224808228030822021797972629",
+      "width": 0,
+      "height": 0,
+      "source_page": "https://queencitycollectivecoffee.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/queen-city-collective-coffee-photo.webp",
+      "url": "https://queencitycollectivecoffee.com/cdn/shop/files/QC-October-93-Web.jpg?v=1608104957",
+      "width": 1000,
+      "height": 667,
+      "source_page": "https://queencitycollectivecoffee.com/"
+    },
+    "slug": "queen-city-collective-coffee"
+  },
+  {
+    "name": "Denver Plant Club",
+    "category": "Home & Garden",
+    "website": "https://www.denverplantclub.com/",
+    "email": "hello@denverplantclub.com",
+    "story": "Founder Patrick Gonzales built a plant-focused shop on South Broadway that welcomes both new plant owners and collectors. Denver Plant Club carries houseplants, containers and care supplies, and offers workshops and practical support to help people learn how to care for their plants.",
+    "about": "https://www.denverplantclub.com/about",
+    "contact": "https://www.denverplantclub.com/contact",
+    "mkt": null,
+    "location": "South Broadway",
+    "logo": {
+      "path": "assets/businesses/denver-plant-club-logo.webp",
+      "url": "https://static.wixstatic.com/media/ed8f78_85b4143034ae4d3e9eb7cd7684c5c7d0~mv2.png/v1/fill/w_160,h_91,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Primary%20Logo%20(Denver%20Plant%20Club).png",
+      "width": 160,
+      "height": 91,
+      "source_page": "https://www.denverplantclub.com/"
+    },
+    "slug": "denver-plant-club"
+  },
+  {
+    "name": "Overgrown Home",
+    "category": "Home & Garden",
+    "website": "https://overgrownhome.com/",
+    "email": "hello@overgrownhome.com",
+    "story": "Overgrown Home is a Northwest Denver plant shop offering a mix of everyday houseplants, unusual varieties and gardening supplies. Its selection gives people a place to explore different plants and find the materials needed to keep them growing at home.",
+    "about": "https://overgrownhome.com/",
+    "contact": "https://overgrownhome.com/contact-us/",
+    "mkt": null,
+    "location": "Northwest Denver",
+    "photo": {
+      "path": "assets/businesses/overgrown-home-photo.webp",
+      "url": "https://overgrownhome.nyc3.cdn.digitaloceanspaces.com/static/img/home/hero-600x400.7cd3416438c4.jpg",
+      "width": 600,
+      "height": 400,
+      "source_page": "https://overgrownhome.com/"
+    },
+    "slug": "overgrown-home"
+  },
+  {
+    "name": "Green Lady Gardens",
+    "category": "Home & Garden",
+    "website": "https://www.greenladygardens.com/",
+    "email": "tyler@greenladygardens.com",
+    "story": "Green Lady Gardens combines houseplants, pottery and Mexican-inspired décor in Denver’s Santa Fe arts district. Its approach emphasizes helping customers find plants that fit their homes while supporting culturally conscious sourcing and local and fair-trade makers.",
+    "about": "https://www.greenladygardens.com/",
+    "contact": "https://www.greenladygardens.com/",
+    "mkt": null,
+    "location": "Santa Fe Arts District",
+    "logo": {
+      "path": "assets/businesses/green-lady-gardens-logo.webp",
+      "url": "https://static.wixstatic.com/media/d33d39_56e17804413f472c95ef871155ec835a~mv2.png/v1/fill/w_204,h_76,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/GLG%20Logo%20Text%20TM.png",
+      "width": 204,
+      "height": 76,
+      "source_page": "https://www.greenladygardens.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/green-lady-gardens-photo.webp",
+      "url": "https://static.wixstatic.com/media/d33d39_dd1cbae9f69e4408950b8b3f237504c1~mv2.jpg/v1/fill/w_1080,h_1080,al_c/d33d39_dd1cbae9f69e4408950b8b3f237504c1~mv2.jpg",
+      "width": 1080,
+      "height": 1080,
+      "source_page": "https://www.greenladygardens.com/"
+    },
+    "slug": "green-lady-gardens"
+  },
+  {
+    "name": "TigerLily Goods",
+    "category": "Home & Garden",
+    "website": "https://www.tigerlilygoods.com/",
+    "email": "neicy@tigerlilygoods.com",
+    "story": "TigerLily Goods brings houseplants and people together through a Denver shop built around a sense of community. Its team encourages customers to discover greenery, learn about plant care and share their interest in growing things.",
+    "about": "https://www.tigerlilygoods.com/ourstory",
+    "contact": "https://www.tigerlilygoods.com/contact",
+    "mkt": null,
+    "location": null,
+    "photo": {
+      "path": "assets/businesses/tigerlily-goods-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/66da41742087e82c04b9318d/1725579658416-JXVF8T86H73LBJC8T00K/IMG_4881.jpg?format=1500w&content-type=image%2Fjpeg",
+      "width": 1500,
+      "height": 771,
+      "source_page": "https://www.tigerlilygoods.com/"
+    },
+    "slug": "tigerlily-goods"
+  },
+  {
+    "name": "Rebel Bread",
+    "category": "Food & Drink",
+    "website": "https://rebelbreadco.com/",
+    "email": "accounts@rebelbreadco.com",
+    "story": "Rebel Bread is a Denver community bakery and bread school. Its work brings bread-making into the local food community through bakery offerings, learning experiences and catering. Customers can explore its breads and classes through its own website.",
+    "about": "https://rebelbreadco.com/",
+    "contact": "https://rebelbreadco.com/catering",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/rebel-bread-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/5a086cb590bcce4bd54f511c/1583292233140-LMSO9IBF7XWT64146VRW/Rebel+Bread+Logo_Text+Square_Tabasco.png?content-type=image%2Fpng",
+      "width": 800,
+      "height": 800,
+      "source_page": "https://rebelbreadco.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/rebel-bread-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/5a086cb590bcce4bd54f511c/719cb0af-0d2c-49e9-8501-eb7c95c6183c/Rebel+Bread+Cafe+-+photo+credit+Amanda+Proudfit+-34.jpg",
+      "width": 2500,
+      "height": 1668,
+      "source_page": "https://rebelbreadco.com/"
+    },
+    "slug": "rebel-bread"
+  },
+  {
+    "name": "The Plant Room",
+    "category": "Home & Garden",
+    "website": "https://www.theplantroomdenver.com/",
+    "email": "helloplantroom@gmail.com",
+    "story": "The Plant Room gives Denver plant lovers a local place to explore houseplants and find help choosing greenery. Its West 38th Avenue location serves people looking for a little more nature in their homes and the supplies that support healthy plants.",
+    "about": "https://www.theplantroomdenver.com/",
+    "contact": "https://www.theplantroomdenver.com/contact-us/",
+    "mkt": null,
+    "location": "West 38th Avenue",
+    "logo": {
+      "path": "assets/businesses/the-plant-room-logo.webp",
+      "url": "https://websites-user-assets.cdn.spoton.com/static/favicons/AEDN7ZCSTZuTQ8ykN3RI_plant-room-logo.png",
+      "width": 350,
+      "height": 348,
+      "source_page": "https://www.theplantroomdenver.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/the-plant-room-photo.webp",
+      "url": "https://spoton-prod-websites-user-assets.s3.amazonaws.com/static/uploads/zT3hhg3SYcuQqKGVt89A_slider-1.jpg",
+      "width": 2000,
+      "height": 1500,
+      "source_page": "https://www.theplantroomdenver.com/"
+    },
+    "slug": "the-plant-room"
+  },
+  {
+    "name": "Toycrafting",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://toycrafting.com/",
+    "email": "info@toycrafting.com",
+    "story": "Two brothers who grew up in Denver rediscovered their enthusiasm for toys through building and customizing them. Their RiNo shop grew from a desire to help others explore this creative hobby. They make their own toy art, carry pieces by independent designers and invite visitors to learn techniques such as 3D printing.",
+    "about": "https://toycrafting.com/",
+    "contact": "https://toycrafting.com/",
+    "mkt": null,
+    "location": "3295 Blake Street, Unit 101, Denver",
+    "logo": {
+      "path": "assets/businesses/toycrafting-logo.webp",
+      "url": "https://toycrafting.com/cdn/shop/files/lockup-rino_d5df72f5-6521-4573-89fc-2c7d162e7849.png?v=1696402353&width=600",
+      "width": 540,
+      "height": 249,
+      "source_page": "https://toycrafting.com/"
+    },
+    "photo": {
+      "url": "https://toycrafting.com/cdn/shop/files/05089770-1AC5-417F-8ED2-6CFE317339F7_1_105_c.jpg?v=1690269335&width=3200",
+      "source_page": "https://toycrafting.com/",
+      "width": 1024,
+      "height": 768,
+      "path": "assets/businesses/toycrafting-photo.webp"
+    },
+    "slug": "toycrafting"
+  },
+  {
+    "name": "LambShoppe",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.thelambshoppe.com/",
+    "email": "info@thelambshoppe.com",
+    "story": "In a neighborhood shopping district that once served a 1920s trolley line, LambShoppe gives knitters and crocheters a place to meet, learn and work on projects. Its shelves include Colorado-made and American yarns, distinctive hand-dyed fibers and kits. The shop also offers instruction and project assistance for people at different experience levels.",
+    "about": "https://www.thelambshoppe.com/about-us.htm",
+    "contact": "https://www.thelambshoppe.com/contact.htm",
+    "mkt": null,
+    "location": "3512 E. 12th Avenue, Denver",
+    "photo": {
+      "url": "https://media.rainpos.com/10837/ss_10837_4580633_3_20220703130531_20230105122313.jpg",
+      "source_page": "https://www.thelambshoppe.com/about-us.htm",
+      "width": 1000,
+      "height": 750,
+      "path": "assets/businesses/lambshoppe-photo.webp"
+    },
+    "slug": "lambshoppe"
+  },
+  {
+    "name": "Shop at MATTER",
+    "category": "Books & Games",
+    "website": "https://www.shopatmatter.com/",
+    "email": "orders@shopatmatter.com",
+    "story": "Part bookstore and part extension of a creative design studio, Shop at MATTER brings together books, stationery, games and original design objects. The Black- and woman-owned shop is run by Rick and Debra, and its activities extend to book events, letterpress printing and resources for educators. The store is a few doors from the MATTER design studio.",
+    "about": "https://morematter.com/about/",
+    "contact": "https://morematter.com/about/",
+    "mkt": null,
+    "location": "2114 Market Street, Denver",
+    "logo": {
+      "path": "assets/businesses/shop-at-matter-logo.svg",
+      "url": "https://morematter.com/wp-content/uploads/2019/03/logo-HORIZ.svg",
+      "width": 0,
+      "height": 0,
+      "source_page": "https://morematter.com/about/"
+    },
+    "slug": "shop-at-matter"
+  },
+  {
+    "name": "Matty Miller Studio",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.mattymiller.com/",
+    "email": "matty@mattymiller.com",
+    "story": "Growing up between New York and New Mexico, Matty Miller spent much of her childhood around her mother's art studio. She studied visual arts at Naropa University and went on to teach in schools, museums and community programs. Today her studio near City Park combines paintings inspired by Western landscapes and folk art with scarves, creative workshops and private lessons.",
+    "about": "https://www.mattymiller.com/pages/about",
+    "contact": "https://www.mattymiller.com/pages/contact",
+    "mkt": null,
+    "location": "2822 E. 17th Avenue, Denver",
+    "slug": "matty-miller-studio"
+  },
+  {
+    "name": "Claes Studio",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://claesstudio.com/",
+    "email": "diane@claesstudio.com",
+    "story": "Diane Claes Young encountered clay in high school and pursued ceramics while attending Virginia Tech. Later, spatial art studies at San Jose State helped shape a practice combining functional pottery with sculpture. She established Claes Studio in California and subsequently rediscovered her creative momentum through ceramics classes after moving to Colorado.",
+    "about": "https://claesstudio.com/about",
+    "contact": "https://claesstudio.com/about",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/claes-studio-logo.webp",
+      "url": "https://static.showit.co/200/l3ag_h2ERZGyRiOcaSE1Zw/162546/sticker_logo.png",
+      "width": 200,
+      "height": 280,
+      "source_page": "https://claesstudio.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/claes-studio-photo.webp",
+      "url": "https://static.showit.co/1200/UvFifWj1TDq6l1TBkdRIEg/162546/dsc_0421_copy.jpg",
+      "width": 432,
+      "height": 324,
+      "source_page": "https://claesstudio.com/"
+    },
+    "slug": "claes-studio"
+  },
+  {
+    "name": "The French Flat",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.thefrenchflat.com/",
+    "email": "keri@thefrenchflat.com",
+    "story": "A painting trip to France with the Art Students League of Denver inspired mother and daughter Cathy and Keri to name their creative venture The French Flat. Its studio now brings an atelier-inspired approach to art instruction, where artists mentor students and share materials, techniques and ideas through classes and collaborative workshops.",
+    "about": "https://www.thefrenchflat.com/",
+    "contact": "https://www.thefrenchflat.com/",
+    "mkt": null,
+    "location": "2341 Alton Street, Denver",
+    "logo": {
+      "path": "assets/businesses/the-french-flat-logo.webp",
+      "url": "https://custom-images.strikinglycdn.com/res/hrscywv4p/image/upload/c_fill,fl_lossy,h_200,w_200,f_auto,g_faces:auto,q_auto/1111492/Small_Logo_qubb84.jpg",
+      "width": 200,
+      "height": 200,
+      "source_page": "https://www.thefrenchflat.com/"
+    },
+    "slug": "the-french-flat"
+  },
+  {
+    "name": "Show of Hands",
+    "category": "Shopping & Gifts",
+    "website": "https://showofhandsdenver.com/",
+    "email": "info@showofhandsdenver.com",
+    "story": "Members of the Boulder Arts & Crafts Co-op opened Show of Hands in 1983 to introduce handmade American craft to Denver shoppers. Katie Friedland joined the shop in 2004 and became its owner in 2011. After several moves within Cherry Creek North, it settled into its Fillmore Street location in 2024, continuing to champion independent makers and creative gifts.",
+    "about": "https://showofhandsdenver.com/pages/about-us",
+    "contact": "https://showofhandsdenver.com/",
+    "mkt": null,
+    "location": "200 Fillmore Street, Suite 101, Denver",
+    "logo": {
+      "path": "assets/businesses/show-of-hands-logo.webp",
+      "url": "https://cdn.shopify.com/s/files/1/0007/1614/4692/files/SOH-Social.jpg?v=1737660010",
+      "width": 540,
+      "height": 283,
+      "source_page": "https://showofhandsdenver.com/"
+    },
+    "photo": {
+      "url": "https://cdn.shopify.com/s/files/1/0007/1614/4692/files/IMG_8290.jpg?v=1779657992",
+      "source_page": "https://showofhandsdenver.com/pages/about-us",
+      "width": 825,
+      "height": 1100,
+      "path": "assets/businesses/show-of-hands-photo.webp"
+    },
+    "slug": "show-of-hands"
+  },
+  {
+    "name": "The Hermitage Bookshop",
+    "category": "Books & Games",
+    "website": "https://www.hermitagebooks.com/",
+    "email": "books@hermitagebooks.com",
+    "story": "Founded in 1973, the Hermitage Bookshop has become a distinctive destination for readers and collectors in Cherry Creek North. Behind its recognizable gold arch, the independent bookseller specializes in used hardcovers, collectible editions, rare and antiquarian books, with both fiction and nonfiction represented in its collection.",
+    "about": "https://www.hermitagebooks.com/about.php",
+    "contact": "https://www.hermitagebooks.com/about.php",
+    "mkt": null,
+    "location": "290 Fillmore Street, Denver",
+    "photo": {
+      "path": "assets/businesses/the-hermitage-bookshop-photo.webp",
+      "url": "https://hermitagebooks.cdn.bibliopolis.com/images/upload//carousel_1_1.png?auto=webp&v=1669172364",
+      "width": 1100,
+      "height": 339,
+      "source_page": "https://www.hermitagebooks.com/"
+    },
+    "logo": {
+      "url": "https://www.hermitagebooks.com/images/logo.png",
+      "source_page": "https://www.hermitagebooks.com/about.php",
+      "width": 781,
+      "height": 283,
+      "path": "assets/businesses/the-hermitage-bookshop-logo.webp"
+    },
+    "slug": "the-hermitage-bookshop"
+  },
+  {
+    "name": "Talia's Bakery",
+    "category": "Food & Drink",
+    "website": "https://taliasbakery.com/",
+    "email": "info@taliasbakery.com",
+    "story": "Talia and Daniel started baking challah for friends and neighbors from their Capitol Hill apartment in late 2023. Their evening baking venture grew into a Denver bakery selling at local farmers markets and supplying regional coffee shops and grocers. Alongside challah, the husband-and-wife team makes babkas, muffins, cookies and other small-batch baked goods.",
+    "about": "https://taliasbakery.com/about",
+    "contact": "https://taliasbakery.com/about",
+    "mkt": null,
+    "location": null,
+    "logo": {
+      "path": "assets/businesses/talias-bakery-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/669827e1455101528a90b649/261fe951-8c87-49db-979d-c98509bf52c8/talia+bakery+final+logo+png.png",
+      "width": 540,
+      "height": 540,
+      "source_page": "https://taliasbakery.com/"
+    },
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/669827e1455101528a90b649/1796352032964-S2Q11YEMBPNRTU9M5Z7O/image-asset.jpeg",
+      "source_page": "https://taliasbakery.com/",
+      "width": 825,
+      "height": 1100,
+      "path": "assets/businesses/talias-bakery-photo.webp"
+    },
+    "slug": "talias-bakery"
+  },
+  {
+    "name": "Mile Hi Cycles",
+    "category": "Professional Services",
+    "website": "https://milehicycles.com/",
+    "email": "info@milehicycles.com",
+    "story": "Chris Fanckboner brought his background as a downhill mountain bike racer and experienced bicycle mechanic into his own Denver bike shop. Mile Hi Cycles offers custom wheel builds, tune-ups, repairs and useful accessories, drawing on Chris's enthusiasm for cycling to help riders keep their bicycles in good working order.",
+    "about": "https://milehicycles.com/aboutus",
+    "contact": "https://milehicycles.com/aboutus",
+    "mkt": null,
+    "location": "600 S. Holly Street, Suite 109, Denver",
+    "logo": {
+      "path": "assets/businesses/mile-hi-cycles-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/63af9053ec808e1d6bab0517/0e191d62-97d7-4777-9993-51a699c32c08/Mile+Hi+Cycles.png?content-type=image%2Fpng",
+      "width": 471,
+      "height": 540,
+      "source_page": "https://milehicycles.com/"
+    },
+    "photo": {
+      "url": "https://images.squarespace-cdn.com/content/v1/63af9053ec808e1d6bab0517/1683606190106-1Q86BSY68AR71BMXDQNE/image-asset.jpeg",
+      "source_page": "https://milehicycles.com/aboutus",
+      "width": 897,
+      "height": 1100,
+      "path": "assets/businesses/mile-hi-cycles-photo.webp"
+    },
+    "slug": "mile-hi-cycles"
+  },
+  {
+    "name": "Tulip Gifts and Cards",
+    "category": "Shopping & Gifts",
+    "website": "https://tulipgiftsandcards.com/",
+    "email": "TulipGiftsandCards@gmail.com",
+    "story": "Tulip combines a neighborhood gift shop with a showcase for Colorado artists. Its collection brings together handcrafted jewelry, pottery, glasswork, prints, accessories and home goods, and the business also connects customers with local jewelry repair. Its focus is on the people who make each piece and the customers who appreciate original gifts.",
+    "about": "https://tulipgiftsandcards.com/",
+    "contact": "https://tulipgiftsandcards.com/",
+    "mkt": null,
+    "location": "2312 S. Colorado Boulevard, Denver",
+    "logo": {
+      "path": "assets/businesses/tulip-gifts-and-cards-logo.webp",
+      "url": "https://img1.wsimg.com/isteam/ip/004b90b4-488f-47e4-bba3-dbd67dd3cd4b/2016F4D5-3F6B-408B-A631-2BE686618A59.jpeg",
+      "width": 540,
+      "height": 417,
+      "source_page": "https://tulipgiftsandcards.com/"
+    },
+    "slug": "tulip-gifts-and-cards"
+  },
+  {
+    "name": "Invincible Vinyl",
+    "category": "Shopping & Gifts",
+    "website": "https://www.invinciblevinyl.com/",
+    "email": "invinciblevinyl@gmail.com",
+    "story": "Owner Dave built Invincible Vinyl around the pleasure of discovering music. The Denver record shop buys, sells and trades vinyl across genres, with CDs and cassettes also available. Collectors can browse a wide range of titles or arrange an appraisal for a larger record collection.",
+    "about": "https://www.invinciblevinyl.com/about/",
+    "contact": "https://www.invinciblevinyl.com/contact/",
+    "mkt": null,
+    "location": "99 Kalamath Street, Denver",
+    "logo": {
+      "path": "assets/businesses/invincible-vinyl-logo.webp",
+      "url": "https://www.invinciblevinyl.com/wp-content/uploads/2025/11/invincible-vinyl-logo.jpg",
+      "width": 535,
+      "height": 540,
+      "source_page": "https://www.invinciblevinyl.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/invincible-vinyl-photo.webp",
+      "url": "https://www.invinciblevinyl.com/wp-content/uploads/2026/01/IMG_4459-scaled-e1767912177786.jpeg",
+      "width": 1100,
+      "height": 1100,
+      "source_page": "https://www.invinciblevinyl.com/"
+    },
+    "slug": "invincible-vinyl"
+  },
+  {
+    "name": "A Blue Moon Floral",
+    "category": "Home & Garden",
+    "website": "https://www.bluemoonfloral.net/",
+    "email": "bluemoonfloral02@gmail.com",
+    "story": "A family-owned flower shop on Sixth Avenue, A Blue Moon Floral serves the Denver area with fresh arrangements and gifts. Its experienced floral designers prepare both contemporary and traditional designs, tailoring arrangements to celebrations, milestones and other occasions.",
+    "about": "https://www.bluemoonfloral.net/about-us",
+    "contact": "https://www.bluemoonfloral.net/about-us",
+    "mkt": null,
+    "location": "300 E. Sixth Avenue, Denver",
+    "slug": "a-blue-moon-floral"
+  },
+  {
+    "name": "Sonder Coffee & Tea",
+    "category": "Food & Drink",
+    "website": "https://sondercoffee.co/",
+    "email": "contact@sondercoffee.co",
+    "story": "Three friends founded Sonder Coffee & Tea in Denver in 2016 and began roasting their own beans the following year. Their independent cafés bring together small-batch coffee, loose-leaf teas and pastries sourced locally. Sonder has locations at Lugano and Colorado Center, offering a welcoming place to enjoy a carefully prepared drink.",
+    "about": "https://sondercoffee.co/",
+    "contact": "https://sondercoffee.co/contact/",
+    "mkt": null,
+    "location": "9731 E. Iliff Avenue and 2000 S. Colorado Boulevard, Denver",
+    "photo": {
+      "path": "assets/businesses/sonder-coffee-tea-photo.webp",
+      "url": "https://sondercoffee.co/app/uploads/2026/11/1G1A3445-683x1024.jpg?v=1795906301",
+      "width": 683,
+      "height": 1024,
+      "source_page": "https://sondercoffee.co/"
+    },
+    "slug": "sonder-coffee-tea"
+  },
+  {
+    "name": "Lowry Alterations",
+    "category": "Professional Services",
+    "website": "https://lowryalterations.com/",
+    "email": "info@lowryalterations.com",
+    "story": "This family-run business has served Denver customers for more than two decades, including over a decade in the Lowry neighborhood. Its work ranges from fitting formalwear and everyday clothing to repairs on shoes, leather and household items, helping customers keep using the pieces they already own.",
+    "about": "https://lowryalterations.com/",
+    "contact": "https://lowryalterations.com/",
+    "mkt": null,
+    "location": "200 Quebec Street, Building 300, Unit 107, Denver",
+    "logo": {
+      "path": "assets/businesses/lowry-alterations-logo.webp",
+      "url": "https://lowryalterations.com/wp-content/uploads/2015/06/Lowry-alterations-logo-dark.png",
+      "width": 328,
+      "height": 62,
+      "source_page": "https://lowryalterations.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/lowry-alterations-photo.webp",
+      "url": "https://lowryalterations.com/wp-content/uploads/2015/06/Slide1-v2.jpg",
+      "width": 1100,
+      "height": 401,
+      "source_page": "https://lowryalterations.com/"
+    },
+    "slug": "lowry-alterations"
+  },
+  {
+    "name": "99's Tailoring & Alterations",
+    "category": "Professional Services",
+    "website": "https://www.99standa.com/",
+    "email": "contact@99standa.com",
+    "story": "After more than twenty years developing professional tailoring skills, the owner opened an independent Denver shop in 2023. The business handles everyday hems, restoration of vintage clothing, bridal alterations and other fitting work, emphasizing careful garment construction and honest guidance.",
+    "about": "https://www.99standa.com/about/",
+    "contact": "https://www.99standa.com/about/",
+    "mkt": null,
+    "location": "1582 S. Parker Road, Suite 304, Denver",
+    "photo": {
+      "url": "https://99standa.com/img/ali-fitting.jpg?v=6929d4a6",
+      "source_page": "https://99standa.com/about/",
+      "width": 640,
+      "height": 760,
+      "path": "assets/businesses/99s-tailoring-alterations-photo.webp"
+    },
+    "slug": "99s-tailoring-alterations"
+  },
+  {
+    "name": "The Tailor's Studio",
+    "category": "Professional Services",
+    "website": "https://www.thetailorsstudio.com/",
+    "email": "hello@thetailorsstudio.com",
+    "story": "Nila Babaeva and Sophay Than bring a combined background of more than 43 years in tailoring, including work at Nordstrom. They continue the tradition of a Denver tailoring studio that has served the community for over 35 years, offering garment fitting, formalwear alterations, embroidery, repairs and shoe services.",
+    "about": "https://www.thetailorsstudio.com/",
+    "contact": "https://www.thetailorsstudio.com/",
+    "mkt": null,
+    "location": "3333 S. Tamarac Drive, Unit Q, Denver",
+    "logo": {
+      "path": "assets/businesses/the-tailors-studio-logo.webp",
+      "url": "https://www.thetailorsstudio.com/gallery/logo2.jpg?ts=1797192653",
+      "width": 540,
+      "height": 321,
+      "source_page": "https://www.thetailorsstudio.com/"
+    },
+    "photo": {
+      "path": "assets/businesses/the-tailors-studio-photo.webp",
+      "url": "https://www.thetailorsstudio.com/gallery_gen/9e9bc04f6d99c9449fdde6997c3097dd_fit.jpg",
+      "width": 1100,
+      "height": 578,
+      "source_page": "https://www.thetailorsstudio.com/"
+    },
+    "slug": "the-tailors-studio"
+  },
+  {
+    "name": "Middle State Coffee",
+    "category": "Food & Drink",
+    "website": "https://www.middlestatecoffee.com/",
+    "email": "info@middlestatecoffee.com",
+    "story": "The Middle State Coffee team shares an enthusiasm for discovering interesting coffees and preserving the characteristics of the farms and growers behind them. Its Denver roastery and café in the Baker neighborhood and smaller Highlands café serve specialty coffee alongside local baked goods and food. The roaster also works with wholesale partners and offers coffee education.",
+    "about": "https://www.middlestatecoffee.com/about",
+    "contact": "https://www.middlestatecoffee.com/contact",
+    "mkt": null,
+    "location": "212 N. Santa Fe Drive and 2622 W. 32nd Avenue, Denver",
+    "photo": {
+      "path": "assets/businesses/middle-state-coffee-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/582bdd2a5016e168ebdb99cd/d9ab7c95-1a42-472d-84b0-31e30b73eaeb/Screenshot+2026-07-28+at+2.42.36%E2%80%AFPM.png",
+      "width": 1100,
+      "height": 729,
+      "source_page": "https://www.middlestatecoffee.com/"
+    },
+    "slug": "middle-state-coffee"
+  },
+  {
+    "name": "Nanobliss",
+    "category": "Musicians & Bands",
+    "website": "https://www.nanobliss.band/",
+    "email": "booking@nanobliss.band",
+    "story": "Formed in Denver, Nanobliss draws on the alternative rock of the 1990s. The group combines textured guitar sounds with driving rhythms, atmospheric passages and melodic songwriting, balancing heavy riffs with quieter sonic spaces. The band's website offers its music and a booking contact.",
+    "about": "https://www.nanobliss.band/",
+    "contact": "https://www.nanobliss.band/",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "nanobliss"
+  },
+  {
+    "name": "West of Fennario",
+    "category": "Musicians & Bands",
+    "website": "https://westoffennario.com/",
+    "email": "booking@westoffennario.com",
+    "story": "Denver jam band West of Fennario blends the blues-influenced vocals of Sophie West with Jon Fain's neo-soul guitar approach. Their originals combine structured songs with live improvisation. They debuted with a single in 2025 and have performed at Colorado music venues and community festivals.",
+    "about": "https://westoffennario.com/epk",
+    "contact": "https://westoffennario.com/epk",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "photo": {
+      "path": "assets/businesses/west-of-fennario-photo.webp",
+      "url": "https://img1.wsimg.com/isteam/ip/5d01e6bc-ba96-427f-972f-feb3ff5b56a9/WOFLivePressPhoto.jpeg/:/rs=w:600,cg:true,m",
+      "source_page": "https://westoffennario.com/",
+      "width": 600,
+      "height": 400
+    },
+    "slug": "west-of-fennario"
+  },
+  {
+    "name": "SOLAR",
+    "category": "Musicians & Bands",
+    "website": "https://www.solartheband.com/",
+    "email": "contact@solartheband.com",
+    "story": "SOLAR emerged from Denver's alternative rock scene in the mid-2000s, playing its first show at the Little Bear Saloon in Evergreen in 2004. The band combines rock and pop influences with layered electric guitars, keyboards, bass and vocals. Its performances have taken it to Colorado festivals, venues and private events.",
+    "about": "https://www.solartheband.com/",
+    "contact": "https://www.solartheband.com/",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "solar"
+  },
+  {
+    "name": "Dragondeer",
+    "category": "Musicians & Bands",
+    "website": "https://www.dragondeer.com/",
+    "email": "info@dragondeer.com",
+    "story": "Denver-based Dragondeer brings psychedelic textures and improvisation to music rooted in blues and soul. The group's sound has attracted listeners at both independent clubs and roots music events. Its electronic press kit documents performances in Colorado and beyond.",
+    "about": "https://www.dragondeer.com/epk",
+    "contact": "https://www.dragondeer.com/epk",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "logo": {
+      "path": "assets/businesses/dragondeer-logo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/535d970ce4b055c269bfe023/1560359846587-A0UVGGAPH9YC1XJXQCVK/DragondeerLogo_Black.jpg?format=1500w",
+      "source_page": "https://www.dragondeer.com/",
+      "width": 540,
+      "height": 528
+    },
+    "photo": {
+      "path": "assets/businesses/dragondeer-photo.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/535d970ce4b055c269bfe023/1477361940922-YZS3FBZTUF5GE9DJAS7U/image-asset.jpeg",
+      "source_page": "https://www.dragondeer.com/epk",
+      "width": 1100,
+      "height": 714
+    },
+    "slug": "dragondeer"
+  },
+  {
+    "name": "Abstract Studio Denver – Lawrence Michael Fagen",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.abstractstudiodenver.com/",
+    "email": "artworks260@gmail.com",
+    "story": "After more than fifty years in accounting, Lawrence Michael Fagen took up painting in his seventies. Based in Denver and also working in Steamboat Springs, he draws inspiration from Clyfford Still and explores abstract, playful and spiritual subjects using color, pattern and expressive marks.",
+    "about": "https://www.abstractstudiodenver.com/about",
+    "contact": "https://www.abstractstudiodenver.com/about",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "abstract-studio-denver-lawrence-michael-fagen"
+  },
+  {
+    "name": "Kate Woestemeyer Hulburd",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://katehulburd.com/",
+    "email": "KLHulburd@gmail.com",
+    "story": "Kate grew up in Houston and has called Denver home since 2009. She began oil painting while studying art in France, then continued learning from Colorado artists and attending painting workshops. Her work reflects her travels and outdoor experiences throughout the American West, alongside an interest in decorative painting and interiors.",
+    "about": "https://katehulburd.com/about",
+    "contact": "https://katehulburd.com/about",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "kate-woestemeyer-hulburd"
+  },
+  {
+    "name": "Kelly Frappier Larson Art",
+    "category": "Arts, Crafts & Makers",
+    "website": "https://www.kellyfrappierlarson.com/",
+    "email": "Kelly@kellyfrappierlarson.com",
+    "story": "Kelly originally studied fashion design and knitwear before moving from Rhode Island to the Rocky Mountain region in 2016. Her Denver-based oil painting practice brings together outdoor exploration and fine art, translating her hikes and experiences in Western landscapes into original paintings and commissioned pieces.",
+    "about": "https://www.kellyfrappierlarson.com/about",
+    "contact": "https://www.kellyfrappierlarson.com/",
+    "mkt": null,
+    "location": "Denver, Colorado",
+    "slug": "kelly-frappier-larson-art"
+  }
+]
