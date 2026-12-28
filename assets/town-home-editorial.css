@@ -80,3 +80,51 @@
 .te-cove{width:100%;margin-left:0;box-shadow:0 0 0 100vmax #f7f4e9;clip-path:inset(0 -100vmax)}
 .te-cove-inner{width:min(1120px,100%)}
 @media(max-width:650px){.te-cove{box-shadow:none;clip-path:none}.te-cove-inner{width:90%}}
+
+
+/* Shared Loving Longmont editorial pattern for all town homepages. */
+.te-home .te-spotlight-text{background:linear-gradient(140deg,#0d5163,#092d43 68%);min-height:235px}
+.te-spotlight-text:after{background:none}
+.te-spotlight-text .te-spotlight-copy{position:absolute;top:auto;bottom:0;padding:clamp(20px,3vw,34px)}
+.te-spotlight-text .te-spotlight-copy h2{font-size:clamp(27px,3vw,40px)}
+.te-story-text{background:#eef8f8;border-left:4px solid #168b99;padding:clamp(20px,3vw,35px);min-height:240px}
+.te-story-text .te-story-copy h2{max-width:none}
+.te-story-copy p{margin:12px 0 0}
+.te-event-share{border-top:1px solid #dbe5e6;margin-top:10px}
+.te-event-undated{padding:12px 0}
+.te-shop-empty{background:linear-gradient(125deg,#103d51,#0b6671);color:white!important;min-height:220px;display:grid!important;place-items:center;text-align:center}
+.te-shop-placeholder{padding:30px 20px}
+.te-shop-placeholder span{display:block;font:bold clamp(28px,4.5vw,52px)/1.12 Georgia,serif;color:white}
+.te-shop-placeholder small{display:block!important;font:bold 12px Arial!important;color:#e7f1ed!important;text-transform:uppercase;letter-spacing:.18em}
+.te-shop-art img{object-fit:contain!important;background:#f5f9fa}
+.te-shop>a:not(.te-shop-empty) img{object-fit:contain!important;background:#f5f9fa}
+.te-card-text-media{display:grid;place-items:center;background:#e8f3f4;color:#0c5263;aspect-ratio:1.6;margin-bottom:12px;padding:16px;text-align:center;font:bold 13px/1.4 Arial}
+.te-makers-empty{padding:24px;background:#f6f9f9;border-radius:4px}
+.te-makers-empty p{max-width:60ch}
+.te-local-links{display:flex;gap:12px 30px;flex-wrap:wrap;justify-content:space-between;border-bottom:1px solid #dbe6e7;padding:14px 0 6px}
+.te-town-overlook{margin:0;min-width:0}
+.te-town-overlook img{width:100%;aspect-ratio:1.78;object-fit:cover;display:block}
+.te-town-overlook figcaption{font-size:11px;color:#465d69;padding-top:6px}
+.te-anchor{scroll-margin-top:180px}
+.te-home .te-maker h3{overflow-wrap:anywhere}
+.te-home .te-spotlight-copy h2{overflow-wrap:anywhere}
+@media(max-width:650px){.te-story-text{min-height:0}.te-shop-placeholder{padding:22px 14px}.te-shop-empty{min-height:170px}.te-spotlight-text{min-height:220px}.te-local-links{display:block}}
+
+/* Consistent navigation and masthead for the migrated town folders. */
+.town-editorial{background:#fff}
+.town-editorial .community-mast{box-shadow:0 8px 15px #062f5220}
+.town-editorial .te-folder-drop{position:relative;color:white;font:bold 14px Arial}
+.town-editorial .te-folder-drop summary{list-style:none;cursor:pointer;padding:14px 10px;white-space:nowrap}
+.town-editorial .te-folder-drop summary::-webkit-details-marker{display:none}
+.town-editorial .te-folder-drop summary:after{content:" ▾";font-size:11px}
+.town-editorial .te-folder-panel{position:absolute;top:100%;left:0;background:#092d43;min-width:210px;z-index:110;box-shadow:0 5px 14px #0003}
+.town-editorial .te-folder-panel a{display:block;padding:10px 15px;white-space:normal}
+.town-editorial .nav>a{padding:13px 10px;white-space:nowrap}
+.town-editorial .footer-links{grid-template-columns:repeat(6,minmax(0,1fr))}
+.town-editorial .footer .partners{grid-template-columns:repeat(5,minmax(0,1fr));text-align:center}
+.town-editorial .footer .partners a{border:0;padding:8px 3px;color:var(--accent)}
+.town-editorial .footer .partners a[href="https://lovingcolorado.org/"],.town-editorial .footer .partners a[href="https://lovinglongmont.com/"]{display:none}
+@media(min-width:1050px){.town-editorial .nav{flex-wrap:nowrap!important;gap:0;width:calc(100% - 24px)}}
+@media(min-width:641px) and (max-width:1049px){.town-editorial .nav{gap:0}.town-editorial .nav>a,.town-editorial .te-folder-drop summary{padding:10px 6px;font-size:12px}}
+@media(max-width:900px){.town-editorial .footer-links,.town-editorial .footer .partners{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.town-editorial .te-folder-panel{position:static;box-shadow:none}.town-editorial .te-folder-drop summary{padding:12px 15px}.town-editorial .footer-links,.town-editorial .footer .partners{grid-template-columns:repeat(2,minmax(0,1fr))}}

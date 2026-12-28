@@ -247,3 +247,8 @@ Date: 2026-12-21
 2026-12-28 — Durango shop now showcases its own mug and links to the existing custom cup request form. Web preview artwork and mockup are under `assets/town-mugs/`; print PNG is preserved separately. Use this same pattern when rolling out other town editorial pages; do not reuse another town's featured mug.
 
 2026-12-28 — Migrated Loving Denver and Loving Estes Park into `/denver/` and `/estes-park/`, preserving town-specific pages and their local assets. Old flat Colorado URLs and original GitHub Pages URLs receive page-specific permanent-intent static redirects (JavaScript + fallback); query strings and anchors are preserved. The previous statewide guide remains available within each folder. Keep Loving Longmont on its separate domain and avoid re-creating disconnected town repos or changing existing author profile URLs. Update canonical URLs, sitemap and town switching before activating redirects.
+
+
+
+## 2026-12-28 — Town editorial homepages
+All 368 identified town homepages now use the shared editorial stylesheet (367 converted, Durango already approved). Existing Longmont handoff and Denver/Estes Park legacy redirects are unchanged. Towns still lacking listings or artwork need incremental local research and actual print-ready designs; their homepage states explicitly request contributions/designs. Dedicated detail and profile pages remain intact. Static checks cover section presence, duplicate IDs and internal main-content routes; live browser checks are required after deployment.
