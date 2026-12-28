@@ -7092,10 +7092,10 @@
           "https://www.chipitapark.org/copy-of-history",
           "https://www.chipitapark.org/arts-crafts-fair"
         ],
-        "status": "Staged; live verification pending"
+        "status": "Live desktop: 1997 selected, 12 milestones, Google map 1348px immediately before footer."
       },
       "mugEvidence": {
-        "status": "Existing artwork preserved; matching illustrative mockup staged; print fit and proof pending",
+        "status": "Existing art preserved; matching mockup live at 1536px; print fit and proof pending",
         "artwork": "assets/town-mugs/chipita-park-cup-artwork.webp",
         "mockup": "assets/town-mugs/chipita-park-mug.webp",
         "printMasterLibrary": "libfile_28e28b5588388191ba529d9d6271db67",
@@ -7104,9 +7104,15 @@
         "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Staged, live QA pending",
+        "status": "Initial research pass published; desktop and direct HTTP checks passed; final QA pending",
+        "commit": "2d7f0eb8bdc50dc9c44d4b1320b73a7dfbda18b8",
         "newProfiles": 3,
-        "events": 4
+        "events": 4,
+        "httpRoutesAndAssets": 29,
+        "desktopPagesChecked": 9,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors 1",
+        "remaining": "29 direct routes/assets HTTP 200; nine desktop town/profile pages fit 1348px viewport with single-row navigation; LovingColorado.org masthead and shadow observed; home panorama 1800px, postcard 802px and matching mug 1536px loaded; community figure floats right at 480px, full-width prose on community and profiles; history timeline 1997 selected with 12 milestones, Google Maps 1348px immediately before footer; Travel & Outdoors filter one listing. Four verified nearby Cascade library events; Chipita Park Association 2027 dates not yet confirmed. Mobile visual QA, owner confirmation, authorized business-specific images/logos and print supplier fit/physical proof pending. Former B&B no longer operating omitted; nearby listings linked without duplicates."
       }
     },
     {

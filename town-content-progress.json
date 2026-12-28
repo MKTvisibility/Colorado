@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "chipita-park",
-  "completedResearchPasses": 60,
+  "next": "chivington",
+  "completedResearchPasses": 61,
   "towns": [
     {
       "town": "Agate",
@@ -1672,6 +1672,60 @@
       ],
       "published": "99541f49f8c72af90b427572b47ef52c057266b0",
       "followUp": "25 direct pages/assets HTTP 200; all 10 town/profile desktop pages at 1348px fit with single navigation row; masthead logo and shadow observed; 1600px monument/view photos, 635px moon photo and 1536px mug loaded. Directory category 12 returned 4 listings. Timeline 2025 button selected, eight milestones; Google map fills 1348px immediately before footer. Community photo floats right; community and profile prose max-width none. One confirmed dated 2027 event; pending other dates refer to official calendar. Mobile visual QA, business owner confirmation, authorized business-specific photos/logos, mug print-fit and physical proof pending. Local private operator listed; nearby Bayfield makers link direct without duplicates. Farm & Market operating status not verified, not published."
+    },
+    {
+      "town": "Chipita Park",
+      "status": "Initial researched pass published: three new profiles, community story, four nearby dated events, 12-milestone history and town-specific mug",
+      "story": "chipita-park-community.html#marcroft-hall-story",
+      "storySources": [
+        "https://www.chipitapark.org/copy-of-history",
+        "https://www.chipitapark.org/arts-crafts-fair"
+      ],
+      "historySources": [
+        "https://epc-assets.elpasoco.com/wp-content/uploads/sites/21/151020_FINAL-Ute-Pass-Master-Plan-Update-Compressed.pdf#page=23",
+        "https://www.utepasshs.org/product",
+        "https://coloradopostalhistorysociety.com/images/2023-2024/Encyclopedia_2/pdf/El%20Paso%20Ctyr.pdf#page=24",
+        "https://www.chipitapark.org/copy-of-history",
+        "https://www.chipitapark.org/arts-crafts-fair"
+      ],
+      "newProfiles": [
+        "profile-chipita-park-chipita-park-association.html",
+        "profile-chipita-park-forest-and-peak-retreats.html",
+        "profile-chipita-park-hidden-jules-antiques.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Chipita Park Association & Marcroft Hall",
+          "url": "https://www.chipitapark.org/",
+          "status": "Official public site and public email"
+        },
+        {
+          "name": "Forest & Peak Retreats — RiverHouse",
+          "url": "https://forestandpeakretreats.com/riverhouse-north/",
+          "status": "Official public site and public email"
+        },
+        {
+          "name": "HiddenJulesAntiques",
+          "url": "https://www.etsy.com/shop/HiddenJulesAntiques",
+          "status": "Owner-managed Etsy storefront; no public email verified"
+        }
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://ppld.librarymarket.com/events/week/2027/01/08",
+        "https://ppld.librarymarket.com/events/day/2027/01/15",
+        "https://ppld.librarymarket.com/event/packing-tape-postcards-591634",
+        "https://ppld.librarymarket.com/event/storytime-588192",
+        "https://www.chipitapark.org/cpa-events"
+      ],
+      "mugArtwork": "assets/town-mugs/chipita-park-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/chipita-park-mug.webp",
+      "printMasterLibrary": "libfile_28e28b5588388191ba529d9d6271db67",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Ute_Pass_CO_-_The_Lake_at_Green_Mountain_Falls_(NBY_429891).jpg"
+      ],
+      "published": "2d7f0eb8bdc50dc9c44d4b1320b73a7dfbda18b8",
+      "followUp": "29 direct routes/assets HTTP 200; nine desktop town/profile pages fit 1348px viewport with single-row navigation; LovingColorado.org masthead and shadow observed; home panorama 1800px, postcard 802px and matching mug 1536px loaded; community figure floats right at 480px, full-width prose on community and profiles; history timeline 1997 selected with 12 milestones, Google Maps 1348px immediately before footer; Travel & Outdoors filter one listing. Four verified nearby Cascade library events; Chipita Park Association 2027 dates not yet confirmed. Mobile visual QA, owner confirmation, authorized business-specific images/logos and print supplier fit/physical proof pending. Former B&B no longer operating omitted; nearby listings linked without duplicates."
     }
   ]
 }
