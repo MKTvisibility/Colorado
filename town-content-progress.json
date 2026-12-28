@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Antonito",
-  "completedResearchPasses": 7,
+  "next": "Arriba",
+  "completedResearchPasses": 9,
   "towns": [
     {
       "town": "Agate",
@@ -94,6 +94,28 @@
         "profile-almont-resort.html"
       ],
       "followUp": "Check existing directory listings, authorized business imagery and desktop/mobile rendering; confirm mug print source. "
+    },
+    {
+      "town": "Antonito",
+      "status": "Research pass: original source-backed story, licensed photo, dated official calendar entries, existing profile/contact review and local navigation updates; existing town mug retained",
+      "story": "antonito-community.html#railroad-volunteer-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://friendsofcumbrestoltec.org/work-session-volunteer-registration/"
+      ],
+      "newProfiles": [],
+      "followUp": "Dutch Mill Cafe official site not confirmed; Red Bear Haus indexed official site returned HTTP 502; confirm before adding site link. Verify all profile and attraction media rights, mobile QA and print artwork."
+    },
+    {
+      "town": "Arapahoe Basin",
+      "status": "Research pass: original source-backed story, licensed photo, dated official calendar entries, existing profile/contact review and local navigation updates; existing town mug retained",
+      "story": "arapahoe-basin-community.html#basin-sustainability-story",
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://www.arapahoebasin.com/events/"
+      ],
+      "newProfiles": [],
+      "followUp": "New Moon Cafe indexed official site returned HTTP 503; review. Nearby listings explicitly Keystone/Dillon; verify all profile and attraction media rights, mobile QA and print artwork."
     }
   ]
 }
