@@ -5661,7 +5661,135 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "campo-community.html#school-community",
+        "storySources": [
+          "https://www.campok12.org/home/about-us",
+          "https://www.campok12.org/athletics",
+          "https://www.bacacountyco.gov/towns/campo-colorado/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-campo-town-hall.html",
+            "source": "https://www.bacacountyco.gov/towns/campo-colorado/",
+            "kind": "Municipal services",
+            "independent": false,
+            "publicEmail": "townofcampo@yahoo.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-campo-school-district.html",
+            "source": "https://www.campok12.org/",
+            "kind": "Public school district",
+            "independent": false,
+            "publicEmail": null,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-campo-picture-canyon.html",
+            "source": "https://trails.colorado.gov/routes/5313",
+            "kind": "Public trails & cultural heritage",
+            "independent": false,
+            "publicEmail": null,
+            "httpsResponse": 200
+          }
+        ],
+        "businessResearch": {
+          "status": "No Campo-based independent business with verified secure own website and customer-facing contact confirmed. Do not invent profiles. Keep candidates for future owner confirmation.",
+          "candidates": [
+            {
+              "name": "Campo Cafe",
+              "source": "https://restaurantguru.com/Campo-Cafe-Campo-Colorado",
+              "reason": "Current directory reviews but linked website unrelated / not official."
+            },
+            {
+              "name": "Clarence's Truck Stop",
+              "source": "https://www.truckstopsandservices.com/location_details.php?id=10387",
+              "reason": "Third-party directory only, official website not confirmed."
+            },
+            {
+              "name": "Challenger Farms",
+              "source": "https://seasonaljobs.dol.gov/jobs/H-300-26344-422273",
+              "reason": "Official recruitment notice confirms activity, but no customer-facing official website; recruitment contact not repurposed."
+            },
+            {
+              "name": "Hinds Farm",
+              "source": "https://www.bbb.org/us/co/campo/profile/farm/hinds-farm-0785-1000001547",
+              "reason": "Third-party directory, no official website."
+            },
+            {
+              "name": "Dintada Canyon Ranch",
+              "source": "https://www.whereorg.com/dintada-canyon-ranch-inc-20502211",
+              "reason": "Third-party directory, no official site."
+            },
+            {
+              "name": "B & B Farmstead LLC and Farmstock LLC",
+              "reason": "Corporate registry references alone do not establish current customer-facing services."
+            }
+          ],
+          "regional": "Canyon Journeys official tour source linked on things-to-do; location clearly Pritchett area; no duplicate Campo profile."
+        },
+        "eventDatesVerified": 0,
+        "eventSources": [
+          "https://www.bacacountyco.gov/towns/campo-colorado/",
+          "https://www.bacacountyco.gov/events/list/",
+          "https://www.campok12.org/",
+          "https://www.campok12.org/school-board"
+        ],
+        "eventNote": "Regular council schedule published by county but individual date not confirmed; official calendars provided. No fictitious public events.",
+        "photographs": [
+          {
+            "path": "assets/towns/campo-town.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Campo,_Colorado.JPG",
+            "credit": "Jeffrey Beall, October 20, 2015",
+            "license": "CC BY 3.0"
+          },
+          {
+            "path": "assets/towns/campo-picture-canyon.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Picture_Canyon_(4120008303).jpg",
+            "credit": "Chris M Morris, November 9, 2009",
+            "license": "CC BY 2.0"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/campo-cup-artwork.webp",
+          "preview": "assets/town-mugs/campo-mug.png",
+          "originalLibraryFile": {
+            "name": "Campo Colorado High Plains and Picture Canyon.png",
+            "id": "libfile_110b9e4482c0819185766eddfea02c6d",
+            "pixelDimensions": "1122×1402",
+            "status": "Visually verified same artwork as website; original PNG available in Library. Native 300 ppi placement up to 3.74 × 4.67 inches; actual supplier template fit and physical proof still pending."
+          },
+          "status": "Existing original design preserved; matching illustrative generated mug preview. Made-to-order request only, no claim of inventory or production proof."
+        },
+        "status": "Staged; three public resource/attraction profiles, community story, historical timeline, official calendar and town mug; independent business verification and print proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1889",
+          "1912",
+          "1913",
+          "1930s",
+          "1946–50",
+          "2015",
+          "2020"
+        ],
+        "sources": [
+          "https://scholar.law.colorado.edu/session-laws-1861-1900/2210/",
+          "https://history.denverlibrary.org/sites/history/files/Place_Names_of_Colorado.pdf",
+          "https://www.bacacountyco.gov/community/baca-county-history/",
+          "https://www.cml.org/docs/default-source/municipal-directory/cml_directory_2024_5_20.pdf#page=50",
+          "https://www.uncovercolorado.com/towns/campo/",
+          "https://data.census.gov/all?g=1600000US0811645",
+          "https://trails.colorado.gov/routes/5313"
+        ],
+        "status": "Staged; municipal date discrepancy noted rather than asserted; actual live desktop/mobile map and layout pending."
+      }
     },
     {
       "town": "canon-city",
