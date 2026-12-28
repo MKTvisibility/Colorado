@@ -6641,17 +6641,21 @@
           "https://www.centennialco.gov/Government/About-Us/25-Year",
           "https://www.centennialco.gov/Government/Departments/Parks-Trails-Open-Spaces/Centennial-Center-Park"
         ],
-        "status": "Prepared; live QA pending"
+        "status": "Live; 2026 timeline selection works, map 1348px directly before footer"
       },
       "mugEvidence": {
         "artwork": "assets/town-mugs/centennial-cup-artwork.webp",
         "mockup": "assets/town-mugs/centennial-mug.webp",
-        "status": "Existing web artwork and illustrative mockup; supplier template and physical proof pending."
+        "status": "Matching illustrative mockup and original artwork HTTP 200. Supplier template and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Staged; live QA pending",
+        "status": "Initial research pass published; final QA pending",
+        "commit": "fcd22d96e2e351fb520de27b8fbb4f183c21114f",
         "newProfiles": 9,
-        "events": 6
+        "events": 6,
+        "directPages": 22,
+        "directImages": 4,
+        "desktop": "All six guides and tested confirmed and new profiles 1348px width, zero horizontal overflow; navigation 53.64px; LovingColorado.org branding/shadow; homepage 3 main images loaded; history timeline and full width map; community and things to do photo float right, paragraph width uncapped; directory 10 listings and category 1 filter shows 3; six dated events."
       }
     },
     {

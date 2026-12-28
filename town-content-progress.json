@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "centennial",
-  "completedResearchPasses": 53,
+  "next": "center",
+  "completedResearchPasses": 54,
   "towns": [
     {
       "town": "Agate",
@@ -1143,6 +1143,97 @@
       ],
       "published": "e0a8a5560ef565355021b30b6a6f89373def872b",
       "followUp": "Business-specific authorized logo/photos for new businesses and full mobile/secondary profile checks pending. Hintercraft direct official home returned HTTP 200 and public email; location from public listing. Red Mountain Ranches official HTTPS 503, omitted pending confirmation. Existing original mug artwork 1122×1402 web preview, verify source print file and supplier fit; generated mockup illustrative, physical proof pending. Photo credits may need smaller styling."
+    },
+    {
+      "town": "Centennial",
+      "status": "Initial research pass published; preserve confirmed Nissy Locksmith profile, added nine profiles, history, events, mug preview and local story",
+      "story": "centennial-community.html#founding-story",
+      "storySources": [
+        "https://www.centennialco.gov/Government/About-Us/History",
+        "https://www.centennialco.gov/Government/About-Us/25-Year",
+        "https://www.centennialco.gov/Government/Departments/Parks-Trails-Open-Spaces/Centennial-Center-Park"
+      ],
+      "historySources": [
+        "https://www.centennialco.gov/Government/About-Us/History",
+        "https://www.centennialco.gov/Government/About-Us/Milestones",
+        "https://www.centennialco.gov/Government/About-Us/25-Year",
+        "https://www.centennialco.gov/Government/Departments/Parks-Trails-Open-Spaces/Centennial-Center-Park"
+      ],
+      "newProfiles": [
+        "profile-centennial-artworks-southglenn.html",
+        "profile-centennial-jj-ceramics.html",
+        "profile-centennial-thread-and-bloom.html",
+        "profile-centennial-fox-and-fable.html",
+        "profile-centennial-wholesome-loaf.html",
+        "profile-centennial-303-coffee-co.html",
+        "profile-centennial-sosu-artist-collective.html",
+        "profile-centennial-southglenn-library.html",
+        "profile-centennial-castlewood-library.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "ARTWORKS at SouthGlenn",
+          "url": "https://www.artworkssouthglenn.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "JJ Ceramics",
+          "url": "https://www.jjceramicsco.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Thread & Bloom Embroidery",
+          "url": "https://www.threadandbloomco.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Fox & Fable",
+          "url": "https://foxandfable.us/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Wholesome Loaf Bakery",
+          "url": "https://www.wholesomeloafbakery.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "303 Coffee Co",
+          "url": "https://www.303coffeeco.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "SoSu Artist Collective",
+          "url": "https://julievinceletteart.com/sosu-artists-collective",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Southglenn Library",
+          "url": "https://arapahoelibraries.org/locations/SG/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Castlewood Library",
+          "url": "https://arapahoelibraries.org/locations/CW/",
+          "status": "HTTP 200"
+        }
+      ],
+      "eventDatesVerified": 6,
+      "eventSources": [
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6ae4bd7396ec3a003ade10c5",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b2aad7f3c44772f5f580800",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6ae4bd669dbc2b002c9223a8",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eef85821b6e002c0d6a35",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eef7abc2a2300335247d7",
+        "https://www.centennialrotaryclub.org/CalendarItem/Details?CalendarItemId=05f08c37-1e87-4dc3-96f1-a348da7dbdc0&End=2027-01-30&Start=2027-01-30"
+      ],
+      "mugArtwork": "assets/town-mugs/centennial-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/centennial-mug.webp",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Centennial,_Colorado.JPG",
+        "https://commons.wikimedia.org/wiki/File:High_Line_2170.jpg"
+      ],
+      "published": "fcd22d96e2e351fb520de27b8fbb4f183c21114f",
+      "followUp": "Full mobile and remaining new profile visual QA pending; business-specific approved imagery and logo sourcing pending. Existing 1122×1402 web artwork; production-template sizing and physical proof pending."
     }
   ]
 }
