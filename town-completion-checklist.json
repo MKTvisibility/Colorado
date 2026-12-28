@@ -6492,7 +6492,47 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": "town-content-progress.json",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1871",
+          "1874",
+          "1875",
+          "1936",
+          "1970",
+          "1974",
+          "1994",
+          "1996",
+          "1997",
+          "2026"
+        ],
+        "sources": [
+          "https://www.crgov.com/2237/Town-History",
+          "https://www.castlerockhistoricalsociety.org/the-museum/",
+          "https://www.crgov.com/2548/The-Star",
+          "https://www.castlerockhistoricalsociety.org/about-us/"
+        ],
+        "status": "Prepared source-backed history timeline and museum photo; live test pending."
+      },
+      "mugEvidence": {
+        "mockup": "castle-rock-cup.webp",
+        "product": "https://mkt-colorado.printify.me/product/35018592",
+        "libraryArtworkCandidates": [
+          "libfile_94d58a1688fc81919f1c2331732f04fd",
+          "libfile_84508357d3e8819193265e4cb350ed9d",
+          "libfile_4e0febba36dc819187af6edcde068a8b"
+        ],
+        "libraryMockup": "libfile_44f69106d29481918ce4d63eeb94a2a4",
+        "status": "Existing product URL HTTP 200 and existing saved artwork candidates; match exact supplier print template and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Prepared research pass; live checks pending",
+        "newProfiles": 4,
+        "events": 4
+      }
     },
     {
       "town": "cedaredge",
