@@ -6619,7 +6619,40 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1998",
+          "2000",
+          "2001",
+          "2006",
+          "2008",
+          "2010",
+          "2012",
+          "2013",
+          "2014",
+          "2026"
+        ],
+        "sources": [
+          "https://www.centennialco.gov/Government/About-Us/History",
+          "https://www.centennialco.gov/Government/About-Us/Milestones",
+          "https://www.centennialco.gov/Government/About-Us/25-Year",
+          "https://www.centennialco.gov/Government/Departments/Parks-Trails-Open-Spaces/Centennial-Center-Park"
+        ],
+        "status": "Prepared; live QA pending"
+      },
+      "mugEvidence": {
+        "artwork": "assets/town-mugs/centennial-cup-artwork.webp",
+        "mockup": "assets/town-mugs/centennial-mug.webp",
+        "status": "Existing web artwork and illustrative mockup; supplier template and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Staged; live QA pending",
+        "newProfiles": 9,
+        "events": 6
+      }
     },
     {
       "town": "center",
