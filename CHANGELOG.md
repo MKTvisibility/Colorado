@@ -243,3 +243,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Use the verified shared MKT Visibility contact form on Loving Colorado, with source identification and fallback. Previous Tally form remains published.
 
 2026-12-28 — Updated Michelle Skolyak's author introduction portrait to use its natural tall proportions and moved the existing Open Theory Cove promotion into the sixth collection card. Retained all five books, original images and links.
+
+
+## 2026-12-28 — Durango editorial town-home pilot
+- Matched Loving Longmont’s editorial homepage section order using an opt-in town stylesheet, with a local business spotlight, existing author story, verified events, statewide shop, maker cards, CoveScapes and a free profile CTA. Added four researched independent Durango listings with official-site photos and contact information, directory and statewide search links. No confirmation badges assigned to new listings. Other town homepages unchanged. Durango-specific merchandise not listed in the current shop, so the statewide collection is linked.

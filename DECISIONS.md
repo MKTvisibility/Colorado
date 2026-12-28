@@ -49,3 +49,7 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 
 2026-12-26 — Town directory photo-card categories now span the directory and display up to three cards per desktop row, two on tablets, and one on narrow screens; existing filtering and text-only category layouts preserved.
+
+
+## 2026-12-28 — Town editorial homepage pattern
+- Use Loving Longmont’s homepage order for town editorial homepages, with opt-in `assets/town-home-editorial.css` and verified town-specific content. Do not populate absent categories, events, merchandise or confirmation badges with invented information. Durango is the first pilot.
