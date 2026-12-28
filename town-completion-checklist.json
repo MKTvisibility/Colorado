@@ -7024,10 +7024,10 @@
           "https://www.achp.gov/preserve-america/stewards/chimney-rock-interpretive-association",
           "https://darksky.org/places/chimney-rock-national-monument/"
         ],
-        "status": "Sourced editorial history staged; live desktop and mobile pending"
+        "status": "Live desktop: eight milestones, 2025 selected and Google map full 1348px directly before footer; mobile pending"
       },
       "mugEvidence": {
-        "status": "Existing original artwork preserved; illustrative matching mockup staged. Print template fit and proof pending",
+        "status": "Existing art preserved; matching mockup loaded 1536px; print fit and proof pending",
         "artwork": "assets/town-mugs/chimney-rock-cup-artwork.webp",
         "mockup": "assets/town-mugs/chimney-rock-mug.webp",
         "printMasterLibrary": "libfile_457898018b488191a679533921701273",
@@ -7036,11 +7036,16 @@
         "note": "Native print dimensions approximately 3.74 × 4.67 inches. Not a precise archaeological reconstruction."
       },
       "partialDeployment": {
-        "status": "Initial content staged; needs live verification",
+        "status": "Initial research pass published; desktop and direct HTTP QA passed; full verification pending",
+        "commit": "99541f49f8c72af90b427572b47ef52c057266b0",
         "newProfiles": 3,
         "updatedProfiles": 1,
         "events": 1,
-        "remaining": "Mobile QA, owner confirmation and authorized business photography, mug print fit and physical proof. Nearby makers are explicitly in Bayfield, not duplicate profiles."
+        "httpRoutesAndAssets": 25,
+        "desktopPagesChecked": 10,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors 4",
+        "remaining": "25 direct pages/assets HTTP 200; all 10 town/profile desktop pages at 1348px fit with single navigation row; masthead logo and shadow observed; 1600px monument/view photos, 635px moon photo and 1536px mug loaded. Directory category 12 returned 4 listings. Timeline 2025 button selected, eight milestones; Google map fills 1348px immediately before footer. Community photo floats right; community and profile prose max-width none. One confirmed dated 2027 event; pending other dates refer to official calendar. Mobile visual QA, business owner confirmation, authorized business-specific photos/logos, mug print-fit and physical proof pending. Local private operator listed; nearby Bayfield makers link direct without duplicates. Farm & Market operating status not verified, not published."
       }
     },
     {

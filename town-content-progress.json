@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "chimney-rock",
-  "completedResearchPasses": 59,
+  "next": "chipita-park",
+  "completedResearchPasses": 60,
   "towns": [
     {
       "town": "Agate",
@@ -1611,6 +1611,67 @@
       ],
       "published": "6a7343ec2692bd064f7688e6f829f8683cf2c160",
       "followUp": "25 direct pages and assets HTTP 200; all 13 town/profile desktop pages at 1348px have no horizontal overflow; single navigation row, homepage masthead shadow and LovingColorado.org logo; 3 home and 9 calendar events; 1600px jail/aerial photos and 1536px mug loaded; directory categories Home & Garden and Travel & Outdoors each returned 2; timeline 1946 button selected; Google Maps iframe full 1348px immediately before footer; community story image floats right and prose max-width none, profile prose max-width none. Mobile visual QA, owner confirmation, authorized business-specific images and logos, official websites for three storefront/service listings and mug print fit/physical proof remain. Coffee storefront not currently accessible; Silver Bead and bakery identity require verification; not published. Existing print artwork preserved; tiny railroad sign needs supplier preflight."
+    },
+    {
+      "town": "Chimney Rock",
+      "status": "Initial research pass published: three new local-area profiles, one updated monument profile, two stories, one confirmed event and official calendar, history and matching mug mockup",
+      "story": "chimney-rock-community.html#dark-skies-story",
+      "storySources": [
+        "https://darksky.org/places/chimney-rock-national-monument/",
+        "https://www.achp.gov/preserve-america/stewards/chimney-rock-interpretive-association"
+      ],
+      "historySources": [
+        "https://www.chimneyrockco.org/puebloan-resources/modern-crono/",
+        "https://www.govinfo.gov/content/pkg/FR-2012-09-27/pdf/2012-23863.pdf#page=1",
+        "https://www.achp.gov/preserve-america/stewards/chimney-rock-interpretive-association",
+        "https://darksky.org/places/chimney-rock-national-monument/"
+      ],
+      "newProfiles": [
+        "profile-chimney-rock-piedra-river-outpost.html",
+        "profile-chimney-rock-ute-campground.html",
+        "profile-chimney-rock-lower-piedra-campground.html"
+      ],
+      "updatedProfiles": [
+        "profile-chimney-rock-national-monument.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Chimney Rock National Monument",
+          "url": "https://www.chimneyrockco.org/",
+          "status": "Official visitor information; public attraction"
+        },
+        {
+          "name": "Piedra River Outpost",
+          "url": "https://piedrariveroutpost.com/",
+          "status": "Official site and public email/phone located"
+        },
+        {
+          "name": "Ute Campground",
+          "url": "https://www.recreation.gov/camping/campgrounds/235764",
+          "status": "Official visitor information; public attraction"
+        },
+        {
+          "name": "Lower Piedra Campground",
+          "url": "https://rockymountainrec.com/sanjuannational/listing/lower-piedra",
+          "status": "Official visitor information; public attraction"
+        }
+      ],
+      "eventDatesVerified": 1,
+      "eventSources": [
+        "https://www.chimneyrockco.org/programs-tours/",
+        "https://www.chimneyrockco.org/puebloan-resources/lecture-series/",
+        "https://www.chimneyrockco.org/sunrise-at-chimney-rock-tour/"
+      ],
+      "mugArtwork": "assets/town-mugs/chimney-rock-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/chimney-rock-mug.webp",
+      "printMasterLibrary": "libfile_457898018b488191a679533921701273",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Chimney_Rock_National_Monument.JPG",
+        "https://commons.wikimedia.org/wiki/File:Chimney_Rock_Colorado.jpg",
+        "https://commons.wikimedia.org/wiki/File:View_of_Chimney_Rock_Colorado.JPG"
+      ],
+      "published": "99541f49f8c72af90b427572b47ef52c057266b0",
+      "followUp": "25 direct pages/assets HTTP 200; all 10 town/profile desktop pages at 1348px fit with single navigation row; masthead logo and shadow observed; 1600px monument/view photos, 635px moon photo and 1536px mug loaded. Directory category 12 returned 4 listings. Timeline 2025 button selected, eight milestones; Google map fills 1348px immediately before footer. Community photo floats right; community and profile prose max-width none. One confirmed dated 2027 event; pending other dates refer to official calendar. Mobile visual QA, business owner confirmation, authorized business-specific photos/logos, mug print-fit and physical proof pending. Local private operator listed; nearby Bayfield makers link direct without duplicates. Farm & Market operating status not verified, not published."
     }
   ]
 }
