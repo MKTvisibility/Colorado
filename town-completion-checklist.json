@@ -7067,7 +7067,47 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1860s",
+          "1888",
+          "1890",
+          "1899",
+          "1927",
+          "1934–35",
+          "1941",
+          "1946",
+          "1949",
+          "1962",
+          "1997",
+          "2026"
+        ],
+        "sources": [
+          "https://epc-assets.elpasoco.com/wp-content/uploads/sites/21/151020_FINAL-Ute-Pass-Master-Plan-Update-Compressed.pdf#page=23",
+          "https://www.utepasshs.org/product",
+          "https://coloradopostalhistorysociety.com/images/2023-2024/Encyclopedia_2/pdf/El%20Paso%20Ctyr.pdf#page=24",
+          "https://www.chipitapark.org/copy-of-history",
+          "https://www.chipitapark.org/arts-crafts-fair"
+        ],
+        "status": "Staged; live verification pending"
+      },
+      "mugEvidence": {
+        "status": "Existing artwork preserved; matching illustrative mockup staged; print fit and proof pending",
+        "artwork": "assets/town-mugs/chipita-park-cup-artwork.webp",
+        "mockup": "assets/town-mugs/chipita-park-mug.webp",
+        "printMasterLibrary": "libfile_28e28b5588388191ba529d9d6271db67",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Staged, live QA pending",
+        "newProfiles": 3,
+        "events": 4
+      }
     },
     {
       "town": "chivington",
