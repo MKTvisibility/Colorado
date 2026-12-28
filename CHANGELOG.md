@@ -279,3 +279,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28: Point legacy town/profile and search links at confirmed direct destinations; preserve legacy redirects for previously shared URLs.
 
 - 2026-12-28 — Comprehensive Loving Colorado town completion checklist: `town-completion-checklist.json` tracks all 368 town homepages, subpages, directory profiles, navigation, artwork, source verification and live QA. Research-pass status remains distinct from full completion. Loving Longmont is the read-only design reference.
+
+- 2026-12-28 — Use full available content width for town subpage introductions and article paragraphs. Float editorial history-story figures beside the prose at desktop sizes and stack them at narrow widths, retaining captions and intentional card/hero layouts.

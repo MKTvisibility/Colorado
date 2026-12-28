@@ -23,7 +23,8 @@
     "business profiles, official HTTPS/contact, no duplicates and no hours",
     "town mug artwork and accurate mockup",
     "direct links and metadata",
-    "deployed live-page QA"
+    "deployed live-page QA",
+    "full-width prose and appropriate image wrapping (desktop), stacked mobile articles"
   ],
   "completionRule": "All checks verified or evidenced not-applicable for each town; independent final deployment and audit required. File existence is not a layout or content verification.",
   "townCount": 368,
