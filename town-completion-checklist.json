@@ -6802,7 +6802,39 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "partial",
+      "historyEditorialEvidence": {
+        "status": "staged",
+        "timelineMilestones": 10,
+        "sources": [
+          "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/195498",
+          "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111924internet.pdf#page=188",
+          "https://history.denverlibrary.org/sites/history/files/JW_Directory.pdf#page=1123",
+          "https://gameo.org/index.php?title=East_Holbrook_Mennonite_Church_%28Cheraw%2C_Colorado%2C_USA%29",
+          "https://gameo.org/index.php?title=Emmanuel_Mennonite_Church_%28La_Junta%2C_Colorado%2C_USA%29"
+        ],
+        "map": "History template includes shared map injection; live QA required"
+      },
+      "mugEvidence": {
+        "status": "staged",
+        "artwork": "assets/town-mugs/cheraw-cup-artwork.webp",
+        "mockup": "assets/town-mugs/cheraw-mug.webp",
+        "printMasterLibrary": "libfile_6fb3a94a77d881918c53e08bd05d8325",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native print size 3.74 × 4.67 inches; supplier template fit/physical proof not verified"
+      },
+      "partialDeployment": {
+        "status": "staged",
+        "newProfiles": [
+          "profile-cheraw-frontier-diner.html",
+          "profile-cheraw-collins-family-farms.html",
+          "profile-cheraw-phillips-communications.html"
+        ],
+        "events": 5,
+        "reviewDate": "2026-12-28",
+        "note": "Live, mobile, authorized business imagery and print fit QA outstanding"
+      }
     },
     {
       "town": "cherry-hills-village",
