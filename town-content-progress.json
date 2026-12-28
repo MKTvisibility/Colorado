@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "burlington",
-  "completedResearchPasses": 42,
+  "next": "byers",
+  "completedResearchPasses": 43,
   "towns": [
     {
       "town": "Agate",
@@ -759,6 +759,26 @@
       "mug": "assets/buford-mug-preview.png",
       "artwork": "assets/town-mugs/buford-cup-artwork.webp",
       "followUp": "Verify actual desktop/mobile navigation and maps, direct external HTTP, authorized business images, local event dates and production-template fit."
+    },
+    {
+      "town": "Burlington",
+      "status": "Research pass published; story, two dated events, 3 new profiles and 16 retained, 17 milestones, 4 licensed photographs, original town artwork and mockup. Desktop history and map tested; additional verification pending.",
+      "story": "burlington-community.html#carousel-story",
+      "newProfiles": [
+        "profile-burlington-artisan-roots-together.html",
+        "profile-burlington-williams-floral-garden-gifts.html",
+        "profile-burlington-public-library.html"
+      ],
+      "eventDatesVerified": 2,
+      "eventSources": [
+        "https://www.oldtownburlington.com/",
+        "https://www.kitcarsoncountycarousel.com/",
+        "https://www.burlingtoncolo.com/160/Library",
+        "https://www.burlingtoncochamber.com/events/"
+      ],
+      "mug": "assets/burlington-mug-preview.png",
+      "artwork": "Burlington Colorado Watercolor Postcard.png",
+      "followUp": "Verify all desktop/mobile layouts after menu correction; existing profiles' official links, photo rights and mug print fit."
     }
   ]
 }

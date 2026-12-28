@@ -5131,7 +5131,149 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "burlington-community.html#carousel-story",
+        "storySources": [
+          "https://www.burlingtoncolo.com/110/City-History",
+          "https://www.kitcarsoncountycarousel.com/history/purchase-carousel",
+          "https://www.kitcarsoncountycarousel.com/history/restoration-process",
+          "https://www.oldtownburlington.com/explore-old-town/",
+          "https://courthouses.co/us-states/states-a-g/colorado-2/kit-carson-county/",
+          "https://sah-archipedia.org/buildings/CO-01-KC01"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-burlington-artisan-roots-together.html",
+            "source": "https://www.artisanrootstogether.com/",
+            "publicEmail": "Lynette@artisanrootstogether.com",
+            "kind": "Art studios & classes",
+            "independent": true
+          },
+          {
+            "path": "profile-burlington-williams-floral-garden-gifts.html",
+            "source": "https://williamsfloralgarden.com/",
+            "publicEmail": "debra@williamsfreshfloral.com",
+            "kind": "Florists & gifts",
+            "independent": true
+          },
+          {
+            "path": "profile-burlington-public-library.html",
+            "source": "https://www.burlingtoncolo.com/160/Library",
+            "publicEmail": "nick.mccarty-daniels@burlingtoncolo.com",
+            "kind": "Libraries & archives",
+            "independent": false
+          }
+        ],
+        "existingProfiles": 16,
+        "eventDatesVerified": 2,
+        "eventSources": [
+          "https://www.oldtownburlington.com/",
+          "https://www.kitcarsoncountycarousel.com/",
+          "https://www.burlingtoncolo.com/160/Library",
+          "https://www.burlingtoncochamber.com/events/"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/burlington-carousel-lion.jpg",
+            "credit": "Meanolduglyogre, August 2, 2021",
+            "source": "https://commons.wikimedia.org/wiki/File:Lion_with_cherubs.jpg",
+            "license": "CC BY-SA 4.0",
+            "changes": "Resized Commons preview"
+          },
+          {
+            "path": "assets/towns/burlington-courthouse.jpg",
+            "credit": "Jeffrey Beall, September 19, 2019",
+            "source": "https://commons.wikimedia.org/wiki/File:Kit_Carson_County_Courthouse_.JPG",
+            "license": "CC BY 4.0",
+            "changes": "Resized Commons preview"
+          },
+          {
+            "path": "assets/towns/burlington-carousel-building.jpg",
+            "credit": "Jeffrey Beall, September 19, 2019",
+            "source": "https://commons.wikimedia.org/wiki/File:Elitch_Gardens_Carousel_2019.JPG",
+            "license": "CC BY 4.0",
+            "changes": "Resized Commons preview"
+          },
+          {
+            "path": "assets/towns/burlington-downtown.jpg",
+            "credit": "Ken Lund, May 16, 2014",
+            "source": "https://commons.wikimedia.org/wiki/File:Burlington,_Colorado_(14180631106).jpg",
+            "license": "CC BY-SA 2.0",
+            "changes": "Resized Commons preview"
+          }
+        ],
+        "mug": {
+          "artwork": "Burlington Colorado Watercolor Postcard.png",
+          "preview": "assets/burlington-mug-preview.png",
+          "status": "Existing artwork and generated illustrative mockup; original print-template fit pending."
+        },
+        "status": "Six town pages and three new profiles published; 16 existing profiles preserved. Two dated events and official calendars. Four licensed local photographs; existing business imagery licensing and official contact verification pending.",
+        "partialDeployment": {
+          "commit": "d324e37d06d5366999881b94eccacced22606fe4",
+          "actions": [
+            {
+              "name": "Enforce external link policy",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1888",
+          "1889",
+          "1890",
+          "1905",
+          "1907",
+          "1909",
+          "1911",
+          "1915",
+          "1921",
+          "1928",
+          "1937",
+          "1949–1950",
+          "1977",
+          "1979",
+          "1987",
+          "1988",
+          "2001"
+        ],
+        "sources": [
+          "https://www.burlingtoncolo.com/110/City-History",
+          "https://www.kitcarsoncountycarousel.com/history/purchase-carousel",
+          "https://www.kitcarsoncountycarousel.com/history/restoration-process",
+          "https://www.oldtownburlington.com/explore-old-town/",
+          "https://courthouses.co/us-states/states-a-g/colorado-2/kit-carson-county/",
+          "https://sah-archipedia.org/buildings/CO-01-KC01"
+        ],
+        "status": "Live desktop visually confirmed timeline controls work (clicked 2001), mug sidebar and photo cards, full-width embedded Google map directly above footer loaded. Old subpage navigation detected; consistent home navigation and town footer staged for update. Mobile pending."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "sourceQA": {
+          "localReferencesResolved": true,
+          "canonicalCorrect": true,
+          "profiles": 19,
+          "newProfiles": 3,
+          "localEvents": 2,
+          "licensedPhotos": 4,
+          "timelineMilestones": 17,
+          "matchingMug": true
+        },
+        "pending": [
+          "Mobile QA, desktop layout checks on all pages after nav fix, direct external HTTP/source verification of existing profiles, business photos permissions, print fit."
+        ]
+      }
     },
     {
       "town": "byers",
