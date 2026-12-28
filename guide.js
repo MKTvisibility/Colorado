@@ -56,7 +56,7 @@ const render=()=>{
 })()
 
 /* History guides: full-bleed town map directly before the footer; no paid API. */
-(()=>{
+;(()=>{
  const path=location.pathname;
  if(!/\/[^/]+-history\.html$/.test(path)||/\/profile-/.test(path))return;
  const main=document.querySelector('main'),footer=document.querySelector('footer');
