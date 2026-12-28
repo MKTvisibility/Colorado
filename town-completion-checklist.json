@@ -7264,7 +7264,45 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1890",
+          "1906–1908",
+          "1909",
+          "1982",
+          "1983",
+          "2023",
+          "2024"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0004-0006-0002",
+          "https://sah-archipedia.org/buildings/CO-01-ME15",
+          "https://museumsofwesternco.org/cross-orchards/",
+          "https://npgallery.nps.gov/GetAsset/9ea64ad8-c038-4089-877b-9ee067e2ad9d",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/83001325",
+          "https://mesacountylibraries.org/aboutus/history/",
+          "https://www.coloradomesa.edu/now/2024/06/pioneering-together.html"
+        ],
+        "status": "Source-authored history timeline; deployment and interaction QA pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork preserved; matching mockup prepared; supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/clifton-cup-artwork.webp",
+        "mockup": "assets/town-mugs/clifton-mug.webp",
+        "printMasterLibrary": "libfile_39a3613ff4788191a7b0dfa6b3044175",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Researched pass prepared; live and final QA pending",
+        "newProfiles": 8,
+        "events": 5,
+        "remaining": "Desktop/mobile verification, business photo permissions, operator confirmation and supplier proof pending."
+      }
     },
     {
       "town": "climax",
