@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "carbondale",
-  "completedResearchPasses": 48,
+  "next": "cascade",
+  "completedResearchPasses": 49,
   "towns": [
     {
       "town": "Agate",
@@ -886,6 +886,31 @@
       "mug": "assets/town-mugs/carbonate-mug.webp",
       "artwork": "assets/town-mugs/carbonate-cup-artwork.webp",
       "followUp": "Mobile and secondary page visual review, print template fit and physical proof, map tiles. No public site access, businesses or events fabricated."
+    },
+    {
+      "town": "Carbondale",
+      "status": "Research pass published; sixteen guide and profile pages and four image assets verified direct HTTP 200; five new independent listings, three community organizations, two existing independent makers preserved, three dated events.",
+      "story": "carbondale-community.html#artway-story",
+      "newProfiles": [
+        "profile-carbondale-denev-designs.html",
+        "profile-carbondale-main-street-gallery.html",
+        "profile-carbondale-white-river-books.html",
+        "profile-carbondale-bonfire-coffee.html",
+        "profile-carbondale-crow-and-key.html",
+        "profile-carbondale-clay-center.html",
+        "profile-carbondale-carbondale-arts.html",
+        "profile-carbondale-historical-society.html"
+      ],
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.carbondalearts.com/upcoming-events/january-first-friday",
+        "https://www.carbondalearts.com/gallery/",
+        "https://www.carbondalearts.com/fashion-show",
+        "https://www.carbondalearts.com/calendar"
+      ],
+      "mug": "assets/town-mugs/carbondale-mug.webp",
+      "artwork": "assets/town-mugs/carbondale-cup-artwork.webp",
+      "followUp": "Mobile navigation and full visual review of all secondary pages, approved business photos, physical mug production-template fit and proof."
     }
   ]
 }

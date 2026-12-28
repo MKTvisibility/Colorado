@@ -6086,7 +6086,7 @@
       "status": "pending",
       "researchEvidence": {
         "date": "2026-12-28",
-        "status": "Staged: 5 new independent businesses, three community organizations, two prior independent artist profiles preserved, three dated events, source-backed ARTway story, matching mug mockup; awaiting deployment.",
+        "status": "Published research pass; 16 guide and profile routes and four image assets direct HTTP 200. Five new independent businesses, three organizations, two preserved independent makers, three dated events and ARTway story. Full completion remains pending.",
         "story": "carbondale-community.html#artway-story",
         "storySources": [
           "https://www.carbondalearts.com/the-artway-1",
@@ -6218,7 +6218,20 @@
           "https://www.carbondalearts.com/ccd",
           "https://www.rfta.com/trail-information/"
         ],
-        "status": "Staged; verify desktop timeline and history map."
+        "status": "Verified desktop: 13 milestone buttons; clicked 1909 successfully; Google map iframe 1348px, directly before footer; no horizontal overflow."
+      },
+      "partialDeployment": {
+        "commit": "f657ad077680c62baadebcedae14f484e71fe449",
+        "pages": "Live verified",
+        "externalLinkPolicy": "success",
+        "verifiedRoutes": 20,
+        "verifiedDate": "2026-12-28"
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "desktop": "1363px viewport / document scrollWidth 1348px, four navigation menus, masthead drop shadow, five relevant home images loaded. History timeline and full-width map verified. Community figure floats right at 480px; prose max-width none. Directory shows all 10 profiles and new DeNev Designs profile displays verified public contact links.",
+        "canonical": "All 16 HTML pages direct 200 with matching canonical and external links target=_blank.",
+        "pending": "Mobile navigation and full visual review of all secondary pages, approved business photos, physical mug production-template fit and proof."
       }
     },
     {
