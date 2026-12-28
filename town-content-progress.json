@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "cherry-hills-village",
-  "completedResearchPasses": 57,
+  "next": "cheyenne-wells",
+  "completedResearchPasses": 58,
   "towns": [
     {
       "town": "Agate",
@@ -1448,6 +1448,88 @@
       ],
       "published": "8983aeb62e662f9f8ad43d2170604d36623de1bb",
       "followUp": "18 direct routes/assets HTTP 200; nine town/profile desktop pages no horizontal overflow at 1348px, header branding and shadow observed, 3 homepage events/9 events on calendar, images loaded, directory category 5 returned one near-Cheraw farm, 1925 timeline button worked, Google map full 1348px immediately before footer, story figure float right and prose max-width none. Mobile visual QA, distinct authorized photos/logos, supplier print fit/physical proof, owner confirmation; duplicate historic town photo used for spotlight/story and identified as town photo rather than diner. Diner listed for sale in 2026, owner current status not confirmed; brochure and official town site 403, municipal league directory linked instead. No duplicate Cheraw Cafe, no separate Junction Burgers profile."
+    },
+    {
+      "town": "Cherry Hills Village",
+      "status": "Initial research pass published; six local businesses and Quincy Farm, two community stories, six dated events, new illustrated mug and source-backed history",
+      "story": "cherry-hills-village-community.html#quincy-farm-story",
+      "storySources": [
+        "https://www.cherryhillsvillage.com/445/Quincy-Farm",
+        "https://www.quincyfarm.org/legacy",
+        "https://cherryhillslandpreserve.org/quincy-farm/",
+        "https://www.villagefarmco.com/",
+        "https://www.coloradoflowercollective.com/growers"
+      ],
+      "historySources": [
+        "https://www.cherryhillsvillage.com/445/Quincy-Farm",
+        "https://www.cherryhillsvillage.com/315/History-of-Cherry-Hills-Village",
+        "https://www.quincyfarm.org/legacy",
+        "https://cherryhillslandpreserve.org/grand-opening-of-john-meade-park-in-chv/",
+        "https://www.quincyfarm.org/",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/07000341_text#page=5",
+        "https://www.cherryhillsvillage.com/509/Historic-Village-Photos"
+      ],
+      "newProfiles": [
+        "profile-cherry-hills-village-village-farm.html",
+        "profile-cherry-hills-village-pinos-place.html",
+        "profile-cherry-hills-village-cherry-hills-sushi.html",
+        "profile-cherry-hills-village-aloy-thai-eatery.html",
+        "profile-cherry-hills-village-lavender-coffee-boutique.html",
+        "profile-cherry-hills-village-beaute-haus-salon.html",
+        "profile-cherry-hills-village-quincy-farm.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Village Farm",
+          "url": "https://www.villagefarmco.com/",
+          "status": "Official HTTPS HTTP 200; public business contact email; farm offers contact/retail sources; no walk-in address published"
+        },
+        {
+          "name": "Pino’s Place",
+          "url": "https://pinosplacepizzeria.com/about",
+          "status": "Official HTTPS HTTP 200; public business contact email; official public phone; confirmed in city business list or official business site"
+        },
+        {
+          "name": "Cherry Hills Sushi Co.",
+          "url": "https://cosushico.com/",
+          "status": "Official HTTPS HTTP 200; no public email found on checked page; official public phone; confirmed in city business list or official business site"
+        },
+        {
+          "name": "Aloy Thai Eatery",
+          "url": "https://www.aloythai.com/thai-eatery-cherry-hill-village/contact/",
+          "status": "Official HTTPS HTTP 200; public business contact email; official public phone; confirmed in city business list or official business site"
+        },
+        {
+          "name": "Lavender Coffee Boutique",
+          "url": "https://lavendercb.com/pages/contact",
+          "status": "Official HTTPS HTTP 200; no public email found on checked page; confirmed in city business list or official business site"
+        },
+        {
+          "name": "Beaute Haus Salon",
+          "url": "https://beautehaussalon.com/",
+          "status": "Official HTTPS HTTP 200; no public email found on checked page; official public phone; confirmed in city business list or official business site"
+        },
+        {
+          "name": "Quincy Farm",
+          "url": "https://www.quincyfarm.org/",
+          "status": "Official HTTPS HTTP 200; public business contact email; community attraction/partner programming"
+        }
+      ],
+      "eventDatesVerified": 6,
+      "eventSources": [
+        "https://www.cherryhillsvillage.com/345/Meeting-Dates",
+        "https://www.concordiacollege.edu/student-life/music-ensembles/choirs/the-concordia-choir/2027-tour-information/2027-tour-itinerary/",
+        "https://www.quincyfarm.org/programs"
+      ],
+      "mugArtwork": "assets/town-mugs/cherry-hills-village-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/cherry-hills-village-mug.webp",
+      "printMasterLibrary": "libfile_befcbe8473ac8191951d99e815ca9213",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Hopkins_Farm.JPG",
+        "https://commons.wikimedia.org/wiki/File:Hopkins_Farm_(14641111594).jpg"
+      ],
+      "published": "71ca847566987e6c7475c658c295be741c277d2a",
+      "followUp": "23 direct routes/assets HTTP 200; 13 town/profile desktop pages no horizontal overflow at 1348px, masthead shadow and brand observed, 3 homepage and 6 calendar events, both licensed photos and mug loaded, directory filters returned 4 food/drink and 1 farm listing, 2007 timeline button worked, Google map full 1348px immediately before footer, community image float right and prose max-width none; profile story prose max-width none. Mobile visual QA, authorized local maker photos/logos, owner confirmation, supplier print fit/physical proof pending. Two different historic farm photos depict the same farmhouse."
     }
   ]
 }

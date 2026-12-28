@@ -6873,7 +6873,7 @@
       "checks": {},
       "status": "pending",
       "mugEvidence": {
-        "status": "Original artwork and matching illustrative mockup staged; supplier fit and physical proof pending",
+        "status": "Original artwork available; matching illustrative mockup live, 1536px loaded. Print-template fit/physical proof pending",
         "artwork": "assets/town-mugs/cherry-hills-village-cup-artwork.webp",
         "mockup": "assets/town-mugs/cherry-hills-village-mug.webp",
         "printMasterLibrary": "libfile_befcbe8473ac8191951d99e815ca9213",
@@ -6904,7 +6904,18 @@
           "https://cherryhillslandpreserve.org/grand-opening-of-john-meade-park-in-chv/",
           "https://www.quincyfarm.org/"
         ],
-        "status": "Staged; deployment and browser QA pending"
+        "status": "Live desktop 2007 timeline button selected; 11 milestones, full 1348px map immediately before footer"
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; desktop and direct HTTP QA passed; full verification pending",
+        "commit": "71ca847566987e6c7475c658c295be741c277d2a",
+        "newProfiles": 7,
+        "events": 6,
+        "httpRoutesAndAssets": 23,
+        "desktopPagesChecked": 13,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Food & Drink 4; Farms & Local Essentials 1",
+        "remaining": "Mobile visual QA, authorized maker-specific images/logos, owner confirmation, mug print-template fit and physical proof. Quincy Farm is a community attraction, not an independent business."
       }
     },
     {
