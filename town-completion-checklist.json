@@ -6582,18 +6582,22 @@
           "https://www.gmaec.org/about-gmaec",
           "https://www.gmaec.org/general-7"
         ],
-        "status": "Staged; deployment and timeline interaction pending"
+        "status": "Live timeline 2024 selected, 1348px map immediately before footer"
       },
       "mugEvidence": {
         "artwork": "assets/town-mugs/cedaredge-cup-artwork.webp",
         "existingLibraryPoster": "libfile_19b6dec5a40881918ccd8913dafb255a",
         "mockup": "assets/town-mugs/cedaredge-mug.webp",
-        "status": "Existing original design; new illustrative mockup. Production template fit and physical proof pending."
+        "status": "Original artwork and matching illustrative mockup HTTP 200. Supplier template fit and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Prepared first research pass; live checks pending",
+        "status": "Initial research pass published; final QA pending",
+        "commit": "e0a8a5560ef565355021b30b6a6f89373def872b",
         "newProfiles": 7,
-        "events": 4
+        "events": 4,
+        "directPages": 19,
+        "directImages": 4,
+        "desktop": "1348px viewport, zero horizontal overflow on all six guides and tested museum profile, nav 53.64px single line, LovingColorado.org brand and shadow, home three main images loaded; history map 1348px before footer and 2024 selected; community/photo floated right 480px and paragraph max-width none; directory category 1 shows three listings; four dated events visible."
       }
     },
     {

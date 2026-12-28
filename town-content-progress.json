@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "cedaredge",
-  "completedResearchPasses": 52,
+  "next": "centennial",
+  "completedResearchPasses": 53,
   "towns": [
     {
       "town": "Agate",
@@ -1066,6 +1066,83 @@
       ],
       "published": "34f9fbd745235d310f3217f1d59f1a8de1cfa8e7",
       "followUp": "Confirm mobile and full secondary page layout, story photo float and category filter interaction, asset route checks, owner-authorized photos for new businesses, exact supplier production art and physical proof. Town official sources available via web search, automated curl 403."
+    },
+    {
+      "town": "Cedaredge",
+      "status": "Published initial research pass: all 19 changed guide, profile and statewide index routes and four images returned direct HTTP 200. Seven new profiles including four independent/cooperative businesses, arts center, museum and library; four dated concerts; sourced history timeline and volunteer story.",
+      "story": "cedaredge-community.html#pioneer-story",
+      "storySources": [
+        "https://www.pioneertown.org/about",
+        "https://www.pioneertown.org/stolte-shed",
+        "https://www.pioneertown.org/historic-walking-tour"
+      ],
+      "historySources": [
+        "https://www.cedaredgecolorado.com/58/Our-Town",
+        "https://www.pioneertown.org/historic-walking-tour",
+        "https://www.pioneertown.org/stolte-shed",
+        "https://www.pioneertown.org/about",
+        "https://www.gmaec.org/about-gmaec",
+        "https://www.gmaec.org/general-7"
+      ],
+      "newProfiles": [
+        "profile-cedaredge-impressionz-gallery.html",
+        "profile-cedaredge-the-appleshed.html",
+        "profile-cedaredge-hintercraft-handmade.html",
+        "profile-cedaredge-sugar-mamas-bakeshop.html",
+        "profile-cedaredge-grand-mesa-arts-events-center.html",
+        "profile-cedaredge-pioneer-town-museum.html",
+        "profile-cedaredge-library.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "ImpressionZ Art & Gift Gallery",
+          "url": "https://www.impressionzgallery.org/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "The AppleShed",
+          "url": "https://theappleshed.net/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Hintercraft Handmade",
+          "url": "https://www.hintercrafthandmade.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Sugar Mamas’ Bakeshop",
+          "url": "https://www.sugarmamasbakeshopco.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Grand Mesa Arts & Events Center",
+          "url": "https://www.gmaec.org/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Pioneer Town Museum",
+          "url": "https://www.pioneertown.org/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Cedaredge Library",
+          "url": "https://www.deltalibraries.org/hours-locations/cedaredge",
+          "status": "HTTP 200"
+        }
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://www.gmaec.org/concerts",
+        "https://www.gmaec.org/event-details/valley-youth-orchestra-4"
+      ],
+      "mugArtwork": "assets/town-mugs/cedaredge-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/cedaredge-mug.webp",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Cedaredgepioneertown.jpg",
+        "https://commons.wikimedia.org/wiki/File:Grand_Mesa_Scenic_and_Historic_Byway_-_Cedaredge_Welcome_Center_on_a_Clear_Day_-_NARA_-_7718701.jpg"
+      ],
+      "published": "e0a8a5560ef565355021b30b6a6f89373def872b",
+      "followUp": "Business-specific authorized logo/photos for new businesses and full mobile/secondary profile checks pending. Hintercraft direct official home returned HTTP 200 and public email; location from public listing. Red Mountain Ranches official HTTPS 503, omitted pending confirmation. Existing original mug artwork 1122×1402 web preview, verify source print file and supplier fit; generated mockup illustrative, physical proof pending. Photo credits may need smaller styling."
     }
   ]
 }
