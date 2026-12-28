@@ -131,3 +131,6 @@ html{scroll-padding-top:186px}
 
 /* Verified business directory marks */
 .d1 .badge-teal{color:#00a9bc;font:18px/1 Arial,sans-serif;margin-right:.15em}
+
+/* Full-width article prose; preserve purposeful card and hero columns. */
+.co.town-edition-detail .guide-heading>p,.co.town-edition-detail .town-local-content :is(.section,.history,.feature,.master-story,.research,.story,.town-history)>p{max-width:none}

@@ -273,3 +273,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28 — Alma and Almont research pass: original community stories, credited Wikimedia town photos, current event sources, new Kiki’s Peak Produce and Almont Resort profiles, directory and search links. Existing mug previews retained. Kiki’s seasonal status is noted; official site was accessible through web search but automated direct requests returned HTTP 406. Full layout, imagery rights, print assets and live QA remain pending.
 
 - 2026-12-28 — Research through Arapahoe Basin; next Arriba. Updated existing Antonito and A-Basin profile/contact details and town menus, added sourced stories/events and matching licensed photos. Await live deployment/desktop checks; outstanding mobile rendering, business image rights and print-source checks remain. See `town-content-progress.json` and `town-completion-checklist.json`.
+
+- 2026-12-28 — History map roll-out via guide.js and Denver/Estes Park static sections. Shared full-width prose fix. Next: check live map behavior and progressively apply source-backed Longmont-style history layouts, recorded in town completion checklist.

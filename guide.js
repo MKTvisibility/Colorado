@@ -54,3 +54,25 @@ const render=()=>{
  field.addEventListener('input',render);render()
 }).catch(()=>{status.innerHTML='Search is unavailable. <a href="site-map.html">Browse the site map</a>.'})
 })()
+
+/* History guides: full-bleed town map directly before the footer; no paid API. */
+(()=>{
+ const path=location.pathname;
+ if(!/\/[^/]+-history\.html$/.test(path)||/\/profile-/.test(path))return;
+ const main=document.querySelector('main'),footer=document.querySelector('footer');
+ if(!main||!footer||document.querySelector('.town-history-map'))return;
+ const title=main.querySelector('h1')?.textContent.trim();
+ if(!title||!title.endsWith(' History'))return;
+ const town=title.slice(0,-8).trim();
+ const q=encodeURIComponent(town+', Colorado');
+ const section=document.createElement('section');
+ section.className='town-history-map';
+ section.setAttribute('aria-label','Map of '+town+', Colorado');
+ section.style.cssText='box-sizing:border-box;display:block;width:100%;max-width:none;margin:0;padding:0;background:#eef8f8;clear:both';
+ const header=document.createElement('div');
+ header.style.cssText='box-sizing:border-box;width:min(1160px,calc(100% - 40px));margin:0 auto;padding:24px 0 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px';
+ const h=document.createElement('h2');h.textContent='Explore '+town+' on the map';h.style.cssText='font:700 clamp(1.65rem,3vw,2.25rem)/1.2 Georgia,serif;color:#06243a;margin:0';
+ const a=document.createElement('a');a.href='https://www.google.com/maps/search/?api=1&query='+q;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open Google Maps ↗';a.style.cssText='font-weight:700;color:#006975';
+ const frame=document.createElement('iframe');frame.title='Google Maps — '+town+', Colorado';frame.src='https://maps.google.com/maps?q='+q+'&z=12&output=embed';frame.loading='lazy';frame.referrerPolicy='no-referrer-when-downgrade';frame.allowFullscreen=true;frame.style.cssText='display:block;width:100%;max-width:none;height:clamp(300px,36vw,480px);border:0;margin:0';
+ header.append(h,a);section.append(header,frame);footer.before(section);
+})();
