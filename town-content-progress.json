@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "blue-river",
-  "completedResearchPasses": 28,
+  "next": "bonanza",
+  "completedResearchPasses": 29,
   "towns": [
     {
       "town": "Agate",
@@ -435,6 +435,25 @@
         "profile-blanca-blanca-forestry-products.html"
       ],
       "followUp": "Two local businesses with readable official websites; seasonal rental closure clearly labeled. Bethlehem Bakehouse official site says permanently closed; excluded. Blanca RV Park, Forest Tango, Mountain Mama Emporium and Fat Bear Ranch official sites inaccessible; no new listings added without verified first-party site. Existing café retained with third-party listing and call-to-confirm note; no official site confirmed. Historical trestle photograph clearly archival, no access implied. Existing mug preview and product link retained; production source, authorized business imagery, desktop/mobile visual QA pending."
+    },
+    {
+      "town": "Blue River",
+      "status": "Research pass: source-backed reservoir and community story, public-domain 1874 regional photo, nine history milestones, three nearby verified library dates, one local lodging and one nearby public trail profile; new original mug artwork. Matching mug mockup created.",
+      "story": "blue-river-community.html#blue-river-tarn-story",
+      "eventDatesVerified": 0,
+      "nearbyEventDatesVerified": 3,
+      "eventSources": [
+        "https://summitco.librarycalendar.com/events/list?branches%5B10%5D=10&branches%5B197%5D=197&branches%5B74%5D=74&bundles%5Blc_event%5D=lc",
+        "https://summitco.librarycalendar.com/events/list?branches%5B74%5D=74&page=0",
+        "https://summitco.librarycalendar.com/events/list?branches%5B74%5D=74"
+      ],
+      "newProfiles": [
+        "profile-blue-river-riverside-a-frame-cabin.html",
+        "profile-blue-river-pennsylvania-creek-trail.html"
+      ],
+      "artwork": "assets/town-mugs/blue-river-cup-artwork.png",
+      "followUp": "Blue River is predominately residential with no traditional commercial district. No independent maker with a verified first-party Blue River location was found; no Breckenridge or Silverthorne business mislabeled. Riverside A-Frame has readable operator listing with self-reported town license; neither independently authenticated nor counted as independent maker. Pennsylvania Creek is a nearby public trail. Regal Chalet direct page inaccessible; deferred. Three nearby Breckenridge events, no confirmed dates within town; official town website and meeting portal blocked by web retrieval, but municipal documents corroborate history and community calendar. Tarn resident access only. Local businesses/authorized photos and browser desktop/mobile QA remain pending; current mug availability and print provider template fit not verified.",
+      "mug": "assets/town-mugs/blue-river-mug.png"
     }
   ]
 }

@@ -2717,7 +2717,13 @@
           }
         ],
         "mug": "Existing Blanca mug preview and product link retained; stock and print-production source unverified.",
-        "status": "Two local businesses with readable official websites; seasonal rental closure clearly labeled. Bethlehem Bakehouse official site says permanently closed; excluded. Blanca RV Park, Forest Tango, Mountain Mama Emporium and Fat Bear Ranch official sites inaccessible; no new listings added without verified first-party site. Existing café retained with third-party listing and call-to-confirm note; no official site confirmed. Historical trestle photograph clearly archival, no access implied. Existing mug preview and product link retained; production source, authorized business imagery, desktop/mobile visual QA pending."
+        "status": "Two local businesses with readable official websites; seasonal rental closure clearly labeled. Bethlehem Bakehouse official site says permanently closed; excluded. Blanca RV Park, Forest Tango, Mountain Mama Emporium and Fat Bear Ranch official sites inaccessible; no new listings added without verified first-party site. Existing café retained with third-party listing and call-to-confirm note; no official site confirmed. Historical trestle photograph clearly archival, no access implied. Existing mug preview and product link retained; production source, authorized business imagery, desktop/mobile visual QA pending.",
+        "deployment": {
+          "commit": "fb034d594f8266da100d99e167301dd70f1f627d",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2762,7 +2768,70 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "blue-river-tarn-story",
+        "storySources": [
+          "https://coskitowns.com/blue-river/",
+          "https://mccmeetingspublic.blob.core.usgovcloudapi.net/bluervrco-meet-784fc45396084b339626a350989ad0e7/ITEM-Attachment-001-d13b1b17aa1d4ef783edc67a4b4832b4.pdf#page=1",
+          "https://pubs.usgs.gov/sir/2006/5265/",
+          "https://www.townofbreckenridge.com/home/showpublisheddocument/22983/638176027383270000#page=16",
+          "https://www.blueriverwatershed.org/watershed-facts"
+        ],
+        "photo": {
+          "path": "assets/towns/blue-river-1874-usgs.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:View_on_the_Blue_River,_looking_west_across_the_river_Summit_County,_Colorado_1874_(16911102186).jpg",
+          "license": "Public domain/CC0",
+          "credit": "US Geological Survey, 1874 regional stereograph, resized."
+        },
+        "eventDatesVerified": 0,
+        "nearbyEventDatesVerified": 3,
+        "eventSources": [
+          "https://summitco.librarycalendar.com/events/list?branches%5B10%5D=10&branches%5B197%5D=197&branches%5B74%5D=74&bundles%5Blc_event%5D=lc",
+          "https://summitco.librarycalendar.com/events/list?branches%5B74%5D=74&page=0",
+          "https://summitco.librarycalendar.com/events/list?branches%5B74%5D=74"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-blue-river-riverside-a-frame-cabin.html",
+            "source": "https://casago.com/rentals/1028056/",
+            "kind": "Local lodging",
+            "email": null
+          },
+          {
+            "path": "profile-blue-river-pennsylvania-creek-trail.html",
+            "source": "https://trails.colorado.gov/trails/pennsylvania-creek-9972",
+            "kind": "Nearby public recreation",
+            "email": null
+          }
+        ],
+        "mug": "Original assets/town-mugs/blue-river-cup-artwork.png (1122 × 1402 PNG, 300 DPI metadata) and matching lifestyle mockup assets/town-mugs/blue-river-mug.png; request-only, provider template fit and product availability unverified.",
+        "status": "Blue River is predominately residential with no traditional commercial district. No independent maker with a verified first-party Blue River location was found; no Breckenridge or Silverthorne business mislabeled. Riverside A-Frame has readable operator listing with self-reported town license; neither independently authenticated nor counted as independent maker. Pennsylvania Creek is a nearby public trail. Regal Chalet direct page inaccessible; deferred. Three nearby Breckenridge events, no confirmed dates within town; official town website and meeting portal blocked by web retrieval, but municipal documents corroborate history and community calendar. Tarn resident access only. Local businesses/authorized photos and browser desktop/mobile QA remain pending; current mug availability and print provider template fit not verified."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1874",
+          "1964",
+          "1965",
+          "1971",
+          "1991",
+          "2006",
+          "2021",
+          "2023",
+          "2024"
+        ],
+        "sources": [
+          "https://coskitowns.com/blue-river/",
+          "https://mccmeetingspublic.blob.core.usgovcloudapi.net/bluervrco-meet-784fc45396084b339626a350989ad0e7/ITEM-Attachment-001-d13b1b17aa1d4ef783edc67a4b4832b4.pdf#page=1",
+          "https://pubs.usgs.gov/sir/2006/5265/",
+          "https://www.townofbreckenridge.com/home/showpublisheddocument/22983/638176027383270000#page=16",
+          "https://commons.wikimedia.org/wiki/File:View_on_the_Blue_River,_looking_west_across_the_river_Summit_County,_Colorado_1874_(16911102186).jpg"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "bonanza",
