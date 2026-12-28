@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "carbonate",
-  "completedResearchPasses": 47,
+  "next": "carbondale",
+  "completedResearchPasses": 48,
   "towns": [
     {
       "town": "Agate",
@@ -872,6 +872,20 @@
       "mug": "assets/town-mugs/canon-city-mug.webp",
       "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
       "followUp": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
+    },
+    {
+      "town": "Carbonate",
+      "status": "Research pass published; six guide pages and four image assets direct HTTP 200; eight source-backed timeline milestones, community story, regional resource directory, official calendars, original artwork and matching mug mockup.",
+      "story": "carbonate-community.html#county-seat-story",
+      "newProfiles": [],
+      "eventDatesVerified": 0,
+      "eventSources": [
+        "https://www.garfieldcountyco.gov/calendar/",
+        "https://glenwoodhistory.org/"
+      ],
+      "mug": "assets/town-mugs/carbonate-mug.webp",
+      "artwork": "assets/town-mugs/carbonate-cup-artwork.webp",
+      "followUp": "Mobile and secondary page visual review, print template fit and physical proof, map tiles. No public site access, businesses or events fabricated."
     }
   ]
 }

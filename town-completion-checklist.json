@@ -5989,7 +5989,7 @@
       "status": "pending",
       "researchEvidence": {
         "date": "2026-12-28",
-        "status": "Staged, awaiting deployment/live verification. Six editorial town pages; no independently verified current Carbonate businesses or public events. Regional resources clearly distinguished.",
+        "status": "Published six town guide pages, sourced history and community story, regional resources, original mug art and matching illustrative mockup. No confirmed active local businesses or events; public access unconfirmed. All ten routes/assets direct HTTP 200.",
         "story": "carbonate-community.html#county-seat-story",
         "storySources": [
           "https://www.garfieldcountyco.gov/economic-development/wp-content/uploads/sites/38/2019/07/History-of-Garfield-county.pdf#page=1",
@@ -6049,7 +6049,19 @@
           "https://history.denverlibrary.org/sites/history/files/BromwellColoradoPortraitandBiographicalIndex.pdf#page=191",
           "https://glenwoodhistory.org/"
         ],
-        "status": "Staged; verify live timeline and full-width map."
+        "status": "Live timeline selected August 1883; 1348px town-specific Google map immediately before footer; mobile and map tiles pending."
+      },
+      "partialDeployment": {
+        "commit": "6e83bbd28dba06e7910407797b4851eb6e904719",
+        "pages": "Live verified",
+        "externalLinkPolicy": "success",
+        "verifiedRoutes": 10,
+        "verifiedDate": "2026-12-28"
+      },
+      "liveEvidence": {
+        "desktop": "1363px viewport, 1348px document; four nav dropdowns, shadowed branded masthead, all homepage images loaded, regional directory, timeline selection and community story 1160px prose with 480px floated image verified.",
+        "canonical": "Six HTML paths and four image assets direct HTTP 200, canonical correct, logo alt and four summary nav elements on all HTML pages.",
+        "pending": "Mobile and secondary page visual review, print template fit and physical proof, map tiles. No public site access, businesses or events fabricated."
       }
     },
     {
