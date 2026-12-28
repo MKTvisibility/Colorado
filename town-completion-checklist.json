@@ -7724,7 +7724,60 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1859",
+          "1871",
+          "1891",
+          "1896",
+          "1903",
+          "1909",
+          "1910",
+          "1917",
+          "1929",
+          "1937",
+          "1954",
+          "1958"
+        ],
+        "sources": [
+          "https://gardenofgods.com/park-history/",
+          "https://www.cspm.org/cos-150-story/colorado-springs-company/",
+          "https://www.cspm.org/wp-content/uploads/2026/03/Middle-High-School-Self-Guided-Learning-Packet.pdf#page=5",
+          "https://www.cspm.org/about-us/",
+          "https://www.cspm.org/articles/campaign-for-the-cure/",
+          "https://www.cspm.org/object_decade/1910-1919/",
+          "https://www.usafa.edu/historian-reflects-on-academys-70-year-heritage/"
+        ],
+        "status": "Live desktop timeline and full-width Google map directly above footer verified."
+      },
+      "mugEvidence": {
+        "status": "Existing original vivid and classic artwork preserved; matching illustrative mockups published, both native 300 DPI PNG masters retained; supplier fit and physical proof pending.",
+        "artwork": "assets/town-mugs/colorado-springs-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/colorado-springs-mug.webp",
+        "printMasterLibrary": "libfile_af337cffe55881918e184992945f96cb",
+        "alternateArtwork": "assets/town-mugs/colorado-springs-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/colorado-springs-classic-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_e960aae41d3c819182cdf41b51348913",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native 3.74×4.67 inch front graphic; supplier wrap fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop browser QA passed; final QA pending",
+        "commit": "682aa23278194ef2d2d480adfc6539c06fe690ab",
+        "newProfiles": 14,
+        "existingProfilesRefreshed": 2,
+        "events": 4,
+        "localEventsVerified": 4,
+        "browserRoutesChecked": 22,
+        "desktopPagesChecked": 22,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Arts & Culture: 6 listings",
+        "remaining": "All 22 town/profile routes observed on live desktop (1348px): correct canonical, 53.64px single-row nav, no horizontal overflow and masthead shadow; plain canonical homepage showed new story, 1536px mug mockup and both story/spotlight photos loaded; arts filter six listings; timeline 1917 selected and full-width El Paso County map 1348px immediately before footer. Community and two newly photographed profiles use right-floated figure and uncapped prose. Two existing profiles preserved (MTN Customs confirmed indicator and courtesy images retained, published hours removed). 14 new profiles: nine independent businesses/makers (including author), one nonprofit arts center, four community/visitor resources. Four dated events from official organizers; Jan. 1 venues may differ due to holiday. Newly researched business photos/logos withheld pending permission; existing Leechpit photo credit retained but permission unverified. Native 300dpi print front artwork masters saved; illustrative mockups, supplier fit/proof pending. Mobile viewport live pass, direct external HTTP audit, final crop/photo optimization, owner verification, and permission checks pending. No final checklist items claimed."
+      }
     },
     {
       "town": "columbine-valley",
