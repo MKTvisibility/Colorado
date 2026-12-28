@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bonanza",
-  "completedResearchPasses": 29,
+  "next": "bond",
+  "completedResearchPasses": 30,
   "towns": [
     {
       "town": "Agate",
@@ -454,6 +454,26 @@
       "artwork": "assets/town-mugs/blue-river-cup-artwork.png",
       "followUp": "Blue River is predominately residential with no traditional commercial district. No independent maker with a verified first-party Blue River location was found; no Breckenridge or Silverthorne business mislabeled. Riverside A-Frame has readable operator listing with self-reported town license; neither independently authenticated nor counted as independent maker. Pennsylvania Creek is a nearby public trail. Regal Chalet direct page inaccessible; deferred. Three nearby Breckenridge events, no confirmed dates within town; official town website and meeting portal blocked by web retrieval, but municipal documents corroborate history and community calendar. Tarn resident access only. Local businesses/authorized photos and browser desktop/mobile QA remain pending; current mug availability and print provider template fit not verified.",
       "mug": "assets/town-mugs/blue-river-mug.png"
+    },
+    {
+      "town": "Bonanza",
+      "status": "First research pass: sourced creek restoration story, licensed 2017 town photograph, eleven milestones, three public place profiles, two official nearby calendars and one regional dated event, original town-specific mug artwork and matching mockup.",
+      "story": "bonanza-community.html#bonanza-kerber-creek-story",
+      "eventDatesVerified": 0,
+      "nearbyEventDatesVerified": 1,
+      "eventSources": [
+        "https://nscld.colibraries.org/upcoming-events/",
+        "https://slvcalendar.org/",
+        "https://crestonemusicfestival.org/festival"
+      ],
+      "newProfiles": [
+        "profile-bonanza-historic-bonanza.html",
+        "profile-bonanza-bonanza-loop.html",
+        "profile-bonanza-brewery-creek-guard-station.html"
+      ],
+      "artwork": "assets/town-mugs/bonanza-cup-artwork.png",
+      "mug": "assets/town-mugs/bonanza-mug.png",
+      "followUp": "Bonanza is an inhabited historic town. No verified independent storefront, maker or first-party local business website found; a third-party-only lodging candidate was deferred. Three public places listed accurately, including one nearby Forest Service cabin. No confirmed town dates; official nearby calendars and one regional festival are explicitly labeled. Authorized business imagery, browser visual QA and production template fit remain pending. Mug availability is request-only."
     }
   ]
 }
