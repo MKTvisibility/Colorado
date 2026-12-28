@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bayfield",
-  "completedResearchPasses": 19,
+  "next": "Beaver Creek",
+  "completedResearchPasses": 20,
   "towns": [
     {
       "town": "Agate",
@@ -279,6 +279,23 @@
         "profile-battlement-mesa-timberline-ace-hardware.html"
       ],
       "followUp": "ArtFul Experiences and Twins Creek Tattoo first-party pages indexed but direct retrieval failed; defer publishing until verified. Defiance Spalon official website did not expose enough current details to confirm. No closed or out-of-town stores added. Bruce Knuth represented gallery contact only; Mountain Visual site direct text showed form only. Browser QA, business photo permissions and mug print source pending."
+    },
+    {
+      "town": "Bayfield",
+      "status": "Research pass: library history story, public-domain historic photograph, ten milestones, two dated events, four new local maker/business listings, four existing profiles reviewed, existing mug retained.",
+      "story": "bayfield-community.html#bayfield-library-story",
+      "eventDatesVerified": 2,
+      "eventSources": [
+        "https://prlibrary.specialdistrict.org/bookmarks-book-club",
+        "https://coloradopetpantry.org/event/pine-river-shares-bayfield-5/2027-01-26/"
+      ],
+      "newProfiles": [
+        "profile-bayfield-pine-river-pressworks.html",
+        "profile-bayfield-colorado-restrung.html",
+        "profile-bayfield-juniper-dreams-by-april.html",
+        "profile-bayfield-sacred-space.html"
+      ],
+      "followUp": "Source markup ready; browser visual QA, authorized business imagery, and print-production verification pending. Existing museum's standalone site could not be verified; visitor bureau profile retained as source. No private artist addresses published."
     }
   ]
 }

@@ -1731,7 +1731,13 @@
           }
         ],
         "mug": "Existing Printify product 34609030 and preview retained; source print file QA pending.",
-        "status": "Source markup ready; visual QA and further business verification, authorized business media, print source pending."
+        "status": "Source markup ready; visual QA and further business verification, authorized business media, print source pending.",
+        "deployment": {
+          "commit": "f709d8a0f020ced6a449d8cb26166fc935ace4d1",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1773,7 +1779,103 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "bayfield-library-story",
+        "storySources": [
+          "https://prlibrary.specialdistrict.org/history",
+          "https://prlibrary.cvlcollections.org/collections/show/12"
+        ],
+        "photo": {
+          "path": "assets/towns/bayfield-winter.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Bayfield,CO.jpg",
+          "license": "Public domain (U.S.)",
+          "credit": "Unknown photographer, circa 1910; Center of Southwest Studies, Fort Lewis College."
+        },
+        "eventDatesVerified": 2,
+        "eventSources": [
+          "https://prlibrary.specialdistrict.org/bookmarks-book-club",
+          "https://coloradopetpantry.org/event/pine-river-shares-bayfield-5/2027-01-26/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-bayfield-pine-river-pressworks.html",
+            "source": "https://www.pineriverpressworks.com/about",
+            "contactSource": "https://www.pineriverpressworks.com/contact",
+            "email": "jenn@pineriverpressworks.com"
+          },
+          {
+            "path": "profile-bayfield-colorado-restrung.html",
+            "source": "https://www.coloradorestrung.com/our-story",
+            "contactSource": "https://www.coloradorestrung.com/contact",
+            "email": "coloradorestrung@gmail.com"
+          },
+          {
+            "path": "profile-bayfield-juniper-dreams-by-april.html",
+            "source": "https://www.etsy.com/shop/JuniperDreamsByApril",
+            "contactSource": "https://www.doi.gov/iacb/artisans/april-juniper-toledo",
+            "email": null
+          },
+          {
+            "path": "profile-bayfield-sacred-space.html",
+            "source": "https://www.sacredspacedurango.com/",
+            "contactSource": "https://www.sacredspacedurango.com/",
+            "email": "sacredspace777@gmail.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-bayfield-cactus-sage-boutique.html",
+            "source": "https://cactusandsageboutique.com/",
+            "contactSource": "https://cactusandsageboutique.com/",
+            "email": "cactusandsageboutique@cactusandsageboutique.com"
+          },
+          {
+            "path": "profile-bayfield-eepa-s-pizzeria.html",
+            "source": "https://www.eepaspizzeria.com/",
+            "contactSource": "https://www.eepaspizzeria.com/",
+            "email": "eepaspizzeria@gmail.com"
+          },
+          {
+            "path": "profile-bayfield-pine-river-valley-heritage-museum.html",
+            "source": "https://www.durango.org/listing/pine-river-valley-heritage-museum/2559/",
+            "contactSource": "https://www.durango.org/listing/pine-river-valley-heritage-museum/2559/",
+            "email": null
+          },
+          {
+            "path": "profile-bayfield-joe-stephenson-park.html",
+            "source": "https://bayfield.recdesk.com/Community/Facility/Detail?facilityId=2",
+            "contactSource": "https://bayfield.recdesk.com/Community/Facility/Detail?facilityId=2",
+            "email": null
+          }
+        ],
+        "mug": "Existing Printify product 34609506 and preview retained; print file QA pending.",
+        "status": "Source markup ready; browser visual QA, authorized business imagery, and print-production verification pending. Existing museum's standalone site could not be verified; visitor bureau profile retained as source. No private artist addresses published."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1898",
+          "1906",
+          "1930",
+          "1934",
+          "1941",
+          "1972",
+          "2004",
+          "2012",
+          "2017",
+          "2020"
+        ],
+        "sources": [
+          "https://prlibrary.specialdistrict.org/history",
+          "https://www.bayfieldgov.org/community",
+          "https://bayfieldco.civicpluswebopen.com/sites/g/files/vyhlif7891/f/uploads/bayfield_comprehensive_plan.pdf#page=15",
+          "https://prlibrary.cvlcollections.org/collections/show/12"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "beaver-creek",
