@@ -2331,7 +2331,13 @@
           }
         ],
         "mug": "Existing Printify product 34612457 and preview retained; print file QA pending.",
-        "status": "Source markup ready; browser desktop/mobile QA, authorized business imagery and mug print-production verification pending. Existing Tidy Books spotlight/profile preserved, no Loving Longmont changes. Private flower farm addresses omitted. Cobblestone Corner official about page indexed but returned no readable content on direct check; deferred. Chocolate Walk date verified on Main Street’s 2027 calendar; linked calendar because separate event detail page still displays older date."
+        "status": "Source markup ready; browser desktop/mobile QA, authorized business imagery and mug print-production verification pending. Existing Tidy Books spotlight/profile preserved, no Loving Longmont changes. Private flower farm addresses omitted. Cobblestone Corner official about page indexed but returned no readable content on direct check; deferred. Chocolate Walk date verified on Main Street’s 2027 calendar; linked calendar because separate event detail page still displays older date.",
+        "deployment": {
+          "commit": "d01fd42d9b0ce441f700190b6c58cb0db768b681",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2379,7 +2385,67 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "bethune-school-story",
+        "storySources": [
+          "https://www.bethuneschool.com/en-US/about-us-adc892c4",
+          "https://www.bethuneschool.com/en-US/calendar",
+          "https://kccarchives.cvlcollections.org/items/show/405"
+        ],
+        "photo": {
+          "path": "assets/towns/bethune-census-1940.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:1940_Census_Enumeration_District_Descriptions_-_Colorado_-_Kit_Carson_County_-_ED_32-11,_ED_32-12,_ED_32-13,_ED_32-14,_ED_32-15,_ED_32-16,_ED_32-17_-_NARA_-_5828882.jpg",
+          "license": "Public domain",
+          "credit": "U.S. Census Bureau / National Archives, 1940 district description, resized."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://docs.google.com/spreadsheets/d/1DccV0eDTQqlFUv4TlOn-lvruY8NleKwMUh5PnKkbC5g/edit?usp=sharing",
+          "https://www.bethuneschool.com/en-US/general-info-e10a93f4"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-bethune-tempel-grain.html",
+            "source": "https://www.tempelgrain.com/",
+            "contactSource": "https://www.tempelgrain.com/cbloc-1612",
+            "email": "admin@tempelgrain.com"
+          },
+          {
+            "path": "profile-bethune-warrior-aviation.html",
+            "source": "https://warrioragaviation.com/",
+            "contactSource": "https://warrioragaviation.com/Contact-Us/",
+            "email": "contact@warriorav.com"
+          }
+        ],
+        "mug": "Existing town-specific artwork preview and made-to-order request form; mockup/print file not verified.",
+        "status": "Two active local agricultural companies verified on official secure sites. No padding with nearby businesses. Janie's Monograms official domains unreachable; Farmer Gavin public producer page appears old, no current direct website; Cure Brothers government employment listing is not a public customer site; historic private ranches not presented as visitor businesses. Existing artwork preview and request form retained, not claimed as a finished mug mockup or verified print file. Browser desktop/mobile QA, licensed business images and production art verification pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1889",
+          "1899",
+          "1926",
+          "1928",
+          "1931",
+          "1963",
+          "1974",
+          "1995",
+          "1998"
+        ],
+        "sources": [
+          "https://cogenweb.org/kitcarson/Histories/6S43W/Bonny.pdf#page=38",
+          "https://www.uncovercolorado.com/towns/bethune/",
+          "https://www.bethuneschool.com/en-US/about-us-adc892c4",
+          "https://sah-archipedia.org/essays/CO-01-0001-0018",
+          "https://www.historycolorado.org/taxonomy/term/3287",
+          "https://kccarchives.cvlcollections.org/items/show/405"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "beulah",

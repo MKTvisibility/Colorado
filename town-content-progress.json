@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bethune",
-  "completedResearchPasses": 24,
+  "next": "beulah",
+  "completedResearchPasses": 25,
   "towns": [
     {
       "town": "Agate",
@@ -368,6 +368,21 @@
         "profile-berthoud-front-range-flower-farm.html"
       ],
       "followUp": "Source markup ready; browser desktop/mobile QA, authorized business imagery and mug print-production verification pending. Existing Tidy Books spotlight/profile preserved, no Loving Longmont changes. Private flower farm addresses omitted. Cobblestone Corner official about page indexed but returned no readable content on direct check; deferred. Chocolate Walk date verified on Main Street’s 2027 calendar; linked calendar because separate event detail page still displays older date."
+    },
+    {
+      "town": "Bethune",
+      "status": "Research pass: school history story with public-domain census record, nine milestones, three school home games from official schedule, two local independent agriculture services, existing town artwork request retained.",
+      "story": "bethune-community.html#bethune-school-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://docs.google.com/spreadsheets/d/1DccV0eDTQqlFUv4TlOn-lvruY8NleKwMUh5PnKkbC5g/edit?usp=sharing",
+        "https://www.bethuneschool.com/en-US/general-info-e10a93f4"
+      ],
+      "newProfiles": [
+        "profile-bethune-tempel-grain.html",
+        "profile-bethune-warrior-aviation.html"
+      ],
+      "followUp": "Two active local agricultural companies verified on official secure sites. No padding with nearby businesses. Janie's Monograms official domains unreachable; Farmer Gavin public producer page appears old, no current direct website; Cure Brothers government employment listing is not a public customer site; historic private ranches not presented as visitor businesses. Existing artwork preview and request form retained, not claimed as a finished mug mockup or verified print file. Browser desktop/mobile QA, licensed business images and production art verification pending."
     }
   ]
 }
