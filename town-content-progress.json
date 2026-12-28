@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "climax",
-  "completedResearchPasses": 64,
+  "next": "coal-creek",
+  "completedResearchPasses": 65,
   "towns": [
     {
       "town": "Agate",
@@ -1970,6 +1970,67 @@
       ],
       "published": "4d11341ffd7d9079a6e7aff74f1be6c9edee1eb9",
       "followUp": "30 public routes/assets returned direct HTTP 200, including all 14 Clifton pages. All 14 desktop pages fit 1348px viewport with one-row 53.6px navigation and no horizontal overflow; LovingColorado.org logo, masthead shadow and Clifton river photo verified. History timeline seven milestones, 2024 selected, map 1348px wide directly before footer; directory Farms & Local Essentials filter returned two listings. Community and Corn Lake profile float photos right, article prose unrestricted. Five licensed images plus matching 1536px mug mockup live. Five official event occurrences verified, direct event links corrected. Thirteen of 15 unique official source URLs returned 200; Randy’s menu/contact URLs returned HTTP 403 on automated requests, official site indexed publicly; access needs manual verification. Mobile visual QA, operator confirmations, individual business logo/photo permissions, supplier fit and physical proof pending."
+    },
+    {
+      "town": "Climax",
+      "status": "Initial research pass published: former company town, one public attraction profile, two existing nearby makers, three nearby dated events, nine history milestones and matching mug",
+      "story": "climax-community.html#mining-town-story",
+      "storySources": [
+        "https://sah-archipedia.org/essays/CO-01-0002-0006-0002",
+        "https://www.leadville-co.gov/media/5281#page=20",
+        "https://5008.sydneyplus.com/HistoryColorado_ArgusNet_Final/Portal/Portal.aspx?component=AAFG&record=afa54b57-2c2c-40b9-9320-e3b07b22fc05",
+        "https://climaxmolybdenum.com/our-products/mo-news/051012",
+        "https://mininghalloffame.org/museum/"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0002-0006-0002",
+        "https://climaxmolybdenum.com/our-products/mo-news/051012",
+        "https://5008.sydneyplus.com/HistoryColorado_ArgusNet_Final/Portal/Portal.aspx?component=AAFG&record=afa54b57-2c2c-40b9-9320-e3b07b22fc05",
+        "https://www.leadville-co.gov/media/5281#page=20",
+        "https://pubs.usgs.gov/bul/0846c/report.pdf"
+      ],
+      "newProfiles": [
+        "profile-climax-fremont-pass.html"
+      ],
+      "nearbyExistingProfiles": [
+        "profile-leadville-precision-peaks.html",
+        "profile-leadville-fire-on-the-mountain.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Fremont Pass public attraction",
+          "url": "https://www.leadvilletwinlakes.com/listing/fremont-pass/",
+          "contactSource": "https://www.codot.gov/travel/coloradobyways/south-central/top-rockies",
+          "status": "Both HTTPS 200"
+        },
+        {
+          "name": "Precision Peaks",
+          "url": "https://www.precisionpeaks.com/",
+          "status": "Existing Leadville profile; HTTPS 200"
+        },
+        {
+          "name": "Fire On the Mountain",
+          "url": "https://www.firemountainleadville.com/",
+          "status": "Existing Leadville profile; HTTPS 200"
+        }
+      ],
+      "eventDatesVerified": 3,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.leadvilletwinlakes.com/event/ski-with-a-ranger-at-ski-cooper-4/2027-01-03/",
+        "https://mininghalloffame.org/event/gold-rush-kickoff/",
+        "https://www.leadvilleskijoring.com/"
+      ],
+      "mugArtwork": "assets/town-mugs/climax-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/climax-mug.webp",
+      "printMasterLibrary": "libfile_de9279af3a208191abbca0e0ce03d1b4",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Fremont_Pass_(Colorado).jpg",
+        "https://commons.wikimedia.org/wiki/File:Climax-Mine-1924.png",
+        "https://commons.wikimedia.org/wiki/File:Climax_Molybdenum_Mine,_Colorado_(43347974010).jpg"
+      ],
+      "published": "4df7e04f1e1ef49004c8e560f15f17a0ab69bd4a",
+      "followUp": "20 live public routes/assets returned direct HTTP 200, including seven Climax pages and three linked existing Leadville pages. All seven desktop pages fit 1348px width with single-row 53.6px navigation and no horizontal overflow; LovingColorado.org logo and masthead shadow observed. Nine history milestones; 1960s selected, full 1348px Google map directly before footer. Directory Travel & Outdoors filter returns one public attraction. Community and Fremont Pass profile photos float right, prose max-width none. Three licensed/public-domain photos and matching 1536px mug mockup loaded. No active independent storefronts or maker studios verified at former townsite, no new local businesses fabricated; linked two existing Leadville maker profiles and three clearly identified nearby dated events. Both maker sites returned 200. Twelve of 18 source/website URLs returned 200; SAH timed out, USGS and Colorado Tourism Office and museum pages returned HTTP403, History Colorado catalog HTTP503; indexed source records support content; manual link QA and mobile visual QA pending. Supplier fit and physical mug proof pending."
     }
   ]
 }

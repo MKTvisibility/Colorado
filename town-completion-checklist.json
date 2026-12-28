@@ -7349,10 +7349,10 @@
           "https://5008.sydneyplus.com/HistoryColorado_ArgusNet_Final/Portal/Portal.aspx?component=AAFG&record=afa54b57-2c2c-40b9-9320-e3b07b22fc05",
           "https://www.leadville-co.gov/media/5281#page=20"
         ],
-        "status": "Researched milestone timeline and historical photo; deployment and interaction QA pending."
+        "status": "Live desktop nine milestone timeline; selected 1960s; full 1348px map before footer."
       },
       "mugEvidence": {
-        "status": "Original artwork preserved; matching mockup prepared; supplier fit and proof pending.",
+        "status": "Original art preserved; matching 1536px mockup live; supplier fit and proof pending.",
         "artwork": "assets/town-mugs/climax-cup-artwork.webp",
         "mockup": "assets/town-mugs/climax-mug.webp",
         "printMasterLibrary": "libfile_de9279af3a208191abbca0e0ce03d1b4",
@@ -7361,10 +7361,16 @@
         "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Researched pass prepared; live and final QA pending",
+        "status": "Initial researched pass published; desktop and direct HTTP QA passed; final QA pending",
+        "commit": "4df7e04f1e1ef49004c8e560f15f17a0ab69bd4a",
         "newProfiles": 1,
         "events": 3,
-        "remaining": "Former company town; no current independent storefronts or maker studios verified, two existing Leadville makers linked; three nearby events explicitly labeled. Desktop and mobile verification, supplier fit and physical proof pending."
+        "localEventsVerified": 0,
+        "httpRoutesAndAssets": 20,
+        "desktopPagesChecked": 7,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors: 1 listing",
+        "remaining": "20 live public routes/assets returned direct HTTP 200, including seven Climax pages and three linked existing Leadville pages. All seven desktop pages fit 1348px width with single-row 53.6px navigation and no horizontal overflow; LovingColorado.org logo and masthead shadow observed. Nine history milestones; 1960s selected, full 1348px Google map directly before footer. Directory Travel & Outdoors filter returns one public attraction. Community and Fremont Pass profile photos float right, prose max-width none. Three licensed/public-domain photos and matching 1536px mug mockup loaded. No active independent storefronts or maker studios verified at former townsite, no new local businesses fabricated; linked two existing Leadville maker profiles and three clearly identified nearby dated events. Both maker sites returned 200. Twelve of 18 source/website URLs returned 200; SAH timed out, USGS and Colorado Tourism Office and museum pages returned HTTP403, History Colorado catalog HTTP503; indexed source records support content; manual link QA and mobile visual QA pending. Supplier fit and physical mug proof pending."
       }
     },
     {
