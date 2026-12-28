@@ -5825,7 +5825,7 @@
       "status": "pending",
       "researchEvidence": {
         "date": "2026-12-28",
-        "status": "Staged: five new independent local businesses and a public museum, six existing profiles refreshed, sourced community story, four dated events, original mug design and illustrative preview. Live deployment and further QA pending.",
+        "status": "Published and verified direct HTTP 200: five new independent businesses, a public museum, six retained profiles, four dated events, source-backed story and city-specific original design and mockup. Existing images' permissions, mobile and print proof pending.",
         "story": "canon-city-community.html#artists-community",
         "storySources": [
           "https://www.theartistsgalleryco.com/",
@@ -5952,7 +5952,19 @@
           "https://canoncity.org/629/History",
           "https://royalgorgebridge.com/about-the-park/"
         ],
-        "status": "Staged; verify live timeline and full-width map after deployment."
+        "status": "Live desktop timeline selected 1929; Google map 1348px wide. Mobile and map tiles not independently verified."
+      },
+      "partialDeployment": {
+        "commit": "dbdceb908b6d40c22f88720d3d433204889f9b1f",
+        "verifiedDate": "2026-12-28",
+        "verifiedRoutes": 22,
+        "pages": "Live verified",
+        "externalLinkPolicy": "success"
+      },
+      "liveEvidence": {
+        "desktop": "1363px viewport, 1348px document; four dropdowns, one-row navigation, visible masthead shadow and logo loaded. History timeline selection verified, community article paragraphs 1160px unrestricted and 480px right-floated photo; category 1 filter showed six listings.",
+        "canonical": "All 18 HTML paths direct HTTP 200, canonical correct, LovingColorado.org alt and four nav summaries present; four assets direct HTTP 200.",
+        "pending": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
       }
     },
     {

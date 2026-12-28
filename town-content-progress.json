@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "canon-city",
-  "completedResearchPasses": 46,
+  "next": "carbonate",
+  "completedResearchPasses": 47,
   "towns": [
     {
       "town": "Agate",
@@ -848,6 +848,30 @@
       "mug": "assets/town-mugs/campo-mug.png",
       "artwork": "assets/town-mugs/campo-cup-artwork.webp",
       "followUp": "No verified independent customer-facing business site or upcoming dated event found; continue owner confirmation. Mobile and all-page layout verification, authorized photos and physical print proof pending."
+    },
+    {
+      "town": "Cañon City",
+      "status": "Research pass published: 18 guide and profile pages and four image assets verified direct HTTP 200. Five independent listings plus regional museum added, six listings retained, four dated events.",
+      "story": "canon-city-community.html#artists-community",
+      "newProfiles": [
+        "profile-canon-city-artists-gallery.html",
+        "profile-canon-city-hobby-hut-ceramics.html",
+        "profile-canon-city-the-cracked-pot.html",
+        "profile-canon-city-canon-city-mugs.html",
+        "profile-canon-city-kaleidoscope-inspiration.html",
+        "profile-canon-city-royal-gorge-museum.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
+        "https://fremontcountyconcerts.com/concert_4.htm",
+        "https://www.ccblossomfestival.com/highschoolconcerts",
+        "https://www.canoncity.org/Calendar.aspx",
+        "https://www.fremontarts.org/events"
+      ],
+      "mug": "assets/town-mugs/canon-city-mug.webp",
+      "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
+      "followUp": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
     }
   ]
 }
