@@ -236,3 +236,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 
 2026-12-26 — Retired Campfire Ranch on the Taylor, Woolsey's Food Center, and Miss Bea Havin listings after verified website availability issues. Removed relevant directory, category, community, search and sitemap references; old profile URLs redirect to their town directories. No removal for timeouts or access-denied responses alone.
+
+## 2026-12-27 — Retire obsolete design-draft copy
+- Removed the obsolete `design-draft/` directory from the active source after verifying that its complete Git tree is identical to the retained December 25 backup. Live content and the `archive/` directory remain unchanged.
