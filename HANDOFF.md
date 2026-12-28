@@ -354,3 +354,7 @@ Missy Borden official site first-party content retrieved; direct automated HTTP 
 
 ### Brush partial research (2026-12-28)
 Text content and listings published in partial update, live deployment pending. Do not count Brush as finished until licensed local images and matching mug preview are added and live desktop/mobile checks run. Existing artwork remains the order artwork. Workspace offline at this checkpoint.
+
+
+### Louisville profile addition (2026-12-28)
+Added `profile-louisville-precision-plumbing.html`, two official-site images under `assets/businesses/`, and linked the listing from Louisville, statewide Home & Garden, search and sitemap. Current official contact and service-area pages support the listing. No confirmation badge or hours. Static content validation passed; live deployment and responsive verification pending.
