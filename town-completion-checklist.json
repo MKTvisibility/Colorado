@@ -5822,7 +5822,138 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "status": "Staged: five new independent local businesses and a public museum, six existing profiles refreshed, sourced community story, four dated events, original mug design and illustrative preview. Live deployment and further QA pending.",
+        "story": "canon-city-community.html#artists-community",
+        "storySources": [
+          "https://www.theartistsgalleryco.com/",
+          "https://www.theartistsgalleryco.com/events-happenings",
+          "https://www.theartistsgalleryco.com/classes-workshops"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-canon-city-artists-gallery.html",
+            "source": "https://www.theartistsgalleryco.com/",
+            "independent": true,
+            "kind": "Artist cooperative & gallery",
+            "publicEmail": null,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-canon-city-hobby-hut-ceramics.html",
+            "source": "https://www.hobbyhutceramics.online/contact-us.htm",
+            "independent": true,
+            "kind": "Ceramics supplies & studio",
+            "publicEmail": "hobbyhutceramics@aol.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-canon-city-the-cracked-pot.html",
+            "source": "https://www.thecrackedpot-cc.com/",
+            "independent": true,
+            "kind": "Paint-your-own pottery",
+            "publicEmail": null,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-canon-city-canon-city-mugs.html",
+            "source": "https://canoncitymugs.com/contact/",
+            "independent": true,
+            "kind": "Coffee café & restaurant",
+            "publicEmail": "Jen@canoncitymugs.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-canon-city-kaleidoscope-inspiration.html",
+            "source": "https://kaleidoscope-reimagined.com/contact-us/",
+            "independent": true,
+            "kind": "Downtown gift shop",
+            "publicEmail": null,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-canon-city-royal-gorge-museum.html",
+            "source": "https://www.canoncity.org/Facilities/Facility/Details/Royal-Gorge-Regional-Museum-and-History--28",
+            "independent": false,
+            "kind": "Museum & public research archives",
+            "publicEmail": "lmstudts@canoncity.org",
+            "httpsResponse": 200
+          }
+        ],
+        "retainedProfiles": [
+          "profile-canon-city-earth-in-art-company.html",
+          "profile-canon-city-ken-mcgowan-art.html",
+          "profile-canon-city-muddy-moon-studio.html",
+          "profile-canon-city-gift-chateau.html",
+          "profile-royal-gorge-bridge-park.html",
+          "profile-canon-city-royal-gorge-country.html"
+        ],
+        "retainedSiteVerification": {
+          "status": "Earth in Art Company, Ken McGowan, Muddy Moon, Gift Chateau and regional tourism source direct HTTP 200. Royal Gorge Bridge official site returned HTTP 503 in curl, reliable source search confirmed park details; manual recheck needed.",
+          "existingPhotoRights": "Existing user-published images retained. Owner permission not independently verified. New profiles do not use unconfirmed business photos; request permission."
+        },
+        "eventDatesVerified": 4,
+        "eventSources": [
+          "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
+          "https://fremontcountyconcerts.com/concert_4.htm",
+          "https://www.ccblossomfestival.com/highschoolconcerts",
+          "https://www.canoncity.org/Calendar.aspx",
+          "https://www.fremontarts.org/events"
+        ],
+        "eventFollowup": "Timeless concert date/weekday mismatch; not included. Further official dated events when announced.",
+        "photographs": [
+          {
+            "path": "assets/towns/canon-city-downtown.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:ChrisLitherlandCanonCity.jpg",
+            "credit": "Chris Litherland (Photolitherland), summer 2010",
+            "license": "CC BY-SA 3.0"
+          },
+          {
+            "path": "assets/towns/canon-city-railroad.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:RoyalGorgeRoute.jpg",
+            "credit": "Royalgorge, June 5, 2004",
+            "license": "Public domain"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
+          "preview": "assets/town-mugs/canon-city-mug.webp",
+          "sourceLibraryCandidate": {
+            "name": "Cañon City_Colorado_Printify_Artwork.png",
+            "id": "libfile_9277f78d68ec8191846882fb45f1647e",
+            "status": "Existing original artwork visually verified on website (1122×1402 pixels); native 300 ppi placement up to 3.74×4.67 inches. Library title match, exact original bytes and physical supplier print proof pending."
+          },
+          "status": "Matching illustrative mug preview generated from website artwork. No claim of inventory; made-to-order request only."
+        }
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1859",
+          "c. 1860",
+          "1871",
+          "1872",
+          "Late 1870s",
+          "1884",
+          "1927",
+          "1929",
+          "1959",
+          "1974",
+          "2013"
+        ],
+        "sources": [
+          "https://www.achp.gov/preserve-america/community/fremont-county-colorado",
+          "https://canoncity.org/DocumentCenter/View/1143",
+          "https://www.canoncity.org/573/About-Us",
+          "https://canoncity.org/629/History",
+          "https://royalgorgebridge.com/about-the-park/"
+        ],
+        "status": "Staged; verify live timeline and full-width map after deployment."
+      }
     },
     {
       "town": "carbonate",
