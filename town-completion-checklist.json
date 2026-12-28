@@ -6407,7 +6407,41 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": "town-content-progress.json",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Oct 2006",
+          "Dec 2006",
+          "July 2007",
+          "Nov 2007",
+          "Feb 2008",
+          "Mar 2008",
+          "2010",
+          "2016",
+          "2018",
+          "2019"
+        ],
+        "sources": [
+          "https://www.castlepinesco.gov/city-services/about-castle-pines/history-of-castle-pines/",
+          "https://dclblog.org/press/2016/page/2/",
+          "https://archives.dcl.org/"
+        ],
+        "status": "Source-backed template prepared; verify deployment and map."
+      },
+      "mugEvidence": {
+        "artwork": "assets/town-mugs/castle-pines-cup-artwork.webp",
+        "mockup": "assets/town-mugs/castle-pines-mug.webp",
+        "library": "libfile_1fbde70232548191bd42fb693194ffd2",
+        "status": "Original artwork and mockup prepared; print provider template and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Prepared research pass; live checks pending",
+        "newProfiles": 9,
+        "events": 3
+      }
     },
     {
       "town": "castle-rock",
