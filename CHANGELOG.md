@@ -269,3 +269,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Agate, Aguilar and Akron: added original, source-linked community stories, verified event organizer links, and two credited historical photos. No future event dates verified; no expired dates presented as upcoming.
 - Aguilar: added one researched business profile, local and statewide directory/search/sitemap links, and town-specific original mug design and mockup with custom-order form.
 - Preserved approved town-home design, existing listings, existing products and external-link policy. See `town-content-progress.json` for remaining work.
+
+## 2026-12-28 — alphabetical town content pass 2
+- Alamosa and Allenspark: added local community stories with properly credited regional images, 8 verified upcoming events on town calendars, and three events on each home. Events expire automatically by Mountain Time. Existing business directory and mug artwork retained.

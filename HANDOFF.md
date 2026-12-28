@@ -257,3 +257,6 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 
 ## 2026-12-28 — town content pass 1
 - Agate, Aguilar, Akron researched; next Alamosa. Ledger: `town-content-progress.json`. Keep checking official event sources as new dates appear and add additional verified local business profiles when available. Aguilar artwork and mockup stored under `assets/town-mugs/`. Custom order is an inquiry; confirm print-provider template fit before fulfillment.
+
+## 2026-12-28 — town content pass 2
+- Alamosa and Allenspark researched; next Alma. Existing mugs and business listings remain. Event expiration and current-event links maintained; check organizer schedules periodically.

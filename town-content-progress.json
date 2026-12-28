@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Alamosa",
-  "completedResearchPasses": 3,
+  "next": "Alma",
+  "completedResearchPasses": 5,
   "towns": [
     {
       "town": "Agate",
@@ -40,6 +40,32 @@
         "https://ecroundup.com/"
       ],
       "followUp": "Check next fair dates and add further independently verified business profiles as available."
+    },
+    {
+      "town": "Alamosa",
+      "status": "Reviewed; original community story, licensed regional photo and dated events added; existing verified directory selections and town mug retained",
+      "story": "alamosa-community.html#rio-grande-farm-park-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.alamosa.org/event/friars-fork-new-years-eve-western-party/",
+        "https://www.alamosa.org/event/society-hall-welcomes-widely-heralded-award-winning-singer-songwriter-amy-speace/",
+        "https://www.alamosarec.org/rio-frio-ice-fest"
+      ],
+      "followUp": "Refresh upcoming events and research additional independent businesses and directory photos."
+    },
+    {
+      "town": "Allenspark",
+      "status": "Reviewed; original community story, licensed regional photo and dated events added; existing verified directory selections and town mug retained",
+      "story": "allenspark-community.html#old-gallery-community-story",
+      "eventDatesVerified": 5,
+      "eventSources": [
+        "https://www.theoldgallery.org/events-calendar/juggling-club/2026-12-30/",
+        "https://www.theoldgallery.org/events-calendar/video-yoga-tuesdays/2027-01-05/",
+        "https://www.theoldgallery.org/events-calendar/soup-night-2020-05-05-2024-10-01-3-3/2027-01-05/",
+        "https://www.theoldgallery.org/events-calender/list/?hide_subsequent_recurrences=1&tribe-bar-date=2027-01-01",
+        "https://www.theoldgallery.org/events-calender/list/?hide_subsequent_recurrences=1&tribe-bar-date=2027-01-01"
+      ],
+      "followUp": "Refresh upcoming events and research additional independent businesses and directory photos."
     }
   ]
 }
