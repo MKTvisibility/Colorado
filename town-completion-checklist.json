@@ -7199,7 +7199,45 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1877",
+          "1880",
+          "1889",
+          "c. 1890",
+          "1897",
+          "1911",
+          "1915",
+          "1971",
+          "2005",
+          "2026"
+        ],
+        "sources": [
+          "https://hahnspeakhistoric.com/",
+          "https://www.historiccolumbine.com/about-us/",
+          "https://sah-archipedia.org/essays/CO-01-0004-0009-0003",
+          "https://www.co.routt.co.us/AgendaCenter/ViewFile/Agenda/_05072026-2436?packet=true#page=12"
+        ],
+        "status": "Staged, live QA pending"
+      },
+      "mugEvidence": {
+        "status": "Existing original art, newly created matching mockup; live QA and print fit pending",
+        "artwork": "assets/town-mugs/clark-cup-artwork.webp",
+        "mockup": "assets/town-mugs/clark-mug.webp",
+        "printMasterLibrary": "libfile_dd6d2abb64a481919a9a9e519a8561cd",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass staged; live verification pending",
+        "newProfiles": 7,
+        "events": 2,
+        "remaining": "Outpost local month/day schedule published without explicit year; confirm with organizer. Two verified year-dated nearby Steamboat Springs events. Final mobile QA, business confirmation and permissions for missing specific photos, supplier proof pending."
+      }
     },
     {
       "town": "clifton",
