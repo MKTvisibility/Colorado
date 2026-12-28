@@ -4077,7 +4077,76 @@
           "https://goco.org/sites/default/files/2025-01/Fremont%20County.pdf",
           "https://fremontcountyco.gov/news-now/brookside-town-hall-dedicated"
         ],
-        "status": "Source markup ready; live map and visual QA pending."
+        "status": "Live desktop tested: 13 milestones, full-width 1348px map rendered directly above footer; mobile pending."
+      },
+      "desktopVisualEvidence": {
+        "date": "2026-12-28",
+        "commit": "d2d38bc90c31f5fa629703938b5a1d8c7165607a",
+        "workflow": [
+          {
+            "name": "Enforce external link policy",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52331504867
+          },
+          {
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52331503500
+          }
+        ],
+        "desktop": {
+          "viewport": 1348,
+          "routes": 9,
+          "allRoutesNoHorizontalOverflow": true,
+          "homepageImagesLoaded": 3,
+          "navigationSingleRow": true,
+          "headerBrand": "LovingColorado.org",
+          "headerDropShadowVisible": true,
+          "history": {
+            "milestones": 13,
+            "interactiveLater": "1896",
+            "mapWidth": 1348,
+            "mapDirectlyBeforeFooter": true,
+            "mapContentRendered": true
+          },
+          "community": {
+            "articleWidth": 1160,
+            "figureFloat": "right",
+            "figureWidth": 480,
+            "paragraphMaxWidth": "none"
+          },
+          "directory": {
+            "filter": "Travel & Outdoors",
+            "visibleLocal": "Spring Creek Park",
+            "otherTwoHidden": true
+          }
+        },
+        "pending": [
+          "mobile viewport check",
+          "print production template fit",
+          "local independent business verification",
+          "image permission for business photos",
+          "actual mug availability"
+        ]
+      },
+      "deploymentEvidence": {
+        "commit": "d2d38bc90c31f5fa629703938b5a1d8c7165607a",
+        "workflows": [
+          {
+            "name": "Enforce external link policy",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52331504867
+          },
+          {
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52331503500
+          }
+        ]
       }
     },
     {
@@ -4099,7 +4168,165 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "broomfield-depot-story",
+        "storySources": [
+          "https://broomfieldhistoricalsociety.org/all-aboard-a-train-of-thought-about-broomfields-depot/",
+          "https://www.broomfield.org/386/History-of-Broomfield",
+          "https://www.broomfield.org/3515/Broomfield-Depot-Museum",
+          "https://hub.catalogit.app/broomfield-history-collections/folder/photographs/entry/broomfield-depot-in-original-location"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/broomfield-flatirons-2017.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Flatirons_view_from_Broomfield,_Colorado.jpg",
+            "credit": "Kpsudeep, Dec 1 2017",
+            "license": "CC BY-SA 4.0",
+            "changes": "resized, regional view not depot"
+          },
+          {
+            "path": "assets/towns/broomfield-commons-park-2004.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Broomfield_County_Commons_Park_Sign.jpg",
+            "credit": "City and County of Broomfield, July 27 2004",
+            "license": "CC BY-SA 2.0",
+            "changes": "resized"
+          }
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-broomfield-planks-and-paint.html",
+            "source": "https://planksandpaint.com/",
+            "contactSource": "https://planksandpaint.com/pages/about",
+            "publicEmail": "hello@planksandpaint.com",
+            "kind": "Hands-on crafts · Workshops",
+            "independent": true
+          },
+          {
+            "path": "profile-broomfield-missy-borden.html",
+            "source": "https://www.missyborden.com/",
+            "contactSource": "https://www.missyborden.com/bukugallery",
+            "publicEmail": "mgborden@gmail.com",
+            "kind": "Mixed-media artist · Gallery",
+            "independent": true,
+            "directHttpStatus": 403,
+            "verification": "First-party content retrieved; direct automated request denied, user-facing availability pending."
+          },
+          {
+            "path": "profile-broomfield-louie-and-milo-studio.html",
+            "source": "https://louieandmilostudio.com/",
+            "contactSource": "https://louieandmilostudio.com/pages/contact",
+            "publicEmail": null,
+            "kind": "Ceramic artist · Porcelain",
+            "independent": true
+          },
+          {
+            "path": "profile-broomfield-sorghum-and-leather.html",
+            "source": "https://sorghumleather.com/",
+            "contactSource": "https://sorghumleather.com/",
+            "publicEmail": "sorghumleather@gmail.com",
+            "kind": "Handcrafted brooms · Small batch",
+            "independent": true
+          },
+          {
+            "path": "profile-broomfield-tameras-crazy-crafts.html",
+            "source": "https://tamera-s-crazy-crafts.myshopify.com/",
+            "contactSource": "https://tamera-s-crazy-crafts.myshopify.com/",
+            "publicEmail": "TamerasCrazyCrafts@gmail.com",
+            "kind": "Handmade gifts · Custom crafts",
+            "independent": true
+          },
+          {
+            "path": "profile-broomfield-superhero-diy.html",
+            "source": "https://superherodiy.com/",
+            "contactSource": "https://superherodiy.com/pages/contact-us",
+            "publicEmail": "info@superherodiy.com",
+            "kind": "3D printing · Custom designs",
+            "independent": true
+          },
+          {
+            "path": "profile-broomfield-depot-museum.html",
+            "source": "https://www.broomfield.org/3515/Broomfield-Depot-Museum",
+            "contactSource": "https://www.broomfield.org/119/Museums",
+            "publicEmail": "depotmuseum@broomfield.org",
+            "kind": "Public museum · Railroad heritage",
+            "independent": false
+          },
+          {
+            "path": "profile-broomfield-veterans-museum.html",
+            "source": "https://broomfieldveterans.org/about/",
+            "contactSource": "https://broomfieldveterans.org/contact-us/",
+            "publicEmail": "broomfieldveterans@gmail.com",
+            "kind": "Community museum · Veterans’ stories",
+            "independent": false
+          },
+          {
+            "path": "profile-broomfield-brunner-farmhouse.html",
+            "source": "https://broomfield.org/103/Brunner-Farmhouse",
+            "contactSource": "https://broomfield.org/103/Brunner-Farmhouse",
+            "publicEmail": null,
+            "kind": "Historic site · Community gathering place",
+            "independent": false
+          },
+          {
+            "path": "profile-broomfield-inventhq.html",
+            "source": "https://www.broomfield.org/2749/inventHQ-Makerspace",
+            "contactSource": "https://compass.broomfield.org/branch/inventhq-makerspace",
+            "publicEmail": "inventhq@broomfield.org",
+            "kind": "Public makerspace · Learning",
+            "independent": false
+          },
+          {
+            "path": "profile-broomfield-county-commons-park.html",
+            "source": "https://www.broomfield.org/Facilities/Facility/Details/9",
+            "contactSource": "https://www.broomfield.org/Facilities/Facility/Details/9",
+            "publicEmail": null,
+            "kind": "Public park · Open space",
+            "independent": false
+          }
+        ],
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://compass.broomfield.org/event/auditorium-open-house-61578",
+          "https://www.broomfieldencounter.org/",
+          "https://compass.broomfield.org/events/day/2027/01/11"
+        ],
+        "mug": {
+          "preview": "assets/broomfield-mug-preview.webp",
+          "artwork": "assets/town-mugs/broomfield-cup-artwork.webp",
+          "libraryFileId": "libfile_e026e1e12db8819196e5c3a595617321",
+          "request": "https://tally.so/r/Eq0Vpl?design_town=Broomfield&design_image=https%3A%2F%2Flovingcolorado.org%2Fassets%2Ftown-mugs%2Fbroomfield-cup-artwork.webp",
+          "status": "Existing artwork matches 1216×1520 PNG; generated matching illustrative mockup; print template fit and availability unverified."
+        },
+        "status": "Six independent maker and artist businesses verified by first-party websites, five public/cultural resources, three dated organizer events. Existing Broomfield_Colorado_Printify_Artwork.png visually matched existing town artwork; generated matching mockup, retained request-only ordering link, production template fit and availability unverified. No public direct email for Louie & Milo; contact form linked. Third-party reports of Artisan District disruption; operating status uncertain so not added. Previously mentioned author Alyx Freund’s current Broomfield location not corroborated; no existing local profile found, do not assert current location without confirmation. Business photography permission pending; text cards in lieu of unauthorized images. Desktop and mobile checks pending. Missy Borden’s first-party site was readable in indexed web retrieval, but direct automated HTTP checks returned 403; verify in a standard user browser before final signoff."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1873",
+          "1885",
+          "1898",
+          "1909",
+          "1926",
+          "1950",
+          "1961",
+          "1963",
+          "1967",
+          "1974",
+          "1976",
+          "1998",
+          "2001",
+          "2025"
+        ],
+        "sources": [
+          "https://www.broomfield.org/386/History-of-Broomfield",
+          "https://broomfieldhistoricalsociety.org/all-aboard-a-train-of-thought-about-broomfields-depot/",
+          "https://www.broomfield.org/1635/Constitutional-Amendment"
+        ],
+        "status": "Source markup ready; desktop/mobile live map and layout pending."
+      }
     },
     {
       "town": "brush",

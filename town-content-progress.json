@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "broomfield",
-  "completedResearchPasses": 38,
+  "next": "brush",
+  "completedResearchPasses": 39,
   "towns": [
     {
       "town": "Agate",
@@ -640,6 +640,33 @@
       "artwork": "assets/brookside-town-artwork.webp",
       "mug": "assets/brookside-mug-preview.webp",
       "followUp": "No independent local business verified within Brookside; nearby Cañon City makers explicitly labeled nearby and linked without duplicating their profiles. Three verified public resources. No future Brookside event confirmed; nearby dated organizer event and official calendars. Local photograph CC BY 4.0; contextual historical El Moro mine image labeled not Brookside. Original 1122 × 1402 mug art saved at 300 DPI; matching preview, request-only, print template fit and availability unverified. Desktop/mobile and live map QA pending."
+    },
+    {
+      "town": "Broomfield",
+      "status": "First research pass; six guides, six independent maker profiles, five public resources, 14 history milestones, three dated events, matching mug mockup",
+      "story": "broomfield-community.html#broomfield-depot-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://compass.broomfield.org/event/auditorium-open-house-61578",
+        "https://www.broomfieldencounter.org/",
+        "https://compass.broomfield.org/events/day/2027/01/11"
+      ],
+      "newProfiles": [
+        "profile-broomfield-planks-and-paint.html",
+        "profile-broomfield-missy-borden.html",
+        "profile-broomfield-louie-and-milo-studio.html",
+        "profile-broomfield-sorghum-and-leather.html",
+        "profile-broomfield-tameras-crazy-crafts.html",
+        "profile-broomfield-superhero-diy.html",
+        "profile-broomfield-depot-museum.html",
+        "profile-broomfield-veterans-museum.html",
+        "profile-broomfield-brunner-farmhouse.html",
+        "profile-broomfield-inventhq.html",
+        "profile-broomfield-county-commons-park.html"
+      ],
+      "artwork": "assets/town-mugs/broomfield-cup-artwork.webp",
+      "mug": "assets/broomfield-mug-preview.webp",
+      "followUp": "Six independent maker and artist businesses verified by first-party websites, five public/cultural resources, three dated organizer events. Existing Broomfield_Colorado_Printify_Artwork.png visually matched existing town artwork; generated matching mockup, retained request-only ordering link, production template fit and availability unverified. No public direct email for Louie & Milo; contact form linked. Third-party reports of Artisan District disruption; operating status uncertain so not added. Previously mentioned author Alyx Freund’s current Broomfield location not corroborated; no existing local profile found, do not assert current location without confirmation. Business photography permission pending; text cards in lieu of unauthorized images. Desktop and mobile checks pending. Missy Borden site first-party content was retrievable, but direct automated HTTP checks returned 403; final destination check pending."
     }
   ]
 }

@@ -346,3 +346,8 @@ First research pass: all six town guide pages updated; five local profiles added
 
 ### Brookside (2026-12-28)
 No independent local business verified within Brookside; nearby Cañon City makers explicitly labeled nearby and linked without duplicating their profiles. Three verified public resources. No future Brookside event confirmed; nearby dated organizer event and official calendars. Local photograph CC BY 4.0; contextual historical El Moro mine image labeled not Brookside. Original 1122 × 1402 mug art saved at 300 DPI; matching preview, request-only, print template fit and availability unverified. Desktop/mobile and live map QA pending. Next: Broomfield.
+
+### Broomfield (2026-12-28)
+Six independent maker and artist businesses verified by first-party websites, five public/cultural resources, three dated organizer events. Existing Broomfield_Colorado_Printify_Artwork.png visually matched existing town artwork; generated matching mockup, retained request-only ordering link, production template fit and availability unverified. No public direct email for Louie & Milo; contact form linked. Third-party reports of Artisan District disruption; operating status uncertain so not added. Previously mentioned author Alyx Freund’s current Broomfield location not corroborated; no existing local profile found, do not assert current location without confirmation. Business photography permission pending; text cards in lieu of unauthorized images. Desktop and mobile checks pending. Next: Brush.
+
+Missy Borden official site first-party content retrieved; direct automated HTTP 403, final destination check pending.
