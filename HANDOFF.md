@@ -358,3 +358,5 @@ Text content and listings published in partial update, live deployment pending. 
 
 ### Louisville profile addition (2026-12-28)
 Added `profile-louisville-precision-plumbing.html`, two official-site images under `assets/businesses/`, and linked the listing from Louisville, statewide Home & Garden, search and sitemap. Current official contact and service-area pages support the listing. No confirmation badge or hours. Static content validation passed; live deployment and responsive verification pending.
+
+2026-12-28 — Precision Plumbing listing consent confirmed; added one business-confirmation star to the Louisville profile and directory links. No story or video indicator added.
