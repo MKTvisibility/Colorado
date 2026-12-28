@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "campo",
-  "completedResearchPasses": 45,
+  "next": "canon-city",
+  "completedResearchPasses": 46,
   "towns": [
     {
       "town": "Agate",
@@ -828,6 +828,26 @@
       "mug": "assets/town-mugs/calhan-mug.png",
       "artwork": "assets/town-mugs/calhan-cup-artwork.webp",
       "followUp": "Authorized business photography, mobile and all-page layout verification, full-resolution print fit and final audit. Desktop homepage, history, community and directory filter tested."
+    },
+    {
+      "town": "Campo",
+      "status": "Research pass published and 13 live routes/assets verified direct HTTP 200; source-backed community story and historical timeline, three public resource profiles, official calendars, original artwork and matching mockup.",
+      "story": "campo-community.html#school-community",
+      "newProfiles": [
+        "profile-campo-town-hall.html",
+        "profile-campo-school-district.html",
+        "profile-campo-picture-canyon.html"
+      ],
+      "eventDatesVerified": 0,
+      "eventSources": [
+        "https://www.bacacountyco.gov/towns/campo-colorado/",
+        "https://www.bacacountyco.gov/events/list/",
+        "https://www.campok12.org/",
+        "https://www.campok12.org/school-board"
+      ],
+      "mug": "assets/town-mugs/campo-mug.png",
+      "artwork": "assets/town-mugs/campo-cup-artwork.webp",
+      "followUp": "No verified independent customer-facing business site or upcoming dated event found; continue owner confirmation. Mobile and all-page layout verification, authorized photos and physical print proof pending."
     }
   ]
 }

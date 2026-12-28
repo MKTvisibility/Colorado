@@ -5764,7 +5764,7 @@
           },
           "status": "Existing original design preserved; matching illustrative generated mug preview. Made-to-order request only, no claim of inventory or production proof."
         },
-        "status": "Staged; three public resource/attraction profiles, community story, historical timeline, official calendar and town mug; independent business verification and print proof pending."
+        "status": "Published and verified: three public-resource/attraction profiles, sourced community story and history, official calendars, and original town mug. No independent local business official site or upcoming dated event confirmed. Mobile, authorized business imagery and print proof pending."
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -5788,7 +5788,19 @@
           "https://data.census.gov/all?g=1600000US0811645",
           "https://trails.colorado.gov/routes/5313"
         ],
-        "status": "Staged; municipal date discrepancy noted rather than asserted; actual live desktop/mobile map and layout pending."
+        "status": "Live desktop timeline interaction verified (1913), map 1348 px wide immediately preceding footer; mobile and map tile loading not independently verified."
+      },
+      "partialDeployment": {
+        "commit": "d5ec439abdf8e448ee154527f845b0adede7e9ba",
+        "pages": "success",
+        "externalLinkPolicy": "success",
+        "verifiedRoutes": 13,
+        "verifiedDate": "2026-12-28"
+      },
+      "liveEvidence": {
+        "desktop": "1363px viewport, 1348px document; four navigation dropdowns, visible masthead shadow; homepage screenshot; history map and timeline interactive; community prose 1160px without max-width and 480px right-floated figure; directory category 2 shows two resources, category 12 one attraction.",
+        "canonical": "All nine HTML paths return direct HTTP 200, contain correct canonical, LovingColorado.org alt, and four nav summary elements; four assets direct HTTP 200.",
+        "pending": "Mobile viewport and full visual inspection of all profiles and pages; independent business verification and mug print proof."
       }
     },
     {
