@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "central-city",
-  "completedResearchPasses": 55,
+  "next": "cheraw",
+  "completedResearchPasses": 56,
   "towns": [
     {
       "town": "Agate",
@@ -1307,6 +1307,82 @@
       ],
       "published": "3eecf2b4fe2247c0d992f88dab20ce9bd3f660ba",
       "followUp": "22 direct routes and assets returned HTTP 200; desktop eight guide/profile layouts no overflow, map full width before footer, story prose unrestricted and figure floating. Mobile, remaining profile visual QA, authorized business-specific photos/logos and production-template fit/physical print proof pending."
+    },
+    {
+      "town": "Central City",
+      "status": "Initial research pass published; new six profiles, local stories, history, events and matching mug preview; existing artwork preserved",
+      "story": "central-city-community.html#opera-story",
+      "storySources": [
+        "https://centralcityopera.org/history/",
+        "https://centralcityopera.org/on-this-day-in-cco-history-july-16-1932/",
+        "https://www.gilpinarts.org/",
+        "https://www.chhs.colostate.edu/dm/programs-and-degrees/galleries-libraries-and-laboratories/architectural-virtual-library/central-city-buildings/"
+      ],
+      "historySources": [
+        "https://www.gilpinhistory.org/central-city",
+        "https://www.chhs.colostate.edu/dm/programs-and-degrees/galleries-libraries-and-laboratories/architectural-virtual-library/central-city-buildings/",
+        "https://centralcityopera.org/history/",
+        "https://centralcityopera.org/on-this-day-in-cco-history-july-16-1932/",
+        "https://www.gilpinarts.org/",
+        "https://centralcityopera.org/2027-festival/",
+        "https://www.gilpinhistory.org/washington-hall"
+      ],
+      "newProfiles": [
+        "profile-central-city-gilpin-arts.html",
+        "profile-central-city-opera.html",
+        "profile-central-city-gilpin-history-museum.html",
+        "profile-central-city-hawley-mercantile.html",
+        "profile-central-city-bravo-italiano.html",
+        "profile-central-city-ermels-emporium.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Gilpin County Arts Association",
+          "url": "https://www.gilpinarts.org/",
+          "status": "HTTP 200; Official website"
+        },
+        {
+          "name": "Central City Opera",
+          "url": "https://centralcityopera.org/",
+          "status": "Official site and festival loaded in browser; direct HTTP client returned 403"
+        },
+        {
+          "name": "Gilpin Historical Society & History Museum",
+          "url": "https://www.gilpinhistory.org/",
+          "status": "HTTP 200; Official website"
+        },
+        {
+          "name": "Hawley Mercantile",
+          "url": "https://www.facebook.com/hawleymercantile",
+          "status": "HTTP 200; Official Facebook page"
+        },
+        {
+          "name": "Bravo Italiano Caffè 42",
+          "url": "https://www.facebook.com/people/Bravo-Italiano-Caff%C3%A8-42/100084684586453/",
+          "status": "HTTP 200; Official Facebook page"
+        },
+        {
+          "name": "Ermel’s Emporium Thrift Shoppe",
+          "url": "https://www.visitcentralcity.com/retail-shops",
+          "status": "HTTP 200 city-owned visitor listing; no standalone official site confirmed"
+        }
+      ],
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.visitcentralcity.com/events",
+        "https://centralcityopera.org/2027-festival/",
+        "https://centralcityopera.org/project/la-boheme-2027/"
+      ],
+      "mugArtwork": "assets/town-mugs/central-city-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/central-city-mug.webp",
+      "printMasterLibrary": "libfile_a8d6266eda3c8191a9e962e92034a893",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Main_Street_in_Central_City,_Colorado.jpg",
+        "https://commons.wikimedia.org/wiki/File:OperaHouseCC.jpg",
+        "https://commons.wikimedia.org/wiki/File:1982-06-22-Central_City_Col_L_07-ps.jpg"
+      ],
+      "published": "d383e897635d425882b96303b38fce076f4a6a6e",
+      "followUp": "All 22 direct routes/assets HTTP 200; 12 guide/profile desktop layouts no horizontal overflow, directory shopping filter shows 2, timeline 1932 clicked, map full width immediately before footer, story floats/prose verified. Mobile visual QA, owner-approved images/logos, print fit and physical proof pending. Greyson & Leigh now Idaho Springs; Dutch Central vacated downtown shop; Golden Rose now Black Hawk; Eureka Street Popcorn online storefront password protected, omitted rather than misrepresenting."
     }
   ]
 }

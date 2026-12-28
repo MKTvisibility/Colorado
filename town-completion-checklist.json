@@ -6763,7 +6763,7 @@
           "https://centralcityopera.org/2027-festival/",
           "https://www.gilpinhistory.org/washington-hall"
         ],
-        "status": "Prepared; live QA pending"
+        "status": "Live desktop timeline 1932 button correctly selected; 10 milestones; full-width 1348px map before footer"
       },
       "mugEvidence": {
         "artwork": "assets/town-mugs/central-city-cup-artwork.webp",
@@ -6772,9 +6772,15 @@
         "status": "Preserved existing 1122×1402 artwork; PNG with 300 DPI metadata (3.74 × 4.67 in native); illustrative mockup; supplier sizing and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Staged; live QA pending",
+        "status": "Initial research pass published; desktop and direct HTTP QA passed; full verification pending",
+        "commit": "d383e897635d425882b96303b38fce076f4a6a6e",
         "newProfiles": 6,
-        "events": 3
+        "events": 3,
+        "httpRoutesAndAssets": 22,
+        "desktopPagesChecked": 12,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Shopping 2 listings",
+        "remaining": "Mobile visual QA; owner-approved business imagery and logos; mug print-template fit and physical proof"
       }
     },
     {
