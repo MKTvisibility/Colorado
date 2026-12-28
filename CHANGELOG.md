@@ -344,3 +344,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28 — Bond: source-backed railroad-school article, two licensed historical/local photos, nine Longmont-style history milestones, organizer-confirmed festival, three independent local business listings and one public recreation listing, existing mug retained. Updated statewide search/directory and repaired stale profile descriptions from Blue River and Bonanza. Visual QA pending.
 
 - 2026-12-28: Boone research pass: 6 town guides, 3 verified local farm profiles, historic depot, timeline, licensed depot photograph, original cup and illustrative mug, official regional event dates, 4 statewide index additions. Next: Boulder. Visual and production verification outstanding.
+
+- 2026-12-28: Boulder first research pass, six guides, source-backed Pearl Street community story and photo, 15-item history timeline, three dated events, four creative listings including nonprofit guild, retained two existing profiles and mug, removed stale links to retired by elke listing. Next: Bow Mar. Visual and print verification pending.

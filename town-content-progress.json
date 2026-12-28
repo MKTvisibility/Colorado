@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "boulder",
-  "completedResearchPasses": 32,
+  "next": "bow-mar",
+  "completedResearchPasses": 33,
   "towns": [
     {
       "town": "Agate",
@@ -517,6 +517,25 @@
       "artwork": "assets/town-mugs/boone-cup-artwork.png",
       "mug": "assets/town-mugs/boone-mug.png",
       "followUp": "No dated Boone events confirmed; nearby Pueblo events explicitly labeled. Business imagery permissions, mug production-template fit, live desktop/mobile appearance and map rendering pending."
+    },
+    {
+      "town": "Boulder",
+      "status": "First research pass; six guides enriched with Pearl Street story, history timeline, verified events, four artist/creative profiles, existing mug and two profiles preserved",
+      "story": "boulder-community.html#pearl-street-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.chautauqua.com/event/winter-wildlife-surviving-the-season/",
+        "https://boulderlibrary.org/exhibitions//",
+        "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/"
+      ],
+      "newProfiles": [
+        "profile-boulder-amio-ceramics.html",
+        "profile-boulder-bohemi.html",
+        "profile-boulder-angie-star-jewelry.html",
+        "profile-boulder-potters-guild.html"
+      ],
+      "existingMug": "boulder-cup.webp",
+      "followUp": "Existing Boulder mug and shop link retained; original print file and product availability not independently verified. New business photos not reused without permission. Desktop/mobile visual QA pending."
     }
   ]
 }

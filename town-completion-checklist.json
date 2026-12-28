@@ -3137,7 +3137,13 @@
           }
         ],
         "mug": "Original assets/town-mugs/boone-cup-artwork.png (1122 × 1402 PNG; 300 DPI metadata) and illustrative lifestyle mockup assets/town-mugs/boone-mug.png; request only, template fit and sale availability not verified.",
-        "status": "No dated Boone events confirmed; nearby Pueblo events explicitly labeled. Business imagery permissions, mug production-template fit, live desktop/mobile appearance and map rendering pending."
+        "status": "No dated Boone events confirmed; nearby Pueblo events explicitly labeled. Business imagery permissions, mug production-template fit, live desktop/mobile appearance and map rendering pending.",
+        "deployment": {
+          "commit": "7aba4c06afb6c6118e52dcac8dc38bc6fe168a09",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -3189,7 +3195,109 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "pearl-street-story",
+        "storySources": [
+          "https://bouldercolorado.gov/projects/staff-land-acknowledgment",
+          "https://boulderdowntown.com/visit/history-of-pearl-street",
+          "https://bouldercolorado.gov/locations/pearl-street-mall"
+        ],
+        "photo": {
+          "path": "assets/towns/boulder-pearl-street-2009.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pearl_Street_Mall.jpg",
+          "license": "CC BY 2.0",
+          "credit": "Lee Coursey, 2009, resized"
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.chautauqua.com/event/winter-wildlife-surviving-the-season/",
+          "https://boulderlibrary.org/exhibitions//",
+          "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/"
+        ],
+        "existingProfiles": [
+          {
+            "path": "profile-boulder-throwing-mud.html",
+            "source": "https://www.throwing-mud.com/"
+          },
+          {
+            "path": "profile-boulder-moksha-chocolate.html",
+            "source": "https://www.mokshachocolate.com/"
+          }
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-boulder-amio-ceramics.html",
+            "source": "https://amioceramics.com/",
+            "contactSource": "https://amioceramics.com/",
+            "kind": "Handbuilt ceramics",
+            "email": null
+          },
+          {
+            "path": "profile-boulder-bohemi.html",
+            "source": "https://bohemi.com/",
+            "contactSource": "https://bohemi.com/pages/contact",
+            "kind": "Jewelry design studio",
+            "email": "hello@bohemi.com"
+          },
+          {
+            "path": "profile-boulder-angie-star-jewelry.html",
+            "source": "https://angiestarjewelry.com/",
+            "contactSource": "https://angiestarjewelry.com/policies/contact-information",
+            "kind": "Handmade jewelry",
+            "email": "info.angiestar@gmail.com"
+          },
+          {
+            "path": "profile-boulder-potters-guild.html",
+            "source": "https://boulderpottersguild.org/",
+            "contactSource": "https://boulderpottersguild.org/about/",
+            "kind": "Nonprofit ceramics cooperative",
+            "email": "contact@boulderpottersguild.org"
+          }
+        ],
+        "mug": "Existing boulder-cup.webp; product link https://mkt-colorado.printify.me/product/34620462; source art and availability not independently verified.",
+        "status": "Existing Boulder mug and shop link retained; original print file and product availability not independently verified. New business photos not reused without permission. Desktop/mobile visual QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1858",
+          "1859",
+          "1861",
+          "1871",
+          "1872",
+          "1874",
+          "1894",
+          "1898",
+          "1906",
+          "1909",
+          "1969",
+          "1977",
+          "1983",
+          "1987",
+          "2006"
+        ],
+        "sources": [
+          "https://bouldercolorado.gov/media/2270/download?inline=",
+          "https://bouldercolorado.gov/projects/staff-land-acknowledgment",
+          "https://boulderdowntown.com/visit/history-of-pearl-street",
+          "https://bouldercolorado.gov/locations/pearl-street-mall",
+          "https://www.bouldercoloradousa.com/travel-info/boulder-history/",
+          "https://boulderlibrary.org/services/local-history/carnegie-our-history/",
+          "https://www.boulderado.com/history/",
+          "https://www.boulderteahouse.com/explore-the-teahouse-2",
+          "https://boulderpottersguild.org/about/",
+          "https://museumofboulder.org/visit/",
+          "https://museumofboulder.org/archive-collection/",
+          "https://localhistory.boulderlibrary.org/",
+          "https://www.colorado.edu/resources/cu-heritage-center",
+          "https://www.chautauqua.com/",
+          "https://bouldercolorado.gov/joy-walking-boulders-historic-movers-and-shakers-and-their-haunts-self-guided-tour-directions"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "bow-mar",
