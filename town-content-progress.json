@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "castle-pines",
-  "completedResearchPasses": 50,
+  "next": "castle-rock",
+  "completedResearchPasses": 51,
   "towns": [
     {
       "town": "Agate",
@@ -934,6 +934,88 @@
       "mug": "assets/town-mugs/cascade-mug.webp",
       "artwork": "assets/town-mugs/cascade-cup-artwork.webp",
       "followUp": "Mobile navigation and full secondary-page visual review; obtain authorized business-specific photos/ logos, check mug production template and physical proof. Panorama used as clearly labeled town image in spotlight and story."
+    },
+    {
+      "town": "Castle Pines",
+      "status": "Published initial research pass: 16 guide and profile direct HTTP 200, six image assets HTTP 200; six new independent local businesses, three additional community/coffee resources, one existing business retained, three dated events.",
+      "story": "castle-pines-community.html#library-story",
+      "storySources": [
+        "https://www.dcl.org/castle-pines/",
+        "https://dclblog.org/press/2016/page/2/"
+      ],
+      "historySources": [
+        "https://www.castlepinesco.gov/city-services/about-castle-pines/history-of-castle-pines/",
+        "https://dclblog.org/press/2016/page/2/",
+        "https://archives.dcl.org/"
+      ],
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.castlepinesco.gov/events/01-07-2027/coffee-klatch-with-tracy-21/",
+        "https://www.castlepinesco.gov/events/02-06-2027/blood-drive/",
+        "https://www.castlepinesco.gov/events/02-11-2027/coffee-klatch-with-tracy-22/"
+      ],
+      "newProfiles": [
+        "profile-castle-pines-chelsea-sommerfeld.html",
+        "profile-castle-pines-lauren-shadid-architecture.html",
+        "profile-castle-pines-form-and-feature-interiors.html",
+        "profile-castle-pines-dukes-steakhouse.html",
+        "profile-castle-pines-tandoori-flames.html",
+        "profile-castle-pines-castle-pines-connection.html",
+        "profile-castle-pines-exchange-coffee-house.html",
+        "profile-castle-pines-castle-pines-library.html",
+        "profile-castle-pines-castle-pines-chamber.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Chelsea Sommerfeld",
+          "url": "https://www.csd-studio.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Lauren Shadid Architecture + Interiors",
+          "url": "https://laurenshadidarch.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Form & Feature Interiors",
+          "url": "https://formandfeature.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Duke’s Steakhouse",
+          "url": "https://dukescastlepines.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Tandoori Flames",
+          "url": "https://tandooriflamerestaurant.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "The Castle Pines Connection",
+          "url": "https://www.castlepinesconnection.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "The Exchange Coffee House",
+          "url": "https://www.theexchangecoffeehouse.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Castle Pines Library",
+          "url": "https://www.dcl.org/castle-pines/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Castle Pines Chamber of Commerce",
+          "url": "https://www.castlepineschamber.com/",
+          "status": "HTTP 200"
+        }
+      ],
+      "mugArtwork": "assets/town-mugs/castle-pines-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/castle-pines-mug.webp",
+      "published": "a333a383c21ce10016ea45424054a4d7d456eae0",
+      "followUp": "Mobile and full secondary-page visual review; obtain owner-authorized business photos, verify existing Keepsake Photography website (403 automated), adjust spotlight portrait crop and confirm deployed, verify mug supplier dimensions and physical proof."
     }
   ]
 }

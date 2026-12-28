@@ -6429,7 +6429,14 @@
           "https://dclblog.org/press/2016/page/2/",
           "https://archives.dcl.org/"
         ],
-        "status": "Source-backed template prepared; verify deployment and map."
+        "status": "Live desktop timeline and full-width map immediately before footer verified; mobile and map tile verification pending.",
+        "desktopLive": {
+          "commit": "a333a383c21ce10016ea45424054a4d7d456eae0",
+          "width": 1348,
+          "documentWidth": 1348,
+          "mapWidth": 1348,
+          "selectedYear": "2019"
+        }
       },
       "mugEvidence": {
         "artwork": "assets/town-mugs/castle-pines-cup-artwork.webp",
@@ -6438,9 +6445,32 @@
         "status": "Original artwork and mockup prepared; print provider template and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Prepared research pass; live checks pending",
+        "status": "Published initial research pass; live direct routes and desktop samples verified. Portrait crop adjustment awaiting deployment.",
+        "commit": "a333a383c21ce10016ea45424054a4d7d456eae0",
+        "routeChecks": 16,
+        "assetChecks": 6,
         "newProfiles": 9,
-        "events": 3
+        "datedEvents": 3,
+        "desktop": {
+          "viewport": 1348,
+          "scrollWidth": 1348,
+          "navHeight": 53.64,
+          "dropdowns": 4,
+          "mastShadow": true,
+          "historyMapWidth": 1348,
+          "mapBeforeFooter": true,
+          "selectedTimeline": "2019",
+          "communityFigureFloat": "right",
+          "communityProseMaxWidth": "none",
+          "directoryProfessionalCategoryCount": 3
+        },
+        "remaining": [
+          "Mobile navigation and secondary-page visual review",
+          "Confirm owner permission for business-specific photo/logo, obtain imagery where missing",
+          "Keepsake official site automated HTTP 403; manually confirm",
+          "Supplier-specific 15 oz print template and physical mug proof",
+          "Confirm corrected spotlight crop live"
+        ]
       }
     },
     {
