@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bond",
-  "completedResearchPasses": 30,
+  "next": "boone",
+  "completedResearchPasses": 31,
   "towns": [
     {
       "town": "Agate",
@@ -474,6 +474,27 @@
       "artwork": "assets/town-mugs/bonanza-cup-artwork.png",
       "mug": "assets/town-mugs/bonanza-mug.png",
       "followUp": "Bonanza is an inhabited historic town. No verified independent storefront, maker or first-party local business website found; a third-party-only lodging candidate was deferred. Three public places listed accurately, including one nearby Forest Service cabin. No confirmed town dates; official nearby calendars and one regional festival are explicitly labeled. Authorized business imagery, browser visual QA and production template fit remain pending. Mug availability is request-only."
+    },
+    {
+      "town": "Bond",
+      "status": "First research pass: railroad-car school story, licensed 2011 town image and 1874 public-domain Gore Canyon photograph, nine historical milestones, one organizer-confirmed 2027 festival, three local businesses and one public recreation profile, existing mug retained.",
+      "story": "bond-community.html#bond-railroad-school-story",
+      "eventDatesVerified": 1,
+      "nearbyEventDatesVerified": 0,
+      "eventSources": [
+        "https://beanstalkfestival.com/vendor-inquiries.html",
+        "https://ranchodelrio.com/",
+        "https://evld.org/"
+      ],
+      "newProfiles": [
+        "profile-bond-rancho-del-rio.html",
+        "profile-bond-colorado-river-guides.html",
+        "profile-bond-colorado-rafting-company.html",
+        "profile-bond-pumphouse-recreation-area.html"
+      ],
+      "artwork": "Bond_Colorado_Printify_Artwork.png (existing user Library source)",
+      "mug": "bond-cup.webp",
+      "followUp": "Three local businesses verified from readable first-party HTTPS sources, plus a nearby public recreation area. Colorado River Guides address uses the first-party site (18231 CO-131); its public email is from official state tourism listing. Colorado River Runs is physically in Radium; not duplicated as Bond. Copper Spur Ranch official site could not be opened directly; deferred. Colorado River Center may overlap with Rancho/other operators; deferred until independence/current activity confirmed. No independently verified local artist/maker found. No permission established for business logo/photos; text cards until authorized. Existing product link and mockup preserved; Library contains Bond_Colorado_Printify_Artwork.png, but visual matching, product availability and print-provider template fit remain unverified. Desktop/mobile QA pending."
     }
   ]
 }

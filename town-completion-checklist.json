@@ -2901,7 +2901,13 @@
           }
         ],
         "mug": "Original assets/town-mugs/bonanza-cup-artwork.png (1122 × 1402 PNG, 300 DPI metadata) and lifestyle mockup assets/town-mugs/bonanza-mug.png; request-only, provider template fit unverified.",
-        "status": "Bonanza is an inhabited historic town. No verified independent storefront, maker or first-party local business website found; a third-party-only lodging candidate was deferred. Three public places listed accurately, including one nearby Forest Service cabin. No confirmed town dates; official nearby calendars and one regional festival are explicitly labeled. Authorized business imagery, browser visual QA and production template fit remain pending. Mug availability is request-only."
+        "status": "Bonanza is an inhabited historic town. No verified independent storefront, maker or first-party local business website found; a third-party-only lodging candidate was deferred. Three public places listed accurately, including one nearby Forest Service cabin. No confirmed town dates; official nearby calendars and one regional festival are explicitly labeled. Authorized business imagery, browser visual QA and production template fit remain pending. Mug availability is request-only.",
+        "deployment": {
+          "commit": "ff69a377f4d6c8ceb6da669eb984fb843122b2f8",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2951,7 +2957,102 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "bond-railroad-school-story",
+        "storySources": [
+          "https://irma.nps.gov/DataStore/FileSource/Get/2190538?filename=Mehls1982_WestCentralCO.pdf#page=118",
+          "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex211193940internet.pdf#page=26",
+          "https://digital.denverlibrary.org/nodes/view/1074975",
+          "https://digital.denverlibrary.org/nodes/view/1022541"
+        ],
+        "photos": [
+          {
+            "path": "assets/towns/bond-2011.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Bond,_Colorado.JPG",
+            "license": "CC BY-SA 3.0",
+            "credit": "Jeffrey Beall, 2011, resized, same license"
+          },
+          {
+            "path": "assets/towns/bond-gore-canyon-1874.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Gore%27s_Canyon,_Colorado_River._Eagle_County,_Colorado_-_NARA_-_517122.jpg",
+            "license": "Public domain",
+            "credit": "William H. Jackson, US Geological Survey / National Archives NAID 517122, 1874, resized"
+          }
+        ],
+        "eventDatesVerified": 1,
+        "nearbyEventDatesVerified": 0,
+        "eventSources": [
+          "https://beanstalkfestival.com/vendor-inquiries.html",
+          "https://ranchodelrio.com/",
+          "https://evld.org/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-bond-rancho-del-rio.html",
+            "source": "https://ranchodelrio.com/",
+            "contactSource": "https://ranchodelrio.com/contact-us/",
+            "email": "info@ranchodelrio.com",
+            "emailSource": "https://ranchodelrio.com/contact-us/",
+            "kind": "Local riverfront lodging & outfitter"
+          },
+          {
+            "path": "profile-bond-colorado-river-guides.html",
+            "source": "https://raftcolorado.com/",
+            "contactSource": "https://raftcolorado.com/contact-us/",
+            "email": "wetraft@raftcolorado.com",
+            "emailSource": "https://www.colorado.com/businesses/colorado-river-guides",
+            "kind": "Family-owned rafting outfitter"
+          },
+          {
+            "path": "profile-bond-colorado-rafting-company.html",
+            "source": "https://coloradoraftingcompany.com/about-us/",
+            "contactSource": "https://coloradoraftingcompany.com/about-us/",
+            "email": "info@coloradoadventureguides.com",
+            "emailSource": "https://coloradoraftingcompany.com/about-us/",
+            "kind": "Guide-owned rafting company · Bond location"
+          },
+          {
+            "path": "profile-bond-pumphouse-recreation-area.html",
+            "source": "https://www.blm.gov/visit/pumphouse-recreation-area",
+            "contactSource": "https://www.blm.gov/visit/pumphouse-recreation-area",
+            "email": "blm_co_kr_webmail@blm.gov",
+            "emailSource": "https://www.blm.gov/visit/pumphouse-recreation-area",
+            "kind": "Nearby public recreation"
+          }
+        ],
+        "mug": "Existing bond-cup.webp and Printify SKU link retained. Existing user Library artwork Bond_Colorado_Printify_Artwork.png (libfile_f85d123cf17c8191a7b145fc49cebee9). Product and visual match/print fit not verified.",
+        "status": "Three local businesses verified from readable first-party HTTPS sources, plus a nearby public recreation area. Colorado River Guides address uses the first-party site (18231 CO-131); its public email is from official state tourism listing. Colorado River Runs is physically in Radium; not duplicated as Bond. Copper Spur Ranch official site could not be opened directly; deferred. Colorado River Center may overlap with Rancho/other operators; deferred until independence/current activity confirmed. No independently verified local artist/maker found. No permission established for business logo/photos; text cards until authorized. Existing product link and mockup preserved; Library contains Bond_Colorado_Printify_Artwork.png, but visual matching, product availability and print-provider template fit remain unverified. Desktop/mobile QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1860",
+          "1874",
+          "1924",
+          "1932",
+          "1934",
+          "1936–39",
+          "1966",
+          "2005",
+          "2011"
+        ],
+        "sources": [
+          "https://irma.nps.gov/DataStore/FileSource/Get/2190538?filename=Mehls1982_WestCentralCO.pdf#page=118",
+          "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex211193940internet.pdf#page=26",
+          "https://digital.denverlibrary.org/nodes/view/1074975",
+          "https://digital.denverlibrary.org/nodes/view/1022541",
+          "https://www.blm.gov/visit/state-bridge-recreation-site",
+          "https://www.codot.gov/travel/coloradobyways/northwest/colorado-river-headwaters",
+          "https://commons.wikimedia.org/wiki/File:Gore%27s_Canyon,_Colorado_River._Eagle_County,_Colorado_-_NARA_-_517122.jpg",
+          "https://commons.wikimedia.org/wiki/File:Bond,_Colorado.JPG",
+          "https://eaglecountyhistoricalsociety.com/research/",
+          "https://eaglecountyhistoricalsociety.com/museum/"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "boone",
