@@ -710,7 +710,7 @@
           }
         ],
         "mug": "Existing published Printify product 32811787 and matching existing image retained; print source fit not verified",
-        "status": "Source changes prepared, deployment and live QA pending."
+        "status": "Published; live HTTP200 all 21 HTML routes and licensed photo; desktop sample verified."
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -727,7 +727,26 @@
           "https://www.arvadaco.gov/590/The-Town-Grows",
           "https://historyarvada.org/about-us/"
         ],
-        "status": "Source markup prepared; live and mobile QA pending."
+        "status": "Live desktop verified; five timeline controls and full-width map directly before footer; mobile pending."
+      },
+      "liveEvidence": {
+        "commit": "f7409dff5dbf1e07d349cabd69c0cd8465267e23",
+        "http200": 22,
+        "desktop": {
+          "width": 1348,
+          "docWidth": 1348,
+          "navHeight": 53.640625,
+          "storyPhotoWidth": 1120,
+          "mugWidth": 1254,
+          "mastheadShadow": "0px 8px 15px rgba(6,47,82,.106)",
+          "threeEvents": true,
+          "historyMapWidth": 1348,
+          "mapBeforeFooter": true,
+          "historyYears": 5,
+          "directoryFilter10": "3 listings",
+          "profile": "Electric Cherry: official link and contact displayed"
+        },
+        "mobile": "pending"
       }
     },
     {
@@ -749,7 +768,119 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "aspen-wheeler-story",
+        "storySources": [
+          "https://wheeleroperahouse.com/our-story/",
+          "https://wheeleroperahouse.com/series/history-tours/"
+        ],
+        "photo": {
+          "path": "assets/towns/aspen-wheeler.webp",
+          "source": "https://commons.wikimedia.org/wiki/File:Wheeler_Opera_House,_Aspen,_CO.jpg",
+          "license": "CC BY-SA 3.0",
+          "credit": "Daniel Case, August 2010; resized derivative"
+        },
+        "eventSources": [
+          {
+            "url": "https://aspenartmuseum.org/event/story-art-12-29-26/",
+            "until": "2026-12-29"
+          },
+          {
+            "url": "https://wheeleroperahouse.com/event/aspen-historical-society-presents-history-tours-5/2027-01-06/",
+            "until": "2027-01-06"
+          },
+          {
+            "url": "https://aspenartmuseum.org/event/story-art-1-12-27/",
+            "until": "2027-01-12"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-aspen-aspen-art-museum.html",
+            "official": "https://aspenartmuseum.org/",
+            "email": "info@aspenartmuseum.org",
+            "note": null
+          },
+          {
+            "path": "profile-aspen-holden-marolt-mining-ranching-museum.html",
+            "official": "https://aspenhistory.org/holden-marolt-mining-ranching-museum/",
+            "email": "info@aspenhistory.org",
+            "note": "Historical Society site; confirm seasonal access before visiting."
+          },
+          {
+            "path": "profile-aspen-wheeler-stallard-museum.html",
+            "official": "https://aspenhistory.org/wheeler-stallard-museum/",
+            "email": "info@aspenhistory.org",
+            "note": null
+          },
+          {
+            "path": "profile-aspen-wheeler-opera-house.html",
+            "official": "https://wheeleroperahouse.com/",
+            "email": null,
+            "note": null
+          },
+          {
+            "path": "profile-paradise-bakery-cafe.html",
+            "official": "https://www.paradisebakeryaspen.com/",
+            "email": "paradisebakeryaspen@gmail.com",
+            "note": null
+          },
+          {
+            "path": "profile-aspen-aspen-hickory-house.html",
+            "official": "https://www.hickoryhouseribs.com/",
+            "email": null,
+            "note": null
+          },
+          {
+            "path": "profile-mawas-kitchen.html",
+            "official": "https://www.mawaskitchen.com/location/mawas-kitchen/",
+            "email": "info@mawaskitchen.com",
+            "note": null
+          },
+          {
+            "path": "profile-aspen-explore-books-and-coffee.html",
+            "official": "https://explorebooks.org/contact-us",
+            "email": "staff@explorebooks.org",
+            "note": null
+          },
+          {
+            "path": "profile-aspen-emporium.html",
+            "official": "https://www.aspenemporium.com/",
+            "email": "contact@aspenemporium.com",
+            "note": "The email is as displayed in the business’s website footer."
+          },
+          {
+            "path": "profile-ute-mountaineer.html",
+            "official": "https://www.utemountaineer.com/contact/",
+            "email": "mountainexpert@utemountaineer.com",
+            "note": null
+          }
+        ],
+        "mug": "Existing published Printify product 34600719 and existing preview retained; production source not yet checked",
+        "status": "Prepared for deployment; mobile, media rights, and individual live QA pending; Explore Books official site indexed but challenge observed, historical society browser opened despite shell 403."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1879",
+          "1879",
+          "1880",
+          "1889",
+          "1893",
+          "1946",
+          "1949",
+          "1984"
+        ],
+        "sources": [
+          "https://aspenhistory.org/local-history-timeline/",
+          "https://wheeleroperahouse.com/our-story/",
+          "https://aspenhistory.org/archives-building/"
+        ],
+        "status": "Source markup prepared; live and mobile QA pending."
+      }
     },
     {
       "town": "atwood",

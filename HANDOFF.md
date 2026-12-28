@@ -281,3 +281,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28 — Arriba research pass completed in source; next Arvada. Town history uses new editorial template, four business listings and one museum entry, dated meeting, local story, corrected mug art/mockup. Verify live deployment and device layouts, business media permission, print template fit. Preserve older mug asset for existing requests.
 
 - Arvada research pass prepared; next town Aspen. Review deployment, actual navigation on desktop/mobile, photos, and product production files before marking completed. Existing outside-the-box listing retained with official business district link only because standalone site is password protected. No new duplicate profiles added.
+
+- Aspen research pass prepared for deployment. Continue Atwood next (verify inventory order). Historical Society works in browser but shell is blocked; Explore Books contact appears in the indexed official site and business listing but live browser challenge remains unresolved. Do not mark complete yet.

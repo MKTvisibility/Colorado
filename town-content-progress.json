@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Aspen",
-  "completedResearchPasses": 11,
+  "next": "Atwood",
+  "completedResearchPasses": 12,
   "towns": [
     {
       "town": "Agate",
@@ -149,6 +149,18 @@
         "https://arvadacenter.org/events/2027-winter-exhibitions-opening-reception"
       ],
       "followUp": "Authorized business imagery, confirm mug production source and fit, mobile testing; Outside The Box website password-protected (district listing only), some public emails unavailable; review all live pages."
+    },
+    {
+      "town": "Aspen",
+      "status": "Research pass: Wheeler Opera House community feature and licensed photo, 3 dated upcoming events, 8-milestone Longmont-style history page, 10 existing profiles with official contacts or visitor information; existing town mug retained",
+      "story": "aspen-community.html#aspen-wheeler-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://aspenartmuseum.org/event/story-art-12-29-26/",
+        "https://wheeleroperahouse.com/event/aspen-historical-society-presents-history-tours-5/2027-01-06/",
+        "https://aspenartmuseum.org/event/story-art-1-12-27/"
+      ],
+      "followUp": "Mobile QA, independent business images/logo permissions, verify product print source and production fit. Explore Books official site indexed with contact but automated challenge, and Aspen Historical Society pages blocked in shell while site opened in browser."
     }
   ]
 }
