@@ -279,3 +279,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28 — Agate and Aguilar now use shared `lc-history-edition` template; roll this out alphabetically with source-backed milestones and places, retaining verified content. Verify map runtime corrected after deployment. Continue Arriba business/story work.
 
 - 2026-12-28 — Arriba research pass completed in source; next Arvada. Town history uses new editorial template, four business listings and one museum entry, dated meeting, local story, corrected mug art/mockup. Verify live deployment and device layouts, business media permission, print template fit. Preserve older mug asset for existing requests.
+
+- Arvada research pass prepared; next town Aspen. Review deployment, actual navigation on desktop/mobile, photos, and product production files before marking completed. Existing outside-the-box listing retained with official business district link only because standalone site is password protected. No new duplicate profiles added.
