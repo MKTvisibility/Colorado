@@ -338,3 +338,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28: Bow Mar first research pass, six guides, two source-backed community profiles refreshed, foundation profile, local history timeline and stories, existing cup and artwork preserved, private amenities distinguished from nearby public attractions, three dated nearby events, four nearby creative places linked without duplicating profiles. Next: Branson. Visual and print verification pending.
 
 - Branson first research pass staged. Next: Breckenridge. Do not mark checklist fully verified until visual, production, and live route checks succeed.
+
+- Breckenridge first research pass staged; next: Brighton. Final visual, production and live route checks remain pending.

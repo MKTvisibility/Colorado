@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "breckenridge",
-  "completedResearchPasses": 35,
+  "next": "brighton",
+  "completedResearchPasses": 36,
   "towns": [
     {
       "town": "Agate",
@@ -579,6 +579,27 @@
       "artwork": "assets/branson-town-artwork.png",
       "mug": "assets/branson-mug-preview.png",
       "followUp": "Original mug artwork and mockup; Printify production-template fit and actual availability not verified. Two lodging providers use host-controlled booking listings. No active individual artist verified; no business photos licensed. No local future public event confirmed; school calendar plus regional Trinidad dates. Desktop/mobile visual verification, map behavior, final image/print QA pending. Artwork 1122 × 1402 pixels, 300 DPI metadata, not a verified production-template proof."
+    },
+    {
+      "town": "Breckenridge",
+      "status": "First research pass; six guides, five independent business profiles, two existing resource profiles refreshed; sourced history and local community story, three dated events",
+      "story": "breckenridge-community.html#barney-ford-story",
+      "eventDatesVerified": 3,
+      "nearbyEventDatesVerified": 0,
+      "eventSources": [
+        "https://www.raitmanart.com/pages/breckenridge-shows",
+        "https://gobreck.com/event/international-snow-sculpture-championships/"
+      ],
+      "newProfiles": [
+        "profile-breckenridge-ready-paint-fire.html",
+        "profile-breckenridge-raitman-art-galleries.html",
+        "profile-breckenridge-fifth-and-forge.html",
+        "profile-breckenridge-spicyheart.html",
+        "profile-breckenridge-skinny-winter-gifts.html"
+      ],
+      "existingMug": "assets/breckenridge-mug-preview.webp",
+      "artwork": "assets/breckenridge-town-artwork.webp",
+      "followUp": "Existing matching mug artwork/preview and product link preserved; production sizing, product availability and visual QA not verified. Independent business imagery requires authorized material; text cards provided instead of invented business photos. Desktop/mobile rendering, map behavior and external destinations need final live review."
     }
   ]
 }

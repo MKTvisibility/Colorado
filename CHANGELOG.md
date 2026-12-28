@@ -350,3 +350,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28: Bow Mar first research pass, six guides, two source-backed community profiles refreshed, foundation profile, local history timeline and stories, existing cup and artwork preserved, private amenities distinguished from nearby public attractions, three dated nearby events, four nearby creative places linked without duplicating profiles. Next: Branson. Visual and print verification pending.
 
 - Branson: refreshed all six town pages, added three independent business and two local resource profiles, documented heritage with a licensed photograph and sourced timeline, added regional public events and original Branson mug artwork/preview. Production fit and browser verification remain pending.
+
+- Breckenridge: refreshed six town guides and two resource profiles; added five independent business listings, three dated events, licensed photographs, Barney Ford community story and historical timeline. Preserved existing mug artwork and preview; final production and browser checks pending.

@@ -3536,6 +3536,12 @@
           "https://carnegiepubliclibrary.org/about-us/history-room/"
         ],
         "status": "Source markup ready; live map and visual QA pending."
+      },
+      "deploymentEvidence": {
+        "commit": "9f62c2fd8ec77af08b9a8f781f651ed9c735f6eb",
+        "pages": "success",
+        "externalLinkWorkflow": "success",
+        "visualQA": "pending"
       }
     },
     {
@@ -3557,7 +3563,122 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "barney-ford-story",
+        "storySources": [
+          "https://breckhistory.org/museums/barney-ford-museum/",
+          "https://breckhistory.org/barney-fords-legacy-honored-with-national-recognition/",
+          "https://home.nps.gov/orgs/1207/national-park-service-adds-31-new-listings-in-13-states-to-the-national-underground-railroad-network-to-freedom-program.htm"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/breckenridge-main-street-2010.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Breckenridge_Main_Street.jpg",
+            "credit": "Av9, September 4, 2010",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "changes": "resized"
+          },
+          {
+            "path": "assets/towns/breckenridge-barney-ford-house-2014.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Barney_Ford_House_Museum.jpg",
+            "credit": "Rochkind, October 1, 2014",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "changes": "resized"
+          }
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-breckenridge-ready-paint-fire.html",
+            "source": "https://rpfbreck.com/",
+            "contactSource": "https://rpfbreck.com/contact/",
+            "publicEmail": null,
+            "kind": "Creative studio · Colorado makers"
+          },
+          {
+            "path": "profile-breckenridge-raitman-art-galleries.html",
+            "source": "https://www.raitmanart.com/",
+            "contactSource": "https://www.raitmanart.com/pages/breckenridge-shows",
+            "publicEmail": "fineart@raitmanart.com",
+            "kind": "Independent art gallery"
+          },
+          {
+            "path": "profile-breckenridge-fifth-and-forge.html",
+            "source": "https://www.fifthandforge.com/",
+            "contactSource": "https://www.fifthandforge.com/",
+            "publicEmail": "tylerdouglassmith@gmail.com",
+            "kind": "Handmade jewelry"
+          },
+          {
+            "path": "profile-breckenridge-spicyheart.html",
+            "source": "https://www.spicyheartshop.com/about",
+            "contactSource": "https://www.spicyheartshop.com/about",
+            "publicEmail": null,
+            "kind": "Jewelry · Art studio"
+          },
+          {
+            "path": "profile-breckenridge-skinny-winter-gifts.html",
+            "source": "https://skinnywintergifts.com/",
+            "contactSource": "https://skinnywintergifts.com/gifts/",
+            "publicEmail": "info@skinnywintergifts.com",
+            "kind": "Family-run gift shop"
+          }
+        ],
+        "existingProfiles": [
+          {
+            "path": "profile-breckenridge-discover-local-history.html",
+            "source": "https://breckhistory.org/"
+          },
+          {
+            "path": "profile-breckenridge-plan-your-mountain-visit.html",
+            "source": "https://gobreck.com/"
+          }
+        ],
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.raitmanart.com/pages/breckenridge-shows",
+          "https://gobreck.com/event/international-snow-sculpture-championships/"
+        ],
+        "mug": {
+          "artwork": "assets/breckenridge-town-artwork.webp",
+          "preview": "assets/breckenridge-mug-preview.webp",
+          "product": "https://mkt-colorado.printify.me/product/34670191",
+          "status": "Existing art and mockup retained; production-template proof and availability not verified."
+        },
+        "status": "Existing matching mug artwork/preview and product link preserved; production sizing, product availability and visual QA not verified. Independent business imagery requires authorized material; text cards provided instead of invented business photos. Desktop/mobile rendering, map behavior and external destinations need final live review."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1859",
+          "1860",
+          "1875",
+          "1879",
+          "1880",
+          "1882",
+          "1898",
+          "1942",
+          "1961",
+          "1973",
+          "1980",
+          "2025"
+        ],
+        "sources": [
+          "https://breckhistory.org/the-history-of-breckenridge-co/",
+          "https://breckhistory.org/museums/barney-ford-museum/",
+          "https://breckhistory.org/barney-fords-legacy-honored-with-national-recognition/",
+          "https://home.nps.gov/orgs/1207/national-park-service-adds-31-new-listings-in-13-states-to-the-national-underground-railroad-network-to-freedom-program.htm",
+          "https://breckhistory.org/museums/edwin-carter-museum/",
+          "https://breckhistory.org/museums/high-line-railroad-park/",
+          "https://breckhistory.org/museums/washington-mine-and-milling-exhibit/",
+          "https://breckhistory.org/research/"
+        ],
+        "status": "Source markup ready; live map and visual QA pending."
+      }
     },
     {
       "town": "brighton",
