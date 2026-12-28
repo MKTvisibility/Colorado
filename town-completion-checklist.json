@@ -4512,9 +4512,50 @@
         "mug": {
           "artwork": "assets/town-mugs/brush-cup-artwork.webp",
           "libraryFileId": "libfile_cef1e0310cdc819190bbec355b10c98d",
-          "status": "Existing artwork retained; matching mockup, dimensions and production proof pending."
+          "status": "Existing artwork fetched directly from repo; inspected and generated matching illustrative Brush mockup. Original PNG file already in Library; its exact dimensions/Printify template fit and product availability not yet verified. Made-to-order inquiry only.",
+          "preview": "assets/brush-mug-preview.png"
         },
-        "status": "Source-backed textual guide published in this partial update (deployment verification pending): four independent businesses, four public/community resources and four dated organizer events. Local photographs, approved business photography, matching mug mockup, direct HTTP and live desktop/mobile validation pending due to workspace/browser outage. Art Center official site inaccessible; only official county tourism resource listed with verify-before-visiting guidance. Lasting Images, Devil Dog, Slavinka, DayDream and Just What Grows Gardens remain pending current operating status and direct official website confirmation. Not marked complete."
+        "status": "Source-backed home, directory, history, things to do, events and community published in textual update. Four independent businesses and four public/community resources, four dated events. Three licensed photos and matching illustrative mug mockup prepared for publication. Official website direct link validation, actual mobile and desktop testing, authorized business photography and template-specific print proof remain outstanding because workspace and browser disconnected. Lasting Images, Devil Dog, Slavinka, DayDream and Just What Grows Gardens pending current operating status and direct official website confirmation. Brush Art Center official site inaccessible; only official county tourism resource listed with verify-before-visiting guidance.",
+        "photographs": [
+          {
+            "path": "assets/towns/brush-carnegie-library-2022.jpg",
+            "credit": "Jeffrey Beall, July 16, 2022",
+            "source": "https://commons.wikimedia.org/wiki/File:Brush,_Colorado_Carnegie_Library.JPG",
+            "license": "CC BY 4.0",
+            "changes": "Wikimedia preview, resized."
+          },
+          {
+            "path": "assets/towns/brush-knearl-school-2012.jpg",
+            "credit": "Jeffrey Beall, March 5, 2012",
+            "source": "https://commons.wikimedia.org/wiki/File:Knearl_School.JPG",
+            "license": "CC BY-SA 3.0",
+            "changes": "Wikimedia preview, resized; derivative under the same license."
+          },
+          {
+            "path": "assets/towns/brush-knearl-pupils-1915.jpg",
+            "credit": "Lewis Wickes Hine, 1915, National Child Labor Committee Collection, Library of Congress, nclc.00368",
+            "source": "https://www.loc.gov/pictures/item/ncl2004004256/PP/",
+            "license": "Public domain",
+            "changes": "Cropped source photograph."
+          }
+        ],
+        "partialDeployment": {
+          "commit": "fbe7d37b11b475a2f6d618b593b932c08548d272",
+          "actions": [
+            [
+              "Enforce external link policy",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52337517871"
+            ],
+            [
+              "pages build and deployment",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52337515572"
+            ]
+          ]
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
