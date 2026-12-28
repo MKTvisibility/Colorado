@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "byers",
-  "completedResearchPasses": 43,
+  "next": "calhan",
+  "completedResearchPasses": 44,
   "towns": [
     {
       "town": "Agate",
@@ -779,6 +779,31 @@
       "mug": "assets/burlington-mug-preview.png",
       "artwork": "Burlington Colorado Watercolor Postcard.png",
       "followUp": "Verify all desktop/mobile layouts after menu correction; existing profiles' official links, photo rights and mug print fit."
+    },
+    {
+      "town": "Byers",
+      "status": "Research pass published and 17 routes/assets verified direct HTTP 200; seven sourced profiles, four dated events, community plan story, history timeline and original artwork/mug mockup",
+      "story": "byers-community.html#rural-future",
+      "newProfiles": [
+        "profile-byers-may-farms.html",
+        "profile-byers-trinity-acres.html",
+        "profile-byers-ebert-family-farm.html",
+        "profile-byers-shooters-bar-grill.html",
+        "profile-byers-los-3-garcias.html",
+        "profile-byers-gustafson-rodeo-photography.html",
+        "profile-byers-kelver-library.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0ed8142c76170041d01b83",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eefb7821b6e002c0d6a4b",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eef9a821b6e002c0d6a3d",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0ee132a2cc91003a517885",
+        "https://arapahoelibraries.bibliocommons.com/v2/events"
+      ],
+      "mug": "assets/town-mugs/byers-mug.png",
+      "artwork": "assets/town-mugs/byers-cup-artwork.webp",
+      "followUp": "Authorized business photography, mobile and all-page layout verification, original production artwork fit. Desktop homepage/history/community tested."
     }
   ]
 }

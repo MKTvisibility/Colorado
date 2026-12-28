@@ -99,3 +99,6 @@ header[data-community-town] .lln-main .cr-nav-panel{min-width:275px}.lln-header[
 .lln-header[data-community-town]+.mkt-network-community-mast{box-shadow:0 8px 15px #062f521b;position:relative;z-index:1}
 .lln-header[data-community-town] .lln-main .lln-drop:has(a[aria-current="page"])>summary{background:#174d71;color:#fff}
 @media(min-width:1181px){header[data-community-town] .lln-main{flex-wrap:nowrap!important;gap:0!important;padding-inline:10px!important}header[data-community-town] .lln-main>a,header[data-community-town] .lln-main summary{padding-inline:clamp(9px,1.1vw,16px)!important;font-size:clamp(13px,1.03vw,15px)!important;white-space:nowrap}header[data-community-town] .lln-main>.lln-business-nav-link{margin-inline:5px!important;padding-inline:12px!important}}
+
+/* Six-column town editorial footer on wide screens; retain responsive two/four-column layout below. */
+@media(min-width:1181px){.lln-header[data-community-town]~footer.ll-bottom .co-links:has(>div:nth-child(6)){display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:16px!important}.lln-header[data-community-town]~footer.ll-bottom .co-links>div{min-width:0;overflow-wrap:anywhere;}}

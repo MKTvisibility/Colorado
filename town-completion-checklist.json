@@ -5256,7 +5256,7 @@
           "https://courthouses.co/us-states/states-a-g/colorado-2/kit-carson-county/",
           "https://sah-archipedia.org/buildings/CO-01-KC01"
         ],
-        "status": "Live desktop visually confirmed timeline controls work (clicked 2001), mug sidebar and photo cards, full-width embedded Google map directly above footer loaded. Old subpage navigation detected; consistent home navigation and town footer staged for update. Mobile pending."
+        "status": "Live desktop timeline and Google map previously confirmed; consistent town menu and footer correction now deployed. Sample community header contains all four menu dropdowns and LovingColorado.org logo; full mobile/desktop verification pending."
       },
       "liveEvidence": {
         "date": "2026-12-28",
@@ -5279,6 +5279,14 @@
           "http200": 25,
           "redirects": 0,
           "commit": "d324e37d06d5366999881b94eccacced22606fe4"
+        },
+        "navCorrection": {
+          "commit": "2c57ed4f7c9f3f803413909ef5f9069dd353c99f",
+          "deployment": "success",
+          "sampleRoute": "burlington-community.html",
+          "dropdowns": 4,
+          "logo": "LovingColorado.org",
+          "footer": "six groups present"
         }
       }
     },
@@ -5404,7 +5412,22 @@
             "status": "Original identified in Library; exact correspondence and production-template fit pending."
           }
         },
-        "status": "Prepared six local pages and seven sourced profiles, two licensed local photographs, four dated library events. Business image permissions pending; text-only profiles until authorized visuals available. Deploy and desktop/mobile QA pending."
+        "status": "Published and verified 13 town pages/profiles and 4 town assets; seven sourced profiles (six independent and one public library); four dated library events. Business image permission and print proof pending.",
+        "partialDeployment": {
+          "commit": "56ea0312c09622aef5d48a193119da89e05c8498",
+          "actions": [
+            {
+              "name": "Enforce external link policy",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -5430,7 +5453,26 @@
           "https://files.arapahoeco.gov/your_county/county_departments/public_works_and_development/divisions/planning_and_land_development/long_range_planning/byers_subarea_plan.php",
           "https://files.arapahoeco.gov/news_detail_T13_R1713.php"
         ],
-        "status": "Prepared; live timeline and full-width map verification pending."
+        "status": "Desktop live timeline (2026 milestone selected), matching town mug sidebar, source links, sections, map loaded full width before footer. Mobile pending. Duplicate year labels distinguished in follow-up."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "routeChecks": {
+          "total": 17,
+          "http200": 17,
+          "redirects": 0,
+          "canonicalCorrect": 13,
+          "logoAndDropdownsPresent": 13,
+          "commit": "56ea0312c09622aef5d48a193119da89e05c8498"
+        },
+        "desktopSamples": [
+          "byers.html: one-row navigation, shadowed LovingColorado.org masthead; intro and spotlight layout",
+          "byers-history.html: mug image loaded; timeline 2026 activated; embedded Google map loaded full width before footer",
+          "byers-community.html: full-width heading and prose; right floated sourced editorial image"
+        ],
+        "pending": [
+          "Mobile navigation and article stacking; visual review all remaining pages and profiles; authorized business photos; print-template fit; independently verify event source pages and live link behavior again in final audit."
+        ]
       }
     },
     {
