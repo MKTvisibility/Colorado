@@ -75,3 +75,8 @@
 .town-editorial{overflow-x:clip}
 @media(min-width:1181px){.town-editorial .lln-main{flex-wrap:nowrap!important;gap:0!important;padding-inline:10px!important}.town-editorial .lln-main>a,.town-editorial .lln-main summary{padding-inline:clamp(9px,1.1vw,16px)!important;font-size:clamp(13px,1.03vw,15px)!important;white-space:nowrap}.town-editorial .lln-main>.lln-business-nav-link{margin-inline:5px!important;padding-inline:12px!important}}
 .te-home [id]{scroll-margin-top:180px}
+
+/* Full-width CoveScapes background without a 100vw element extending past the scrollbar. */
+.te-cove{width:100%;margin-left:0;box-shadow:0 0 0 100vmax #f7f4e9;clip-path:inset(0 -100vmax)}
+.te-cove-inner{width:min(1120px,100%)}
+@media(max-width:650px){.te-cove{box-shadow:none;clip-path:none}.te-cove-inner{width:90%}}

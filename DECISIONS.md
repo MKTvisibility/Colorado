@@ -53,3 +53,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-28 — Town editorial homepage pattern
 - Use Loving Longmont’s homepage order for town editorial homepages, with opt-in `assets/town-home-editorial.css` and verified town-specific content. Do not populate absent categories, events, merchandise or confirmation badges with invented information. Durango is the first pilot.
+
+
+2026-12-28 — Standardized the LovingColorado.org logo for all community mastheads through the shared navigator and the legacy logo asset; corrected the editorial town homepage full-width section to avoid horizontal scrolling. Durango desktop menu remains a single row and mobile menu collapsible. Verify post-deploy at desktop and phone widths.

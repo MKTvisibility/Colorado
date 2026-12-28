@@ -240,3 +240,6 @@ Date: 2026-12-21
 - Check the published Durango homepage, mobile responsive layout, links and profile images; expand only verified local content to subsequent towns.
 
 2026-12-28 — Michelle author profile: three introduction buttons stay on one row; the sixth card uses the optimized square assets/authors/michelle/otc-lifestyle.webp. Original book assets and links retained. Verify deployed desktop and mobile rendering.
+
+
+2026-12-28 — Standardized the LovingColorado.org logo for all community mastheads through the shared navigator and the legacy logo asset; corrected the editorial town homepage full-width section to avoid horizontal scrolling. Durango desktop menu remains a single row and mobile menu collapsible. Verify post-deploy at desktop and phone widths.
