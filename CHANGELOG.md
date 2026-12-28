@@ -241,3 +241,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Removed the obsolete `design-draft/` directory from the active source after verifying that its complete Git tree is identical to the retained December 25 backup. Live content and the `archive/` directory remain unchanged.
 
 2026-12-27 — Use the verified shared MKT Visibility contact form on Loving Colorado, with source identification and fallback. Previous Tally form remains published.
+
+2026-12-28 — Updated Michelle Skolyak's author introduction portrait to use its natural tall proportions and moved the existing Open Theory Cove promotion into the sixth collection card. Retained all five books, original images and links.

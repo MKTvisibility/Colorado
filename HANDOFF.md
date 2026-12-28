@@ -231,3 +231,5 @@ Date: 2026-12-21
 2026-12-26 — Retired Campfire Ranch on the Taylor, Woolsey's Food Center, and Miss Bea Havin listings after verified website availability issues. Removed relevant directory, category, community, search and sitemap references; old profile URLs redirect to their town directories. No removal for timeouts or access-denied responses alone. Source checks passed; confirm Pages deployment.
 
 2026-12-27 — Use the verified shared MKT Visibility contact form on Loving Colorado, with source identification and fallback. Previous Tally form remains published. Source checked; verify live deployment.
+
+2026-12-28 — Michelle author profile: portrait now fills the left column at its original ratio; Open Theory Cove uses the sixth card with both existing images and external links. Verified six cards and preserved five book links in source; check deployed desktop and mobile presentation.
