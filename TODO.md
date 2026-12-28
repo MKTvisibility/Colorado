@@ -5,3 +5,5 @@ Only non-confidential, authorized technical work belongs here. Proposed business
 - No open technical tasks recorded by the initial memory setup; this is not a claim that all website work is complete. Consult the latest authorized task and existing project records.
 
 For each new technical task, include scope, relevant paths, status and acceptance checks. Mark completed items or move a concise result to `CHANGELOG.md`.
+
+- 2026-12-28 — Comprehensive Loving Colorado town completion checklist: `town-completion-checklist.json` tracks all 368 town homepages, subpages, directory profiles, navigation, artwork, source verification and live QA. Research-pass status remains distinct from full completion. Loving Longmont is the read-only design reference.
