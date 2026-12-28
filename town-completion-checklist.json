@@ -3257,7 +3257,13 @@
           }
         ],
         "mug": "Existing boulder-cup.webp; product link https://mkt-colorado.printify.me/product/34620462; source art and availability not independently verified.",
-        "status": "Existing Boulder mug and shop link retained; original print file and product availability not independently verified. New business photos not reused without permission. Desktop/mobile visual QA pending."
+        "status": "Existing Boulder mug and shop link retained; original print file and product availability not independently verified. New business photos not reused without permission. Desktop/mobile visual QA pending.",
+        "deployment": {
+          "commit": "443df4bff010f0d892af79a5c407b2bf9f2822c5",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -3318,7 +3324,105 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "bow-mar-postwar-story",
+        "storySources": [
+          "https://www.townofbowmar.org/community",
+          "https://www.bowmarcolorado.com/info.php?pnum=960453dd82ea5e",
+          "https://sah-archipedia.org/essays/CO-01-0001-0003-0003",
+          "https://www.bowmarcolorado.com/info.php?pnum=861d62f8cb372c",
+          "https://gallery1261.com/bow-mar-paint-out-rsvp"
+        ],
+        "illustration": {
+          "path": "assets/towns/bow-mar-postwar-neighborhood-illustration.png",
+          "source": "AI-generated editorial illustration, not a real property or historical photograph",
+          "caption": "AI-generated editorial illustration of mid-century prairie-influenced homes; not a photograph of Bow Mar or a specific property."
+        },
+        "eventDatesVerified": 0,
+        "nearbyEventDatesVerified": 3,
+        "eventSources": [
+          "https://www.townofbowmar.org/calendar",
+          "https://www.townofbowmar.org/trustee-meetings",
+          "https://www.bowmarcolorado.com/default.php",
+          "https://hudsongardens.org/events/2027-01-03/",
+          "https://townhallartscenter.org/event/once-upon-a-one-more-time/",
+          "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery"
+        ],
+        "existingProfiles": [
+          {
+            "path": "profile-bow-mar-community-information.html",
+            "source": "https://www.townofbowmar.org/community",
+            "contactSource": "https://www.townofbowmar.org/"
+          },
+          {
+            "path": "profile-bow-mar-community-recreation.html",
+            "source": "https://www.bowmarcolorado.com/default.php",
+            "contactSource": "https://www.bowmarcolorado.com/info.php?pnum=861d62f8cb372c"
+          }
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-bow-mar-foundation.html",
+            "source": "https://www.townofbowmar.org/bow-mar-foundation",
+            "kind": "Local nonprofit"
+          }
+        ],
+        "nearbyMakers": [
+          {
+            "name": "Antiquaria",
+            "url": "https://shopantiquaria.com/pages/about",
+            "desc": "Littleton stationery and gift studio founded by a calligrapher and illustrator.",
+            "email": "info@shopantiquaria.com"
+          },
+          {
+            "name": "The Chocolate Therapist",
+            "url": "https://www.thechocolatetherapist.com/",
+            "desc": "Downtown Littleton chocolate shop producing small batches on site."
+          },
+          {
+            "name": "Megan Creates",
+            "url": "https://www.megancreates.com/",
+            "desc": "Littleton-based artist offering murals, window painting and custom commissions.",
+            "email": "megancreates303@gmail.com",
+            "emailSource": "https://bouldercolorado.gov/megan-harris-mural-artist-details"
+          },
+          {
+            "name": "Depot Art Gallery",
+            "url": "https://depotartgallery.org/about/",
+            "desc": "Littleton volunteer-run arts guild and gallery showcasing regional artists."
+          }
+        ],
+        "localIndependentBusinessesConfirmed": 0,
+        "mug": "Existing assets/bow-mar-town-artwork.webp 1216×1520 WebP, assets/bow-mar-mug-preview.webp 900×900 WebP; existing product link https://mkt-colorado.printify.me/product/34620776; availability and production fit not verified.",
+        "status": "No independent local business within Bow Mar confirmed; nearby Littleton makers linked as nearby without duplicate town profiles. No future public event within Bow Mar confirmed; official calendars plus three nearby dated events. Existing art 1216×1520 WebP and preview 900×900 WebP retained; product availability and production-template fit unverified. Desktop/mobile appearance and map rendering pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Late 1800s",
+          "1947",
+          "1948",
+          "1958",
+          "1960",
+          "1982",
+          "2025"
+        ],
+        "sources": [
+          "https://www.townofbowmar.org/community",
+          "https://www.bowmarcolorado.com/info.php?pnum=960453dd82ea5e",
+          "https://sah-archipedia.org/essays/CO-01-0001-0003-0003",
+          "https://www.townofbowmar.org/mayors",
+          "https://www.townofbowmar.org/bow-mar-foundation",
+          "https://gallery1261.com/bow-mar-paint-out-rsvp",
+          "https://www.museum.littletonco.gov/Research/Research-Center",
+          "https://www.museum.littletonco.gov/Visit/Plan-Your-Visit/Littleton-Museum-at-a-Glance",
+          "https://www.ssprd.org/nature"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "branson",

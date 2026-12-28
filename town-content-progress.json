@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bow-mar",
-  "completedResearchPasses": 33,
+  "next": "branson",
+  "completedResearchPasses": 34,
   "towns": [
     {
       "town": "Agate",
@@ -536,6 +536,27 @@
       ],
       "existingMug": "boulder-cup.webp",
       "followUp": "Existing Boulder mug and shop link retained; original print file and product availability not independently verified. New business photos not reused without permission. Desktop/mobile visual QA pending."
+    },
+    {
+      "town": "Bow Mar",
+      "status": "First research pass; all six guides, two local profiles refreshed, foundation profile, sourced history/community stories, labeled nearby makers and public events",
+      "story": "bow-mar-community.html#bow-mar-postwar-story",
+      "eventDatesVerified": 0,
+      "nearbyEventDatesVerified": 3,
+      "eventSources": [
+        "https://www.townofbowmar.org/calendar",
+        "https://www.townofbowmar.org/trustee-meetings",
+        "https://www.bowmarcolorado.com/default.php",
+        "https://hudsongardens.org/events/2027-01-03/",
+        "https://townhallartscenter.org/event/once-upon-a-one-more-time/",
+        "https://www.museum.littletonco.gov/Exhibits/Inside-Exhibits/Art-Gallery"
+      ],
+      "newProfiles": [
+        "profile-bow-mar-foundation.html"
+      ],
+      "existingMug": "assets/bow-mar-mug-preview.webp",
+      "artwork": "assets/bow-mar-town-artwork.webp",
+      "followUp": "No independent local business within Bow Mar confirmed; nearby Littleton makers linked as nearby without duplicate town profiles. No future public event within Bow Mar confirmed; official calendars plus three nearby dated events. Existing art 1216×1520 WebP and preview 900×900 WebP retained; product availability and production-template fit unverified. Desktop/mobile appearance and map rendering pending."
     }
   ]
 }

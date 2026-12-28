@@ -334,3 +334,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28: Boone research pass: 6 town guides, 3 verified local farm profiles, historic depot, timeline, licensed depot photograph, original cup and illustrative mug, official regional event dates, 4 statewide index additions. Next: Boulder. Visual and production verification outstanding.
 
 - 2026-12-28: Boulder first research pass, six guides, source-backed Pearl Street community story and photo, 15-item history timeline, three dated events, four creative listings including nonprofit guild, retained two existing profiles and mug, removed stale links to retired by elke listing. Next: Bow Mar. Visual and print verification pending.
+
+- 2026-12-28: Bow Mar first research pass, six guides, two source-backed community profiles refreshed, foundation profile, local history timeline and stories, existing cup and artwork preserved, private amenities distinguished from nearby public attractions, three dated nearby events, four nearby creative places linked without duplicating profiles. Next: Branson. Visual and print verification pending.
