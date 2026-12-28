@@ -287,3 +287,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28 — Antonito and Arapahoe Basin: added original sourced community features with credited CC BY-SA photographs and 2027 calendar entries, updated five detail menus per guide and existing business profiles with town navigation and verified public contact links. Identified unresolved official-site responses and retained existing mug assets. Research status only; live/mobile/print checks remain in the town checklist.
 
 - 2026-12-28 — Added town-specific full-width Google Maps to the shared history guide and migrated Denver/Estes Park history pages; expanded history full-width prose rules. Existing content retained. All 368 canonical history routes returned HTTP 200 before edit; map rendering and content layout verification pending.
+
+- 2026-12-28 — Applied Longmont-style history editorial layout to Agate and Aguilar with same-town mug, source-backed clickable milestones, story cards, historic places, research resources and shared map; corrected guide.js initialization. Individual device verification pending.

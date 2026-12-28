@@ -76,3 +76,5 @@ const render=()=>{
  const frame=document.createElement('iframe');frame.title='Google Maps — '+town+', Colorado';frame.src='https://maps.google.com/maps?q='+q+'&z=12&output=embed';frame.loading='lazy';frame.referrerPolicy='no-referrer-when-downgrade';frame.allowFullscreen=true;frame.style.cssText='display:block;width:100%;max-width:none;height:clamp(300px,36vw,480px);border:0;margin:0';
  header.append(h,a);section.append(header,frame);footer.before(section);
 })();
+
+;document.querySelectorAll('.lc-history-timeline').forEach(t=>{const years=t.querySelector('.lc-history-years');if(!years)return;const buttons=[...years.querySelectorAll('button')],milestones=[...t.querySelectorAll('.lc-history-milestone')];if(!buttons.length||buttons.length!==milestones.length)return;const select=i=>{buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));milestones.forEach((m,j)=>m.hidden=i!==j)};years.hidden=false;buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));select(0)});

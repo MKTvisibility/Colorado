@@ -275,3 +275,5 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - 2026-12-28 — Research through Arapahoe Basin; next Arriba. Updated existing Antonito and A-Basin profile/contact details and town menus, added sourced stories/events and matching licensed photos. Await live deployment/desktop checks; outstanding mobile rendering, business image rights and print-source checks remain. See `town-content-progress.json` and `town-completion-checklist.json`.
 
 - 2026-12-28 — History map roll-out via guide.js and Denver/Estes Park static sections. Shared full-width prose fix. Next: check live map behavior and progressively apply source-backed Longmont-style history layouts, recorded in town completion checklist.
+
+- 2026-12-28 — Agate and Aguilar now use shared `lc-history-edition` template; roll this out alphabetically with source-backed milestones and places, retaining verified content. Verify map runtime corrected after deployment. Continue Arriba business/story work.
