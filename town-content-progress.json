@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "calhan",
-  "completedResearchPasses": 44,
+  "next": "campo",
+  "completedResearchPasses": 45,
   "towns": [
     {
       "town": "Agate",
@@ -804,6 +804,30 @@
       "mug": "assets/town-mugs/byers-mug.png",
       "artwork": "assets/town-mugs/byers-cup-artwork.webp",
       "followUp": "Authorized business photography, mobile and all-page layout verification, original production artwork fit. Desktop homepage/history/community tested."
+    },
+    {
+      "town": "Calhan",
+      "status": "Research pass published and verified, 25 live pages/assets direct HTTP 200; five independent local businesses and public library added, three dated events, source-backed fair story and Longmont-style history with map; duplicate directory record removed, old editorial URLs retained.",
+      "story": "calhan-community.html#fair-history",
+      "newProfiles": [
+        "profile-calhan-moe-acres.html",
+        "profile-calhan-bijou-blooms.html",
+        "profile-calhan-heritage-belle-farms.html",
+        "profile-calhan-schubert-farms.html",
+        "profile-calhan-artillery-farm.html",
+        "profile-calhan-library.html"
+      ],
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://ppld.librarymarket.com/event/silver-key-service-extension-540960",
+        "https://ppld.librarymarket.com/event/storytime-581145",
+        "https://ppld.librarymarket.com/event/storytime-581146",
+        "https://ppld.librarymarket.com/events",
+        "https://www.elpasocountyfair.com/events"
+      ],
+      "mug": "assets/town-mugs/calhan-mug.png",
+      "artwork": "assets/town-mugs/calhan-cup-artwork.webp",
+      "followUp": "Authorized business photography, mobile and all-page layout verification, full-resolution print fit and final audit. Desktop homepage, history, community and directory filter tested."
     }
   ]
 }

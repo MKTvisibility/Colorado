@@ -5580,7 +5580,22 @@
           "preview": "assets/town-mugs/calhan-mug.png",
           "status": "Existing original-design web preview (1122x1402), matching illustrative generated mug mockup. Production-template fit and full-resolution artwork pending."
         },
-        "status": "Staged for deployment; preserve six existing profiles and three distinct legacy editorial stories; five new independent businesses and one public library; three verified dated events. Photo rights for business-specific images and print proof pending."
+        "status": "Published; 21 town pages, profiles and editorial stories plus four assets return direct HTTP 200. Five independent businesses and one public library added, six existing primary profiles retained, three source-backed events; duplicate directory entry removed while editorial URLs preserved. Business photo rights and print proof pending.",
+        "partialDeployment": {
+          "commit": "2651a925ca0e40be1ae7941a1cdcfcdda7bf5069",
+          "actions": [
+            {
+              "name": "Enforce external link policy",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "name": "pages build and deployment",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ]
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -5604,7 +5619,27 @@
           "https://www.elpasocountyfair.com/p/about/history",
           "https://holydormition.net/about-us/"
         ],
-        "status": "Staged: live map and desktop/mobile verification pending."
+        "status": "Desktop live history timeline selected 1993; mug and all photos loaded, town Google map 1348px wide directly before footer; no horizontal overflow. Mobile pending."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "routeChecks": {
+          "total": 25,
+          "http200": 25,
+          "redirects": 0,
+          "canonicalCorrect": 21,
+          "logoAndDropdownsPresent": 21,
+          "commit": "2651a925ca0e40be1ae7941a1cdcfcdda7bf5069"
+        },
+        "desktopSamples": [
+          "calhan.html: one-row navigation, shadowed LovingColorado.org masthead; editorial order and photos verified",
+          "calhan-history.html: all photos loaded, last timeline milestone selected, embedded Google map 1348px immediately before footer",
+          "calhan-community.html: 1160px article and paragraphs, right floated sourced photo",
+          "calhan-directory.html?category=5: filters to five listings, only category 5 visible"
+        ],
+        "pending": [
+          "Mobile navigation and image stacking; visual review of all remaining subpages and profiles; commissioned/authorized business photos; print-template artwork fit; final audit"
+        ]
       }
     },
     {
