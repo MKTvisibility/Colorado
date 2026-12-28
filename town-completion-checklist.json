@@ -7221,10 +7221,10 @@
           "https://sah-archipedia.org/essays/CO-01-0004-0009-0003",
           "https://www.co.routt.co.us/AgendaCenter/ViewFile/Agenda/_05072026-2436?packet=true#page=12"
         ],
-        "status": "Staged, live QA pending"
+        "status": "Live desktop timeline 10 milestones; 1971 selected successfully; full 1348px Google map before footer."
       },
       "mugEvidence": {
-        "status": "Existing original art, newly created matching mockup; live QA and print fit pending",
+        "status": "Original art preserved; matching 1536px mockup live; supplier fit and proof pending.",
         "artwork": "assets/town-mugs/clark-cup-artwork.webp",
         "mockup": "assets/town-mugs/clark-mug.webp",
         "printMasterLibrary": "libfile_dd6d2abb64a481919a9a9e519a8561cd",
@@ -7233,10 +7233,16 @@
         "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Initial researched pass staged; live verification pending",
+        "status": "Initial researched pass published; desktop and direct HTTP QA passed; final QA pending",
+        "commit": "ae72cdffa5e50c0b88731676d007b9e3bedf9e35",
         "newProfiles": 7,
         "events": 2,
-        "remaining": "Outpost local month/day schedule published without explicit year; confirm with organizer. Two verified year-dated nearby Steamboat Springs events. Final mobile QA, business confirmation and permissions for missing specific photos, supplier proof pending."
+        "localScheduleEntriesYearNotPrinted": 3,
+        "httpRoutesAndAssets": 26,
+        "desktopPagesChecked": 13,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Arts & Culture 1 listing",
+        "remaining": "26 public URLs and assets verified direct HTTP 200 (including 13 Clark town/profile pages). All 13 desktop pages fit 1348px client width without horizontal overflow and single-row navigation; 820px LovingColorado.org logo and masthead shadow observed. History timeline has 10 milestones, 1971 selected successfully, Google Maps 1348px wide directly before footer. Things-to-do has direct Google Maps link, not embedded map. Directory Arts & Culture filter returned 1 listing. Community and Clark Store profile figures float right, article prose max-width none. Both licensed photos loaded and matching 1536px mug mockup loaded. Fourteen official website/source links returned HTTPS 200. Three Outpost events are from organizer's month/day winter schedule without printed year; confirm before attending; two dated nearby Steamboat Springs events verified with official sources. Mobile visual QA pending (local Chromium executable missing); local operator confirmation and specific business image permissions pending; supplier print fit and physical proof pending."
       }
     },
     {

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "clark",
-  "completedResearchPasses": 62,
+  "next": "clifton",
+  "completedResearchPasses": 63,
   "towns": [
     {
       "town": "Agate",
@@ -1783,6 +1783,91 @@
       ],
       "published": "df726f657e917184af8feea9235fc07f76fd7dad",
       "followUp": "21 direct public pages/assets HTTP 200; seven town/profile desktop pages fit 1348px viewport without horizontal overflow, single-row navigation; LovingColorado.org logo 820px and masthead shadow observed; 1600px Chivington photos and 1536px matching mug loaded; history 11 milestones, 2007 selected, Google map 1348px directly before footer; directory Travel & Outdoors returned 1 historic site; community and public historic site figures float right at 480px, prose max-width none. Three dated regional Eads school sports events from official district calendar, no confirmed Chivington-specific dates; organizer admission/schedule confirmation advised. No verified operating independent storefronts in Chivington; three nearby Eads businesses linked to official sources, not represented as Chivington listings. Country Elegance official sites differ about physical opening, verify local storefront availability; no private ranch listings added. Mobile visual QA not performed: local Chromium executable missing. Supplier print fit/physical proof and authorized specific business imagery pending."
+    },
+    {
+      "town": "Clark",
+      "status": "Initial research pass published: seven profiles, community story, official events and nearby dates, history timeline and matching mug",
+      "story": "clark-community.html#clark-store-story",
+      "storySources": [
+        "https://www.co.routt.co.us/AgendaCenter/ViewFile/Agenda/_05072026-2436?packet=true#page=12",
+        "https://www.clarkstore.com/about"
+      ],
+      "historySources": [
+        "https://hahnspeakhistoric.com/",
+        "https://www.historiccolumbine.com/about-us/",
+        "https://sah-archipedia.org/essays/CO-01-0004-0009-0003",
+        "https://www.co.routt.co.us/AgendaCenter/ViewFile/Agenda/_05072026-2436?packet=true#page=12",
+        "https://murphy-larsen.com/about/a-brief-history/"
+      ],
+      "newProfiles": [
+        "profile-clark-clark-store.html",
+        "profile-clark-lovejoy-graphics.html",
+        "profile-clark-steamboat-lake-outpost.html",
+        "profile-clark-elk-river-guest-ranch.html",
+        "profile-clark-vista-verde-ranch.html",
+        "profile-clark-historic-columbine.html",
+        "profile-clark-north-routt-snow-riders.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "The Clark Store",
+          "url": "https://www.clarkstore.com/",
+          "contactSource": "https://www.clarkstore.com/about",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        },
+        {
+          "name": "Love Joy Graphics — Leslie Lovejoy",
+          "url": "https://lovejoygraphics.com/available-paintings/",
+          "contactSource": "https://lovejoygraphics.com/about-leslie-lovejoy-artist/",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        },
+        {
+          "name": "Steamboat Lake Outpost",
+          "url": "https://steamboatlakeoutpost.com/",
+          "contactSource": "https://steamboatlakeoutpost.com/contact/",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        },
+        {
+          "name": "Elk River Guest Ranch",
+          "url": "https://www.elkrivergr.com/",
+          "contactSource": "https://www.elkrivergr.com/contact-us.html",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        },
+        {
+          "name": "Vista Verde Ranch",
+          "url": "https://www.vistaverde.com/",
+          "contactSource": "https://www.vistaverde.com/contact-us/",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        },
+        {
+          "name": "The Cabins at Historic Columbine",
+          "url": "https://www.historiccolumbine.com/",
+          "contactSource": "https://www.historiccolumbine.com/contact-us/",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        },
+        {
+          "name": "North Routt Snow Riders",
+          "url": "https://northrouttsnowriders.com/",
+          "contactSource": "https://northrouttsnowriders.com/club-details/",
+          "status": "HTTPS 200 both official links; public contact listed where verified"
+        }
+      ],
+      "eventDatesVerified": 2,
+      "localScheduleEntriesYearNotPrinted": 3,
+      "eventSources": [
+        "https://steamboatlakeoutpost.com/events/",
+        "https://steamboathistory.org/events/event/6521155",
+        "https://www.steamboatchamber.com/events/annual-events/steamboat-winter-carnival/"
+      ],
+      "mugArtwork": "assets/town-mugs/clark-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/clark-mug.webp",
+      "printMasterLibrary": "libfile_dd6d2abb64a481919a9a9e519a8561cd",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Clark,_Colorado.JPG",
+        "https://commons.wikimedia.org/wiki/File:Hahns_Peak_-_Misha_Abends_2023.jpg"
+      ],
+      "published": "ae72cdffa5e50c0b88731676d007b9e3bedf9e35",
+      "followUp": "26 public URLs and assets verified direct HTTP 200 (including 13 Clark town/profile pages). All 13 desktop pages fit 1348px client width without horizontal overflow and single-row navigation; 820px LovingColorado.org logo and masthead shadow observed. History timeline has 10 milestones, 1971 selected successfully, Google Maps 1348px wide directly before footer. Things-to-do has direct Google Maps link, not embedded map. Directory Arts & Culture filter returned 1 listing. Community and Clark Store profile figures float right, article prose max-width none. Both licensed photos loaded and matching 1536px mug mockup loaded. Fourteen official website/source links returned HTTPS 200. Three Outpost events are from organizer's month/day winter schedule without printed year; confirm before attending; two dated nearby Steamboat Springs events verified with official sources. Mobile visual QA pending (local Chromium executable missing); local operator confirmation and specific business image permissions pending; supplier print fit and physical proof pending."
     }
   ]
 }
