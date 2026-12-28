@@ -6871,7 +6871,41 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "mugEvidence": {
+        "status": "Original artwork and matching illustrative mockup staged; supplier fit and physical proof pending",
+        "artwork": "assets/town-mugs/cherry-hills-village-cup-artwork.webp",
+        "mockup": "assets/town-mugs/cherry-hills-village-mug.webp",
+        "printMasterLibrary": "libfile_befcbe8473ac8191951d99e815ca9213",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native print size 3.74 × 4.67 inches; supplier template fit/physical proof not verified"
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1898",
+          "1934",
+          "1945",
+          "1963",
+          "1966",
+          "1970",
+          "1977",
+          "2007",
+          "2016",
+          "2021",
+          "2025"
+        ],
+        "sources": [
+          "https://www.cherryhillsvillage.com/445/Quincy-Farm",
+          "https://www.cherryhillsvillage.com/315/History-of-Cherry-Hills-Village",
+          "https://www.quincyfarm.org/legacy",
+          "https://cherryhillslandpreserve.org/grand-opening-of-john-meade-park-in-chv/",
+          "https://www.quincyfarm.org/"
+        ],
+        "status": "Staged; deployment and browser QA pending"
+      }
     },
     {
       "town": "cheyenne-wells",
