@@ -3542,6 +3542,34 @@
         "pages": "success",
         "externalLinkWorkflow": "success",
         "visualQA": "pending"
+      },
+      "desktopVisualEvidence": {
+        "date": "2026-12-28",
+        "desktop": {
+          "viewport": 1348,
+          "documentScrollWidth": 1348,
+          "navRow": "single line, all items visible, no horizontal overflow",
+          "homeSections": [
+            "intro",
+            "story and events",
+            "categories",
+            "shop",
+            "local businesses",
+            "CoveScapes",
+            "history/things",
+            "claim listing"
+          ],
+          "masthead": "LovingColorado.org logo and drop shadow visually verified",
+          "history": {
+            "timeline": "Later button switched from 1915 to 1916",
+            "mapWidth": 1348,
+            "mapPosition": "immediately before footer",
+            "mapRendered": "Google Maps loaded, Branson marker and camera controls visible",
+            "mug": "loaded",
+            "image": "loaded"
+          }
+        },
+        "pending": "mobile and remaining subpage/profile checks, print template final proof"
       }
     },
     {
@@ -3678,6 +3706,66 @@
           "https://breckhistory.org/research/"
         ],
         "status": "Source markup ready; live map and visual QA pending."
+      },
+      "desktopVisualEvidence": {
+        "date": "2026-12-28",
+        "commit": "a158e46baac2ce8a12b5e1945aef25cc43b6b6c9",
+        "workflow": [
+          {
+            "name": "Enforce external link policy",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52328036565
+          },
+          {
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52328033892
+          }
+        ],
+        "desktop": {
+          "viewport": 1348,
+          "scrollWidth": 1348,
+          "navRow": "all 9 items visible on one row, no horizontal overflow",
+          "homeSections": [
+            "intro",
+            "community story and events",
+            "categories",
+            "shop",
+            "makers",
+            "CoveScapes",
+            "local links",
+            "join"
+          ],
+          "homeImages": "all 3 loaded; 960px photos and 900px mug preview",
+          "history": {
+            "timeline": "12 milestones; Later button advanced 1859 to 1860",
+            "mapWidth": 1348,
+            "mapPosition": "immediately before footer",
+            "mapRendered": "Google Maps embed rendered with map container",
+            "mug": "900×900 preview displays correctly",
+            "images": "both history photos loaded"
+          },
+          "directory": {
+            "count": 7,
+            "filterShopping": "3 results, one visible category"
+          },
+          "community": {
+            "articleWidth": 1160,
+            "figureFloat": "right",
+            "figureWidth": 480,
+            "paragraphMaxWidth": "none",
+            "image": 960
+          }
+        },
+        "pending": "mobile visual QA unavailable; local browser executable missing, cloud fixed desktop viewport. Business photos/print proof and remaining profile route review pending."
+      },
+      "deploymentEvidence": {
+        "commit": "a158e46baac2ce8a12b5e1945aef25cc43b6b6c9",
+        "pages": "success",
+        "externalLinkWorkflow": "success",
+        "visualQA": "desktop partly verified; mobile and all remaining page/profile routes pending"
       }
     },
     {
@@ -3699,7 +3787,119 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "brighton-main-street-creatives-story",
+        "storySources": [
+          "https://www.mainstreetcreatives.com/about-us",
+          "https://www.brightonco.gov/DocumentCenter/View/21442"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/brighton-city-hall-2015.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Brighton,_Colorado_City_Hall.JPG",
+            "credit": "Jeffrey Beall, March 31, 2015",
+            "license": "CC BY 3.0",
+            "changes": "resized; contextual photo of current city hall, explicitly identified as not former hall"
+          },
+          {
+            "path": "assets/towns/brighton-barr-lake-nature-center.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Barr_Lake_2277.jpg",
+            "credit": "Nolabob, July 29, 2023",
+            "license": "CC BY-SA 4.0",
+            "changes": "resized"
+          }
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-brighton-main-street-creatives.html",
+            "source": "https://www.mainstreetcreatives.com/",
+            "contactSource": "https://www.mainstreetcreatives.com/about-us",
+            "publicEmail": "mainstreetcreatives2@gmail.com",
+            "kind": "Art gallery · Working studios"
+          },
+          {
+            "path": "profile-brighton-ed-hawkins.html",
+            "source": "https://www.mainstreetcreatives.com/ed-hawkins",
+            "contactSource": "https://www.mainstreetcreatives.com/ed-hawkins",
+            "publicEmail": "ed@edthebrit.com",
+            "kind": "Oil painter · Art instructor"
+          },
+          {
+            "path": "profile-brighton-odd-aly-kat-emporium.html",
+            "source": "https://odd-aly-kat-emporium.odoo.com/",
+            "contactSource": "https://odd-aly-kat-emporium.odoo.com/",
+            "publicEmail": "oddalykatemporium@gmail.com",
+            "kind": "Vintage · Local handmade goods"
+          },
+          {
+            "path": "profile-brighton-berry-patch-farms.html",
+            "source": "https://www.berrypatchfarms.com/",
+            "contactSource": "https://www.berrypatchfarms.com/contact",
+            "publicEmail": "bpf@qwestoffice.net",
+            "kind": "Organic farm · Seasonal produce"
+          },
+          {
+            "path": "profile-brighton-lulus-farm.html",
+            "source": "https://lulusfarm.com/",
+            "contactSource": "https://lulusfarm.com/contact-us/",
+            "publicEmail": "info@lulusfarm.com",
+            "kind": "Roadside market · Local produce"
+          }
+        ],
+        "existingProfiles": [
+          {
+            "path": "profile-brighton-k-m-leffler.html",
+            "source": "https://www.kmleffler.com",
+            "status": "Author content, images and badges preserved; town navigation updated"
+          }
+        ],
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://anythinklibraries.libnet.info/event/17699565",
+          "https://anythinklibraries.libnet.info/event/17777540",
+          "https://anythinklibraries.libnet.info/event/17778050"
+        ],
+        "mug": {
+          "preview": "brighton-cup.webp",
+          "product": "https://mkt-colorado.printify.me/product/34670488",
+          "artwork": "Brighton_Colorado_Printify_Artwork.png",
+          "libraryFileId": "libfile_58885c02b44881919921986953d85a49",
+          "status": "Existing source located; matching art/preview and print template to verify"
+        },
+        "status": "Existing Brighton mug preview and product link preserved; original Brighton_Colorado_Printify_Artwork.png located in Library, visual match, stock and production-template fit not yet verified. New business and artist images not reproduced without permission. Five independent businesses/artists verified by first-party sources; Ed Hawkins is a resident studio artist listed separately from the gallery. Desktop/mobile and remaining profile visual QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1859",
+          "1860",
+          "1865",
+          "1870",
+          "1881",
+          "1887",
+          "1904",
+          "1916",
+          "1921",
+          "1947",
+          "1953",
+          "1977",
+          "2006"
+        ],
+        "sources": [
+          "https://www.brightonco.gov/DocumentCenter/View/21442",
+          "https://brightonco.gov/DocumentCenter/View/27515/Walnut-Grove-Reconnaissance-Level-Survey",
+          "https://www.brightonco.gov/926/Bromley-Farm-Koizuma-Hishinuma-Farm",
+          "https://www.brightonura.org/172/Armory-Performing-Arts-Center",
+          "https://www.brightonco.gov/1251/Brighton-City-Museum",
+          "https://www.brightonco.gov/DocumentCenter/View/14916/Designated-Properties-FINAL-42518",
+          "https://www.mainstreetcreatives.com/about-us",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/07000811"
+        ],
+        "status": "Source markup ready; live map and visual QA pending."
+      }
     },
     {
       "town": "brookside",

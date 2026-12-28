@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "brighton",
-  "completedResearchPasses": 36,
+  "next": "brookside",
+  "completedResearchPasses": 37,
   "towns": [
     {
       "town": "Agate",
@@ -600,6 +600,27 @@
       "existingMug": "assets/breckenridge-mug-preview.webp",
       "artwork": "assets/breckenridge-town-artwork.webp",
       "followUp": "Existing matching mug artwork/preview and product link preserved; production sizing, product availability and visual QA not verified. Independent business imagery requires authorized material; text cards provided instead of invented business photos. Desktop/mobile rendering, map behavior and external destinations need final live review."
+    },
+    {
+      "town": "Brighton",
+      "status": "First research pass; six guides, five new independent maker/artist/farm profiles, author retained, story, credited town photos, 13 history milestones and three verified events",
+      "story": "brighton-community.html#brighton-main-street-creatives-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://anythinklibraries.libnet.info/event/17699565",
+        "https://anythinklibraries.libnet.info/event/17777540",
+        "https://anythinklibraries.libnet.info/event/17778050"
+      ],
+      "newProfiles": [
+        "profile-brighton-main-street-creatives.html",
+        "profile-brighton-ed-hawkins.html",
+        "profile-brighton-odd-aly-kat-emporium.html",
+        "profile-brighton-berry-patch-farms.html",
+        "profile-brighton-lulus-farm.html"
+      ],
+      "existingMug": "brighton-cup.webp",
+      "artwork": "Brighton_Colorado_Printify_Artwork.png (existing Library source)",
+      "followUp": "Existing Brighton mug preview and product link preserved; original Brighton_Colorado_Printify_Artwork.png located in Library, visual match, stock and production-template fit not yet verified. New business and artist images not reproduced without permission. Five independent businesses/artists verified by first-party sources; Ed Hawkins is a resident studio artist listed separately from the gallery. Desktop/mobile and remaining profile visual QA pending."
     }
   ]
 }

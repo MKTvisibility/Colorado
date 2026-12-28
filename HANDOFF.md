@@ -340,3 +340,6 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 - Branson first research pass staged. Next: Breckenridge. Do not mark checklist fully verified until visual, production, and live route checks succeed.
 
 - Breckenridge first research pass staged; next: Brighton. Final visual, production and live route checks remain pending.
+
+### Brighton (2026-12-28)
+First research pass: all six town guide pages updated; five local profiles added; K. M. Leffler's existing author content preserved. Verified three organizer-dated events. Original mug artwork in Library. Existing Brighton mug preview and product link preserved; original Brighton_Colorado_Printify_Artwork.png located in Library, visual match, stock and production-template fit not yet verified. New business and artist images not reproduced without permission. Five independent businesses/artists verified by first-party sources; Ed Hawkins is a resident studio artist listed separately from the gallery. Desktop/mobile and remaining profile visual QA pending. Next: brookside.
