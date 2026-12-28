@@ -6677,7 +6677,42 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1898",
+          "1913",
+          "1955",
+          "2004",
+          "2005",
+          "2014",
+          "2018",
+          "2022",
+          "2024",
+          "2026"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0003-0006-0003",
+          "https://www.center.k12.co.us/page/about-us",
+          "https://frontierdriveinn.com/about/",
+          "https://www.centervikingyouthclub.com/",
+          "https://www.goco.org/news/goco-board-awards-68m-in-grants-for-recreation-land-conservation-planning-and-capacity-and"
+        ],
+        "status": "Prepared; live QA pending"
+      },
+      "mugEvidence": {
+        "artwork": "assets/town-mugs/center-cup-artwork.webp",
+        "printMasterLibrary": "libfile_283439f3fff88191bd745209efe8fe98",
+        "mockup": "assets/town-mugs/center-mug.webp",
+        "status": "Original 1122×1402 artwork with 300 DPI master (3.74 × 4.67 in native size); supplier layout and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Staged; live QA pending",
+        "newProfiles": 6,
+        "events": 2
+      }
     },
     {
       "town": "central-city",
