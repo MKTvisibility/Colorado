@@ -2099,7 +2099,13 @@
           }
         ],
         "mug": "Existing Printify product 34610010 and preview retained; print file QA pending.",
-        "status": "Source markup ready; browser visual QA, authorized business imagery and mug print production pending. Howling Cow is a service of Morning Fresh Dairy, not a separate independent business. Cross Creek Farm has pause notice conflicting with indexed event content; excluded. Marie Massey site contains suspicious unrelated links; excluded. Hygge Pottery official site not located. Blue Horse first-party portfolio reachable; confirm availability (no dated show verified). Colorado Shoe School existing photo retained; permission audit pending."
+        "status": "Source markup ready; browser visual QA, authorized business imagery and mug print production pending. Howling Cow is a service of Morning Fresh Dairy, not a separate independent business. Cross Creek Farm has pause notice conflicting with indexed event content; excluded. Marie Massey site contains suspicious unrelated links; excluded. Hygge Pottery official site not located. Blue Horse first-party portfolio reachable; confirm availability (no dated show verified). Colorado Shoe School existing photo retained; permission audit pending.",
+        "deployment": {
+          "commit": "02ba44a78d017f69107f1842e4261179bc0de0f1",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2142,7 +2148,95 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "bennett-library-art-story",
+        "storySources": [
+          "https://www.anythinklibraries.org/bmoca-at-anythink/",
+          "https://www.anythinklibraries.org/blog/bmoca-at-anythink-brings-community-focused-art-to-libraries/",
+          "https://www.anythinklibraries.org/anythink-bennett/"
+        ],
+        "photo": {
+          "path": "assets/towns/bennett-bijou-creek.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Bijou_Creek_(east_of_Kiowa-Bennett_Road-Rt._79,_Adams_County,_Colorado,_USA)_1_(45193826691).jpg",
+          "license": "CC BY 2.0",
+          "credit": "James St. John, October 2012; resized; regional landscape."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.anythinklibraries.org/anythink-bennett/",
+          "https://www.anythinklibraries.org/bmoca-at-anythink/",
+          "https://anythinklibraries.libnet.info/event/17785187"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-bennett-sunflower-sky-farm.html",
+            "source": "https://www.sunflowerskyfarm.com/",
+            "contactSource": "https://www.sunflowerskyfarm.com/about-us",
+            "email": "info@sunflowerskyfarm.com"
+          },
+          {
+            "path": "profile-bennett-petal-and-herb-farm.html",
+            "source": "https://www.petalandherbfarm.com/",
+            "contactSource": "https://www.petalandherbfarm.com/",
+            "email": null
+          },
+          {
+            "path": "profile-bennett-chimera-ranch.html",
+            "source": "https://chimeraranch.myopenherdwebsite.com/",
+            "contactSource": "https://chimeraranch.myopenherdwebsite.com/contact",
+            "email": "alpacas@chimeraranch.com"
+          },
+          {
+            "path": "profile-bennett-tuffs-ranch.html",
+            "source": "https://www.tuffsranch.com/about-us",
+            "contactSource": "https://www.tuffsranch.com/about-us",
+            "email": "TuffsRanch@gmail.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-bennett-high-plains-diner.html",
+            "source": "https://highplainsdinercom.wordpress.com/",
+            "contactSource": "https://highplainsdinercom.wordpress.com/",
+            "email": "highplainsdiner@gmail.com"
+          },
+          {
+            "path": "profile-bennett-trupp-park.html",
+            "source": "https://www.bennettco.gov/community/page/parks-trails-and-open-space",
+            "contactSource": "https://www.bennettco.gov/community/page/parks-trails-and-open-space",
+            "email": null
+          },
+          {
+            "path": "profile-bennett-bennett-and-the-i-70-corridor.html",
+            "source": "https://www.bennettco.gov/about",
+            "contactSource": "https://www.bennettco.gov/about/page/town-history",
+            "email": null
+          }
+        ],
+        "mug": "Existing Printify product 34612141 and preview retained; print file QA pending.",
+        "status": "Source markup ready; desktop/mobile visual QA, authorized business imagery and mug print-production verification pending. Petal and Herb Farm public email not confirmed; no private addresses published. LaZyB Acres and other candidates deferred without reachable official sites. Regional photo labeled as landscape, not artwork; no artwork reproduced."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1862",
+          "1869",
+          "1929",
+          "1948",
+          "2009",
+          "2019",
+          "2026"
+        ],
+        "sources": [
+          "https://www.bennettco.gov/about/page/town-history",
+          "https://www.bennettco.gov/media/176",
+          "https://www.anythinklibraries.org/bmoca-at-anythink/"
+        ],
+        "status": "Source markup ready; enhanced timeline controls syntax checked; live visual QA pending."
+      }
     },
     {
       "town": "berthoud",

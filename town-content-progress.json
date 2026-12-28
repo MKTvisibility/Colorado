@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "bennett",
-  "completedResearchPasses": 22,
+  "next": "berthoud",
+  "completedResearchPasses": 23,
   "towns": [
     {
       "town": "Agate",
@@ -332,6 +332,24 @@
         "profile-bellvue-howling-cow-cafe.html"
       ],
       "followUp": "Source markup ready; browser visual QA, authorized business imagery and mug print production pending. Howling Cow is a service of Morning Fresh Dairy, not a separate independent business. Cross Creek Farm has pause notice conflicting with indexed event content; excluded. Marie Massey site contains suspicious unrelated links; excluded. Hygge Pottery official site not located. Blue Horse first-party portfolio reachable; confirm availability (no dated show verified). Colorado Shoe School existing photo retained; permission audit pending."
+    },
+    {
+      "town": "Bennett",
+      "status": "Research pass: library arts story with credited regional landscape, seven milestones, three dated events, four independent farm listings added, three profiles reviewed, existing mug retained.",
+      "story": "bennett-community.html#bennett-library-art-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.anythinklibraries.org/anythink-bennett/",
+        "https://www.anythinklibraries.org/bmoca-at-anythink/",
+        "https://anythinklibraries.libnet.info/event/17785187"
+      ],
+      "newProfiles": [
+        "profile-bennett-sunflower-sky-farm.html",
+        "profile-bennett-petal-and-herb-farm.html",
+        "profile-bennett-chimera-ranch.html",
+        "profile-bennett-tuffs-ranch.html"
+      ],
+      "followUp": "Source markup ready; desktop/mobile visual QA, authorized business imagery and mug print-production verification pending. Petal and Herb Farm public email not confirmed; no private addresses published. LaZyB Acres and other candidates deferred without reachable official sites. Regional photo labeled as landscape, not artwork; no artwork reproduced."
     }
   ]
 }

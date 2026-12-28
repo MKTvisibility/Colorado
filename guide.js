@@ -77,4 +77,12 @@ const render=()=>{
  header.append(h,a);section.append(header,frame);footer.before(section);
 })();
 
-;document.querySelectorAll('.lc-history-timeline').forEach(t=>{const years=t.querySelector('.lc-history-years');if(!years)return;const buttons=[...years.querySelectorAll('button')],milestones=[...t.querySelectorAll('.lc-history-milestone')];if(!buttons.length||buttons.length!==milestones.length)return;const select=i=>{buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));milestones.forEach((m,j)=>m.hidden=i!==j)};years.hidden=false;buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));select(0)});
+;document.querySelectorAll('.lc-history-timeline').forEach(t=>{
+ const years=t.querySelector('.lc-history-years');if(!years||t.querySelector('.lc-history-controls'))return;
+ const buttons=[...years.querySelectorAll('button')],milestones=[...t.querySelectorAll('.lc-history-milestone')];if(!buttons.length||buttons.length!==milestones.length)return;
+ let selected=0;const controls=document.createElement('div');controls.className='lc-history-controls';
+ const prev=document.createElement('button'),next=document.createElement('button'),slider=document.createElement('input');
+ prev.type=next.type='button';prev.textContent='← Earlier';next.textContent='Later →';slider.type='range';slider.min='0';slider.max=String(buttons.length-1);slider.step='1';slider.setAttribute('aria-label','Choose a history milestone');
+ const select=i=>{selected=Math.max(0,Math.min(buttons.length-1,i));buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(selected===j)));milestones.forEach((m,j)=>m.hidden=selected!==j);slider.value=String(selected);slider.setAttribute('aria-valuetext',buttons[selected].textContent.trim());prev.disabled=selected===0;next.disabled=selected===buttons.length-1;};
+ controls.append(prev,slider,next);years.before(controls);years.hidden=false;buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));prev.addEventListener('click',()=>select(selected-1));next.addEventListener('click',()=>select(selected+1));slider.addEventListener('input',()=>select(Number(slider.value)));select(0);
+});
