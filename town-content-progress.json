@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "clifton",
-  "completedResearchPasses": 63,
+  "next": "climax",
+  "completedResearchPasses": 64,
   "towns": [
     {
       "town": "Agate",
@@ -1868,6 +1868,108 @@
       ],
       "published": "ae72cdffa5e50c0b88731676d007b9e3bedf9e35",
       "followUp": "26 public URLs and assets verified direct HTTP 200 (including 13 Clark town/profile pages). All 13 desktop pages fit 1348px client width without horizontal overflow and single-row navigation; 820px LovingColorado.org logo and masthead shadow observed. History timeline has 10 milestones, 1971 selected successfully, Google Maps 1348px wide directly before footer. Things-to-do has direct Google Maps link, not embedded map. Directory Arts & Culture filter returned 1 listing. Community and Clark Store profile figures float right, article prose max-width none. Both licensed photos loaded and matching 1536px mug mockup loaded. Fourteen official website/source links returned HTTPS 200. Three Outpost events are from organizer's month/day winter schedule without printed year; confirm before attending; two dated nearby Steamboat Springs events verified with official sources. Mobile visual QA pending (local Chromium executable missing); local operator confirmation and specific business image permissions pending; supplier print fit and physical proof pending."
+    },
+    {
+      "town": "Clifton",
+      "status": "Initial research pass published: eight profiles, two community stories, five current events, seven history milestones and matching mug",
+      "story": "clifton-community.html#farm-stand-story",
+      "storySources": [
+        "https://sah-archipedia.org/essays/CO-01-0004-0006-0002",
+        "https://museumsofwesternco.org/cross-orchards/",
+        "https://blainesfarmstore.com/",
+        "https://www.gjfarmstead.com/",
+        "https://mesacountylibraries.org/aboutus/history/",
+        "https://www.coloradomesa.edu/now/2024/06/pioneering-together.html"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0004-0006-0002",
+        "https://sah-archipedia.org/buildings/CO-01-ME15",
+        "https://museumsofwesternco.org/cross-orchards/",
+        "https://npgallery.nps.gov/GetAsset/9ea64ad8-c038-4089-877b-9ee067e2ad9d",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/83001325",
+        "https://mesacountylibraries.org/aboutus/history/",
+        "https://www.coloradomesa.edu/now/2024/06/pioneering-together.html"
+      ],
+      "newProfiles": [
+        "profile-clifton-blaines-farm-store.html",
+        "profile-clifton-green-junction-farmstead.html",
+        "profile-clifton-monumental-coffee.html",
+        "profile-clifton-twp-winery-farmhouse.html",
+        "profile-clifton-randys-southside-diner.html",
+        "profile-clifton-adobe-creek-tax-ship.html",
+        "profile-clifton-clifton-library.html",
+        "profile-clifton-corn-lake.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Blaine’s Farm Store",
+          "url": "https://blainesfarmstore.com/",
+          "contactSource": "https://blainesfarmstore.com/contact-us",
+          "status": "HTTPS 200; public contact listed when verified"
+        },
+        {
+          "name": "Green Junction Farmstead",
+          "url": "https://www.gjfarmstead.com/",
+          "contactSource": "https://www.gjfarmstead.com/c-s-a",
+          "status": "HTTPS 200; public contact listed when verified"
+        },
+        {
+          "name": "Monumental Coffee Co",
+          "url": "https://www.monumentalcoffeeco.com/",
+          "contactSource": "https://www.monumentalcoffeeco.com/",
+          "status": "HTTPS 200; public contact listed when verified"
+        },
+        {
+          "name": "TWP Winery & Farmhouse",
+          "url": "https://twpwinery.com/",
+          "contactSource": "https://twpwinery.com/pages/contact-us",
+          "status": "HTTPS 200; public contact listed when verified"
+        },
+        {
+          "name": "Randy’s Southside Diner — Clifton",
+          "url": "https://www.randyssouthsidediner.com/menu-clifton",
+          "contactSource": "https://www.randyssouthsidediner.com/contact-us",
+          "status": "Official site research verified; automated HTTP 403, manual link QA pending"
+        },
+        {
+          "name": "Adobe Creek Tax and Ship",
+          "url": "https://www.adobetaxandship.com/",
+          "contactSource": "https://www.adobetaxandship.com/Products-Services/Copying-Services",
+          "status": "HTTPS 200; public contact listed when verified"
+        },
+        {
+          "name": "Mesa County Libraries — Clifton Branch",
+          "url": "https://mesacountylibraries.org/aboutus/hours/clifton-branch/",
+          "contactSource": "https://mesacountylibraries.org/aboutus/history/",
+          "status": "HTTPS 200; public contact listed when verified"
+        },
+        {
+          "name": "James M. Robb Colorado River State Park — Corn Lake",
+          "url": "https://cpw.state.co.us/state-parks/james-m-robb-colorado-river-state-park/james-m-robb-colorado-river-state-park-corn-lake",
+          "contactSource": "https://cpw.state.co.us/state-parks/james-m-robb-colorado-river-state-park",
+          "status": "HTTPS 200; public contact listed when verified"
+        }
+      ],
+      "eventDatesVerified": 5,
+      "eventSources": [
+        "https://mesacountylibraries.libcal.com/event/15942398",
+        "https://mesacountylibraries.libcal.com/event/15942399",
+        "https://mesacountylibraries.libcal.com/event/16680692",
+        "https://mesacountylibraries.libcal.com/event/16290378",
+        "https://mesacountylibraries.libcal.com/event/16629128"
+      ],
+      "mugArtwork": "assets/town-mugs/clifton-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/clifton-mug.webp",
+      "printMasterLibrary": "libfile_39a3613ff4788191a7b0dfa6b3044175",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Corn_Lake.JPG",
+        "https://commons.wikimedia.org/wiki/File:Riverfront_Trail_(Mesa_County,_Colorado).JPG",
+        "https://commons.wikimedia.org/wiki/File:Cross_Land_%26_Fruit_Company_(8668086631).jpg",
+        "https://commons.wikimedia.org/wiki/File:Clifton_Community_Center_and_Church.JPG",
+        "https://commons.wikimedia.org/wiki/File:Clifton,_Colorado.JPG"
+      ],
+      "published": "4d11341ffd7d9079a6e7aff74f1be6c9edee1eb9",
+      "followUp": "30 public routes/assets returned direct HTTP 200, including all 14 Clifton pages. All 14 desktop pages fit 1348px viewport with one-row 53.6px navigation and no horizontal overflow; LovingColorado.org logo, masthead shadow and Clifton river photo verified. History timeline seven milestones, 2024 selected, map 1348px wide directly before footer; directory Farms & Local Essentials filter returned two listings. Community and Corn Lake profile float photos right, article prose unrestricted. Five licensed images plus matching 1536px mug mockup live. Five official event occurrences verified, direct event links corrected. Thirteen of 15 unique official source URLs returned 200; Randy’s menu/contact URLs returned HTTP 403 on automated requests, official site indexed publicly; access needs manual verification. Mobile visual QA, operator confirmations, individual business logo/photo permissions, supplier fit and physical proof pending."
     }
   ]
 }
