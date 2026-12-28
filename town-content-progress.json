@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Bellvue",
-  "completedResearchPasses": 21,
+  "next": "bennett",
+  "completedResearchPasses": 22,
   "towns": [
     {
       "town": "Agate",
@@ -314,6 +314,24 @@
         "profile-beaver-creek-avalon-clothing-company.html"
       ],
       "followUp": "Source markup ready; browser visual QA, authorized business imagery and print-production verification pending. Tony Newlin explicitly reserves photo copyright so no gallery work copied. Paderewski contact email confirmed by its separate contact page despite typo in location page link."
+    },
+    {
+      "town": "Bellvue",
+      "status": "Research pass: restored stone school community story and CC BY-SA photograph, eight history milestones, three organizer-dated events, three independent makers and a cafe service added, four existing profiles reviewed, existing mug retained.",
+      "story": "bellvue-community.html#bellvue-schoolhouse-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.morningfreshdairy.com/tours-and-events/holiday-tours/winter-wondairy-tours.html",
+        "https://coloradoshoeschool.com/upcoming-workshops/mezdsap7bn6wlaz-hn7j4",
+        "https://coloradoshoeschool.com/upcoming-workshops/make-your-own-belt-ppj4h"
+      ],
+      "newProfiles": [
+        "profile-bellvue-michael-j-guli-designs.html",
+        "profile-bellvue-blue-horse-sculpture.html",
+        "profile-bellvue-brewster-timber-frame.html",
+        "profile-bellvue-howling-cow-cafe.html"
+      ],
+      "followUp": "Source markup ready; browser visual QA, authorized business imagery and mug print production pending. Howling Cow is a service of Morning Fresh Dairy, not a separate independent business. Cross Creek Farm has pause notice conflicting with indexed event content; excluded. Marie Massey site contains suspicious unrelated links; excluded. Hygge Pottery official site not located. Blue Horse first-party portfolio reachable; confirm availability (no dated show verified). Colorado Shoe School existing photo retained; permission audit pending."
     }
   ]
 }
