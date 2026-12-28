@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "colorado-city",
-  "completedResearchPasses": 69,
+  "next": "colorado-springs",
+  "completedResearchPasses": 70,
   "towns": [
     {
       "town": "Agate",
@@ -2307,6 +2307,115 @@
       ],
       "published": "a0e4381efa0935c9fed6951caf29c89775373cfd",
       "followUp": "14 live town/profile pages opened with cache-busting after deployment delay; all 1348px desktop width, no horizontal overflow, one-row 53.64px nav, masthead shadow, three licensed photos at 600–720px, matching 1536px mug visually loaded in shop. Eleven timeline milestones, 1991 button selected; county-specific map 1348px directly before footer. Community and illustrated profiles float photo right and prose max-width none; directory category 12 returned four listings. Six independent local-area businesses plus public library and nearby state park; four confirmed public emails and two direct official dated library events. Six owner business cards use text until authorized business photos/logos are available. Downtown image shows historic bank in 2005, not current branch location. Canonical homepage still cached old in browser (cache-busting renders updated), direct canonical route and HTTP checks, mobile QA, owner confirmation, higher-res local imagery and physical print fit/proof outstanding."
+    },
+    {
+      "town": "Colorado City",
+      "status": "Initial research pass published: seven local businesses, four community and recreation resources, four verified event dates, nine history milestones and two original mug artwork variants with matching mockups",
+      "story": "colorado-city-community.html#library-community-story",
+      "storySources": [
+        "https://www.pueblolibrary.org/sites/default/files/sites/default/files/pdf/newsletters/November%202014%20newsletter.pdf#page=1",
+        "https://www.pueblolibrary.org/sites/default/files/pdf/PCCLDLibraryFacilitiesMasterVisionPlans.pdf#page=13",
+        "https://www.pueblolibrary.org/sites/default/files/pdf/2019AnnualPlan_Budget.pdf#page=143",
+        "https://www.pueblolibrary.org/sites/default/files/2026-07/2026_august_program_guide_20_pages_2.pdf#page=7"
+      ],
+      "historySources": [
+        "https://worldjournalnewspaper.com/history-along-the-greenhorn-old-huerfano/",
+        "https://www.coloradocitymd.org/files/d4a846ede/2590_001.pdf#page=41",
+        "https://county.pueblo.org/sites/default/files/2022-10/PuebloRegionalComprehensivePlan_Sept22_R.pdf#page=146",
+        "https://www.hollydotgolf.com/golf-course/",
+        "https://www.pueblolibrary.org/sites/default/files/pdf/2019AnnualPlan_Budget.pdf#page=143",
+        "https://newspapers.swco.ttu.edu/bitstreams/8582a5ac-cac4-4fe4-9834-f7ca28091c4d/download"
+      ],
+      "newProfiles": [
+        "profile-colorado-city-diamond-bar-boutique.html",
+        "profile-colorado-city-way-west-photography.html",
+        "profile-colorado-city-three-sisters-tavern.html",
+        "profile-colorado-city-bolt-burgers-shakes.html",
+        "profile-colorado-city-valley-market.html",
+        "profile-colorado-city-gin-bear-it.html",
+        "profile-colorado-city-greenhorn-valley-ace-hardware.html",
+        "profile-colorado-city-greenhorn-valley-library.html",
+        "profile-colorado-city-lake-beckwith.html",
+        "profile-colorado-city-greenhorn-meadows-park.html",
+        "profile-colorado-city-hollydot-golf-course.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Diamond Bar Boutique",
+          "url": "https://www.diamondbarboutique.com/",
+          "email": "glittergals2019@yahoo.com",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Way West Photography",
+          "url": "https://www.waywest.photography/about",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Three Sisters Tavern & Grill",
+          "url": "https://threesisterstavern.com/about",
+          "email": "threesisterstavern719@gmail.com",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Bolt Burgers + Shakes",
+          "url": "https://www.boltburgersandshakes.com/",
+          "email": "boltburgersandshakes@gmail.com",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Valley Market",
+          "url": "https://www.valleymarketcolorado.com/",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Gin & Bear It Liquor",
+          "url": "https://www.ginandbearitliquor.com/",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Greenhorn Valley Ace Hardware",
+          "url": "https://www.acehardware.com/store-details/16850",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Greenhorn Valley Library",
+          "url": "https://www.pueblolibrary.org/ProgramGuide",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Lake Beckwith",
+          "url": "https://www.coloradocitymd.org/colorado-city-parks-and-recreation",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Greenhorn Meadows Park & Campground",
+          "url": "https://www.coloradocitymd.org/colorado-city-parks-and-recreation",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        },
+        {
+          "name": "Hollydot Golf Course",
+          "url": "https://www.hollydotgolf.com/golf-course/",
+          "status": "First-party official website researched; owner confirmation and final direct external link audit pending."
+        }
+      ],
+      "eventDatesVerified": 4,
+      "localEventsVerified": 4,
+      "eventSources": [
+        "https://www.coloradocitymd.org/2026-12-29-board-meeting",
+        "https://www.pueblolibrary.org/sites/default/files/2026-12/2027_january_program_guide_16_pages.pdf#page=7",
+        "https://www.pueblolibrary.org/sites/default/files/2026-12/2027_january_program_guide_16_pages.pdf#page=8"
+      ],
+      "mugArtwork": "assets/town-mugs/colorado-city-cup-artwork-vivid.webp",
+      "mugMockup": "assets/town-mugs/colorado-city-mug.webp",
+      "printMasterLibrary": "libfile_4e6dfd279d6081919af3b4105077fed0",
+      "alternatePrintMasterLibrary": "libfile_edfa7255b5508191bcad716d7c4eaa6f",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Colorado_City,_Colorado.JPG",
+        "https://commons.wikimedia.org/wiki/File:Greenhorn_Valley.JPG"
+      ],
+      "published": "d614cdaa478853a089f43cabc1c4122cb5c7b665",
+      "followUp": "17 live town/profile routes checked at 1348px desktop via cache-busting; all no horizontal overflow, one-row 53.64px nav, masthead drop shadow, correct canonical tags. Plain canonical home subsequently showed updated Lake Beckwith spotlight. Directory Food & Drink filter displayed four listings; 2014 timeline selection worked, nine milestones, Pueblo County Google map iframe 1348px directly before footer. Community and Lake Beckwith profile figure floats right, prose max-width none; all profile prose max-width none. Two licensed local photos loaded at native dimensions and vivid 1536px mockup visually verified. Original vivid order artwork and classic alternate preserved, both masters saved. Seven local commercial listings (one locally operated retail network location, one photographer location supported by public directory), four public/community resources, three public emails, four dated events from district and library official guides. Business logos/photos not used until authorized; direct external HTTP audit, final crop/photo optimization, owner confirmation, mobile viewport and physical supplier fit/proof remain. Local Chromium launch failed because browser binary missing; no mobile pass claimed."
     }
   ]
 }

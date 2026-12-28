@@ -7655,7 +7655,55 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1840s",
+          "1872",
+          "1880s",
+          "c. 1911",
+          "1963",
+          "1964",
+          "1972",
+          "2014",
+          "2022"
+        ],
+        "sources": [
+          "https://worldjournalnewspaper.com/history-along-the-greenhorn-old-huerfano/",
+          "https://www.coloradocitymd.org/files/d4a846ede/2590_001.pdf#page=41",
+          "https://county.pueblo.org/sites/default/files/2022-10/PuebloRegionalComprehensivePlan_Sept22_R.pdf#page=146",
+          "https://www.hollydotgolf.com/golf-course/",
+          "https://www.pueblolibrary.org/sites/default/files/pdf/2019AnnualPlan_Budget.pdf#page=143",
+          "https://newspapers.swco.ttu.edu/bitstreams/8582a5ac-cac4-4fe4-9834-f7ca28091c4d/download"
+        ],
+        "status": "Live desktop timeline and full-width Pueblo County Google map location verified."
+      },
+      "mugEvidence": {
+        "status": "Original vivid and classic original art preserved; both 300 DPI native PNG masters saved; matching illustrative mockups published. Supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/colorado-city-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/colorado-city-mug.webp",
+        "printMasterLibrary": "libfile_4e6dfd279d6081919af3b4105077fed0",
+        "alternateArtwork": "assets/town-mugs/colorado-city-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/colorado-city-lake-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_edfa7255b5508191bcad716d7c4eaa6f",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native 3.74×4.67 inches front graphic; supplier wrap template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop browser route QA passed with cache-busting, plain home verified; final QA pending",
+        "commit": "d614cdaa478853a089f43cabc1c4122cb5c7b665",
+        "newProfiles": 11,
+        "events": 4,
+        "localEventsVerified": 4,
+        "browserRoutesChecked": 17,
+        "desktopPagesChecked": 17,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Food & Drink: 4 listings",
+        "remaining": "17 live town/profile routes checked at 1348px desktop via cache-busting; all no horizontal overflow, one-row 53.64px nav, masthead drop shadow, correct canonical tags. Plain canonical home subsequently showed updated Lake Beckwith spotlight. Directory Food & Drink filter displayed four listings; 2014 timeline selection worked, nine milestones, Pueblo County Google map iframe 1348px directly before footer. Community and Lake Beckwith profile figure floats right, prose max-width none; all profile prose max-width none. Two licensed local photos loaded at native dimensions and vivid 1536px mockup visually verified. Original vivid order artwork and classic alternate preserved, both masters saved. Seven local commercial listings (one locally operated retail network location, one photographer location supported by public directory), four public/community resources, three public emails, four dated events from district and library official guides. Business logos/photos not used until authorized; direct external HTTP audit, final crop/photo optimization, owner confirmation, mobile viewport and physical supplier fit/proof remain. Local Chromium launch failed because browser binary missing; no mobile pass claimed."
+      }
     },
     {
       "town": "colorado-springs",
