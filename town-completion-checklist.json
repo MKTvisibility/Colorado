@@ -4325,7 +4325,42 @@
           "https://broomfieldhistoricalsociety.org/all-aboard-a-train-of-thought-about-broomfields-depot/",
           "https://www.broomfield.org/1635/Constitutional-Amendment"
         ],
-        "status": "Source markup ready; desktop/mobile live map and layout pending."
+        "status": "Live desktop timeline tested; map visibly loaded full width before footer. Mobile check pending."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "commit": "67fa71a5de7cc3b9cce87fb1ee459e3b1592dbd4",
+        "workflow": [
+          {
+            "name": "Enforce external link policy",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52333545536
+          },
+          {
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52333543384
+          }
+        ],
+        "desktop": {
+          "routes": 17,
+          "viewport": 1348,
+          "allNoHorizontalOverflow": true,
+          "homeImagesLoaded": true,
+          "mastheadLogo": true,
+          "navSingleRow": true,
+          "historyTimeline": "14 dates; Later selects 1885",
+          "map": "Google map visibly loaded at 1348px edge-to-edge directly before footer",
+          "community": "1160px article, uncapped paragraphs, 480px right-floated image",
+          "directoryFilter": "Travel & Outdoors correctly displays County Commons Park"
+        },
+        "pending": [
+          "Actual mobile viewport testing unavailable; browser zoom did not change viewport.",
+          "Authorized business photos and template-specific print proof pending.",
+          "Missy Borden website automated request returned 403; first-party source indexed."
+        ]
       }
     },
     {
@@ -4347,7 +4382,52 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "preliminaryResearch": {
+        "date": "2026-12-28",
+        "story": "Knearl School: sugar-beet workers' families, school establishment, and preservation as a museum",
+        "sources": [
+          "https://cms9files1.revize.com/brushco/Document%20Center/Visitors/Museum%20Brochure.pdf",
+          "https://cms9files1.revize.com/brushconew/Documents/Your%20City/About%20Brush/History/dt%20buildings%20brochure%20web.pdf",
+          "https://sah-archipedia.org/essays/CO-01-0001-0013-0002"
+        ],
+        "event": {
+          "date": "2027-01-29",
+          "name": "Ag Appreciation Dinner",
+          "source": "https://www.brushchamberofcommerce.org/events"
+        },
+        "businessCandidates": [
+          {
+            "name": "Willow Coffee and Bake Shop",
+            "site": "https://www.willowcoffee.co/",
+            "publicEmail": "gsweets2012@gmail.com"
+          },
+          {
+            "name": "Brush Emporium & Pizzaporium",
+            "site": "https://www.brushemporiumpizzaporium.com/",
+            "publicEmail": "thedowntowndevelopmentgroup@gmail.com"
+          },
+          {
+            "name": "Slavinka Foods",
+            "site": "https://slavinkafoods.com",
+            "publicEmail": "slavinkafoods@gmail.com",
+            "pending": "Confirm current business model and HTTPS availability."
+          },
+          {
+            "name": "Brush Art Center",
+            "site": "https://www.brushartcenter.com/",
+            "publicEmail": "brushartcenter@gmail.com",
+            "pending": "Official website retrieval failed; verify current official presence."
+          }
+        ],
+        "directorySource": "https://www.brushchamberofcommerce.org/directory",
+        "photos": [
+          "https://commons.wikimedia.org/wiki/File:Brush,_Colorado_Carnegie_Library.JPG",
+          "https://commons.wikimedia.org/wiki/Category:Knearl_School"
+        ],
+        "artworkLibraryId": "libfile_cef1e0310cdc819190bbec355b10c98d",
+        "status": "Research in progress; workspace disconnected before image assets or new pages could be prepared. Not complete."
+      }
     },
     {
       "town": "buena-vista",

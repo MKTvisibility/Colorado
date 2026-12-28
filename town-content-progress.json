@@ -666,7 +666,19 @@
       ],
       "artwork": "assets/town-mugs/broomfield-cup-artwork.webp",
       "mug": "assets/broomfield-mug-preview.webp",
-      "followUp": "Six independent maker and artist businesses verified by first-party websites, five public/cultural resources, three dated organizer events. Existing Broomfield_Colorado_Printify_Artwork.png visually matched existing town artwork; generated matching mockup, retained request-only ordering link, production template fit and availability unverified. No public direct email for Louie & Milo; contact form linked. Third-party reports of Artisan District disruption; operating status uncertain so not added. Previously mentioned author Alyx Freund’s current Broomfield location not corroborated; no existing local profile found, do not assert current location without confirmation. Business photography permission pending; text cards in lieu of unauthorized images. Desktop and mobile checks pending. Missy Borden site first-party content was retrievable, but direct automated HTTP checks returned 403; final destination check pending."
+      "followUp": "Mobile viewport check, authorized business imagery, print proof, Missy Borden live website check and unresolved author location.",
+      "liveEvidence": {
+        "routes": 17,
+        "viewport": 1348,
+        "allNoHorizontalOverflow": true,
+        "homeImagesLoaded": true,
+        "mastheadLogo": true,
+        "navSingleRow": true,
+        "historyTimeline": "14 dates; Later selects 1885",
+        "map": "Google map visibly loaded at 1348px edge-to-edge directly before footer",
+        "community": "1160px article, uncapped paragraphs, 480px right-floated image",
+        "directoryFilter": "Travel & Outdoors correctly displays County Commons Park"
+      }
     }
   ]
 }
