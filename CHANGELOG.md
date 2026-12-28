@@ -313,3 +313,8 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 ### 2026-12-28 — Basalt research pass
 - Basalt: charcoal kiln history with licensed aerial photo, eight historical milestones, three first-party events, four new maker/gallery/shop profiles, four existing profiles updated. Existing Basalt mug preview/product retained. Source date and address conflicts handled explicitly.
 - Bailey Pages build and external link policy passed (bad8e17c9ccdedf7127d35eb91d14d43128f6663). Desktop/mobile visual QA, business image permission and print-file fit remain pending. Next: Battlement Mesa.
+
+
+### 2026-12-28 — Battlement Mesa research pass
+- Schoolhouse community story and public-domain HABS photo, seven historical milestones, one county-published Jan 1 event, three local artist/retail/production profiles. Four existing listings updated; Callahan’s and the pro shop identified as services of the same golf club. Existing Battlement Mesa mug retained. Unverified candidates and confirmed closed businesses excluded.
+- Basalt Pages build and external link policy passed (c0bcd03c3c8d8a5e3a3e5d82966bd833e35983c2). Desktop/mobile visual QA, business image permissions and production artwork fit remain pending. Next: Bayfield.

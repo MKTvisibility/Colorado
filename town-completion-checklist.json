@@ -1587,7 +1587,13 @@
           }
         ],
         "mug": "Existing Printify product 34608381 and preview retained; artwork source/template fit pending.",
-        "status": "Source markup ready; browser visual QA, authorized business media and print-production verification pending."
+        "status": "Source markup ready; browser visual QA, authorized business media and print-production verification pending.",
+        "deployment": {
+          "commit": "c0bcd03c3c8d8a5e3a3e5d82966bd833e35983c2",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1629,7 +1635,124 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "battlement-mesa-schoolhouse-story",
+        "storySources": [
+          "https://npgallery.nps.gov/GetAsset/7ef7779c-0dc2-4fbc-aa58-f8d82b6b4f87/#page=4",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/83001295",
+          "https://sah-archipedia.org/buildings/CO-01-GF22"
+        ],
+        "photo": {
+          "path": "assets/towns/battlement-mesa-schoolhouse.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Battlement_Mesa_Schoolhouse.jpg",
+          "license": "Public domain (U.S. federal government)",
+          "credit": "Don Thompson, September 1981; Library of Congress Prints & Photographs Division COLO,23-BATME,1-2."
+        },
+        "eventDatesVerified": 1,
+        "eventSources": [
+          "https://gcnewsletter.org/connection-january-2027/",
+          "https://pbmprd.org/home/announcements/communityevents/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-battlement-mesa-bruce-knuth.html",
+            "source": "https://coopergalleryart.com/artist/bruce-knuth/",
+            "contactSource": "https://coopergalleryart.com/artist/bruce-knuth/",
+            "email": null,
+            "note": "Gallery artist contact form; no private studio address or direct public email confirmed."
+          },
+          {
+            "path": "profile-battlement-mesa-mountain-visual.html",
+            "source": "https://mountainvisual.com/",
+            "contactSource": "https://mountainvisual.com/",
+            "email": null,
+            "note": "First-party indexed business location and contact; direct retrieval showed form only."
+          },
+          {
+            "path": "profile-battlement-mesa-timberline-ace-hardware.html",
+            "source": "https://timberlineacehardware.com/locations/battlement-mesa/",
+            "contactSource": "https://timberlineacehardware.com/locations/battlement-mesa/",
+            "email": "info@tlineace.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-battlement-mesa-battlement-mesa-golf-club-dining.html",
+            "source": "https://battlementmesagolf.com/callahans/",
+            "contactSource": "https://battlementmesagolf.com/contact-us/",
+            "email": "rmiles@pbmprd.org"
+          },
+          {
+            "path": "profile-battlement-mesa-battlement-mesa-golf-club-pro-shop.html",
+            "source": "https://battlementmesagolf.com/pro-shop/",
+            "contactSource": "https://battlementmesagolf.com/contact-us/",
+            "email": "info@battlementmesagolf.com"
+          },
+          {
+            "path": "profile-battlement-mesa-battlement-mesa-schoolhouse.html",
+            "source": "https://npgallery.nps.gov/AssetDetail/NRIS/83001295",
+            "contactSource": "https://npgallery.nps.gov/AssetDetail/NRIS/83001295",
+            "email": null
+          },
+          {
+            "path": "profile-battlement-mesa-parachute-battlement-mesa-parks-recreation.html",
+            "source": "https://pbmprd.org/",
+            "contactSource": "https://pbmprd.org/contact/",
+            "email": "gvrcinfo@pbmprd.org"
+          }
+        ],
+        "deferredCandidates": [
+          {
+            "name": "ArtFul Experiences",
+            "web": "https://artfulexperiences.com/",
+            "reason": "direct retrieval failed"
+          },
+          {
+            "name": "Twins Creek Tattoo",
+            "web": "https://www.twinscreektattoo.com/",
+            "reason": "direct retrieval failed"
+          },
+          {
+            "name": "Defiance Spalon",
+            "web": "https://www.defiancespalon.com/",
+            "reason": "current official website content unavailable"
+          },
+          {
+            "name": "Clark’s Market",
+            "reason": "September 2026 closure confirmed",
+            "source": "https://www.aspenpublicradio.org/economics/2026-09-22/lone-grocery-store-in-battlement-mesa-shuts-down"
+          },
+          {
+            "name": "Funky Bear Bistro",
+            "reason": "March 2026 permanent closure confirmed",
+            "source": "https://www.kjct8.com/2026/03/15/parachute-community-says-goodbye-local-restaurant/"
+          }
+        ],
+        "mug": "Existing Printify product 34609030 and preview retained; source print file QA pending.",
+        "status": "Source markup ready; visual QA and further business verification, authorized business media, print source pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1895",
+          "1897",
+          "1907",
+          "1948",
+          "Late 1970s",
+          "1982",
+          "1983"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/GetAsset/7ef7779c-0dc2-4fbc-aa58-f8d82b6b4f87/#page=4",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/83001295",
+          "https://sah-archipedia.org/buildings/CO-01-GF22",
+          "https://battlementmesa.specialdistrict.org/history"
+        ],
+        "status": "Source markup ready; visual QA pending."
+      }
     },
     {
       "town": "bayfield",

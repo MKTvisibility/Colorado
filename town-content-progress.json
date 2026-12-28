@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "battlement-mesa",
-  "completedResearchPasses": 18,
+  "next": "bayfield",
+  "completedResearchPasses": 19,
   "towns": [
     {
       "town": "Agate",
@@ -263,6 +263,22 @@
         "profile-basalt-the-posh-peacock.html"
       ],
       "followUp": "Golden Bough official website gives conflicting showroom addresses, so street number omitted pending confirmation. Browser and mobile QA, business photo permissions and mug print source pending."
+    },
+    {
+      "town": "Battlement Mesa",
+      "status": "Research pass: schoolhouse community preservation story and public-domain HABS photograph, seven dated milestones, one county-published dated event, three new local artist/business listings, four existing listings reviewed, existing mug retained.",
+      "story": "battlement-mesa-community.html#battlement-mesa-schoolhouse-story",
+      "eventDatesVerified": 1,
+      "eventSources": [
+        "https://gcnewsletter.org/connection-january-2027/",
+        "https://pbmprd.org/home/announcements/communityevents/"
+      ],
+      "newProfiles": [
+        "profile-battlement-mesa-bruce-knuth.html",
+        "profile-battlement-mesa-mountain-visual.html",
+        "profile-battlement-mesa-timberline-ace-hardware.html"
+      ],
+      "followUp": "ArtFul Experiences and Twins Creek Tattoo first-party pages indexed but direct retrieval failed; defer publishing until verified. Defiance Spalon official website did not expose enough current details to confirm. No closed or out-of-town stores added. Bruce Knuth represented gallery contact only; Mountain Visual site direct text showed form only. Browser QA, business photo permissions and mug print source pending."
     }
   ]
 }
