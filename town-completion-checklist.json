@@ -6256,7 +6256,7 @@
       "status": "pending",
       "researchEvidence": {
         "date": "2026-12-28",
-        "status": "Staged source-backed research: five independent businesses, one attraction, one public library, three dated events, community story, matching mug mockup. Awaiting deployment.",
+        "status": "Published research pass: 13 guide and profile routes and four image assets direct HTTP 200; five independent businesses, one attraction, one public library, three dated events, source-backed library story and matching illustrated mug mockup. Full completion pending.",
         "story": "cascade-community.html#library-story",
         "storySources": [
           "https://ppld.org/ute-pass-library/history",
@@ -6372,7 +6372,20 @@
           "https://bluesprucecaboose.com/history",
           "https://www.pikespeakhsmuseum.org/history/a-brief-history-of-the-pikes-peak-region/"
         ],
-        "status": "Staged; verify desktop timeline, full width map and direct routes."
+        "status": "Verified desktop 13 milestones; selected 2025, correctly displayed; full-width Google map iframe 1348px, next sibling footer."
+      },
+      "partialDeployment": {
+        "commit": "3b9a02f504274e8c5402c48016d23ae20f0fc2e4",
+        "pages": "Live verified",
+        "externalLinkPolicy": "success",
+        "verifiedRoutes": 17,
+        "verifiedDate": "2026-12-28"
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "desktop": "1363px viewport, document scrollWidth 1348px, four navigation menus, masthead drop shadow, homepage's three Cascade image elements loaded. History 13 milestones, timeline interaction, map directly before footer. Community figure floats right at 480px; paragraphs max-width none, 1160px. Directory travel category filter shows two listings; Pikes Peak Boutique contact links present.",
+        "canonical": "All 13 HTML pages direct 200, matching canonical and external links target blank.",
+        "pending": "Mobile navigation and full secondary-page visual review; obtain authorized business-specific photos/ logos, check mug production template and physical proof. Panorama used as clearly labeled town image in spotlight and story."
       }
     },
     {

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "cascade",
-  "completedResearchPasses": 49,
+  "next": "castle-pines",
+  "completedResearchPasses": 50,
   "towns": [
     {
       "town": "Agate",
@@ -911,6 +911,29 @@
       "mug": "assets/town-mugs/carbondale-mug.webp",
       "artwork": "assets/town-mugs/carbondale-cup-artwork.webp",
       "followUp": "Mobile navigation and full visual review of all secondary pages, approved business photos, physical mug production-template fit and proof."
+    },
+    {
+      "town": "Cascade",
+      "status": "Published initial research pass; thirteen guide and profile pages and four image assets direct HTTP 200; five independent businesses, one attraction, one community library, three dated events.",
+      "story": "cascade-community.html#library-story",
+      "newProfiles": [
+        "profile-cascade-pikes-peak-boutique.html",
+        "profile-cascade-soulshines-yoga.html",
+        "profile-cascade-blue-spruce-caboose.html",
+        "profile-cascade-cascade-escapes.html",
+        "profile-cascade-wines-of-colorado.html",
+        "profile-cascade-north-pole-santas-workshop.html",
+        "profile-cascade-ute-pass-library.html"
+      ],
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://ppld.librarymarket.com/event/packing-tape-postcards-591634",
+        "https://ppld.librarymarket.com/event/storytime-588192",
+        "https://ppld.librarymarket.com/event/bookmark-bonanza-589193"
+      ],
+      "mug": "assets/town-mugs/cascade-mug.webp",
+      "artwork": "assets/town-mugs/cascade-cup-artwork.webp",
+      "followUp": "Mobile navigation and full secondary-page visual review; obtain authorized business-specific photos/ logos, check mug production template and physical proof. Panorama used as clearly labeled town image in spotlight and story."
     }
   ]
 }
