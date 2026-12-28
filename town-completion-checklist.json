@@ -7798,7 +7798,56 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1955",
+          "1956",
+          "1959",
+          "1965",
+          "1967",
+          "1973–74",
+          "1975–77",
+          "1994",
+          "2004",
+          "2019",
+          "2020"
+        ],
+        "sources": [
+          "https://columbinevalley.org/history/",
+          "https://columbinevalley.org/wp-content/uploads/2020/01/Town-of-Columbine-Valley-2020-Master-Plan.pdf",
+          "https://columbinevalley.org/town-hall/"
+        ],
+        "status": "Live desktop timeline and full-width Google map directly above footer verified."
+      },
+      "mugEvidence": {
+        "status": "Existing original vivid and classic artwork preserved; matching illustrative mockups published, both native 300 DPI PNG masters saved; supplier fit and physical proof pending.",
+        "artwork": "assets/town-mugs/columbine-valley-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/columbine-valley-mug.webp",
+        "printMasterLibrary": "libfile_607b6f0314ac8191ab9a41a04d047209",
+        "alternateArtwork": "assets/town-mugs/columbine-valley-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/columbine-valley-classic-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_c34925e7fc188191bef817dceefd8abc",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native 3.74×4.67 inch front graphic; supplier wrap fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop browser QA passed; final QA pending",
+        "commit": "4b8b61bfead8f36d679733ea660da211f0118d8c",
+        "newProfiles": 4,
+        "nearbyBusinesses": 4,
+        "events": 0,
+        "localEventsVerified": 0,
+        "expectedRegularMeetings": 4,
+        "browserRoutesChecked": 10,
+        "desktopPagesChecked": 10,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Community & Resources: 1 listing",
+        "remaining": "All 10 live town/profile routes checked on desktop at 1348px, no horizontal overflow, 53.64px one-line nav and masthead shadow, correct canonical tags; plain canonical home showed new town hall image, civic story and 1536px mug mockup. History timeline 1967 selected, 11 milestones, full-width Arapahoe County map 1348px immediately before footer; directory category 2 filter correctly showed Town Hall. Community and Town Hall profile photo floated right with uncapped prose; all profile prose max-width none. Four verified local places: public civic resources, private country club, and resident open space marked access restricted. No independent retail identified inside town per master plan; four businesses in nearby Littleton are explicitly labeled and linked to their official sites without duplicate profiles. Four expected regularly scheduled civic meetings, not individually announced or counted as dated verified events; official calendar and seasonal programs linked. CC BY 3.0 masthead/story photo credited; no business photo or logo without permission. Existing vivid and classic artwork preserved, 300dpi copies exact pixel matches originals, visually matching mockups published; supplier fit/proof, owner/image permissions, live mobile viewport, full external link audit and image crop optimization remain. Additional river artwork saved to Library but not replacing either published design."
+      }
     },
     {
       "town": "commerce-city",

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "columbine-valley",
-  "completedResearchPasses": 71,
+  "next": "Commerce City",
+  "completedResearchPasses": 72,
   "towns": [
     {
       "town": "Agate",
@@ -2555,6 +2555,109 @@
       ],
       "published": "682aa23278194ef2d2d480adfc6539c06fe690ab",
       "followUp": "All 22 town/profile routes observed on live desktop (1348px): correct canonical, 53.64px single-row nav, no horizontal overflow and masthead shadow; plain canonical homepage showed new story, 1536px mug mockup and both story/spotlight photos loaded; arts filter six listings; timeline 1917 selected and full-width El Paso County map 1348px immediately before footer. Community and two newly photographed profiles use right-floated figure and uncapped prose. Two existing profiles preserved (MTN Customs confirmed indicator and courtesy images retained, published hours removed). 14 new profiles: nine independent businesses/makers (including author), one nonprofit arts center, four community/visitor resources. Four dated events from official organizers; Jan. 1 venues may differ due to holiday. Newly researched business photos/logos withheld pending permission; existing Leechpit photo credit retained but permission unverified. Native 300dpi print front artwork masters saved; illustrative mockups, supplier fit/proof pending. Mobile viewport live pass, direct external HTTP audit, final crop/photo optimization, owner verification, and permission checks pending. No final checklist items claimed."
+    },
+    {
+      "town": "Columbine Valley",
+      "status": "Initial research pass published: four local places, four accurately labeled nearby independent businesses, official calendar with expected meeting dates, 11 history milestones, two existing mug designs with matching mockups",
+      "story": "columbine-valley-community.html#civic-community-story",
+      "storySources": [
+        "https://columbinevalley.org/history/",
+        "https://columbinevalley.org/wp-content/uploads/2020/01/Town-of-Columbine-Valley-2020-Master-Plan.pdf",
+        "https://columbinevalley.org/newsletters/",
+        "https://columbinevalley.org/get-involved/"
+      ],
+      "historySources": [
+        "https://columbinevalley.org/history/",
+        "https://columbinevalley.org/wp-content/uploads/2020/01/Town-of-Columbine-Valley-2020-Master-Plan.pdf",
+        "https://columbinevalley.org/town-hall/"
+      ],
+      "newProfiles": [
+        "profile-columbine-valley-town-hall.html",
+        "profile-columbine-valley-country-club.html",
+        "profile-columbine-valley-columbine-park.html",
+        "profile-columbine-valley-wild-plum-open-space.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Columbine Valley Town Hall",
+          "url": "https://columbinevalley.org/town-hall/",
+          "email": "town@columbinevalley.org",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Columbine Country Club",
+          "url": "https://www.columbinecc.com/default.aspx",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Columbine Park",
+          "url": "https://columbinevalley.org/concerts-in-the-park/",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Wild Plum Open Space",
+          "url": "https://columbinevalley.org/wp-content/uploads/2020/01/Town-of-Columbine-Valley-2020-Master-Plan.pdf",
+          "status": "Official website researched; final external link audit pending"
+        }
+      ],
+      "nearbyBusinesses": [
+        {
+          "name": "Back East Home",
+          "url": "https://www.backeasthome.shop/",
+          "location": "Littleton, Colorado"
+        },
+        {
+          "name": "ElseWear Collective",
+          "url": "https://www.elsewearcollective.com/",
+          "location": "Littleton, Colorado"
+        },
+        {
+          "name": "Curate Mercantile",
+          "url": "https://curatemercantile.com/pages/contact",
+          "location": "Littleton, Colorado"
+        },
+        {
+          "name": "Locavore Beer Works",
+          "url": "https://www.locavorebeerworks.com/pages/our-story",
+          "location": "Littleton, Colorado"
+        }
+      ],
+      "eventDatesVerified": 0,
+      "localEventsVerified": 0,
+      "expectedRegularMeetings": [
+        [
+          "2027-01-12",
+          "Planning and Zoning Commission — regular schedule, confirm before attending"
+        ],
+        [
+          "2027-01-19",
+          "Board of Trustees — regular schedule, confirm before attending"
+        ],
+        [
+          "2027-02-09",
+          "Planning and Zoning Commission — regular schedule, confirm before attending"
+        ],
+        [
+          "2027-02-16",
+          "Board of Trustees — regular schedule, confirm before attending"
+        ]
+      ],
+      "eventSources": [
+        "https://columbinevalley.org/public-meetings/",
+        "https://columbinevalley.org/calendar-5/",
+        "https://columbinevalley.org/concerts-in-the-park/",
+        "https://columbinevalley.org/4th-of-july/"
+      ],
+      "mugArtwork": "assets/town-mugs/columbine-valley-cup-artwork-vivid.webp",
+      "mugMockup": "assets/town-mugs/columbine-valley-mug.webp",
+      "printMasterLibrary": "libfile_607b6f0314ac8191ab9a41a04d047209",
+      "alternatePrintMasterLibrary": "libfile_c34925e7fc188191bef817dceefd8abc",
+      "additionalUnpublishedArtworkLibrary": "libfile_f2d9744cdc848191a31a1f913f1d8bf1",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Columbine_Valley,_Colorado.JPG"
+      ],
+      "published": "4b8b61bfead8f36d679733ea660da211f0118d8c",
+      "followUp": "All 10 live town/profile routes checked on desktop at 1348px, no horizontal overflow, 53.64px one-line nav and masthead shadow, correct canonical tags; plain canonical home showed new town hall image, civic story and 1536px mug mockup. History timeline 1967 selected, 11 milestones, full-width Arapahoe County map 1348px immediately before footer; directory category 2 filter correctly showed Town Hall. Community and Town Hall profile photo floated right with uncapped prose; all profile prose max-width none. Four verified local places: public civic resources, private country club, and resident open space marked access restricted. No independent retail identified inside town per master plan; four businesses in nearby Littleton are explicitly labeled and linked to their official sites without duplicate profiles. Four expected regularly scheduled civic meetings, not individually announced or counted as dated verified events; official calendar and seasonal programs linked. CC BY 3.0 masthead/story photo credited; no business photo or logo without permission. Existing vivid and classic artwork preserved, 300dpi copies exact pixel matches originals, visually matching mockups published; supplier fit/proof, owner/image permissions, live mobile viewport, full external link audit and image crop optimization remain. Additional river artwork saved to Library but not replacing either published design."
     }
   ]
 }
