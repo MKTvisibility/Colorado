@@ -7004,7 +7004,44 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "900–1125",
+          "1076 & 1093",
+          "1970–72",
+          "1988",
+          "1995",
+          "2004",
+          "2012",
+          "2025"
+        ],
+        "sources": [
+          "https://www.chimneyrockco.org/puebloan-resources/modern-crono/",
+          "https://www.govinfo.gov/content/pkg/FR-2012-09-27/pdf/2012-23863.pdf#page=1",
+          "https://www.achp.gov/preserve-america/stewards/chimney-rock-interpretive-association",
+          "https://darksky.org/places/chimney-rock-national-monument/"
+        ],
+        "status": "Sourced editorial history staged; live desktop and mobile pending"
+      },
+      "mugEvidence": {
+        "status": "Existing original artwork preserved; illustrative matching mockup staged. Print template fit and proof pending",
+        "artwork": "assets/town-mugs/chimney-rock-cup-artwork.webp",
+        "mockup": "assets/town-mugs/chimney-rock-mug.webp",
+        "printMasterLibrary": "libfile_457898018b488191a679533921701273",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native print dimensions approximately 3.74 × 4.67 inches. Not a precise archaeological reconstruction."
+      },
+      "partialDeployment": {
+        "status": "Initial content staged; needs live verification",
+        "newProfiles": 3,
+        "updatedProfiles": 1,
+        "events": 1,
+        "remaining": "Mobile QA, owner confirmation and authorized business photography, mug print fit and physical proof. Nearby makers are explicitly in Bayfield, not duplicate profiles."
+      }
     },
     {
       "town": "chipita-park",
