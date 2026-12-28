@@ -358,3 +358,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Brookside first research pass: six town guides, three public resource profiles, sourced history and community story, new mug art and preview, directory and sitemap entries. Independent local business and production proof remain pending.
 
 2026-12-28 — Broomfield first research pass: six town guides, six independent maker profiles, five public resources, three verified dated events, licensed local images, history timeline, matching mug preview and statewide indexes.
+
+- 2026-12-28: Brush textual guide update; four independent business profiles, four public/community resource profiles, four dated events, Knearl School story and source-backed timeline. Matching mug mockup, local imagery and live QA remain pending.

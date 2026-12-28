@@ -4427,6 +4427,122 @@
         ],
         "artworkLibraryId": "libfile_cef1e0310cdc819190bbec355b10c98d",
         "status": "Research in progress; workspace disconnected before image assets or new pages could be prepared. Not complete."
+      },
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "brush-community.html#knearl-school-story",
+        "storySources": [
+          "https://npgallery.nps.gov/GetAsset/0e0749a2-7dbd-48d1-8bdc-66ddfbd74d2f",
+          "https://cms9files1.revize.com/brushco/Document%20Center/Visitors/Museum%20Brochure.pdf",
+          "https://cms9files1.revize.com/brushconew/Documents/Your%20City/About%20Brush/History/dt%20buildings%20brochure%20web.pdf"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-brush-emporium.html",
+            "source": "https://www.brushemporiumpizzaporium.com/",
+            "contactSource": "https://www.brushchamberofcommerce.org/directory",
+            "publicEmail": "thedowntowndevelopmentgroup@gmail.com",
+            "kind": "Local vendor marketplace · Pizza",
+            "independent": true
+          },
+          {
+            "path": "profile-brush-willow-coffee.html",
+            "source": "https://www.willowcoffee.co/",
+            "contactSource": "https://www.willowcoffee.co/contact",
+            "publicEmail": "gsweets2012@gmail.com",
+            "kind": "Local bakery · Drive-through coffee",
+            "independent": true
+          },
+          {
+            "path": "profile-brush-sands-theatre.html",
+            "source": "https://www.sandstheatre.com/",
+            "contactSource": "https://www.sandstheatre.com/",
+            "publicEmail": null,
+            "kind": "Historic cinema · Entertainment",
+            "independent": true
+          },
+          {
+            "path": "profile-brush-a-r-automotive.html",
+            "source": "https://www.aandrauto.com/",
+            "contactSource": "https://www.brushchamberofcommerce.org/directory",
+            "publicEmail": "ashley@arauto.biz",
+            "kind": "Family-owned repair shop",
+            "independent": true
+          },
+          {
+            "path": "profile-brush-museum.html",
+            "source": "https://visitmorgancountycolorado.com/things_to_do/brush-museum-and-cultural-center/",
+            "contactSource": "https://cms9files1.revize.com/brushco/Document%20Center/Visitors/Museum%20Brochure.pdf",
+            "publicEmail": null,
+            "kind": "Historic school · Community museum",
+            "independent": false
+          },
+          {
+            "path": "profile-brush-library.html",
+            "source": "https://www.emcld.org/",
+            "contactSource": "https://www.emcld.org/contact-us",
+            "publicEmail": "director@emcld.org",
+            "kind": "Public library · Local history",
+            "independent": false
+          },
+          {
+            "path": "profile-brush-prairie-trails-park.html",
+            "source": "https://visitmorgancountycolorado.com/things_to_do/prairie-trails-park-doty-fishing-pond/",
+            "contactSource": "https://visitmorgancountycolorado.com/things_to_do/prairie-trails-park-doty-fishing-pond/",
+            "publicEmail": null,
+            "kind": "Public park · Fishing and walks",
+            "independent": false
+          },
+          {
+            "path": "profile-brush-art-center.html",
+            "source": "https://visitmorgancountycolorado.com/things_to_do/brush-art-center/",
+            "contactSource": "https://visitmorgancountycolorado.com/things_to_do/brush-art-center/",
+            "publicEmail": "brushartcenter@gmail.com",
+            "kind": "Community art resource",
+            "independent": false
+          }
+        ],
+        "eventDatesVerified": 4,
+        "eventSources": [
+          "https://www.emcld.org/2027-01-06-story-time",
+          "https://www.emcld.org/2027-01-07-loteria",
+          "https://www.emcld.org/2027-01-18-genealogy",
+          "https://www.brushchamberofcommerce.org/events"
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/brush-cup-artwork.webp",
+          "libraryFileId": "libfile_cef1e0310cdc819190bbec355b10c98d",
+          "status": "Existing artwork retained; matching mockup, dimensions and production proof pending."
+        },
+        "status": "Source-backed textual guide published in this partial update (deployment verification pending): four independent businesses, four public/community resources and four dated organizer events. Local photographs, approved business photography, matching mug mockup, direct HTTP and live desktop/mobile validation pending due to workspace/browser outage. Art Center official site inaccessible; only official county tourism resource listed with verify-before-visiting guidance. Lasting Images, Devil Dog, Slavinka, DayDream and Just What Grows Gardens remain pending current operating status and direct official website confirmation. Not marked complete."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1882",
+          "1884",
+          "1900",
+          "1903",
+          "1906",
+          "1911",
+          "1915",
+          "1916",
+          "1927",
+          "1935",
+          "1955",
+          "1968",
+          "1981",
+          "1997",
+          "1999"
+        ],
+        "sources": [
+          "https://cms9files1.revize.com/brushco/Document%20Center/Visitors/Museum%20Brochure.pdf",
+          "https://cms9files1.revize.com/brushconew/Documents/Your%20City/About%20Brush/History/dt%20buildings%20brochure%20web.pdf",
+          "https://npgallery.nps.gov/GetAsset/0e0749a2-7dbd-48d1-8bdc-66ddfbd74d2f",
+          "https://www.emcld.org/history"
+        ],
+        "status": "Timeline, mug artwork sidebar, historical places, archives and research sources included in this partial update. Shared guide.js history map; live rendering pending."
       }
     },
     {

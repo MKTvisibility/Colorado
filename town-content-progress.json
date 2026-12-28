@@ -680,5 +680,9 @@
         "directoryFilter": "Travel & Outdoors correctly displays County Commons Park"
       }
     }
-  ]
+  ],
+  "partialTown": {
+    "town": "Brush",
+    "status": "Textual research and eight profile pages in partial publication; imagery, matching mug preview, direct link checks and live QA remain pending; remains next."
+  }
 }

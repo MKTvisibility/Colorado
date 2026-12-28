@@ -351,3 +351,6 @@ No independent local business verified within Brookside; nearby Cañon City make
 Six independent maker and artist businesses verified by first-party websites, five public/cultural resources, three dated organizer events. Existing Broomfield_Colorado_Printify_Artwork.png visually matched existing town artwork; generated matching mockup, retained request-only ordering link, production template fit and availability unverified. No public direct email for Louie & Milo; contact form linked. Third-party reports of Artisan District disruption; operating status uncertain so not added. Previously mentioned author Alyx Freund’s current Broomfield location not corroborated; no existing local profile found, do not assert current location without confirmation. Business photography permission pending; text cards in lieu of unauthorized images. Desktop and mobile checks pending. Next: Brush.
 
 Missy Borden official site first-party content retrieved; direct automated HTTP 403, final destination check pending.
+
+### Brush partial research (2026-12-28)
+Text content and listings published in partial update, live deployment pending. Do not count Brush as finished until licensed local images and matching mug preview are added and live desktop/mobile checks run. Existing artwork remains the order artwork. Workspace offline at this checkpoint.
