@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "buford",
-  "completedResearchPasses": 41,
+  "next": "burlington",
+  "completedResearchPasses": 42,
   "towns": [
     {
       "town": "Agate",
@@ -733,7 +733,7 @@
     },
     {
       "town": "Buford",
-      "status": "Research pass prepared; deployment pending",
+      "status": "Research pass published successfully; sourced history and community story, one explicitly regional dated event, eleven listings including regional resources, three licensed photographs and illustrative town mug. Browser/print proof pending.",
       "story": "buford-community.html#schoolhouse-story",
       "newProfiles": [
         "profile-buford-buford-lodge.html",
@@ -758,7 +758,7 @@
       ],
       "mug": "assets/buford-mug-preview.png",
       "artwork": "assets/town-mugs/buford-cup-artwork.webp",
-      "followUp": "Verify deployment, desktop/mobile routes, external site status, business image rights, local event dates and original print template fit."
+      "followUp": "Verify actual desktop/mobile navigation and maps, direct external HTTP, authorized business images, local event dates and production-template fit."
     }
   ]
 }

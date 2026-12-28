@@ -5029,7 +5029,24 @@
             "changes": "Resized Wikimedia preview, derivative under same license."
           }
         ],
-        "status": "Prepared 6 town pages and 11 profiles: four local-area lodging businesses, three nearby regional independent businesses, four public/community resources. No dated local event confirmed; one dated Meeker event explicitly labeled regional, official calendars linked. Three licensed photographs and illustrative mug mockup. No business-specific photos licensed yet. JML official page no readable lines but association lists active official HTTPS; Thunderbird official contact phone placeholder omitted. Source QA passed; deployment and direct desktop/mobile, map and link validation pending."
+        "status": "Published 6 town pages and 11 profiles: four local-area lodging businesses, three nearby regional independent businesses, four public/community resources. No dated local event confirmed; one dated Meeker event explicitly labeled regional, official calendars linked. Three licensed photographs and illustrative mug mockup. No business-specific photos licensed yet. JML official page no readable lines but association lists active official HTTPS; Thunderbird official contact phone placeholder omitted. Source QA passed; direct desktop/mobile, map and link validation pending.",
+        "partialDeployment": {
+          "commit": "759bf8d790c89ac7bd4d4c36db19d7b57bb1fb88",
+          "actions": [
+            [
+              "Enforce external link policy",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52344601559"
+            ],
+            [
+              "pages build and deployment",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52344598764"
+            ]
+          ]
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -5076,9 +5093,22 @@
           "matchingMug": true
         },
         "pending": [
-          "Pages deployment verification",
           "Actual desktop/mobile and live map QA unavailable; workspace and browser disconnected.",
           "Direct official HTTP and route checks, authorized business photographs and print template fit."
+        ],
+        "workflows": [
+          [
+            "Enforce external link policy",
+            "completed",
+            "success",
+            "https://github.com/MKTvisibility/Colorado/actions/runs/52344601559"
+          ],
+          [
+            "pages build and deployment",
+            "completed",
+            "success",
+            "https://github.com/MKTvisibility/Colorado/actions/runs/52344598764"
+          ]
         ]
       }
     },
