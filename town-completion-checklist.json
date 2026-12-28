@@ -6083,7 +6083,143 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "status": "Staged: 5 new independent businesses, three community organizations, two prior independent artist profiles preserved, three dated events, source-backed ARTway story, matching mug mockup; awaiting deployment.",
+        "story": "carbondale-community.html#artway-story",
+        "storySources": [
+          "https://www.carbondalearts.com/the-artway-1",
+          "https://www.carbondalearts.com/ccd",
+          "https://www.rfta.com/trail-information/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-carbondale-denev-designs.html",
+            "source": "https://www.denevdesigns.com/",
+            "independent": true,
+            "kind": "Original jewelry & custom designs",
+            "publicEmail": "megan@denevdesigns.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-main-street-gallery.html",
+            "source": "https://www.mainstreetgall.com/contact",
+            "independent": true,
+            "kind": "Regional fine art & custom framing",
+            "publicEmail": "mainstreet399@gmail.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-white-river-books.html",
+            "source": "https://www.whiteriverbooks.org/",
+            "independent": true,
+            "kind": "Independent bookshop",
+            "publicEmail": "whiteriverbooksinfo@gmail.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-bonfire-coffee.html",
+            "source": "https://bonfirecoffee.com/pages/contact",
+            "independent": true,
+            "kind": "Independent coffee café",
+            "publicEmail": "info@bonfirecoffee.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-crow-and-key.html",
+            "source": "https://www.carbondalecore.com/shop",
+            "independent": true,
+            "kind": "Independent gift boutique",
+            "publicEmail": null,
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-clay-center.html",
+            "source": "https://www.carbondaleclay.org/contact",
+            "independent": false,
+            "kind": "Nonprofit ceramics center & gallery",
+            "publicEmail": "info@carbondaleclay.org",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-carbondale-arts.html",
+            "source": "https://www.carbondalearts.com/the-artway-1",
+            "independent": false,
+            "kind": "Nonprofit arts & creative district",
+            "publicEmail": "info@carbondalearts.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-carbondale-historical-society.html",
+            "source": "https://www.carbondalehistory.org/copy-of-our-town",
+            "independent": false,
+            "kind": "Historic museums & archives",
+            "publicEmail": "board@carbondalehistory.org",
+            "httpsResponse": 200
+          }
+        ],
+        "retainedProfiles": [
+          "profile-carbondale-matt-johnson-clay-wood.html",
+          "profile-carbondale-goldberg-pottery.html"
+        ],
+        "retainedSiteVerification": {
+          "status": "Both official sites direct HTTP 200. Existing images retained; permission not independently verified. Newly researched listings use text cards; obtain owner-approved images."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.carbondalearts.com/upcoming-events/january-first-friday",
+          "https://www.carbondalearts.com/gallery/",
+          "https://www.carbondalearts.com/fashion-show",
+          "https://www.carbondalearts.com/calendar"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/carbondale-aerial.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Carbondale_Aerial.jpg",
+            "credit": "Pierre Hollard, May 26, 2013",
+            "license": "CC BY-SA 3.0"
+          },
+          {
+            "path": "assets/towns/carbondale-dusk.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:CarbondaleCO.jpg",
+            "credit": "Wgrandbois, May 26, 2009",
+            "license": "CC BY-SA 3.0"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/carbondale-cup-artwork.webp",
+          "preview": "assets/town-mugs/carbondale-mug.webp",
+          "status": "Existing original-design website artwork 1122×1402, matching generated illustrated mockup, made to order by request. Production template fit and physical proof pending."
+        }
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1879",
+          "1881",
+          "1885",
+          "1887",
+          "1888",
+          "1893",
+          "1909",
+          "1940s–1950s",
+          "1960s",
+          "1987",
+          "1990s",
+          "2016"
+        ],
+        "sources": [
+          "https://www.carbondale.com/about/history/",
+          "https://www.carbondalehistory.org/explore",
+          "https://www.carbondalehistory.org/copy-of-our-town",
+          "https://www.carbondalearts.com/ccd",
+          "https://www.rfta.com/trail-information/"
+        ],
+        "status": "Staged; verify desktop timeline and history map."
+      }
     },
     {
       "town": "cascade",
