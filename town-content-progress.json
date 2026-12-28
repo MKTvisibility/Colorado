@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Arriba",
-  "completedResearchPasses": 9,
+  "next": "Arvada",
+  "completedResearchPasses": 10,
   "towns": [
     {
       "town": "Agate",
@@ -116,6 +116,27 @@
       ],
       "newProfiles": [],
       "followUp": "New Moon Cafe indexed official site returned HTTP 503; review. Nearby listings explicitly Keystone/Dillon; verify all profile and attraction media rights, mobile QA and print artwork."
+    },
+    {
+      "town": "Arriba",
+      "status": "Research pass: original museum community story, licensed photograph, 1 dated event and 4 independent local operations plus museum attraction; matching town mug design and mockup; Longmont-style history layout",
+      "story": "arriba-community.html#arriba-museum-story",
+      "newProfiles": [
+        "profile-arriba-bhv-adventures.html",
+        "profile-arriba-big-bens-rv-park.html",
+        "profile-arriba-milburn-american-wagyu.html",
+        "profile-arriba-flagler-cooperative.html",
+        "profile-arriba-museum.html"
+      ],
+      "eventDatesVerified": 1,
+      "eventSources": [
+        "https://lincolncountyed.org/index.php/about-us/event-calendar/eventsbyday/2027/1/11/-",
+        "https://lincolncountyed.org/index.php/about-us/event-calendar/eventsbyyear/2027/-"
+      ],
+      "mug": "assets/town-mugs/arriba-mug-v2.webp",
+      "artwork": "assets/town-mugs/arriba-cup-artwork-v2.webp",
+      "printSource": "Arriba_Colorado_Printify_Artwork_Vivid_v2.png, 1122×1402, 300 DPI metadata; confirm provider print area",
+      "followUp": "Four official business websites returned HTTPS 200. Museum listing indexed by heritage site but direct automated request returned 406. Town board time conflicting in source, date only. Verify authorized business photos, mobile rendering, print-provider template fit."
     }
   ]
 }
