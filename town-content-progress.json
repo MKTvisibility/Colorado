@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "brush",
-  "completedResearchPasses": 39,
+  "next": "buena-vista",
+  "completedResearchPasses": 40,
   "towns": [
     {
       "town": "Agate",
@@ -679,10 +679,31 @@
         "community": "1160px article, uncapped paragraphs, 480px right-floated image",
         "directoryFilter": "Travel & Outdoors correctly displays County Commons Park"
       }
+    },
+    {
+      "town": "Brush",
+      "status": "First research pass: six editorial guide pages, eight profiles, four dated events, three licensed photos and matching town mug preview deployed",
+      "story": "brush-community.html#knearl-school-story",
+      "newProfiles": [
+        "profile-brush-emporium.html",
+        "profile-brush-willow-coffee.html",
+        "profile-brush-sands-theatre.html",
+        "profile-brush-a-r-automotive.html",
+        "profile-brush-museum.html",
+        "profile-brush-library.html",
+        "profile-brush-prairie-trails-park.html",
+        "profile-brush-art-center.html"
+      ],
+      "mug": "assets/brush-mug-preview.png",
+      "artwork": "assets/town-mugs/brush-cup-artwork.webp",
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://www.emcld.org/2027-01-06-story-time",
+        "https://www.emcld.org/2027-01-07-loteria",
+        "https://www.emcld.org/2027-01-18-genealogy",
+        "https://www.brushchamberofcommerce.org/events"
+      ],
+      "followUp": "Verify live desktop/mobile layouts and direct HTTP/redirect behavior when browser/executor reconnects; approved business imagery and print template proof pending. No unverified business candidates added."
     }
-  ],
-  "partialTown": {
-    "town": "Brush",
-    "status": "Six town guides and eight profiles deployed; licensed local and archival photos and matching mug preview added in subsequent publication; direct link checks and live QA remain pending. Brush remains the current town."
-  }
+  ]
 }

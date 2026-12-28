@@ -4515,7 +4515,7 @@
           "status": "Existing artwork fetched directly from repo; inspected and generated matching illustrative Brush mockup. Original PNG file already in Library; its exact dimensions/Printify template fit and product availability not yet verified. Made-to-order inquiry only.",
           "preview": "assets/brush-mug-preview.png"
         },
-        "status": "Source-backed home, directory, history, things to do, events and community published in textual update. Four independent businesses and four public/community resources, four dated events. Three licensed photos and matching illustrative mug mockup prepared for publication. Official website direct link validation, actual mobile and desktop testing, authorized business photography and template-specific print proof remain outstanding because workspace and browser disconnected. Lasting Images, Devil Dog, Slavinka, DayDream and Just What Grows Gardens pending current operating status and direct official website confirmation. Brush Art Center official site inaccessible; only official county tourism resource listed with verify-before-visiting guidance.",
+        "status": "Source-backed home, directory, history, things to do, events and community published in textual update. Four independent businesses and four public/community resources, four dated events. Three licensed photos and matching illustrative mug mockup published. Official website direct link validation, actual mobile and desktop testing, authorized business photography and template-specific print proof remain outstanding because workspace and browser disconnected. Lasting Images, Devil Dog, Slavinka, DayDream and Just What Grows Gardens pending current operating status and direct official website confirmation. Brush Art Center official site inaccessible; only official county tourism resource listed with verify-before-visiting guidance.",
         "photographs": [
           {
             "path": "assets/towns/brush-carnegie-library-2022.jpg",
@@ -4555,6 +4555,23 @@
               "https://github.com/MKTvisibility/Colorado/actions/runs/52337515572"
             ]
           ]
+        },
+        "photoDeployment": {
+          "commit": "56fac1930a472b774d2d795d8bd6faa0fd6b6d39",
+          "actions": [
+            [
+              "Enforce external link policy",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52339077489"
+            ],
+            [
+              "pages build and deployment",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52339074861"
+            ]
+          ]
         }
       },
       "historyEditorialEvidence": {
@@ -4583,7 +4600,39 @@
           "https://npgallery.nps.gov/GetAsset/0e0749a2-7dbd-48d1-8bdc-66ddfbd74d2f",
           "https://www.emcld.org/history"
         ],
-        "status": "Timeline, mug artwork sidebar, historical places, archives and research sources included in this partial update. Shared guide.js history map; live rendering pending."
+        "status": "Source structure and shared map script validated; actual live visual map and mobile QA pending."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "sourceQA": {
+          "localReferencesResolved": true,
+          "canonicalCorrect": true,
+          "externalLinkAttributesCorrect": true,
+          "profiles": 8,
+          "timelineMilestones": 15,
+          "events": 4,
+          "licensedPhotos": 3,
+          "matchingMug": true
+        },
+        "workflows": [
+          [
+            "Enforce external link policy",
+            "completed",
+            "success",
+            "https://github.com/MKTvisibility/Colorado/actions/runs/52339077489"
+          ],
+          [
+            "pages build and deployment",
+            "completed",
+            "success",
+            "https://github.com/MKTvisibility/Colorado/actions/runs/52339074861"
+          ]
+        ],
+        "pending": [
+          "Actual live browser verification unavailable; workspace offline and browser extension not connected.",
+          "Direct HTTP and redirects on business websites and live routes not independently checked.",
+          "Business-specific authorized photography and print template proof pending."
+        ]
       }
     },
     {
@@ -4605,7 +4654,28 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "preliminaryResearch": {
+        "date": "2026-12-28",
+        "story": "Courthouse saved from demolition or Turner Farm living museum",
+        "sources": [
+          "https://www.buenavistaheritage.org/",
+          "https://www.buenavistaheritage.org/turner-farm-apple-orchard",
+          "https://npgallery.nps.gov/GetAsset/fc99a2dc-5310-4d65-b7f4-6a8a531c5573"
+        ],
+        "candidates": [
+          "https://www.createatwildstone.com/",
+          "https://www.bvartandphoto.com/",
+          "https://www.tectonicstudio.co/",
+          "https://shop-rps.com/pages/about-us"
+        ],
+        "eventSource": "https://www.buenavistarec.com/program/game-night-2/",
+        "existingProfiles": [
+          "profile-buena-vista-peace-love-dirt.html",
+          "profile-buena-vista-sundance-friends.html"
+        ],
+        "status": "Initial research only; not counted as completed."
+      }
     },
     {
       "town": "buford",
