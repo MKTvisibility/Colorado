@@ -68,3 +68,6 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 
 ## 2026-12-28 — town content enrichment
 - Work alphabetically, preserving current town-home editorial structure and existing verified content. Use `town-content-progress.json` as cumulative progress ledger; separately record verified dated public events and source links, leave event dates blank rather than inventing them, and retain existing mug art before creating original town-specific designs. Clearly label illustrative mockups and never represent custom-request items as stocked products.
+
+## 2026-12-28 — direct destination links
+- Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.

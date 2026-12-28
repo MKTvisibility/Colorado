@@ -272,3 +272,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-28 — alphabetical town content pass 2
 - Alamosa and Allenspark: added local community stories with properly credited regional images, 8 verified upcoming events on town calendars, and three events on each home. Events expire automatically by Mountain Time. Existing business directory and mug artwork retained.
+
+## 2026-12-28 — direct destination links
+- Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.
