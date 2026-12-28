@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "castle-rock",
-  "completedResearchPasses": 51,
+  "next": "cedaredge",
+  "completedResearchPasses": 52,
   "towns": [
     {
       "town": "Agate",
@@ -1016,6 +1016,56 @@
       "mugMockup": "assets/town-mugs/castle-pines-mug.webp",
       "published": "a333a383c21ce10016ea45424054a4d7d456eae0",
       "followUp": "Mobile and full secondary-page visual review; obtain owner-authorized business photos, verify existing Keepsake Photography website (403 automated), adjust spotlight portrait crop and confirm deployed, verify mug supplier dimensions and physical proof."
+    },
+    {
+      "town": "Castle Rock",
+      "status": "Published initial research pass: 17 guide and profile pages verified direct HTTP 200; 3 independent businesses and museum added; seven existing profiles retained; 4 dated events",
+      "story": "castle-rock-community.html#depot-story",
+      "newProfiles": [
+        "profile-castle-rock-sudden-fiction-books.html",
+        "profile-castle-rock-23-tree-studio.html",
+        "profile-castle-rock-the-barn.html",
+        "profile-castle-rock-historical-society-museum.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://visitcastlerock.org/events/",
+        "https://www.douglasco.gov/county-fair-grounds/facilities-rental/available-facilities/fairground-events/",
+        "https://www.crgov.com/3027/Daddy-Daughter-Ball"
+      ],
+      "mug": "castle-rock-cup.webp",
+      "mugProduct": "https://mkt-colorado.printify.me/product/35018592",
+      "historySources": [
+        "https://www.crgov.com/2237/Town-History",
+        "https://www.castlerockhistoricalsociety.org/the-museum/",
+        "https://www.crgov.com/2548/The-Star",
+        "https://www.castlerockhistoricalsociety.org/about-us/"
+      ],
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Castle_Rock_CO_Depot.JPG",
+      "officialWebsites": [
+        {
+          "name": "Sudden Fiction Books",
+          "url": "https://suddenfictionbooks.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "23 Tree Studio",
+          "url": "https://23treestudio.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "The Barn",
+          "url": "https://thebarncastlerock.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Castle Rock Historical Society & Museum",
+          "url": "https://www.castlerockhistoricalsociety.org/",
+          "status": "HTTP 200"
+        }
+      ],
+      "published": "34f9fbd745235d310f3217f1d59f1a8de1cfa8e7",
+      "followUp": "Confirm mobile and full secondary page layout, story photo float and category filter interaction, asset route checks, owner-authorized photos for new businesses, exact supplier production art and physical proof. Town official sources available via web search, automated curl 403."
     }
   ]
 }

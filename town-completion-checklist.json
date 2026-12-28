@@ -6515,7 +6515,7 @@
           "https://www.crgov.com/2548/The-Star",
           "https://www.castlerockhistoricalsociety.org/about-us/"
         ],
-        "status": "Prepared source-backed history timeline and museum photo; live test pending."
+        "status": "Live desktop timeline interacted with; town map full-width directly before footer"
       },
       "mugEvidence": {
         "mockup": "castle-rock-cup.webp",
@@ -6529,9 +6529,12 @@
         "status": "Existing product URL HTTP 200 and existing saved artwork candidates; match exact supplier print template and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Prepared research pass; live checks pending",
+        "status": "Initial research pass published; final QA pending",
+        "commit": "34f9fbd745235d310f3217f1d59f1a8de1cfa8e7",
         "newProfiles": 4,
-        "events": 4
+        "events": 4,
+        "directPageCount": 17,
+        "desktop": "1348px viewport, no overflow on home/history/community/directory, single-line nav 53.64px, shadow and logo confirmed, timeline 1997 selected, 1348px Google map directly before footer; community paragraphs max-width none and depot photo loads 1400px; mobile and final visual review pending"
       }
     },
     {
