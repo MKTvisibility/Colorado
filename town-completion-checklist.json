@@ -1851,7 +1851,13 @@
           }
         ],
         "mug": "Existing Printify product 34609506 and preview retained; print file QA pending.",
-        "status": "Source markup ready; browser visual QA, authorized business imagery, and print-production verification pending. Existing museum's standalone site could not be verified; visitor bureau profile retained as source. No private artist addresses published."
+        "status": "Source markup ready; browser visual QA, authorized business imagery, and print-production verification pending. Existing museum's standalone site could not be verified; visitor bureau profile retained as source. No private artist addresses published.",
+        "deployment": {
+          "commit": "cd3b6925140f748794b10d30b5aed45f6b4a1ca4",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1896,7 +1902,103 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "beaver-creek-vilar-story",
+        "storySources": [
+          "https://vilarpac.org/the-venue/",
+          "https://vilarpac.org/events/"
+        ],
+        "photo": {
+          "path": "assets/towns/beaver-creek-winter.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Beaver_Creek,_Colorado.JPG",
+          "license": "CC BY-SA 4.0",
+          "credit": "Jlfdz, February 2014; resized."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://vilarpac.org/event/the-temptations-jan-1/",
+          "https://vilarpac.org/event/mountainfilm-on-tour-2027/",
+          "https://vilarpac.org/event/mario-the-maker-magician/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-beaver-creek-tony-newlin-gallery.html",
+            "source": "https://www.tonynewlin.com/",
+            "contactSource": "https://www.tonynewlin.com/contact",
+            "email": "bc@tonynewlin.com"
+          },
+          {
+            "path": "profile-beaver-creek-c-anthony-gallery.html",
+            "source": "https://canthony.gallery/",
+            "contactSource": "https://canthony.gallery/contact/",
+            "email": "art@canthony.gallery"
+          },
+          {
+            "path": "profile-beaver-creek-paderewski-fine-art.html",
+            "source": "https://www.sportsmansgallery.com/beaver-creek",
+            "contactSource": "https://www.sportsmansgallery.com/beaver-creek",
+            "email": "info@paderewskifineart.com"
+          },
+          {
+            "path": "profile-beaver-creek-avalon-clothing-company.html",
+            "source": "https://avalonclothingcompany.com/",
+            "contactSource": "https://avalonclothingcompany.com/location-contact-information/",
+            "email": "info@avalonclothingcompany.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-beaver-creek-gorsuch.html",
+            "source": "https://www.gorsuch.com/pages/beaver-creek-store",
+            "contactSource": "https://www.gorsuch.com/pages/beaver-creek-store",
+            "email": null
+          },
+          {
+            "path": "profile-beaver-creek-grouse-mountain-grill.html",
+            "source": "https://www.grousemountaingrill.com/",
+            "contactSource": "https://www.grousemountaingrill.com/location/grouse-mountain-grill/",
+            "email": "dan@grousemountaingrill.com"
+          },
+          {
+            "path": "profile-beaver-creek-vilar-performing-arts-center.html",
+            "source": "https://vilarpac.org/",
+            "contactSource": "https://vilarpac.org/contact/",
+            "email": "boxoffice@vvf.org"
+          },
+          {
+            "path": "profile-beaver-creek-beaver-creek-village-ice-rink.html",
+            "source": "https://beavercreekresortcompany.com/guest-service-resource-page/",
+            "contactSource": "https://beavercreekresortcompany.com/guest-service-resource-page/",
+            "email": null
+          }
+        ],
+        "mug": "Existing Printify product 34609795 and preview retained; print file QA pending.",
+        "status": "Source markup ready; browser visual QA, authorized business imagery and print-production verification pending. Tony Newlin explicitly reserves photo copyright so no gallery work copied. Paderewski contact email confirmed by its separate contact page despite typo in location page link."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1881",
+          "1972",
+          "1978",
+          "1979",
+          "1980",
+          "1983",
+          "1989",
+          "1998",
+          "1999",
+          "2007"
+        ],
+        "sources": [
+          "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5340388.pdf#page=8",
+          "https://beavercreekresortcompany.com/",
+          "https://vilarpac.org/the-venue/"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "bellvue",

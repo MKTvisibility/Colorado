@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Beaver Creek",
-  "completedResearchPasses": 20,
+  "next": "Bellvue",
+  "completedResearchPasses": 21,
   "towns": [
     {
       "town": "Agate",
@@ -296,6 +296,24 @@
         "profile-bayfield-sacred-space.html"
       ],
       "followUp": "Source markup ready; browser visual QA, authorized business imagery, and print-production verification pending. Existing museum's standalone site could not be verified; visitor bureau profile retained as source. No private artist addresses published."
+    },
+    {
+      "town": "Beaver Creek",
+      "status": "Research pass: performing arts community story and CC BY-SA photo, ten milestones, three dated official events, four new gallery/shop listings, four existing profiles reviewed, existing mug retained.",
+      "story": "beaver-creek-community.html#beaver-creek-vilar-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://vilarpac.org/event/the-temptations-jan-1/",
+        "https://vilarpac.org/event/mountainfilm-on-tour-2027/",
+        "https://vilarpac.org/event/mario-the-maker-magician/"
+      ],
+      "newProfiles": [
+        "profile-beaver-creek-tony-newlin-gallery.html",
+        "profile-beaver-creek-c-anthony-gallery.html",
+        "profile-beaver-creek-paderewski-fine-art.html",
+        "profile-beaver-creek-avalon-clothing-company.html"
+      ],
+      "followUp": "Source markup ready; browser visual QA, authorized business imagery and print-production verification pending. Tony Newlin explicitly reserves photo copyright so no gallery work copied. Paderewski contact email confirmed by its separate contact page despite typo in location page link."
     }
   ]
 }
