@@ -6700,7 +6700,7 @@
           "https://www.centervikingyouthclub.com/",
           "https://www.goco.org/news/goco-board-awards-68m-in-grants-for-recreation-land-conservation-planning-and-capacity-and"
         ],
-        "status": "Prepared; live QA pending"
+        "status": "Live desktop map 1348px full width before footer; mobile and interactive controls pending"
       },
       "mugEvidence": {
         "artwork": "assets/town-mugs/center-cup-artwork.webp",
@@ -6709,9 +6709,14 @@
         "status": "Original 1122×1402 artwork with 300 DPI master (3.74 × 4.67 in native size); supplier layout and physical proof pending."
       },
       "partialDeployment": {
-        "status": "Staged; live QA pending",
+        "status": "Initial research pass published; desktop and direct HTTP QA passed, full verification pending",
+        "commit": "3eecf2b4fe2247c0d992f88dab20ce9bd3f660ba",
         "newProfiles": 6,
-        "events": 2
+        "events": 2,
+        "httpRoutesAndAssets": 22,
+        "desktopPagesChecked": 8,
+        "desktopHorizontalOverflow": false,
+        "remaining": "Mobile visual QA; remaining profile visuals; authorized business imagery; production mug sizing and print proof"
       }
     },
     {

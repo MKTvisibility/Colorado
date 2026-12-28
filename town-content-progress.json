@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "center",
-  "completedResearchPasses": 54,
+  "next": "central-city",
+  "completedResearchPasses": 55,
   "towns": [
     {
       "town": "Agate",
@@ -1234,6 +1234,79 @@
       ],
       "published": "fcd22d96e2e351fb520de27b8fbb4f183c21114f",
       "followUp": "Full mobile and remaining new profile visual QA pending; business-specific approved imagery and logo sourcing pending. Existing 1122×1402 web artwork; production-template sizing and physical proof pending."
+    },
+    {
+      "town": "Center",
+      "status": "Initial research pass published; preserved Price Farms profile, added six local profiles, history, events, community stories and mug preview",
+      "story": "center-community.html#library-story",
+      "storySources": [
+        "https://www.center.k12.co.us/page/about-us",
+        "https://www.rockeyfarms.com/",
+        "https://www.ponderosapartnership.com/"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0003-0006-0003",
+        "https://www.center.k12.co.us/page/about-us",
+        "https://frontierdriveinn.com/about/",
+        "https://www.centervikingyouthclub.com/",
+        "https://www.goco.org/news/goco-board-awards-68m-in-grants-for-recreation-land-conservation-planning-and-capacity-and"
+      ],
+      "newProfiles": [
+        "profile-center-rockey-farms.html",
+        "profile-center-ponderosa-partnership.html",
+        "profile-center-platinum-potato.html",
+        "profile-center-frontier-drive-inn.html",
+        "profile-center-fyock-library.html",
+        "profile-center-viking-youth-club.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Rockey Farms",
+          "url": "https://www.rockeyfarms.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Ponderosa Partnership",
+          "url": "https://www.ponderosapartnership.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Platinum Potato, Inc.",
+          "url": "https://platinumpotato.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Frontier Drive-Inn",
+          "url": "https://frontierdriveinn.com/",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Fyock Library",
+          "url": "https://www.center.k12.co.us/page/about-us",
+          "status": "HTTP 200"
+        },
+        {
+          "name": "Center Viking Youth Club",
+          "url": "https://www.centervikingyouthclub.com/",
+          "status": "HTTP 200"
+        }
+      ],
+      "eventDatesVerified": 2,
+      "eventSources": [
+        "https://www.center.k12.co.us/events",
+        "https://www.nfhsnetwork.com/events/center-high-school-center-co/gamf00e57d025",
+        "https://www.nfhsnetwork.com/schools/center-high-school-center-co",
+        "https://www.nfhsnetwork.com/events/center-high-school-center-co/gam637903b1e1"
+      ],
+      "mugArtwork": "assets/town-mugs/center-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/center-mug.webp",
+      "printMasterLibrary": "libfile_283439f3fff88191bd745209efe8fe98",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Center,_Colorado.JPG",
+        "https://commons.wikimedia.org/wiki/File:Center,_Colorado_water_tower_and_irrigation_canal.JPG"
+      ],
+      "published": "3eecf2b4fe2247c0d992f88dab20ce9bd3f660ba",
+      "followUp": "22 direct routes and assets returned HTTP 200; desktop eight guide/profile layouts no overflow, map full width before footer, story prose unrestricted and figure floating. Mobile, remaining profile visual QA, authorized business-specific photos/logos and production-template fit/physical print proof pending."
     }
   ]
 }
