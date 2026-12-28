@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "brookside",
-  "completedResearchPasses": 37,
+  "next": "broomfield",
+  "completedResearchPasses": 38,
   "towns": [
     {
       "town": "Agate",
@@ -621,6 +621,25 @@
       "existingMug": "brighton-cup.webp",
       "artwork": "Brighton_Colorado_Printify_Artwork.png (existing Library source)",
       "followUp": "Existing Brighton mug preview and product link preserved; original Brighton_Colorado_Printify_Artwork.png located in Library, visual match, stock and production-template fit not yet verified. New business and artist images not reproduced without permission. Five independent businesses/artists verified by first-party sources; Ed Hawkins is a resident studio artist listed separately from the gallery. Desktop/mobile and remaining profile visual QA pending."
+    },
+    {
+      "town": "Brookside",
+      "status": "First research pass; six guides, three public resource profiles, 13 sourced milestones, original town artwork and mockup",
+      "story": "brookside-community.html#brookside-spring-creek-story",
+      "eventDatesVerified": 0,
+      "nearbyEventDatesVerified": 1,
+      "eventSources": [
+        "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
+        "https://www.canoncity.org/647/Library"
+      ],
+      "newProfiles": [
+        "profile-brookside-spring-creek-park.html",
+        "profile-brookside-st-anthonys-church.html",
+        "profile-brookside-town-hall.html"
+      ],
+      "artwork": "assets/brookside-town-artwork.webp",
+      "mug": "assets/brookside-mug-preview.webp",
+      "followUp": "No independent local business verified within Brookside; nearby Cañon City makers explicitly labeled nearby and linked without duplicating their profiles. Three verified public resources. No future Brookside event confirmed; nearby dated organizer event and official calendars. Local photograph CC BY 4.0; contextual historical El Moro mine image labeled not Brookside. Original 1122 × 1402 mug art saved at 300 DPI; matching preview, request-only, print template fit and availability unverified. Desktop/mobile and live map QA pending."
     }
   ]
 }

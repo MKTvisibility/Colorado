@@ -354,3 +354,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Breckenridge: refreshed six town guides and two resource profiles; added five independent business listings, three dated events, licensed photographs, Barney Ford community story and historical timeline. Preserved existing mug artwork and preview; final production and browser checks pending.
 
 - 2026-12-28 Brighton: updated all six town guides, preserved K. M. Leffler’s author content and added five source-backed maker/artist/farm profiles, 13 history milestones, three dated events, and credited photographs. Existing mug and Library artwork retained. Recorded Branson/Breckenridge desktop QA. First research passes: 37 of 368; next brookside.
+
+2026-12-28 — Brookside first research pass: six town guides, three public resource profiles, sourced history and community story, new mug art and preview, directory and sitemap entries. Independent local business and production proof remain pending.

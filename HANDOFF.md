@@ -343,3 +343,6 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 
 ### Brighton (2026-12-28)
 First research pass: all six town guide pages updated; five local profiles added; K. M. Leffler's existing author content preserved. Verified three organizer-dated events. Original mug artwork in Library. Existing Brighton mug preview and product link preserved; original Brighton_Colorado_Printify_Artwork.png located in Library, visual match, stock and production-template fit not yet verified. New business and artist images not reproduced without permission. Five independent businesses/artists verified by first-party sources; Ed Hawkins is a resident studio artist listed separately from the gallery. Desktop/mobile and remaining profile visual QA pending. Next: brookside.
+
+### Brookside (2026-12-28)
+No independent local business verified within Brookside; nearby Cañon City makers explicitly labeled nearby and linked without duplicating their profiles. Three verified public resources. No future Brookside event confirmed; nearby dated organizer event and official calendars. Local photograph CC BY 4.0; contextual historical El Moro mine image labeled not Brookside. Original 1122 × 1402 mug art saved at 300 DPI; matching preview, request-only, print template fit and availability unverified. Desktop/mobile and live map QA pending. Next: Broomfield.

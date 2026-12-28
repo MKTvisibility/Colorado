@@ -3898,7 +3898,77 @@
           "https://www.mainstreetcreatives.com/about-us",
           "https://npgallery.nps.gov/AssetDetail/NRIS/07000811"
         ],
-        "status": "Source markup ready; live map and visual QA pending."
+        "status": "Live desktop map and interactive timeline verified; mobile pending."
+      },
+      "desktopVisualEvidence": {
+        "date": "2026-12-28",
+        "commit": "0a057fa335a7c996ac40eb1c6718ebfcbbeb306e",
+        "workflow": [
+          {
+            "name": "Enforce external link policy",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52329693131
+          },
+          {
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52329690103
+          }
+        ],
+        "desktop": {
+          "viewport": 1348,
+          "scrollWidth": 1348,
+          "navRow": "all nine items on one row, no horizontal overflow",
+          "homeSections": [
+            "intro",
+            "story/events",
+            "categories",
+            "shop",
+            "makers",
+            "CoveScapes",
+            "local links",
+            "join"
+          ],
+          "homeImages": "author portrait 643px, city hall 960px, existing mug 850px; all loaded",
+          "history": {
+            "timeline": "13 milestones, Later advanced from 1859 to 1860",
+            "mapWidth": 1348,
+            "mapPosition": "immediately before footer",
+            "mapRendered": "Google Maps visible with Brighton boundaries",
+            "mug": "850px preview loaded"
+          },
+          "directory": {
+            "count": 6,
+            "filterFarms": "2 results and one visible category"
+          },
+          "community": {
+            "articleWidth": 1160,
+            "figureFloat": "right",
+            "figureWidth": 480,
+            "paragraphMaxWidth": "none"
+          },
+          "otherRoutes": "events, things to do, five new profiles plus author opened with correct headings, nine navigation items, no horizontal overflow"
+        },
+        "pending": "Mobile visual QA, authorized business images, existing Printify art template fit/availability and folder inventory final audit."
+      },
+      "deploymentEvidence": {
+        "commit": "0a057fa335a7c996ac40eb1c6718ebfcbbeb306e",
+        "workflows": [
+          {
+            "name": "Enforce external link policy",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52329693131
+          },
+          {
+            "name": "pages build and deployment",
+            "status": "completed",
+            "conclusion": "success",
+            "id": 52329690103
+          }
+        ]
       }
     },
     {
@@ -3920,7 +3990,95 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "brookside-spring-creek-story",
+        "storySources": [
+          "https://fremontheritage.com/wp-content/uploads/2013/03/FCHS-March-2013.pdf",
+          "https://goco.org/sites/default/files/2025-01/Fremont%20County.pdf",
+          "https://fremontheritage.com/wp-content/uploads/2023/04/Coal-Camps-Online.pdf"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/brookside-2017.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Brookside,_Colorado.JPG",
+            "credit": "Jeffrey Beall, November 12, 2017",
+            "license": "CC BY 4.0",
+            "changes": "resized"
+          },
+          {
+            "path": "assets/towns/brookside-coal-mining-context-el-moro-1900.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Colorado_Fuel_%26_Iron_Co._Mine_at_El_Moro,_c._1900.png",
+            "credit": "History Colorado via Denver Public Library",
+            "license": "Public domain",
+            "changes": "resized; explicitly contextual El Moro image, not Brookside"
+          }
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-brookside-spring-creek-park.html",
+            "source": "https://royalgorgeregion.com/wp-content/uploads/WindshieldHeritageTours-1.pdf",
+            "kind": "Public park · Mining heritage"
+          },
+          {
+            "path": "profile-brookside-st-anthonys-church.html",
+            "source": "https://fremontheritage.com/wp-content/uploads/2023/04/Coal-Camps-Online.pdf",
+            "kind": "Historic landmark · Exterior heritage"
+          },
+          {
+            "path": "profile-brookside-town-hall.html",
+            "source": "https://fremontcountyco.gov/news-now/brookside-town-hall-dedicated",
+            "kind": "Community resource · Municipality"
+          }
+        ],
+        "nearbyProfiles": [
+          "profile-canon-city-earth-in-art-company.html",
+          "profile-canon-city-ken-mcgowan-art.html",
+          "profile-canon-city-muddy-moon-studio.html"
+        ],
+        "eventDatesVerified": 0,
+        "nearbyEventDatesVerified": 1,
+        "eventSources": [
+          "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
+          "https://www.canoncity.org/647/Library"
+        ],
+        "mug": {
+          "preview": "assets/brookside-mug-preview.webp",
+          "artwork": "assets/brookside-town-artwork.webp",
+          "libraryFileId": "libfile_a5d73a849f688191942be2127382d605",
+          "request": "https://tally.so/r/Eq0Vpl?design_town=Brookside",
+          "status": "Original art and matching mockup; production proof and availability unverified"
+        },
+        "status": "No independent local business verified within Brookside; nearby Cañon City makers explicitly labeled nearby and linked without duplicating their profiles. Three verified public resources. No future Brookside event confirmed; nearby dated organizer event and official calendars. Local photograph CC BY 4.0; contextual historical El Moro mine image labeled not Brookside. Original 1122 × 1402 mug art saved at 300 DPI; matching preview, request-only, print template fit and availability unverified. Desktop/mobile and live map QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1888",
+          "1896",
+          "1899",
+          "1913",
+          "1920",
+          "c. 1921",
+          "1947",
+          "2006",
+          "2009",
+          "2011",
+          "2013",
+          "2015",
+          "2020"
+        ],
+        "sources": [
+          "https://fremontheritage.com/wp-content/uploads/2023/04/Coal-Camps-Online.pdf",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf",
+          "https://fremontheritage.com/wp-content/uploads/2013/03/FCHS-March-2013.pdf",
+          "https://goco.org/sites/default/files/2025-01/Fremont%20County.pdf",
+          "https://fremontcountyco.gov/news-now/brookside-town-hall-dedicated"
+        ],
+        "status": "Source markup ready; live map and visual QA pending."
+      }
     },
     {
       "town": "broomfield",
