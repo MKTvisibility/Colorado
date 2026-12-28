@@ -704,6 +704,32 @@
         "https://www.brushchamberofcommerce.org/events"
       ],
       "followUp": "Verify live desktop/mobile layouts and direct HTTP/redirect behavior when browser/executor reconnects; approved business imagery and print template proof pending. No unverified business candidates added."
+    },
+    {
+      "town": "Buena Vista",
+      "status": "Research pass prepared; deployment pending",
+      "story": "buena-vista-community.html#courthouse-story",
+      "newProfiles": [
+        "profile-buena-vista-wildstone-ceramics.html",
+        "profile-buena-vista-bv-art-and-photo.html",
+        "profile-buena-vista-rock-paper-scissors.html",
+        "profile-buena-vista-tectonic-studio.html",
+        "profile-buena-vista-bv-made.html",
+        "profile-buena-vista-courthouse-museum.html",
+        "profile-buena-vista-turner-farm.html",
+        "profile-buena-vista-depot-caboose.html",
+        "profile-buena-vista-river-park.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://www.buenavistarec.com/program/open-gym-pickleball-ages-10-winter-2027/2027-01-03/",
+        "https://www.buenavistarec.com/program/bridge-club-2027/2027-01-07/2/",
+        "https://libraryc.org/buenavistalibrary/229100",
+        "https://www.buenavistarec.com/program/game-night-2/"
+      ],
+      "mug": "assets/buena-vista-mug-preview.png",
+      "artwork": "assets/town-mugs/buena-vista-cup-artwork.webp",
+      "followUp": "Verify deployment, actual desktop and mobile routes, direct external HTTP responses, business image rights and product template fit."
     }
   ]
 }

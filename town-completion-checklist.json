@@ -4675,6 +4675,162 @@
           "profile-buena-vista-sundance-friends.html"
         ],
         "status": "Initial research only; not counted as completed."
+      },
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "buena-vista-community.html#courthouse-story",
+        "storySources": [
+          "https://www.buenavistaheritage.org/our-story",
+          "https://npgallery.nps.gov/GetAsset/fc99a2dc-5310-4d65-b7f4-6a8a531c5573",
+          "https://www.buenavistaco.gov/DocumentCenter/View/5431/Buena-Vista-Comprehensive-Plan-2025-PDF"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-buena-vista-wildstone-ceramics.html",
+            "source": "https://www.createatwildstone.com/",
+            "contactSource": "https://www.createatwildstone.com/",
+            "publicEmail": "hello@wildstoneceramics.com",
+            "kind": "Pottery studio · Creative classes",
+            "independent": true
+          },
+          {
+            "path": "profile-buena-vista-bv-art-and-photo.html",
+            "source": "https://www.bvartandphoto.com/",
+            "contactSource": "https://www.bvartandphoto.com/about/",
+            "publicEmail": "info@whitewaterphotography.com",
+            "kind": "Fine art gallery · Photography",
+            "independent": true
+          },
+          {
+            "path": "profile-buena-vista-rock-paper-scissors.html",
+            "source": "https://shop-rps.com/",
+            "contactSource": "https://shop-rps.com/pages/contact-us",
+            "publicEmail": "rockpaperscissorsbv@gmail.com",
+            "kind": "Independent gift shop",
+            "independent": true
+          },
+          {
+            "path": "profile-buena-vista-tectonic-studio.html",
+            "source": "https://www.tectonicstudio.co/",
+            "contactSource": "https://www.tectonicstudio.co/",
+            "publicEmail": "river@tectonicstudio.co",
+            "kind": "Local artist · Pigment artwork",
+            "independent": true
+          },
+          {
+            "path": "profile-buena-vista-bv-made.html",
+            "source": "https://www.bvmade.org/",
+            "contactSource": "https://www.bvmade.org/contact",
+            "publicEmail": "contactbvmade@gmail.com",
+            "kind": "Nonprofit makerspace",
+            "independent": false
+          },
+          {
+            "path": "profile-buena-vista-courthouse-museum.html",
+            "source": "https://www.buenavistaheritage.org/historic-chaffee-county-courthouse",
+            "contactSource": "https://www.buenavistaheritage.org/historic-chaffee-county-courthouse",
+            "publicEmail": null,
+            "kind": "Historic courthouse · Museum",
+            "independent": false
+          },
+          {
+            "path": "profile-buena-vista-turner-farm.html",
+            "source": "https://www.buenavistaheritage.org/turner-farm-apple-orchard",
+            "contactSource": "https://www.buenavistaheritage.org/turner-farm-apple-orchard",
+            "publicEmail": null,
+            "kind": "Historic farm · Orchard",
+            "independent": false
+          },
+          {
+            "path": "profile-buena-vista-depot-caboose.html",
+            "source": "https://www.buenavistaheritage.org/depot-caboose",
+            "contactSource": "https://www.buenavistaheritage.org/depot-caboose",
+            "publicEmail": null,
+            "kind": "Railroad heritage site",
+            "independent": false
+          },
+          {
+            "path": "profile-buena-vista-river-park.html",
+            "source": "https://buenavistaco.gov/2240/Parks-Department",
+            "contactSource": "https://www.buenavistarec.com/trails/",
+            "publicEmail": null,
+            "kind": "Public park · River recreation",
+            "independent": false
+          }
+        ],
+        "existingProfilesPreserved": [
+          "profile-buena-vista-peace-love-dirt.html",
+          "profile-buena-vista-sundance-friends.html"
+        ],
+        "eventDatesVerified": 4,
+        "eventSources": [
+          "https://www.buenavistarec.com/program/open-gym-pickleball-ages-10-winter-2027/2027-01-03/",
+          "https://www.buenavistarec.com/program/bridge-club-2027/2027-01-07/2/",
+          "https://libraryc.org/buenavistalibrary/229100",
+          "https://www.buenavistarec.com/program/game-night-2/"
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/buena-vista-cup-artwork.webp",
+          "libraryFileId": "libfile_16ee060b780c819187044212122829bd",
+          "preview": "assets/buena-vista-mug-preview.png",
+          "status": "Existing town art and original PNG in Library; matching illustrative mockup created. Template print fit and availability pending; made-to-order request only."
+        },
+        "photographs": [
+          {
+            "path": "assets/towns/buena-vista-courthouse-2010.jpg",
+            "credit": "Jeffrey Beall, May 12, 2010",
+            "source": "https://commons.wikimedia.org/wiki/File:Chaffee_County_Courthouse_and_Jail_Buildings_(cropped).JPG",
+            "license": "CC BY-SA 3.0",
+            "changes": "Cropped source image; Wikimedia preview resized, derivative under same license."
+          }
+        ],
+        "status": "Prepared six town pages, nine additional profiles (four independent, five public/community), four dated events, licensed courtyard photograph and illustrative mug mockup. Static QA passed. Deployment and browser, direct link, business image permissions and original print proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1864",
+          "1864",
+          "1879",
+          "1880",
+          "1882",
+          "1880s",
+          "1890s",
+          "1920s",
+          "1928",
+          "1930s",
+          "1974",
+          "1996",
+          "1997",
+          "2000s",
+          "2025"
+        ],
+        "sources": [
+          "https://www.buenavistaco.gov/DocumentCenter/View/5431/Buena-Vista-Comprehensive-Plan-2025-PDF",
+          "https://npgallery.nps.gov/GetAsset/fc99a2dc-5310-4d65-b7f4-6a8a531c5573",
+          "https://www.buenavistaheritage.org/our-story",
+          "https://www.buenavistaheritage.org/turner-farm-apple-orchard"
+        ],
+        "status": "Longmont-style timeline and mug sidebar, story cards, historic places and research resources, shared full-width map script. Live browser QA pending."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "sourceQA": {
+          "localReferencesResolved": true,
+          "canonicalCorrect": true,
+          "externalLinkAttributesCorrect": true,
+          "profiles": 11,
+          "timelineMilestones": 15,
+          "events": 4,
+          "licensedPhotos": 1,
+          "matchingMug": true
+        },
+        "pending": [
+          "Pages deployment verification",
+          "Actual live desktop/mobile QA unavailable; workspace and browser disconnected.",
+          "Direct official HTTP and route checks; authorized business photos; print template fit."
+        ]
       }
     },
     {
