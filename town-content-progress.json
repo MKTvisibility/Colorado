@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "basalt",
-  "completedResearchPasses": 17,
+  "next": "battlement-mesa",
+  "completedResearchPasses": 18,
   "towns": [
     {
       "town": "Agate",
@@ -245,6 +245,24 @@
         "profile-bailey-aspen-peak-cellars.html"
       ],
       "followUp": "Library event dates from Park Parents community calendar; confirm directly with library. DRIVE's website is working but current order availability and contact email unconfirmed. Fun & Funky official website could not be retrieved; omitted pending verification. Mobile/desktop QA, authorized business images, print source fit pending."
+    },
+    {
+      "town": "Basalt",
+      "status": "Research pass: charcoal kiln story and licensed town photo, eight dated history milestones, three first-party library events, four new independent businesses and creative organizations, four existing profiles updated; town mug retained.",
+      "story": "basalt-community.html#basalt-charcoal-kilns-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://basaltlibrary.libcal.com/event/17179079",
+        "https://basaltlibrary.libcal.com/event/17922789",
+        "https://basaltlibrary.libcal.com/event/18000204"
+      ],
+      "newProfiles": [
+        "profile-basalt-ann-korologos-gallery.html",
+        "profile-basalt-the-art-base.html",
+        "profile-basalt-golden-bough-midland-dry-goods.html",
+        "profile-basalt-the-posh-peacock.html"
+      ],
+      "followUp": "Golden Bough official website gives conflicting showroom addresses, so street number omitted pending confirmation. Browser and mobile QA, business photo permissions and mug print source pending."
     }
   ]
 }

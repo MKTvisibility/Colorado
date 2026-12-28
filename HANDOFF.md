@@ -296,3 +296,8 @@ Agate's home and Mayberry profile now share a locally served version of the exis
 ### 2026-12-28 — Bailey research pass
 - Bailey: community park preservation article with CC BY-SA 4.0 downtown image; eight source-backed historical milestones; three calendar entries (one first-party, two partner-calendar listings requiring organizer confirmation); four new local profiles and four existing ones enriched. Existing Bailey mug preview/product kept.
 - Avon Pages build and external link checks completed successfully (4a17c4027178f44991c662019f646c343c117116). Browser QA, photo permissions and print artwork verification remain pending. Next: Basalt.
+
+
+### 2026-12-28 — Basalt research pass
+- Basalt: charcoal kiln history with licensed aerial photo, eight historical milestones, three first-party events, four new maker/gallery/shop profiles, four existing profiles updated. Existing Basalt mug preview/product retained. Source date and address conflicts handled explicitly.
+- Bailey Pages build and external link policy passed (bad8e17c9ccdedf7127d35eb91d14d43128f6663). Desktop/mobile visual QA, business image permission and print-file fit remain pending. Next: Battlement Mesa.

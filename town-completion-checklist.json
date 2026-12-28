@@ -1465,7 +1465,13 @@
           }
         ],
         "mug": "Existing Printify product 34605605 and preview retained; production artwork source and template fit pending.",
-        "status": "Source markup prepared; browser QA, authorized business imagery, confirmed library dates and print production QA pending."
+        "status": "Source markup prepared; browser QA, authorized business imagery, confirmed library dates and print production QA pending.",
+        "deployment": {
+          "commit": "bad8e17c9ccdedf7127d35eb91d14d43128f6663",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1507,7 +1513,102 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "basalt-charcoal-kilns-story",
+        "storySources": [
+          "https://www.basalt.net/217/History-of-Basalt",
+          "https://basaltchamber.org/discover/history/walking-tour/"
+        ],
+        "photo": {
+          "path": "assets/towns/basalt-winter.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Basalt,_Colorado_in_the_Winter.jpg",
+          "license": "CC BY-SA 4.0",
+          "credit": "Barry Stevenson, October 2020; resized."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://basaltlibrary.libcal.com/event/17179079",
+          "https://basaltlibrary.libcal.com/event/17922789",
+          "https://basaltlibrary.libcal.com/event/18000204"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-basalt-ann-korologos-gallery.html",
+            "source": "https://korologosgallery.com/",
+            "contactSource": "https://korologosgallery.com/",
+            "email": "art@korologosgallery.com"
+          },
+          {
+            "path": "profile-basalt-the-art-base.html",
+            "source": "https://www.theartbase.org/shop/",
+            "contactSource": "https://www.theartbase.org/about/visit/",
+            "email": "info@theartbase.org"
+          },
+          {
+            "path": "profile-basalt-golden-bough-midland-dry-goods.html",
+            "source": "https://www.thegoldenbough.net/",
+            "contactSource": "https://www.thegoldenbough.net/services",
+            "email": "store@thegoldenbough.net",
+            "note": "Street number conflicts on first-party site; omitted pending confirmation."
+          },
+          {
+            "path": "profile-basalt-the-posh-peacock.html",
+            "source": "https://theposhpeacock.com/",
+            "contactSource": "https://theposhpeacock.com/pages/visit-the-store",
+            "email": "info@theposhpeacock.com"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-basalt-heather-s-savory-pies.html",
+            "source": "https://heathersbasalt.com/",
+            "contactSource": "https://heatherssavorypies.com/contact-us/",
+            "email": null
+          },
+          {
+            "path": "profile-basalt-frying-pan-anglers.html",
+            "source": "https://www.fryingpananglers.com/",
+            "contactSource": "https://www.fryingpananglers.com/",
+            "email": "fryingpananglers1@gmail.com"
+          },
+          {
+            "path": "profile-basalt-fryingpan-and-roaring-fork-rivers.html",
+            "source": "https://basaltchamber.org/discover/water/",
+            "contactSource": "https://basaltchamber.org/discover/water/",
+            "email": null
+          },
+          {
+            "path": "profile-basalt-historic-downtown-walking-tour.html",
+            "source": "https://basaltchamber.org/discover/history/walking-tour/",
+            "contactSource": "https://basaltchamber.org/discover/history/walking-tour/",
+            "email": null
+          }
+        ],
+        "mug": "Existing Printify product 34608381 and preview retained; artwork source/template fit pending.",
+        "status": "Source markup ready; browser visual QA, authorized business media and print-production verification pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1868",
+          "Early 1880s",
+          "1887",
+          "1890",
+          "1895",
+          "1901",
+          "1937",
+          "1993"
+        ],
+        "sources": [
+          "https://www.basalt.net/217/History-of-Basalt",
+          "https://basaltchamber.org/discover/history/",
+          "https://basaltchamber.org/discover/history/walking-tour/"
+        ],
+        "status": "Source markup ready; visual QA pending. Kiln construction date differs (1882/1884); incorporation date within 1901 differs, used year."
+      }
     },
     {
       "town": "battlement-mesa",
