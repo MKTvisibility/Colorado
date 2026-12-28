@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Commerce City",
-  "completedResearchPasses": 72,
+  "next": "Conejos",
+  "completedResearchPasses": 73,
   "towns": [
     {
       "town": "Agate",
@@ -2658,6 +2658,138 @@
       ],
       "published": "4b8b61bfead8f36d679733ea660da211f0118d8c",
       "followUp": "All 10 live town/profile routes checked on desktop at 1348px, no horizontal overflow, 53.64px one-line nav and masthead shadow, correct canonical tags; plain canonical home showed new town hall image, civic story and 1536px mug mockup. History timeline 1967 selected, 11 milestones, full-width Arapahoe County map 1348px immediately before footer; directory category 2 filter correctly showed Town Hall. Community and Town Hall profile photo floated right with uncapped prose; all profile prose max-width none. Four verified local places: public civic resources, private country club, and resident open space marked access restricted. No independent retail identified inside town per master plan; four businesses in nearby Littleton are explicitly labeled and linked to their official sites without duplicate profiles. Four expected regularly scheduled civic meetings, not individually announced or counted as dated verified events; official calendar and seasonal programs linked. CC BY 3.0 masthead/story photo credited; no business photo or logo without permission. Existing vivid and classic artwork preserved, 300dpi copies exact pixel matches originals, visually matching mockups published; supplier fit/proof, owner/image permissions, live mobile viewport, full external link audit and image crop optimization remain. Additional river artwork saved to Library but not replacing either published design."
+    },
+    {
+      "town": "Commerce City",
+      "status": "Initial research pass published: 14 profiles, five future events, 16 timeline milestones, two existing cup designs with matching mockups",
+      "story": "commerce-city-community.html#refuge-community-story",
+      "storySources": [
+        "https://www.fws.gov/locations/rocky-mountain-arsenal-national-wildlife-refuge",
+        "https://www.fws.gov/locations/rocky-mountain-arsenal-national-wildlife-refuge/about-us",
+        "https://www.fws.gov/media/rocky-mountain-arsenal-refuge-four-bison-denver-skyline",
+        "https://www.fws.gov/media/bison-and-rainbow-rocky-mountain-arsenal-national-wildlife-refuge"
+      ],
+      "historySources": [
+        "https://www.c3gov.com/Residents/Living-In-Commerce-City/History",
+        "https://cchistoric.com/commerce-city-history",
+        "https://www.fws.gov/locations/rocky-mountain-arsenal-national-wildlife-refuge/about-us",
+        "https://www.fws.gov/sites/default/files/documents/FWS-2016-01069_Records_Part_1.pdf#page=99"
+      ],
+      "newProfiles": [
+        "profile-commerce-city-ravi-zupa-arts.html",
+        "profile-commerce-city-cc-woodwerks.html",
+        "profile-commerce-city-planet-tone.html",
+        "profile-commerce-city-honeys-bakery.html",
+        "profile-commerce-city-garden-flower-shop.html",
+        "profile-commerce-city-best-yet-flowers.html",
+        "profile-commerce-city-se-shirts-and-hoodies.html",
+        "profile-commerce-city-turtle-dream.html",
+        "profile-commerce-city-reunion-coffee-house.html",
+        "profile-commerce-city-greyhound-grounds.html",
+        "profile-commerce-city-historical-society.html",
+        "profile-commerce-city-anythink-library.html",
+        "profile-commerce-city-rocky-mountain-arsenal-refuge.html",
+        "profile-commerce-city-anythink-reunion-express.html"
+      ],
+      "officialWebsites": [
+        {
+          "name": "Ravi Zupa Arts",
+          "url": "https://ravizupa.com/pages/the-studio-and-our-team",
+          "email": "hello@ravizupa.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "CC WoodWerks",
+          "url": "https://www.ccwoodwerks.com/shop",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Planet Tone Pickup Co.",
+          "url": "https://planettone.com/shop",
+          "email": "Pickups@PlanetTone.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Honey’s Bakery",
+          "url": "https://www.honeys-bakery.com/",
+          "email": "orders@honeys-bakery.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Garden Flower Shop LLC",
+          "url": "https://www.gardenflowersshopllc.com/",
+          "email": "gardenflowershop@yahoo.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Best Yet Flowers",
+          "url": "https://www.bestyetflowerscommercecity.com/about-us",
+          "email": "bestyetflowers@aol.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "SE Shirts and Hoodies",
+          "url": "https://seshirtsandhoodies.com/",
+          "email": "orders@seshirtsandhoodies.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Turtle Dream",
+          "url": "https://turtledream.com/about",
+          "email": "info@turtledream.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Reunion Coffee House",
+          "url": "https://www.cupcolorado.org/coffee-houses/",
+          "email": "info@cupcolorado.org",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Greyhound Grounds Coffee House",
+          "url": "https://www.cupcolorado.org/coffee-houses/",
+          "email": "info@cupcolorado.org",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Commerce City Historical Society",
+          "url": "https://cchistoric.com/",
+          "email": "cchistoricalsociety@yahoo.com",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Anythink Commerce City Library",
+          "url": "https://www.anythinklibraries.org/anythink-commerce-city/",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Rocky Mountain Arsenal National Wildlife Refuge",
+          "url": "https://www.fws.gov/locations/rocky-mountain-arsenal-national-wildlife-refuge",
+          "email": "rockymountainarsenal@fws.gov",
+          "status": "Official website researched; final external link audit pending"
+        },
+        {
+          "name": "Anythink Reunion Express Library",
+          "url": "https://www.anythinklibraries.org/anythink-reunion-express-library/",
+          "status": "Official website researched; final external link audit pending"
+        }
+      ],
+      "eventDatesVerified": 5,
+      "localEventsVerified": 5,
+      "eventSources": [
+        "https://www.c3gov.com/Events-Directory/Board-Commission-Meeting-Calendar/Youth-Commission-Meeting-first-Wednesday",
+        "https://www.anythinklibraries.org/anythink-commerce-city/"
+      ],
+      "mugArtwork": "assets/town-mugs/commerce-city-cup-artwork-vivid.webp",
+      "mugMockup": "assets/town-mugs/commerce-city-mug.webp",
+      "printMasterLibrary": "libfile_77c228f15b608191bebe61e7bf0854d9",
+      "alternatePrintMasterLibrary": "libfile_4713947424a08191994400a46376825d",
+      "photoSources": [
+        "https://www.fws.gov/media/rocky-mountain-arsenal-refuge-four-bison-denver-skyline",
+        "https://www.fws.gov/media/bison-and-rainbow-rocky-mountain-arsenal-national-wildlife-refuge"
+      ],
+      "published": "3792d8af6d898d33249631330f3dbd486d1da63c",
+      "followUp": "All 20 live town/profile routes checked at 1348px desktop, no horizontal overflow, 53.64px single-line navigation, masthead shadow, correct canonical links and no completed failed image loads. Community story and refuge profile float image right; profile prose uncapped. History 2007 selected and 1348px Google map immediately above footer; Arts & Culture filter returns three makers. Eight independent business listings, two distinct nonprofit café locations and four civic/visitor resources; 11 publicly listed contact emails. No hours published; no unlicensed logos/photos, two credited USFWS public-domain images. Five organizer-listed future events (one civic meeting and four February library events) with official links; January library closure noted. Original classic and vivid artwork preserved, exact-pixel 300 DPI copies saved and matching illustrative mockups published. Mobile live viewport, owner confirmations/image permissions, full external link audit, image crops and physical supplier proof pending."
     }
   ]
 }
