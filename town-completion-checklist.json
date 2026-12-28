@@ -7413,7 +7413,7 @@
           "https://www.loc.gov/item/sanborn00974_001/",
           "https://townofcoalcreek.net/news-detail?item_id=27333"
         ],
-        "status": "Live desktop timeline and full-width Google map; county-specific refinement committed, pending live check."
+        "status": "Live desktop timeline and county-specific full-width Google map verified."
       },
       "mugEvidence": {
         "status": "Original art preserved; matching 1536px mockup live; supplier fit and proof pending.",
@@ -7434,7 +7434,7 @@
         "desktopPagesChecked": 9,
         "desktopHorizontalOverflow": false,
         "directoryFilter": "Shopping: 1 listing",
-        "remaining": "23 direct HTTP 200 routes/assets; nine town/profile pages fit 1348px desktop with single-row 53.64px navigation, no horizontal overflow and masthead shadow. Nine timeline milestones; 1907 selection works; original full-width map observed before footer, refined county-specific map query in follow-up commit pending live QA. Shopping filter returns 1 listing; community and town hall stories float right with unrestricted prose. Town photo and Sanborn map are credited CC BY 4.0 and public domain; matching 1536px mug mockup loaded. One local independent maker, two public-place profiles, two nearby existing Florence makers, one nearby dated event; no future local dates confirmed, official calendar linked. Nine of ten checked external URLs returned 200 including maker website and public email published; LOC landing page returned 403 to direct checker but metadata and image retrieved via official LOC. Owner authorization for business photos, mobile visual QA, final links and supplier template fit/physical proof pending."
+        "remaining": "23 direct HTTP 200 routes/assets; nine town/profile pages fit 1348px desktop with single-row 53.64px navigation, no horizontal overflow and masthead shadow. Nine timeline milestones; 1907 selection works; county-specific full-width map confirmed live before footer. Shopping filter returns 1 listing; community and town hall stories float right with unrestricted prose. Town photo and Sanborn map are credited CC BY 4.0 and public domain; matching 1536px mug mockup loaded. One local independent maker, two public-place profiles, two nearby existing Florence makers, one nearby dated event; no future local dates confirmed, official calendar linked. Nine of ten checked external URLs returned 200 including maker website and public email published; LOC landing page returned 403 to direct checker but metadata and image retrieved via official LOC. Owner authorization for business photos, mobile visual QA, final links and supplier template fit/physical proof pending."
       }
     },
     {
@@ -7456,7 +7456,53 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1905",
+          "1909",
+          "1911",
+          "1915",
+          "1920",
+          "1945",
+          "1955",
+          "1964",
+          "1995",
+          "1997"
+        ],
+        "sources": [
+          "https://www.visitnorthparkco.com/ghost-towns-of-jackson-county/",
+          "https://www.nppioneermuseum.com/history",
+          "https://hermes.cde.state.co.us/islandora/object/co%253A1273/datastream/OBJ/view#page=11",
+          "https://www.hmdb.org/m.asp?m=240726",
+          "https://www.uncovercolorado.com/towns/coalmont/",
+          "https://commons.wikimedia.org/wiki/File:CO_Coalmont_400840_1955_24000_geo_(PDF).pdf"
+        ],
+        "status": "Live desktop timeline and county-specific full-width Google map verified."
+      },
+      "mugEvidence": {
+        "status": "Original art preserved; matching 1536px mockup live; supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/coalmont-cup-artwork.webp",
+        "mockup": "assets/town-mugs/coalmont-mug.webp",
+        "printMasterLibrary": "libfile_fceb919e324481918563f750d950d678",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "note": "Native size 3.74×4.67 inches; supplier template fit and physical proof pending."
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop browser QA passed; final QA pending",
+        "commit": "5b0b65a0f718d05b9f0022b983faad18a826024e",
+        "newProfiles": 3,
+        "events": 2,
+        "localEventsVerified": 0,
+        "browserRoutesChecked": 9,
+        "desktopPagesChecked": 9,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors: 2 listings",
+        "remaining": "Nine live town and profile pages inspected in a 1348px desktop viewport: no horizontal overflow; single-row navigation and masthead shadow; directory Travel & Outdoors filter returned two listings. Ten timeline milestones; 1911 selection works. County-specific full-width map before footer; community and schoolhouse article images float right, unrestricted prose. Three credited public-domain/CC images loaded, matching 1536px mug mockup loaded. Two independent ranches and one historic place; two nearby dated events, no local dates confirmed. Official ranch websites and organizer opened; reindeer public email verified directly; canonical bison and refuge links corrected in ledger follow-up; final live check pending. Remote licensed images display; local copies, owner permission for business images, mobile visual QA, direct HTTP status capture, supplier template fit and proof remain pending."
+      }
     },
     {
       "town": "cokedale",
