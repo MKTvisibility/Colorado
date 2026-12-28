@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Atwood",
-  "completedResearchPasses": 12,
+  "next": "Ault",
+  "completedResearchPasses": 13,
   "towns": [
     {
       "town": "Agate",
@@ -161,6 +161,19 @@
         "https://aspenartmuseum.org/event/story-art-1-12-27/"
       ],
       "followUp": "Mobile QA, independent business images/logo permissions, verify product print source and production fit. Explore Books official site indexed with contact but automated challenge, and Aspen Historical Society pages blocked in shell while site opened in browser."
+    },
+    {
+      "town": "Atwood",
+      "status": "Research pass: source-backed newspaper story and licensed town photo, historical timeline and regional calendar, new verified seasonal farm listing, review of 10 existing profiles and corrected featured maker selection; published mug retained",
+      "story": "atwood-community.html#atwood-advocate-story",
+      "eventDatesVerified": 0,
+      "eventSources": [
+        "https://business.logancountychamber.com/events/"
+      ],
+      "newProfiles": [
+        "profile-atwood-baseggio-family-pumpkin-patch.html"
+      ],
+      "followUp": "No upcoming Atwood dates verified; Baseggio 2026 dates ended, next season not yet announced. Some old listings lack recent official source, no removal without additional confirmation; mobile/desktop visual QA, business images, print source verification pending."
     }
   ]
 }

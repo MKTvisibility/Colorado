@@ -859,7 +859,7 @@
           }
         ],
         "mug": "Existing published Printify product 34600719 and existing preview retained; production source not yet checked",
-        "status": "Prepared for deployment; mobile, media rights, and individual live QA pending; Explore Books official site indexed but challenge observed, historical society browser opened despite shell 403."
+        "status": "Published, HTTP200 all sixteen HTML routes and story asset; desktop/mobile visual verification pending after browser disconnection."
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -879,7 +879,13 @@
           "https://wheeleroperahouse.com/our-story/",
           "https://aspenhistory.org/archives-building/"
         ],
-        "status": "Source markup prepared; live and mobile QA pending."
+        "status": "Published and fetched HTTP200 with lc-history-edition; visual browser review pending."
+      },
+      "liveEvidence": {
+        "commit": "5785001f4024505078d74ec0cf8d3060ad50e4ff",
+        "http200": 17,
+        "desktop": "pending; browser transport disconnected",
+        "mobile": "pending"
       }
     },
     {
@@ -901,7 +907,109 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "atwood-advocate-story",
+        "storySources": [
+          "https://greeleymuseums.com/wp-content/uploads/2015/03/Weld-County-Newspapers.pdf#page=4",
+          "https://www.exploresterling.com/history/"
+        ],
+        "photo": {
+          "path": "assets/towns/atwood-town.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Atwood,_Colorado.JPG",
+          "license": "CC BY 4.0",
+          "credit": "Jeffrey Beall, 16 July 2022; Wikimedia resized derivative"
+        },
+        "eventDatesVerified": 0,
+        "regionalCalendar": "https://business.logancountychamber.com/events/",
+        "newProfile": {
+          "path": "profile-atwood-baseggio-family-pumpkin-patch.html",
+          "source": "https://www.exploresterling.com/event/baseggio-family-pumpkin-patch-2/",
+          "social": "https://www.facebook.com/baseggiofamilypumpkinpatchandcornmaze",
+          "status": "2026 seasonal farm operation verified via recent official regional tourism event; 2027 dates pending"
+        },
+        "profileReview": [
+          {
+            "path": "profile-atwood-early-logan-county-settlement.html",
+            "source": "https://www.exploresterling.com/history/",
+            "email": null,
+            "note": "Historical marker northeast of Atwood; the local tourism account describes Billy Hadfield as an early permanent settler of the area, distinct from the Indigenous peoples who lived here before settlement."
+          },
+          {
+            "path": "profile-atwood-atwood-s-agricultural-landscape.html",
+            "source": "https://www.exploresterling.com/history/",
+            "email": null,
+            "note": "This is an agricultural landscape, not a commercial business or public attraction. Respect private land and stay on public roads."
+          },
+          {
+            "path": "profile-atwood-hettinger-seed-llc.html",
+            "source": null,
+            "email": null,
+            "note": "Existing listing retained. A current official website or independent recent source could not be confirmed; telephone and address should be verified before relying on this listing."
+          },
+          {
+            "path": "profile-atwood-burrito-barn.html",
+            "source": "https://maps.roadtrippers.com/us/atwood-co/food-drink/burrito-barn-atwood-co--0",
+            "email": null,
+            "note": "A current standalone official website or email could not be confirmed. Verify the counter’s availability by phone before visiting."
+          },
+          {
+            "path": "profile-atwood-kuntz-pump-well-supply.html",
+            "source": "https://kuntzpump.com/",
+            "email": "business@kuntzpump.com",
+            "note": "Street addresses differ among older records. Contact the business directly for current service or visit arrangements."
+          },
+          {
+            "path": "profile-atwood-jerry-s-muffler-repair.html",
+            "source": "https://bizstanding.com/directory/CO/JE/263/",
+            "email": null,
+            "note": "Current activity and official website could not be independently confirmed. Call before visiting; listing retained pending further verification."
+          },
+          {
+            "path": "profile-atwood-noah-s-arc-welding-llc.html",
+            "source": "https://www.logancountychamber.com/spotlight-on-business/",
+            "email": null,
+            "note": "The local chamber profiled this shop in 2022 and the BBB currently lists the matching Atwood business. Its former standalone website did not respond; call directly for current details."
+          },
+          {
+            "path": "profile-atwood-rylind-manufacturing-inc.html",
+            "source": "https://rylind.com/contact-us/",
+            "email": "Info@Rylind.com",
+            "note": "Atwood is the company's manufacturing facility; the public official contact phone serves the company’s office."
+          },
+          {
+            "path": "profile-atwood-historic-atwood.html",
+            "source": "https://www.exploresterling.com/history/",
+            "email": null,
+            "note": "Historic buildings may be privately owned. Please view them from public roads only."
+          },
+          {
+            "path": "profile-atwood-atwood-state-wildlife-area.html",
+            "source": "https://cpw.state.co.us/state-wildlife-areas/atwood-swa",
+            "email": null,
+            "note": "Access requires an appropriate hunting or fishing license or state wildlife area pass for those aged 16 and older. Confirm current restrictions before going."
+          }
+        ],
+        "mug": "Existing published Printify product 34601055 and existing preview retained; production source not yet checked",
+        "status": "Prepared for deployment; live visual QA pending; no new unsupported listings."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1885",
+          "1887",
+          "Late 1890s",
+          "1920s"
+        ],
+        "sources": [
+          "https://www.exploresterling.com/history/",
+          "https://greeleymuseums.com/wp-content/uploads/2015/03/Weld-County-Newspapers.pdf#page=4",
+          "https://www.jgsco.org/Early-Jewish-History-in-CO"
+        ],
+        "status": "Source markup prepared; live and mobile QA pending."
+      }
     },
     {
       "town": "ault",
