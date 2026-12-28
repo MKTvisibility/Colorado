@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "avon",
-  "completedResearchPasses": 15,
+  "next": "bailey",
+  "completedResearchPasses": 16,
   "towns": [
     {
       "town": "Agate",
@@ -209,6 +209,23 @@
         "profile-aurora-trunk-nouveau.html"
       ],
       "followUp": "Mobile and desktop browser QA, authorized business photos and mug production file still pending. Dates auto-expire."
+    },
+    {
+      "town": "Avon",
+      "status": "Research pass: original agricultural story and licensed Nottingham Lake photo, six history milestones, three upcoming dated events, three new local businesses and one visual arts nonprofit, six existing profiles reviewed; town mug retained",
+      "story": "avon-community.html#avon-lettuce-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.walkingmountains.org/events/list/?tribe-bar-date=2027-01-01",
+        "https://www.avon.org/2434/Fireworks-in-Avon"
+      ],
+      "newProfiles": [
+        "profile-avon-ski-town-all-stars.html",
+        "profile-avon-honey-deer.html",
+        "profile-avon-house-of-vibes-coffee.html",
+        "profile-avon-vail-valley-art-guild.html"
+      ],
+      "followUp": "Snow Barber Shop standalone official website not confirmed; third-party and visitor guide links retained with note. Browser mobile and desktop QA and licensed business imagery pending; production mug file fit pending."
     }
   ]
 }

@@ -1216,7 +1216,13 @@
           }
         ],
         "mug": "Existing Printify product 34603382 and existing preview retained; production source pending.",
-        "status": "Source markup ready, desktop/mobile visual QA and image permissions pending."
+        "status": "Source markup ready, desktop/mobile visual QA and image permissions pending.",
+        "deployment": {
+          "commit": "03aa4c7b0f2679f9b3efe373d222760cafd4bbd5",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; individual desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -1260,7 +1266,104 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "avon-lettuce-story",
+        "storySources": [
+          "https://avon.org/192/History",
+          "https://www.avon.org/2401/Avon-Historical-Markers"
+        ],
+        "photo": {
+          "path": "assets/towns/avon-nottingham-lake.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Nottingham_Lake_in_Avon,_Colorado.JPG",
+          "license": "CC BY 4.0",
+          "credit": "Jeffrey Beall, October 2020, resized."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.walkingmountains.org/events/list/?tribe-bar-date=2027-01-01",
+          "https://www.avon.org/2434/Fireworks-in-Avon"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-avon-ski-town-all-stars.html",
+            "source": "https://skitownallstars.com/",
+            "contactSource": "https://skitownallstars.com/pages/store-locator",
+            "email": "info@skitownallstars.com"
+          },
+          {
+            "path": "profile-avon-honey-deer.html",
+            "source": "https://www.honeydeer.co/visit.html",
+            "contactSource": "https://www.honeydeer.co/visit.html",
+            "email": "honey_deer@yahoo.com"
+          },
+          {
+            "path": "profile-avon-house-of-vibes-coffee.html",
+            "source": "https://www.houseofvibescoffee.com/",
+            "contactSource": "https://members.vailvalleypartnership.com/newsroom/Details/business-spotlight-house-of-vibes-curio-356719",
+            "email": null
+          },
+          {
+            "path": "profile-avon-vail-valley-art-guild.html",
+            "source": "https://www.vvagco.org/",
+            "contactSource": "https://www.vvagco.org/blank-4",
+            "email": "service@vvagco.org"
+          }
+        ],
+        "profileReview": [
+          {
+            "path": "profile-avon-avon-bakery-deli.html",
+            "source": "https://www.avonbakerydeli.com/contact",
+            "note": "Official website and contact form"
+          },
+          {
+            "path": "profile-avon-loaded-joe-s.html",
+            "source": "https://www.loadedjoes.com/locations/",
+            "note": "Official locations page"
+          },
+          {
+            "path": "profile-avon-snow-barber-shop.html",
+            "source": "https://discoveravon.org/thing-to-do/shopping/",
+            "note": "Town visitor guide and third-party listing; standalone official website not confirmed. Call before visiting."
+          },
+          {
+            "path": "profile-avon-avon-historical-markers.html",
+            "source": "https://www.avon.org/2401/Avon-Historical-Markers",
+            "note": "Official town history marker guide."
+          },
+          {
+            "path": "profile-avon-avon-pavilion.html",
+            "source": "https://discoveravon.org/main-attractions/harry-a-nottingham-park/avon-pavilion/",
+            "note": "Official visitor guide."
+          },
+          {
+            "path": "profile-avon-harry-a-nottingham-park.html",
+            "source": "https://www.avon.org/430/Harry-A-Nottingham-Park",
+            "note": "Official town park information."
+          }
+        ],
+        "mug": "Existing Printify product 34603882 and preview retained; source production template fit pending.",
+        "status": "Source markup and source-backed content verified; desktop/mobile/authorized business media/print file QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1880s",
+          "1920s",
+          "1928",
+          "1972",
+          "1978",
+          "2006"
+        ],
+        "sources": [
+          "https://avon.org/192/History",
+          "https://www.avon.org/2401/Avon-Historical-Markers",
+          "https://www.avon.org/List.aspx?MID=545"
+        ],
+        "status": "Source markup ready; live visual check pending."
+      }
     },
     {
       "town": "bailey",
