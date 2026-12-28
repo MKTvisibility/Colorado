@@ -4784,7 +4784,24 @@
             "changes": "Cropped source image; Wikimedia preview resized, derivative under same license."
           }
         ],
-        "status": "Prepared six town pages, nine additional profiles (four independent, five public/community), four dated events, licensed courtyard photograph and illustrative mug mockup. Static QA passed. Deployment and browser, direct link, business image permissions and original print proof remain pending."
+        "status": "Published six town pages, nine additional profiles (four independent, five public/community), four dated events, licensed courtyard photograph and illustrative mug mockup. Static QA passed. Browser, direct link, business image permissions and original print proof remain pending.",
+        "partialDeployment": {
+          "commit": "986a424238655f6eecc27bcf71a8c013f507e61d",
+          "actions": [
+            [
+              "Enforce external link policy",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52341954910"
+            ],
+            [
+              "pages build and deployment",
+              "completed",
+              "success",
+              "https://github.com/MKTvisibility/Colorado/actions/runs/52341952131"
+            ]
+          ]
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -4827,9 +4844,22 @@
           "matchingMug": true
         },
         "pending": [
-          "Pages deployment verification",
           "Actual live desktop/mobile QA unavailable; workspace and browser disconnected.",
           "Direct official HTTP and route checks; authorized business photos; print template fit."
+        ],
+        "workflows": [
+          [
+            "Enforce external link policy",
+            "completed",
+            "success",
+            "https://github.com/MKTvisibility/Colorado/actions/runs/52341954910"
+          ],
+          [
+            "pages build and deployment",
+            "completed",
+            "success",
+            "https://github.com/MKTvisibility/Colorado/actions/runs/52341952131"
+          ]
         ]
       }
     },

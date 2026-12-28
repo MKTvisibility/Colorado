@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "buena-vista",
-  "completedResearchPasses": 40,
+  "next": "buford",
+  "completedResearchPasses": 41,
   "towns": [
     {
       "town": "Agate",
@@ -707,7 +707,7 @@
     },
     {
       "town": "Buena Vista",
-      "status": "Research pass prepared; deployment pending",
+      "status": "Research pass published successfully; source-backed history, community story, four dated events, nine additional listings, licensed photo and illustrative mug mockup. Live desktop/mobile and print proof pending.",
       "story": "buena-vista-community.html#courthouse-story",
       "newProfiles": [
         "profile-buena-vista-wildstone-ceramics.html",
@@ -729,7 +729,7 @@
       ],
       "mug": "assets/buena-vista-mug-preview.png",
       "artwork": "assets/town-mugs/buena-vista-cup-artwork.webp",
-      "followUp": "Verify deployment, actual desktop and mobile routes, direct external HTTP responses, business image rights and product template fit."
+      "followUp": "Actual desktop/mobile verification, direct official website HTTP validation, authorized business photographs and print template fit pending."
     }
   ]
 }
