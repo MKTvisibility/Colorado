@@ -4882,7 +4882,205 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "buford-community.html#schoolhouse-story",
+        "storySources": [
+          "https://meekercolorado.com/wrcommunityclub/index.htm",
+          "https://www.historycolorado.org/taxonomy/term/717?page=2",
+          "https://hermes.cde.state.co.us/islandora/object/co%253A1273/datastream/OBJ/view#page=9"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-buford-buford-lodge.html",
+            "source": "https://www.bufordlodge.com/",
+            "contactSource": "https://www.bufordlodge.com/contactus",
+            "publicEmail": "bufordco@gmail.com",
+            "kind": "Family-owned riverside lodging",
+            "independent": true,
+            "location": "Buford"
+          },
+          {
+            "path": "profile-buford-rolling-r-guest-ranch.html",
+            "source": "https://www.rollingrguestranch.com/",
+            "contactSource": "https://www.rollingrguestranch.com/contact",
+            "publicEmail": "RollingRRanches@gmail.com",
+            "kind": "Historic guest ranch",
+            "independent": true,
+            "location": "Buford vicinity"
+          },
+          {
+            "path": "profile-buford-sleepy-cat-mountain-lodging.html",
+            "source": "https://www.thecoloradocabin.com/",
+            "contactSource": "https://www.thecoloradocabin.com/contact",
+            "publicEmail": "johnwix@sleepycatmountain.com",
+            "kind": "Family-run cabin rentals",
+            "independent": true,
+            "location": "Buford vicinity"
+          },
+          {
+            "path": "profile-buford-thunderbird-lodge.html",
+            "source": "https://tblodge.com/",
+            "contactSource": "https://meekerchamber.com/wp-content/uploads/2025/06/2025CommunityDirectory-Outlined-final1-compressed.pdf",
+            "publicEmail": "info@tblodge.com",
+            "kind": "Mountain vacation rental",
+            "independent": true,
+            "location": "Buford vicinity"
+          },
+          {
+            "path": "profile-buford-ute-lodge.html",
+            "source": "https://utelodge.com/",
+            "contactSource": "https://utelodge.com/contact-us/",
+            "publicEmail": "contact@utelodge.com",
+            "kind": "Seasonal cabins, yurt and camping",
+            "independent": true,
+            "location": "White River Valley · east of Buford"
+          },
+          {
+            "path": "profile-buford-jml-outfitters.html",
+            "source": "https://www.jmloutfitters.com/",
+            "contactSource": "https://coloradooutfitters.org/outfitters/jml-outfitters/",
+            "publicEmail": "mhaskett@jmloutfitters.com",
+            "kind": "Family-owned outdoor outfitter",
+            "independent": true,
+            "location": "White River Valley · east of Buford"
+          },
+          {
+            "path": "profile-buford-trappers-lake-lodge.html",
+            "source": "https://www.trapperslakelodge.com/",
+            "contactSource": "https://www.trapperslakelodge.com/",
+            "publicEmail": "info@trapperslake.com",
+            "kind": "Seasonal wilderness lodge",
+            "independent": true,
+            "location": "Flat Tops · beyond Buford"
+          },
+          {
+            "path": "profile-buford-buford-school.html",
+            "source": "https://meekercolorado.com/wrcommunityclub/index.htm",
+            "contactSource": "https://www.historycolorado.org/taxonomy/term/717?page=2",
+            "publicEmail": null,
+            "kind": "Historic schoolhouse · Community center",
+            "independent": false,
+            "location": "Buford vicinity"
+          },
+          {
+            "path": "profile-buford-flat-tops-trail.html",
+            "source": "https://www.codot.gov/travel/coloradobyways/northwest/flat-tops-trail",
+            "contactSource": "https://www.codot.gov/travel/coloradobyways/northwest/flat-tops-trail",
+            "publicEmail": null,
+            "kind": "Regional scenic byway",
+            "independent": false,
+            "location": "Buford and surrounding region"
+          },
+          {
+            "path": "profile-buford-oak-ridge-swa.html",
+            "source": "https://cpw.state.co.us/state-wildlife-areas/oak-ridge-swa",
+            "contactSource": "https://cpw.state.co.us/state-wildlife-areas/oak-ridge-swa",
+            "publicEmail": null,
+            "kind": "State wildlife area · Lake Avery unit",
+            "independent": false,
+            "location": "White River Valley · near Buford"
+          },
+          {
+            "path": "profile-buford-trappers-lake.html",
+            "source": "https://www.recreation.gov/camping/campgrounds/234795",
+            "contactSource": "https://www.codot.gov/travel/coloradobyways/northwest/flat-tops-trail",
+            "publicEmail": null,
+            "kind": "Public wilderness and regional lake",
+            "independent": false,
+            "location": "Flat Tops · beyond Buford"
+          }
+        ],
+        "eventDatesVerified": 0,
+        "regionalEventDatesVerified": 1,
+        "eventSources": [
+          "https://www.meekerskijor.com/",
+          "https://www.visitmeekercolorado.com/meeker-events/",
+          "https://www.erbmrec.com/activities",
+          "https://meekercolorado.com/wrcommunityclub/index.htm"
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/buford-cup-artwork.webp",
+          "possibleOriginalLibraryFileId": "libfile_92d6ec292c688191a97f4e18aa163c58",
+          "preview": "assets/buford-mug-preview.png",
+          "status": "Existing artwork fetched and visually inspected; generated matching illustrative mockup. Library search found potential original PNG; original identity, dimensions and Printify template fit remain unverified. Made-to-order request only."
+        },
+        "photographs": [
+          {
+            "path": "assets/towns/buford-sign-2021.jpg",
+            "credit": "Jeffrey Beall, June 14, 2021",
+            "source": "https://commons.wikimedia.org/wiki/File:Buford,_Colorado.JPG",
+            "license": "CC BY 4.0",
+            "changes": "Resized Wikimedia preview."
+          },
+          {
+            "path": "assets/towns/buford-white-river-2021.jpg",
+            "credit": "Jeffrey Beall, June 14, 2021",
+            "source": "https://commons.wikimedia.org/wiki/File:Confluence_of_the_north_and_south_forks_of_the_White_River.JPG",
+            "license": "CC BY 4.0",
+            "changes": "Resized Wikimedia preview."
+          },
+          {
+            "path": "assets/towns/buford-trappers-lake-2015.jpg",
+            "credit": "Lvaughn7, September 25, 2015",
+            "source": "https://commons.wikimedia.org/wiki/File:Trappers_Lake_sunrise.jpg",
+            "license": "CC BY-SA 4.0",
+            "changes": "Resized Wikimedia preview, derivative under same license."
+          }
+        ],
+        "status": "Prepared 6 town pages and 11 profiles: four local-area lodging businesses, three nearby regional independent businesses, four public/community resources. No dated local event confirmed; one dated Meeker event explicitly labeled regional, official calendars linked. Three licensed photographs and illustrative mug mockup. No business-specific photos licensed yet. JML official page no readable lines but association lists active official HTTPS; Thunderbird official contact phone placeholder omitted. Source QA passed; deployment and direct desktop/mobile, map and link validation pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1880",
+          "1880s",
+          "1885",
+          "1889",
+          "1890",
+          "1902",
+          "1919",
+          "1920",
+          "1925",
+          "1952",
+          "1953",
+          "1958",
+          "1961",
+          "1964",
+          "2006",
+          "2008"
+        ],
+        "sources": [
+          "https://www.historycolorado.org/taxonomy/term/717?page=2",
+          "https://meekercolorado.com/wrcommunityclub/index.htm",
+          "https://research.fs.usda.gov/download/treesearch/80156.pdf#page=11",
+          "https://research.fs.usda.gov/download/treesearch/65495.pdf#page=24",
+          "https://hermes.cde.state.co.us/islandora/object/co%253A1273/datastream/OBJ/view#page=9",
+          "https://www.bufordlodge.com/aboutus"
+        ],
+        "status": "Longmont-style timeline and mug sidebar, story cards, historic places and research resources; shared full-width map script. Live browser QA pending."
+      },
+      "liveEvidence": {
+        "date": "2026-12-28",
+        "sourceQA": {
+          "localReferencesResolved": true,
+          "canonicalCorrect": true,
+          "externalLinkAttributesCorrect": true,
+          "profiles": 11,
+          "timelineMilestones": 16,
+          "localEvents": 0,
+          "regionalEvents": 1,
+          "licensedPhotos": 3,
+          "matchingMug": true
+        },
+        "pending": [
+          "Pages deployment verification",
+          "Actual desktop/mobile and live map QA unavailable; workspace and browser disconnected.",
+          "Direct official HTTP and route checks, authorized business photographs and print template fit."
+        ]
+      }
     },
     {
       "town": "burlington",

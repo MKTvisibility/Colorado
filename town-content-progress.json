@@ -730,6 +730,35 @@
       "mug": "assets/buena-vista-mug-preview.png",
       "artwork": "assets/town-mugs/buena-vista-cup-artwork.webp",
       "followUp": "Actual desktop/mobile verification, direct official website HTTP validation, authorized business photographs and print template fit pending."
+    },
+    {
+      "town": "Buford",
+      "status": "Research pass prepared; deployment pending",
+      "story": "buford-community.html#schoolhouse-story",
+      "newProfiles": [
+        "profile-buford-buford-lodge.html",
+        "profile-buford-rolling-r-guest-ranch.html",
+        "profile-buford-sleepy-cat-mountain-lodging.html",
+        "profile-buford-thunderbird-lodge.html",
+        "profile-buford-ute-lodge.html",
+        "profile-buford-jml-outfitters.html",
+        "profile-buford-trappers-lake-lodge.html",
+        "profile-buford-buford-school.html",
+        "profile-buford-flat-tops-trail.html",
+        "profile-buford-oak-ridge-swa.html",
+        "profile-buford-trappers-lake.html"
+      ],
+      "eventDatesVerified": 0,
+      "regionalEventDatesVerified": 1,
+      "eventSources": [
+        "https://www.meekerskijor.com/",
+        "https://www.visitmeekercolorado.com/meeker-events/",
+        "https://www.erbmrec.com/activities",
+        "https://meekercolorado.com/wrcommunityclub/index.htm"
+      ],
+      "mug": "assets/buford-mug-preview.png",
+      "artwork": "assets/town-mugs/buford-cup-artwork.webp",
+      "followUp": "Verify deployment, desktop/mobile routes, external site status, business image rights, local event dates and original print template fit."
     }
   ]
 }
