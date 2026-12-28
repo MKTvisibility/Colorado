@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "cokedale",
-  "completedResearchPasses": 67,
+  "next": "collbran",
+  "completedResearchPasses": 68,
   "towns": [
     {
       "town": "Agate",
@@ -2148,6 +2148,76 @@
       ],
       "published": "5b0b65a0f718d05b9f0022b983faad18a826024e",
       "followUp": "Nine live town and profile pages inspected in a 1348px desktop viewport: no horizontal overflow; single-row navigation and masthead shadow; directory Travel & Outdoors filter returned two listings. Ten timeline milestones; 1911 selection works. County-specific full-width map before footer; community and schoolhouse article images float right, unrestricted prose. Three credited public-domain/CC images loaded, matching 1536px mug mockup loaded. Two independent ranches and one historic place; two nearby dated events, no local dates confirmed. Official ranch websites and organizer opened; reindeer public email verified directly; canonical bison and refuge links corrected in ledger follow-up; final live check pending. Remote licensed images display; local copies, owner permission for business images, mobile visual QA, direct HTTP status capture, supplier template fit and proof remain pending."
+    },
+    {
+      "town": "Cokedale",
+      "status": "Initial research pass published: two local heritage profiles, four nearby independent businesses, two nearby events, eight history milestones, original matching mug",
+      "story": "cokedale-community.html#mining-community-story",
+      "storySources": [
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85000083",
+        "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000083.pdf",
+        "https://www.ophfoundation.org/films/cokedale-colorado-1907-1947/",
+        "https://www.nationalguard.mil/News/Article/575402/colorado-army-national-guard-engineers-help-preserve-town-southern-colorado-min/",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=67"
+      ],
+      "historySources": [
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85000083",
+        "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/85000083.pdf",
+        "https://www.codot.gov/projects/studies/co-12-sml-pel/assets/pel_final-pel-reportco12_southernmountainloop.pdf#page=148",
+        "https://digital.denverlibrary.org/nodes/view/1530989",
+        "https://www.nationalguard.mil/News/Article/575402/colorado-army-national-guard-engineers-help-preserve-town-southern-colorado-min/",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=67"
+      ],
+      "newProfiles": [
+        "profile-cokedale-mining-museum.html",
+        "profile-cokedale-historic-coke-ovens.html"
+      ],
+      "nearbyExistingProfiles": [
+        "profile-trinidad-simpsons-local-market.html"
+      ],
+      "nearbyOfficialWebsites": [
+        {
+          "name": "Curly’s Beads & Gift Shop",
+          "url": "https://www.curlysbeads.com/"
+        },
+        {
+          "name": "Purgatoire River Trading Co.",
+          "url": "https://www.purgatoirerivertradingco.com/"
+        },
+        {
+          "name": "Corazón Gallery",
+          "url": "https://www.corazongallery.org/"
+        }
+      ],
+      "officialWebsites": [
+        {
+          "name": "Cokedale Mining Museum",
+          "url": "https://visittrinidadcolorado.com/attraction/cokedale-mining-museum/",
+          "email": "cokedalemuseum@gmail.com",
+          "status": "Official regional tourism office page opened with public email"
+        },
+        {
+          "name": "Cokedale Historic Coke Ovens",
+          "url": "https://npgallery.nps.gov/AssetDetail/NRIS/85000083",
+          "status": "National Register primary source"
+        }
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://trinidadpubliclibrary.org/events/list/",
+        "https://trinidadpubliclibrary.org/event/free-legal-clinic/2027-01-19/",
+        "https://trinidadpubliclibrary.org/event/las-animas-legal-clinic/2027-01-21/"
+      ],
+      "mugArtwork": "assets/town-mugs/cokedale-cup-artwork.webp",
+      "mugMockup": "assets/town-mugs/cokedale-mug.webp",
+      "printMasterLibrary": "libfile_958aeecd03b4819184a0836c51c6f7c9",
+      "photoSources": [
+        "https://commons.wikimedia.org/wiki/File:Historic_Coke_Ovens_in_Cokedale,_Colorado.jpg",
+        "https://commons.wikimedia.org/wiki/File:Gottlieb_Mercantile_Building_(Cokedale,_Colorado).JPG"
+      ],
+      "published": "48a717dda29fec0a911cc621cafbb876fe7f48cb",
+      "followUp": "Eight live town/profile pages opened using deployment cache-busting queries; all fit 1348px desktop viewport with single-row 53.64px navigation, masthead shadow, no horizontal overflow. Two licensed Wikimedia photos loaded at 1280px, matching 1536px mockup displayed. Eight timeline milestones, 1947 selection works, county-specific map 1348px immediately before footer. Community and both profiles float article photo right with unrestricted prose; Travel & Outdoors filter returned two listings. Two public heritage profiles, no independent business in Cokedale confirmed; four clearly labeled nearby Trinidad businesses (one existing internal profile, three official websites), two dated nearby library events and no future Cokedale dates confirmed. Museum tourism source and public contact email verified; both event pages, Curly’s and Purgatoire official websites opened; Corazón source indexed and linked by creative district, live title undefined; final link checks pending. Incorporation sources disagree (1948/1949), explicitly explained. Direct HTTP status capture, canonical path caching recheck, mobile visual QA, local copies of licensed images, owner photos and supplier template fit/print proof outstanding."
     }
   ]
 }
