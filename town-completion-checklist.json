@@ -3422,6 +3422,12 @@
           "https://www.ssprd.org/nature"
         ],
         "status": "Source markup ready; live visual QA pending."
+      },
+      "deploymentEvidence": {
+        "commit": "a3831da9edc26686129eacffab2ab0373420670d",
+        "pages": "success",
+        "externalLinkWorkflow": "success",
+        "visualQA": "pending"
       }
     },
     {
@@ -3443,7 +3449,94 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "branson-library-story",
+        "storySources": [
+          "https://www.bransoncolorado.com/our-history",
+          "https://www.bransoncolorado.com/come-visit",
+          "https://www.bransoncolorado.com/our-community"
+        ],
+        "photograph": {
+          "path": "assets/towns/branson-town-sign-2012.png",
+          "source": "https://commons.wikimedia.org/wiki/File:Branson,_Colorado.JPG",
+          "credit": "Jeffrey Beall, 22 December 2012",
+          "license": "CC BY-SA 3.0",
+          "changes": "cropped and resized"
+        },
+        "newProfiles": [
+          {
+            "path": "profile-branson-shortgrass-prairie.html",
+            "source": "https://www.shortgrassprairie.com/",
+            "publicEmail": "finebeef@shortgrassprarie.com",
+            "kind": "Family ranch · Colorado beef"
+          },
+          {
+            "path": "profile-branson-saddlerock-guesthouse.html",
+            "source": "https://www.airbnb.com/rooms/26471166",
+            "publicEmail": null,
+            "kind": "Rural guesthouse"
+          },
+          {
+            "path": "profile-branson-casita-on-the-prairie.html",
+            "source": "https://www.airbnb.com/rooms/48570655",
+            "publicEmail": null,
+            "kind": "Vacation rental"
+          },
+          {
+            "path": "profile-branson-louden-community-library.html",
+            "source": "https://www.bransoncolorado.com/come-visit",
+            "publicEmail": null,
+            "kind": "Library · Local heritage"
+          },
+          {
+            "path": "profile-branson-branson-school.html",
+            "source": "https://www.bransonschooldistrict.com/",
+            "publicEmail": "info@bransonschoolonline.com",
+            "kind": "Public school · Community"
+          }
+        ],
+        "eventDatesVerified": 0,
+        "nearbyEventDatesVerified": 2,
+        "eventSources": [
+          "https://bransonbearcats.org/calendar",
+          "https://trinidadpubliclibrary.org/events/list/"
+        ],
+        "mug": {
+          "artwork": "assets/branson-town-artwork.png",
+          "preview": "assets/branson-mug-preview.png",
+          "status": "Original artwork; production-template fit and actual availability pending",
+          "artworkDimensions": "1122 × 1402 PNG, 300 DPI metadata; actual production sizing not verified"
+        },
+        "status": "Original mug artwork and mockup; Printify production-template fit and actual availability not verified. Two lodging providers use host-controlled booking listings. No active individual artist verified; no business photos licensed. No local future public event confirmed; school calendar plus regional Trinidad dates. Desktop/mobile visual verification, map behavior, final image/print QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1915",
+          "1916",
+          "1917",
+          "1918",
+          "1921",
+          "1923",
+          "1930s",
+          "2001",
+          "2009",
+          "2012"
+        ],
+        "sources": [
+          "https://www.bransoncolorado.com/our-history",
+          "https://www.bransoncolorado.com/come-visit",
+          "https://www.bransoncolorado.com/our-community",
+          "https://www.bransoncolorado.com/our-history",
+          "https://www.bransoncolorado.com/come-visit",
+          "https://www.historycolorado.org/trinidad-history-museum",
+          "https://carnegiepubliclibrary.org/about-us/history-room/"
+        ],
+        "status": "Source markup ready; live map and visual QA pending."
+      }
     },
     {
       "town": "breckenridge",

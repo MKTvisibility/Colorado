@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "branson",
-  "completedResearchPasses": 34,
+  "next": "breckenridge",
+  "completedResearchPasses": 35,
   "towns": [
     {
       "town": "Agate",
@@ -557,6 +557,28 @@
       "existingMug": "assets/bow-mar-mug-preview.webp",
       "artwork": "assets/bow-mar-town-artwork.webp",
       "followUp": "No independent local business within Bow Mar confirmed; nearby Littleton makers linked as nearby without duplicate town profiles. No future public event within Bow Mar confirmed; official calendars plus three nearby dated events. Existing art 1216×1520 WebP and preview 900×900 WebP retained; product availability and production-template fit unverified. Desktop/mobile appearance and map rendering pending."
+    },
+    {
+      "town": "Branson",
+      "status": "First research pass; six guides, 3 independent and 2 community profiles; local licensed photograph; history edition; regional events",
+      "story": "branson-community.html#branson-library-story",
+      "eventDatesVerified": 0,
+      "nearbyEventDatesVerified": 2,
+      "eventSources": [
+        "https://bransonbearcats.org/calendar",
+        "https://trinidadpubliclibrary.org/events/list/",
+        "https://www.bransoncolorado.com/our-community"
+      ],
+      "newProfiles": [
+        "profile-branson-shortgrass-prairie.html",
+        "profile-branson-saddlerock-guesthouse.html",
+        "profile-branson-casita-on-the-prairie.html",
+        "profile-branson-louden-community-library.html",
+        "profile-branson-branson-school.html"
+      ],
+      "artwork": "assets/branson-town-artwork.png",
+      "mug": "assets/branson-mug-preview.png",
+      "followUp": "Original mug artwork and mockup; Printify production-template fit and actual availability not verified. Two lodging providers use host-controlled booking listings. No active individual artist verified; no business photos licensed. No local future public event confirmed; school calendar plus regional Trinidad dates. Desktop/mobile visual verification, map behavior, final image/print QA pending. Artwork 1122 × 1402 pixels, 300 DPI metadata, not a verified production-template proof."
     }
   ]
 }
