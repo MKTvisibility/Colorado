@@ -6253,7 +6253,127 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "status": "Staged source-backed research: five independent businesses, one attraction, one public library, three dated events, community story, matching mug mockup. Awaiting deployment.",
+        "story": "cascade-community.html#library-story",
+        "storySources": [
+          "https://ppld.org/ute-pass-library/history",
+          "https://ppld.org/ute-pass-library"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-cascade-pikes-peak-boutique.html",
+            "source": "https://www.pikespeakboutique.com/",
+            "independent": true,
+            "kind": "Artisan gifts & consignment",
+            "publicEmail": "pikespeakboutique35@gmail.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-cascade-soulshines-yoga.html",
+            "source": "https://www.soulshinesyogacascade.com/contact",
+            "independent": true,
+            "kind": "Yoga studio & handmade art",
+            "publicEmail": "soulshineshealing@gmail.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-cascade-blue-spruce-caboose.html",
+            "source": "https://bluesprucecaboose.com/listing/historic-creekfront-caboose",
+            "independent": true,
+            "kind": "Historic railroad lodging",
+            "publicEmail": "booking@bluesprucecaboose.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-cascade-cascade-escapes.html",
+            "source": "https://cascadeescapes.com/contact/",
+            "independent": true,
+            "kind": "Independent mountain cabin",
+            "publicEmail": "info@cascadeescapes.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-cascade-wines-of-colorado.html",
+            "source": "https://winesofcolorado.com/contact-us/",
+            "independent": true,
+            "kind": "Creekside restaurant & Colorado products",
+            "publicEmail": "winesofcolorado@outlook.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-cascade-north-pole-santas-workshop.html",
+            "source": "https://northpolecolorado.com/getting-here/",
+            "independent": false,
+            "kind": "Historic family attraction",
+            "publicEmail": "santasHelper@santas-colo.com",
+            "httpsResponse": 200
+          },
+          {
+            "path": "profile-cascade-ute-pass-library.html",
+            "source": "https://ppld.org/ute-pass-library",
+            "independent": false,
+            "kind": "Public library & community programs",
+            "publicEmail": null,
+            "httpsResponse": 200
+          }
+        ],
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://ppld.librarymarket.com/event/packing-tape-postcards-591634",
+          "https://ppld.librarymarket.com/event/storytime-588192",
+          "https://ppld.librarymarket.com/event/bookmark-bonanza-589193"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/cascade-town.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cascade_CO_from_Pikes_Peak_Highway.JPG",
+            "credit": "Fredlyfish4, August 28, 2013",
+            "license": "CC BY-SA 3.0"
+          },
+          {
+            "path": "assets/towns/cascade-canon.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Cascade_Canon_-_Cascade,_Colorado_-_1889-1890_-_William_H._Walker.jpg",
+            "credit": "William H. Walker, 1889–1890 / Denver Public Library",
+            "license": "US public domain"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/cascade-cup-artwork.webp",
+          "preview": "assets/town-mugs/cascade-mug.webp",
+          "status": "Original website artwork 1122×1402; matching generated illustrative mockup; made to order by request. Production template fit and physical proof pending."
+        },
+        "photoFollowUp": "New businesses use text cards rather than unapproved logos/photos. Obtain owner-authorized images."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement · Ute homelands",
+          "1885 · Eastholme Hotel",
+          "1887 · Cascade established",
+          "1927 · Cascade Community House",
+          "1934 · Cascade school",
+          "1956 · A community library begins",
+          "1956 · Santa’s Workshop",
+          "1959 · A regional library",
+          "1964 · Joining PPLD",
+          "1968 · Back in Cascade",
+          "1975 · A permanent library home",
+          "2005 · Library expansion",
+          "2025 · Securing the building"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0002-0001-0004",
+          "https://ppld.org/ute-pass-library/history",
+          "https://parks.elpasoco.com/parks-and-recreation/ute-pass-regional-trail/",
+          "https://bluesprucecaboose.com/history",
+          "https://www.pikespeakhsmuseum.org/history/a-brief-history-of-the-pikes-peak-region/"
+        ],
+        "status": "Staged; verify desktop timeline, full width map and direct routes."
+      }
     },
     {
       "town": "castle-pines",
