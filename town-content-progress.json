@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "blanca",
-  "completedResearchPasses": 27,
+  "next": "blue-river",
+  "completedResearchPasses": 28,
   "towns": [
     {
       "town": "Agate",
@@ -421,6 +421,20 @@
         "profile-black-hawk-native-jeeps.html"
       ],
       "followUp": "Four independent creative makers, bakery and outdoor tour operator with readable official secure sites; outlying postal-area makers described as Black Hawk area, no private addresses. Existing town mug preview/product retained, no claim of stock. Hi-Heat & Sweets official site still says coming soon despite tourism listing; deferred. Hearts & Legends and Mountain Poppy lack verified readable standalone official sites, social links inaccessible; Copper Kitchen official checkout inaccessible; Jen Molo Pottery domain inaccessible. Business images not copied without authorization; Threadworks and jewelry site explicitly reserve rights. Browser visual QA, print source and authorized business imagery pending; city visitor calendar and organizer pages linked for events."
+    },
+    {
+      "town": "Blanca",
+      "status": "Research pass: source-backed railway community story, licensed archival photograph, nine history milestones, three school calendar events, two verified local business profiles and three existing profiles updated; existing mug retained.",
+      "story": "blanca-community.html#blanca-railroad-story",
+      "eventDatesVerified": 3,
+      "eventSources": [
+        "https://www.sierragrandeschool.net/"
+      ],
+      "newProfiles": [
+        "profile-blanca-spindrift-sandboards.html",
+        "profile-blanca-blanca-forestry-products.html"
+      ],
+      "followUp": "Two local businesses with readable official websites; seasonal rental closure clearly labeled. Bethlehem Bakehouse official site says permanently closed; excluded. Blanca RV Park, Forest Tango, Mountain Mama Emporium and Fat Bear Ranch official sites inaccessible; no new listings added without verified first-party site. Existing café retained with third-party listing and call-to-confirm note; no official site confirmed. Historical trestle photograph clearly archival, no access implied. Existing mug preview and product link retained; production source, authorized business imagery, desktop/mobile visual QA pending."
     }
   ]
 }

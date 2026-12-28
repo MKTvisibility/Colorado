@@ -2631,7 +2631,13 @@
           }
         ],
         "mug": "Existing town-specific mug preview and Printify product link retained; print file and current stock not verified.",
-        "status": "Four independent creative makers, bakery and outdoor tour operator with readable official secure sites; outlying postal-area makers described as Black Hawk area, no private addresses. Existing town mug preview/product retained, no claim of stock. Hi-Heat & Sweets official site still says coming soon despite tourism listing; deferred. Hearts & Legends and Mountain Poppy lack verified readable standalone official sites, social links inaccessible; Copper Kitchen official checkout inaccessible; Jen Molo Pottery domain inaccessible. Business images not copied without authorization; Threadworks and jewelry site explicitly reserve rights. Browser visual QA, print source and authorized business imagery pending; city visitor calendar and organizer pages linked for events."
+        "status": "Four independent creative makers, bakery and outdoor tour operator with readable official secure sites; outlying postal-area makers described as Black Hawk area, no private addresses. Existing town mug preview/product retained, no claim of stock. Hi-Heat & Sweets official site still says coming soon despite tourism listing; deferred. Hearts & Legends and Mountain Poppy lack verified readable standalone official sites, social links inaccessible; Copper Kitchen official checkout inaccessible; Jen Molo Pottery domain inaccessible. Business images not copied without authorization; Threadworks and jewelry site explicitly reserve rights. Browser visual QA, print source and authorized business imagery pending; city visitor calendar and organizer pages linked for events.",
+        "deployment": {
+          "commit": "009c2ecfe6313bca2b9be8561fd851caec31e15d",
+          "pagesWorkflow": "success",
+          "externalLinksWorkflow": "success",
+          "status": "Browser unavailable; desktop/mobile visual QA pending."
+        }
       },
       "historyEditorialEvidence": {
         "date": "2026-12-28",
@@ -2678,7 +2684,64 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "story": "blanca-railroad-story",
+        "storySources": [
+          "https://sah-archipedia.org/essays/CO-01-0003-0002-0002",
+          "https://spl.cde.state.co.us/artemis/hedserials/hed615internet/hed615201802internet.pdf#page=32"
+        ],
+        "photo": {
+          "path": "assets/towns/blanca-rattlesnake-trestle-2012.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Luis_Valley_Southern_Railway_Trestle_(7546995934).jpg",
+          "license": "CC BY-SA 2.0",
+          "credit": "Jeffrey Beall, 2012, resized under same license."
+        },
+        "eventDatesVerified": 3,
+        "eventSources": [
+          "https://www.sierragrandeschool.net/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-blanca-spindrift-sandboards.html",
+            "source": "https://www.spindriftsandboards.com/",
+            "contactSource": "https://www.spindriftsandboards.com/contact",
+            "email": "spindriftsandboards@gmail.com"
+          },
+          {
+            "path": "profile-blanca-blanca-forestry-products.html",
+            "source": "https://blancaforestry.com/",
+            "contactSource": "https://blancaforestry.com/contact-us/",
+            "email": "Rick.Engebretsen@bfpilumber.com"
+          }
+        ],
+        "mug": "Existing Blanca mug preview and product link retained; stock and print-production source unverified.",
+        "status": "Two local businesses with readable official websites; seasonal rental closure clearly labeled. Bethlehem Bakehouse official site says permanently closed; excluded. Blanca RV Park, Forest Tango, Mountain Mama Emporium and Fat Bear Ranch official sites inaccessible; no new listings added without verified first-party site. Existing café retained with third-party listing and call-to-confirm note; no official site confirmed. Historical trestle photograph clearly archival, no access implied. Existing mug preview and product link retained; production source, authorized business imagery, desktop/mobile visual QA pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1902",
+          "1908",
+          "1910",
+          "1928",
+          "1938",
+          "1952",
+          "1959",
+          "1965",
+          "2004"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0003-0002-0002",
+          "https://spl.cde.state.co.us/artemis/hedserials/hed615internet/hed615201802internet.pdf#page=32",
+          "https://sah-archipedia.org/buildings/CO-01-CT10",
+          "https://www.blm.gov/visit/blanca-wetlands",
+          "https://commons.wikimedia.org/wiki/File:San_Luis_Valley_Southern_Railway_Trestle_(7546995934).jpg"
+        ],
+        "status": "Source markup ready; live visual QA pending."
+      }
     },
     {
       "town": "blue-river",

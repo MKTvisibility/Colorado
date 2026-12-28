@@ -334,3 +334,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Beulah research pass: mountain park archival photograph and recovery coverage, timeline, three dated community events, four independent businesses, updated directory/search/sitemap and progress records. Existing mug kept. Visual QA and print source remain pending.
 
 2026-12-28 — Black Hawk research pass: Gregory Street community story and public-domain 1882 panorama, eleven history milestones, three verified event dates, six new independent business profiles, directory/search/sitemap updates. Existing mug retained. Visual QA and print source outstanding.
+
+2026-12-28 — Blanca: source-backed railway story and licensed archival photograph, Longmont-style history with nine milestones and shared map layout, upcoming school events, two new verified local profiles, three existing profiles reviewed, statewide directory/search/sitemap links. Existing mug retained. Desktop/mobile visual QA, business photo permissions and print production source pending. Next: Blue River.
