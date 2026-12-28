@@ -5986,7 +5986,71 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchEvidence": {
+        "date": "2026-12-28",
+        "status": "Staged, awaiting deployment/live verification. Six editorial town pages; no independently verified current Carbonate businesses or public events. Regional resources clearly distinguished.",
+        "story": "carbonate-community.html#county-seat-story",
+        "storySources": [
+          "https://www.garfieldcountyco.gov/economic-development/wp-content/uploads/sites/38/2019/07/History-of-Garfield-county.pdf#page=1",
+          "https://www.garfieldcountyco.gov/wp-content/uploads/sites/18/2026-Adopted-Budget-Book-FINAL.pdf#page=9",
+          "https://history.denverlibrary.org/sites/history/files/Place_Names_of_Colorado.pdf#page=111",
+          "https://glenwoodhistory.org/"
+        ],
+        "newProfiles": [],
+        "businessResearch": {
+          "status": "County history and 2026 budget describe the abandoned former mining settlement without permanent residents. No current Carbonate-based independent business site verified. No fabricated listings; regional guides distinguished."
+        },
+        "eventDatesVerified": 0,
+        "eventSources": [
+          "https://www.garfieldcountyco.gov/calendar/",
+          "https://glenwoodhistory.org/"
+        ],
+        "photographs": [
+          {
+            "path": "assets/towns/carbonate-flat-tops.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Bear_River_(Colorado)_source.jpg",
+            "credit": "Footwarrior, July 22, 2006",
+            "license": "CC BY-SA 3.0",
+            "location": "Regional Flat Tops Wilderness, not Carbonate site"
+          },
+          {
+            "path": "assets/towns/carbonate-trail.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Flat_Tops_trail.jpg",
+            "credit": "Lvaughn7, July 10, 2013",
+            "license": "CC BY-SA 4.0",
+            "location": "Regional Flat Tops mountain range, not Carbonate site"
+          }
+        ],
+        "mug": {
+          "artwork": "assets/town-mugs/carbonate-cup-artwork.webp",
+          "preview": "assets/town-mugs/carbonate-mug.webp",
+          "status": "New original 1122×1402 artwork and matching illustrative mug mockup generated. 300 ppi native placement up to 3.74×4.67 inches; supplier template fit and physical proof pending. Made-to-order request only.",
+          "original": "Original PNG generated, saved via image output at turn completion."
+        }
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-28",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1870s",
+          "1883",
+          "August 1883",
+          "November 1883",
+          "1883–1886",
+          "2015",
+          "Today"
+        ],
+        "sources": [
+          "https://www.garfieldcountyco.gov/economic-development/wp-content/uploads/sites/38/2019/07/History-of-Garfield-county.pdf#page=1",
+          "https://www.garfieldcountyco.gov/wp-content/uploads/sites/18/2026-Adopted-Budget-Book-FINAL.pdf#page=9",
+          "https://history.denverlibrary.org/sites/history/files/Place_Names_of_Colorado.pdf#page=111",
+          "https://history.denverlibrary.org/sites/history/files/BromwellColoradoPortraitandBiographicalIndex.pdf#page=191",
+          "https://glenwoodhistory.org/"
+        ],
+        "status": "Staged; verify live timeline and full-width map."
+      }
     },
     {
       "town": "carbondale",
