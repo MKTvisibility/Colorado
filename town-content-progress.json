@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Eckley",
-  "completedResearchPasses": 107,
+  "next": "Edgewater",
+  "completedResearchPasses": 108,
   "towns": [
     {
       "town": "Agate",
@@ -4193,6 +4193,44 @@
       "mug": "assets/town-mugs/eckert-mug.webp",
       "artwork": "assets/town-mugs/eckert-cup-artwork-vivid.webp",
       "followUp": "All 14 town routes and eight new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation verified on 14 pages without horizontal overflow; timeline and directory category filtering tested, community prose measured full article width with right-floating photo. History includes a full-width map iframe immediately above the footer; map rendering pending. Six independent local business listings, three owned secure websites and three third-party regional listings (Wag’s current operation needs direct confirmation; owned site unavailable), two community resources, four public business email addresses. March 20–21 2027 Eckert Crane Days confirmed on official organizer site. Six licensed and public-domain photos with credits; permission for business-owned photos not assumed. Mobile, actual map rendering, business photo permissions, current operation of the third-party listings, and supplier print fit/proof remain pending."
+    },
+    {
+      "town": "Eckley",
+      "status": "Initial research pass published; 12 live desktop pages inspected; final QA pending",
+      "story": "eckley-community.html#boggs-story",
+      "storySources": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000086_text",
+        "https://www.historycolorado.org/taxonomy/term/720",
+        "https://www.yumapioneer.com/old-settlers-this-weekend/"
+      ],
+      "historySources": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000086_text",
+        "https://www.historycolorado.org/taxonomy/term/720",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=101",
+        "https://townofeckley.weebly.com/",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/85000086",
+        "https://www.yumapioneer.com/old-settlers-this-weekend/"
+      ],
+      "newProfiles": [
+        "profile-eckley-bar-and-grill.html",
+        "profile-eckley-blach-cattle.html",
+        "profile-eckley-boggs-building.html",
+        "profile-eckley-mm-transport.html",
+        "profile-eckley-nextgen-fertilizers.html",
+        "profile-eckley-town-hall.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 0,
+      "eventDatesIndexedOfficial": 0,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.wraychamber.net/events",
+        "https://yumacounty.net/county-fair/",
+        "https://www.yumapioneer.com/old-settlers-this-weekend/"
+      ],
+      "mug": "assets/town-mugs/eckley-mug.webp",
+      "artwork": "assets/town-mugs/eckley-cup-artwork-vivid.webp",
+      "followUp": "All 12 town routes and five new image assets returned HTTP 200, byte-identical to source. Desktop width, single-row navigation, index-style masthead and drop shadow verified on 12 pages without horizontal overflow; timeline and directory filtering tested; community and things-to-do prose measured full article width with right-floating photos. History includes a full-width map iframe immediately before the footer; actual map rendering pending. Four independent local business listings: one verified owned site, one merchant ordering menu, one industry association listing and one federal carrier listing, plus two community/heritage resources. Two public business emails confirmed. No current dated Eckley event confirmed; historical 2026 Old Settlers reporting and official nearby Wray Chamber and county fair calendars linked; no guessed 2027 dates. Three licensed photos credited; business photo permission remains pending. Mobile and actual map rendering, current business operation/contact reconfirmation, and supplier print fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"

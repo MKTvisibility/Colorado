@@ -12511,7 +12511,113 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 12 live desktop pages inspected; final QA pending",
+        "commit": "1bb5508d18b00d743ee372289d4ed6c33ac4e9ac",
+        "newProfiles": 6,
+        "retainedProfiles": 0,
+        "events": 0,
+        "localEventsVerified": 0,
+        "eventDatesIndexedOfficial": 0,
+        "desktopPagesChecked": 12,
+        "liveRoutesHTTP200": 12,
+        "newImageAssetsHTTP200": 5,
+        "remaining": "All 12 town routes and five new image assets returned HTTP 200, byte-identical to source. Desktop width, single-row navigation, index-style masthead and drop shadow verified on 12 pages without horizontal overflow; timeline and directory filtering tested; community and things-to-do prose measured full article width with right-floating photos. History includes a full-width map iframe immediately before the footer; actual map rendering pending. Four independent local business listings: one verified owned site, one merchant ordering menu, one industry association listing and one federal carrier listing, plus two community/heritage resources. Two public business emails confirmed. No current dated Eckley event confirmed; historical 2026 Old Settlers reporting and official nearby Wray Chamber and county fair calendars linked; no guessed 2027 dates. Three licensed photos credited; business photo permission remains pending. Mobile and actual map rendering, current business operation/contact reconfirmation, and supplier print fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1881–82",
+          "1889",
+          "1890",
+          "1893",
+          "1910",
+          "1915",
+          "1918",
+          "1920",
+          "1923",
+          "1930s",
+          "c. 1954",
+          "1985",
+          "2026"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000086_text",
+          "https://www.historycolorado.org/taxonomy/term/720",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=101",
+          "https://townofeckley.weebly.com/",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/85000086",
+          "https://www.yumapioneer.com/old-settlers-this-weekend/"
+        ],
+        "status": "Longmont-style timeline and history sections, full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/eckley-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/eckley-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_81b987d876e88191a8a78e59dbc1da07"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "eckley-community.html#boggs-story",
+        "storySources": [
+          "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/85000086_text",
+          "https://www.historycolorado.org/taxonomy/term/720",
+          "https://www.yumapioneer.com/old-settlers-this-weekend/"
+        ],
+        "eventDatesVerified": 0,
+        "eventDatesIndexedOfficial": 0,
+        "localEventsVerified": 0,
+        "eventSources": [
+          "https://www.wraychamber.net/events",
+          "https://yumacounty.net/county-fair/",
+          "https://www.yumapioneer.com/old-settlers-this-weekend/"
+        ],
+        "newProfiles": [
+          "profile-eckley-bar-and-grill.html",
+          "profile-eckley-blach-cattle.html",
+          "profile-eckley-boggs-building.html",
+          "profile-eckley-mm-transport.html",
+          "profile-eckley-nextgen-fertilizers.html",
+          "profile-eckley-town-hall.html"
+        ],
+        "retainedProfiles": [],
+        "businessOwnedWebsitesVerified": 1,
+        "publicBusinessEmails": 2,
+        "licensedPhotos": {
+          "town": [
+            "eckley-town.jpg",
+            "Community gathering in downtown Eckley, Colorado, 2012",
+            "Eckley town center · 2012",
+            "DobsonGuy · 21 September 2012, 14:22:32",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Eckley_Co_Town_Center.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "boggs": [
+            "eckley-boggs.jpg",
+            "Historic two-story brick Boggs Lumber and Hardware Building in Eckley",
+            "Boggs Building · 2013",
+            "Jeffrey Beall · 10 February 2013",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Boggs_Lumber_and_Hardware_Building.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "river": [
+            "eckley-river.jpg",
+            "Arikaree River landscape in Yuma County",
+            "Arikaree River, regional landscape · 2017",
+            "Jeffrey Beall · 17 February 2017",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Arikaree_River.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "edgewater",
