@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Copper Mountain",
-  "completedResearchPasses": 75,
+  "next": "Cortez",
+  "completedResearchPasses": 76,
   "towns": [
     {
       "town": "Agate",
@@ -2872,6 +2872,47 @@
       "mug": "assets/town-mugs/conifer-mug.webp",
       "artwork": "assets/town-mugs/conifer-cup-artwork-vivid.webp",
       "followUp": "Mobile viewport/image crops, final external link checks, owner photo permissions and supplier wrap fit/physical proof pending. All 18 live pages at 1348px with no overflow, 53.64px nav, consistent branding/shadow, canonical URLs, zero missing completed image loads and zero HTTPS offsite links without new-tab targets. History map 1348px immediately above footer; 2025 timeline selection worked. Community image floats right at 480px and prose max-width none. Arts & Culture filter returned 3 listings. Eight independent businesses and four community/open-space listings; seven public emails; nine dated local events; two credited Wikimedia images. No business hours."
+    },
+    {
+      "town": "Copper Mountain",
+      "status": "Initial research pass published; 16 fresh live routes desktop checked",
+      "story": "copper-mountain-community.html#community-association-story",
+      "storySources": [
+        "https://www.visitcoppermountain.com/copper-mountain-community-association",
+        "https://www.visitcoppermountain.com/about-copper"
+      ],
+      "historySources": [
+        "https://www.visitcoppermountain.com/about-copper",
+        "https://www.visitcoppermountain.com/copper-mountain-community-association",
+        "https://www.southernute-nsn.gov/history/",
+        "https://www.coppercolorado.com/about-copper/"
+      ],
+      "newProfiles": [
+        "profile-copper-mountain-kokomo-gifts.html",
+        "profile-copper-mountain-mercantile.html",
+        "profile-copper-mountain-rebel-sports.html",
+        "profile-copper-mountain-sugar-lips.html",
+        "profile-copper-mountain-copper-vacations.html",
+        "profile-copper-mountain-eagle-bbq.html",
+        "profile-copper-mountain-community-association.html",
+        "profile-copper-mountain-boec-adaptive-ski.html",
+        "profile-copper-mountain-woodward-copper.html",
+        "profile-copper-mountain-copper-resort.html"
+      ],
+      "eventDatesVerified": 11,
+      "localEventsVerified": 11,
+      "eventSources": [
+        "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
+        "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-mar/",
+        "https://www.coppercolorado.com/events-activities/events-calendar/us-revolution-tour/",
+        "https://teamsummit.org/summit-foundation-cup/",
+        "https://www.townoffrisco.com/event/copper-mountain-events/copper-live-series/",
+        "https://rockymountainfreestyle.com/summit-open-at-copper-mountain/",
+        "https://www.coppercolorado.com/events-activities/events-calendar/special-olympics-27/"
+      ],
+      "mug": "assets/town-mugs/copper-mountain-mug.webp",
+      "artwork": "assets/town-mugs/copper-mountain-cup-artwork-vivid.webp",
+      "followUp": "Mobile viewport verification, final external link audits, owner photo permissions and supplier wrap fit/physical proof pending. Fresh published 16 routes all desktop width 1348px without overflow; nav 53.64px, branding/shadow, correct canonicals, no missing completed images or HTTPS offsite links without new-tab targets. History map 1348px directly before footer; 2027 timeline selection worked. Community figure floats right at 480px, prose max-width none. Six local businesses, four community/attraction entries, five public emails, 11 dated local events and two credited Wikimedia photos. Cache-busting URL verified publication; the unqualified homepage still served the prior cached snapshot at check time."
     }
   ]
 }
