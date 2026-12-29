@@ -94,6 +94,34 @@
       right.append(info);info.classList.add('network-profile-contact');
       const visit=direct(info,'a.button');if(visit)info.append(visit);
     }
+    // Start the narrative beside the contact rail; allow later sections and galleries to span the page.
+    // Keep the original nodes and links, including story attribution and anchors.
+    if(main.matches('.co.profile')){
+      const first=Array.from(main.children).find(el=>el.classList.contains('network-profile-full-story'));
+      if(first&&first.firstElementChild?.matches('h2,h3')){
+        const elements=Array.from(first.children);
+        let count=1;
+        while(count<elements.length){
+          const el=elements[count];
+          if(el.matches('h1,h2,h3,figure,video,iframe,form,.tsw-gallery-grid,.ranch-gallery')||(!el.matches('p,small,.community-sweep,.ranch-photo-block,.tsw-source,.basic-source,.wild-credit,.credit,.image-credit,ul,ol,blockquote')&&el.querySelector('img,video,iframe,form')))break;
+          count++;
+        }
+        if(count>1){
+          let lead=first;
+          if(count===elements.length){first.classList.remove('network-profile-full-story');}
+          else{
+            lead=first.cloneNode(false);
+            lead.classList.remove('network-profile-full-story');
+            if(first.id){lead.id=first.id;first.removeAttribute('id');}
+            for(const el of elements.slice(0,count))lead.append(el);
+          }
+          lead.classList.add('network-profile-story-lead');
+          left.append(lead);
+        }
+      }
+      const railLogo=left.querySelector('[data-profile-rail-logo]');
+      if(railLogo){railLogo.classList.add('network-profile-rail-logo');right.prepend(railLogo);}
+    }
     main.dataset.profileLayout='5280';
     const style=document.createElement('style');style.id='network-profile-layout-5280';
     style.textContent=`
@@ -127,6 +155,15 @@
       main[data-profile-layout="5280"] .network-profile-contact .tsw-actions{display:flex;flex-direction:column;margin-top:18px;gap:8px}
       main[data-profile-layout="5280"] .network-profile-contact :is(.tsw-actions a,a.button){display:block;width:100%;box-sizing:border-box;text-align:center;background:#0b2233;color:white;border:1px solid #0b2233;border-radius:3px;padding:12px 14px;margin:8px 0 0;font-weight:bold;text-decoration:none}
       main[data-profile-layout="5280"] .network-profile-contact :is(.tsw-actions a,a.button):hover{background:#006975;border-color:#006975;color:white}
+      main[data-profile-layout="5280"] .network-profile-copy>.network-profile-story-lead{margin:20px 0 0;max-width:none!important;width:auto;min-width:0;overflow-wrap:anywhere}
+      main[data-profile-layout="5280"] .network-profile-story-lead :is(p,small,.tsw-source,.basic-source){max-width:none!important;width:auto}
+      main[data-profile-layout="5280"] .network-profile-story-lead h2{font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;margin:0 0 14px}
+      main[data-profile-layout="5280"] .network-profile-story-lead .ranch-photo-block{margin:14px 0 18px}
+      main[data-profile-layout="5280"] .network-profile-story-lead .ranch-photo-block img{aspect-ratio:1.75;object-fit:cover}
+      main[data-profile-layout="5280"] .network-profile-rail-logo{width:100%;max-width:none!important;box-sizing:border-box;display:flex;justify-content:center!important;padding:8px 10px 6px!important;margin:0 0 12px!important}
+      main[data-profile-layout="5280"] .network-profile-rail-logo img{width:min(100%,280px)!important;max-height:110px!important;object-fit:contain;margin:auto}
+      main.co.profile[data-profile-layout="5280"] :is(.network-profile-copy,.network-profile-full-story,.network-profile-contact) :is(h1,h2)::after{content:""!important;display:block!important;width:clamp(76px,12vw,150px)!important;height:11px!important;background:#009bb4!important;border:0!important;border-radius:0!important;transform:none!important;clip-path:polygon(0 89%,15% 52%,30% 26%,45% 10%,55% 9%,70% 22%,85% 52%,100% 89%,100% 100%,85% 73%,70% 57%,55% 49%,45% 49%,30% 58%,15% 73%,0 100%)!important;margin:5px 0 10px!important}
+      main.co.profile[data-profile-layout="5280"] :is(.network-profile-copy,.network-profile-full-story,.network-profile-contact) :is(h1,h2)+.community-sweep{display:none!important}
       @media(max-width:780px){
         main[data-profile-layout="5280"] .network-profile-v2{grid-template-columns:minmax(0,1fr);gap:22px}
         main[data-profile-layout="5280"] .network-profile-v2 .identity>img,main[data-profile-layout="5280"] .network-profile-logo,main[data-profile-layout="5280"] .network-profile-logo img{width:min(160px,100%);max-height:64px}
