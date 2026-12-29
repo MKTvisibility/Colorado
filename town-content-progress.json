@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Divide",
-  "completedResearchPasses": 97,
+  "next": "Dolores",
+  "completedResearchPasses": 98,
   "towns": [
     {
       "town": "Agate",
@@ -3798,6 +3798,43 @@
       "mug": "assets/town-mugs/dinosaur-mug.webp",
       "artwork": "assets/town-mugs/dinosaur-cup-artwork-vivid.webp",
       "followUp": "All 15 live routes and six new image assets returned HTTP 200, byte-identical to source. Four desktop pages verified at 1348px with no horizontal overflow; community prose full-width with floated editorial photo; Google Map spans 1348px immediately above footer. Four independent businesses listed through working town municipal pages; business-owned secure websites not verified, BedRock Depot domain HTTP 503, Elk Mountain Realty domain not substantive and omitted. Five public resources, four credited licensed/public-domain local photos. BedRock contact email confirmed in state tourism listing; public contact where sourced. 2026 festival is historical, 2027 date not confirmed, town/NPS/organizer calendars linked. No business-specific photo rights confirmed; text-only cards and clearly labeled town scenery. Actual mobile render, business owner website and image permission follow-up, physical print fit/proof, individual subpage visuals and final verification pending."
+    },
+    {
+      "town": "Divide",
+      "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+      "story": "divide-community.html#midland-depot",
+      "storySources": [
+        "https://tellercounty.gov/395/Teller-County-History",
+        "https://gazette.com/2025/11/01/restoration-at-midland-depot-chugs-along/",
+        "https://www.utepasshs.org/product"
+      ],
+      "historySources": [
+        "https://tellercounty.gov/395/Teller-County-History",
+        "https://gazette.com/2025/11/01/restoration-at-midland-depot-chugs-along/",
+        "https://www.utepasshs.org/product"
+      ],
+      "newProfiles": [
+        "profile-divide-dog-woodworkz.html",
+        "profile-divide-among-the-aspens.html",
+        "profile-divide-pbj-cattle-co.html",
+        "profile-divide-phantom-creek-taxidermy.html",
+        "profile-divide-mcgintys.html",
+        "profile-divide-paradox.html",
+        "profile-divide-cozybode.html",
+        "profile-divide-golden-bell.html",
+        "profile-divide-wolf-wildlife-center.html",
+        "profile-divide-mueller-state-park.html",
+        "profile-divide-pikes-peak-community-center.html"
+      ],
+      "retainedProfiles": 0,
+      "eventDatesVerified": 9,
+      "localEventsVerified": 9,
+      "eventSources": [
+        "https://www.wolfeducation.org/calendar"
+      ],
+      "mug": "assets/town-mugs/divide-mug.webp",
+      "artwork": "assets/town-mugs/divide-cup-artwork-vivid.webp",
+      "followUp": "All 17 live routes and eight new image assets returned HTTP 200, byte-identical to final source. Seven desktop pages inspected at 1348px with no horizontal overflow; full-width community and things-to-do prose and right-floated editorial figures; full-width history Google Map immediately above footer. Refined header image crop, date rows and profile contact cards after review; same-town anchors checked. Seven independent businesses plus four public/organization resources; all seven business-owned HTTPS sources returned HTTP 200, public contact emails included when sourced (six of seven independent businesses). Nine future dates confirmed from wildlife center calendar. Six credited licensed/public-domain/no-known-restrictions place and archive images; business-specific image permissions not confirmed; text-only maker cards and clearly labeled regional scene. Actual mobile viewport checks unavailable, business photo approval, physical supplier print-template fit/proof, individual profile visuals and final verification pending."
     }
   ],
   "updated": "2026-12-29"
