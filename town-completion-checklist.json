@@ -8392,7 +8392,69 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1881",
+          "1889",
+          "1908",
+          "1911",
+          "1913",
+          "1917",
+          "c. 1920",
+          "1922",
+          "1949",
+          "1950s",
+          "1963",
+          "1974–84",
+          "1977",
+          "1985",
+          "1991–92",
+          "2006",
+          "2022",
+          "2025–26"
+        ],
+        "sources": [
+          "https://cms3.revize.com/revize/craigco/3B.%20Master%20Plan%20for%20the%20Craig%20Business%20and%20Industrial%20Park.pdf#page=6",
+          "https://www.denverlibrary.org/blog/cultural-inclusivity-equity-research/dodie/ute-removal-and-hunt-treaty-agreement-buffalo-makes",
+          "https://www.nps.gov/dino/learn/historyculture/index.htm",
+          "https://www.coloradopreservation.org/endangered-place/craig-depot/",
+          "https://sah-archipedia.org/buildings/CO-01-MF02",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/92000810",
+          "https://npgallery.nps.gov/GetAsset/4cd4db3d-9731-4ef9-8963-38ad8f3838b7#page=8",
+          "https://museumnwco.org/research/",
+          "https://www.thewymanmuseum.com/",
+          "https://sah-archipedia.org/buildings/CO-01-MF04",
+          "https://commons.wikimedia.org/wiki/File:CO_Craig_1920.jpg"
+        ],
+        "status": "Fresh desktop timeline and full-width map immediately above footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative mockup published; original native 300 DPI masters saved. Supplier wrap fit/physical proof pending.",
+        "artwork": "assets/town-mugs/craig-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/craig-mug.webp",
+        "printMasterLibrary": "libfile_46160ebae608819196a6b9dd521c3a84",
+        "alternateArtwork": "assets/town-mugs/craig-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/craig-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_6d1a2edff4b48191bf822642cdb661db",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; fresh desktop QA passed; final QA pending",
+        "commit": "04d90286b077fbf5cfba2abf8597b7e71bc54898",
+        "newProfiles": 9,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 2,
+        "browserRoutesChecked": 15,
+        "desktopPagesChecked": 15,
+        "desktopHorizontalOverflow": false,
+        "remaining": "Fresh 15 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2022 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns two listings. Six independent businesses, three public/community resources, eight sourced public emails, two dated local event listings. Whittle the Wood has no confirmed 2027 date; official calendar linked. Five credited licensed/public-domain photographs; business imagery authorization pending. Yampa Valley Fiberworks direct verification interstitial; indexed official source used. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+      }
     },
     {
       "town": "crawford",

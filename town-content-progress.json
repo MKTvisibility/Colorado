@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Craig",
-  "completedResearchPasses": 80,
+  "next": "Crested Butte",
+  "completedResearchPasses": 82,
   "towns": [
     {
       "town": "Agate",
@@ -3032,6 +3032,50 @@
       "mug": "assets/town-mugs/cowdrey-mug.webp",
       "artwork": "assets/town-mugs/cowdrey-cup-artwork-vivid.webp",
       "followUp": "Fresh 9 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and 53.64px single-row navigation verified, paired town cup mockup visually checked after lazy load. History map full width directly before footer, 2022 timeline control works; community figure floats right at 480px, prose max-width none; Travel & Outdoors filter returns three listings. One independent business north of town, two nearby public recreation places, two dated regional events explicitly labeled nearby; no dated events in Cowdrey itself or public business email confirmed. Three credited Wikimedia images. Owner imagery permissions, supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+    },
+    {
+      "town": "Craig",
+      "status": "Initial research pass published; 15 fresh live desktop routes checked",
+      "story": "craig-community.html#depot-story",
+      "storySources": [
+        "https://www.coloradopreservation.org/endangered-place/craig-depot/",
+        "https://museumnwco.org/research/",
+        "https://www.yampavalleyfiberworks.com/our-store/"
+      ],
+      "historySources": [
+        "https://cms3.revize.com/revize/craigco/3B.%20Master%20Plan%20for%20the%20Craig%20Business%20and%20Industrial%20Park.pdf#page=6",
+        "https://www.denverlibrary.org/blog/cultural-inclusivity-equity-research/dodie/ute-removal-and-hunt-treaty-agreement-buffalo-makes",
+        "https://www.nps.gov/dino/learn/historyculture/index.htm",
+        "https://www.coloradopreservation.org/endangered-place/craig-depot/",
+        "https://sah-archipedia.org/buildings/CO-01-MF02",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/92000810",
+        "https://npgallery.nps.gov/GetAsset/4cd4db3d-9731-4ef9-8963-38ad8f3838b7#page=8",
+        "https://museumnwco.org/research/",
+        "https://www.thewymanmuseum.com/",
+        "https://sah-archipedia.org/buildings/CO-01-MF04",
+        "https://commons.wikimedia.org/wiki/File:CO_Craig_1920.jpg"
+      ],
+      "newProfiles": [
+        "profile-craig-moffat-mercantile.html",
+        "profile-craig-downtown-books.html",
+        "profile-craig-quilters-quest.html",
+        "profile-craig-yampa-valley-fiberworks.html",
+        "profile-craig-good-vibes-river-gear.html",
+        "profile-craig-maple-blues-coffee.html",
+        "profile-craig-museum-northwest-colorado.html",
+        "profile-craig-wyman-museum.html",
+        "profile-craig-loudy-simpson-park.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://www.visitmoffatcounty.com/events/",
+        "https://mcballoonfestival.com/schedule",
+        "https://www.whittlethewood.com/"
+      ],
+      "mug": "assets/town-mugs/craig-mug.webp",
+      "artwork": "assets/town-mugs/craig-cup-artwork-vivid.webp",
+      "followUp": "Fresh 15 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2022 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns two listings. Six independent businesses, three public/community resources, eight sourced public emails, two dated local event listings. Whittle the Wood has no confirmed 2027 date; official calendar linked. Five credited licensed/public-domain photographs; business imagery authorization pending. Yampa Valley Fiberworks direct verification interstitial; indexed official source used. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
     },
     {
       "town": "Crawford",
