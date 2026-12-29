@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3608,
+  "scanned": 3613,
   "status_counts": {
-    "verified-static": 3421,
+    "verified-static": 3426,
     "redirect": 104,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -12,10 +12,10 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 113,
-    "community": 1182,
+    "farm": 115,
+    "community": 1183,
     "events": 775,
-    "history": 497,
+    "history": 499,
     "pets": 2,
     "education": 10,
     "arts": 231,
@@ -13893,17 +13893,32 @@
     "profile-elbert-anchored-woodcraft.html": {
       "status": "verified-static",
       "theme": "arts",
-      "classification": "profile-description"
+      "classification": "explicit-profile-tag"
     },
     "profile-elbert-bella-vista-bison.html": {
       "status": "verified-static",
       "theme": "farm",
       "classification": "profile-description"
     },
+    "profile-elbert-bluetrane-heritage-farm.html": {
+      "status": "verified-static",
+      "theme": "history",
+      "classification": "profile-name"
+    },
     "profile-elbert-city-limit-antiques-and-reclaimed-materials.html": {
       "status": "verified-static",
       "theme": "shopping",
       "classification": "profile-name"
+    },
+    "profile-elbert-elbert-library.html": {
+      "status": "verified-static",
+      "theme": "community",
+      "classification": "profile-name"
+    },
+    "profile-elbert-elbert-town-committee.html": {
+      "status": "verified-static",
+      "theme": "history",
+      "classification": "profile-description"
     },
     "profile-elbert-historic-elbert.html": {
       "status": "redirect"
@@ -13911,6 +13926,11 @@
     "profile-elbert-latigo-trails-equestrian-center.html": {
       "status": "verified-static",
       "theme": "outdoors",
+      "classification": "profile-name"
+    },
+    "profile-elbert-mary-welty-ranch-gallery.html": {
+      "status": "verified-static",
+      "theme": "farm",
       "classification": "profile-name"
     },
     "profile-elbert-russell-gates-mercantile.html": {
@@ -13926,7 +13946,7 @@
     "profile-elbert-south-40-bar-and-grill.html": {
       "status": "verified-static",
       "theme": "food",
-      "classification": "profile-description"
+      "classification": "explicit-profile-tag"
     },
     "profile-elbert-st-mark-united-presbyterian-church.html": {
       "status": "verified-static",
@@ -13941,7 +13961,12 @@
     "profile-elbert-wild-plains-yaks.html": {
       "status": "verified-static",
       "theme": "farm",
-      "classification": "profile-description"
+      "classification": "explicit-profile-tag"
+    },
+    "profile-elbert-wildstone-ranch.html": {
+      "status": "verified-static",
+      "theme": "farm",
+      "classification": "profile-name"
     },
     "profile-elitch-gardens-theme-water-park.html": {
       "status": "redirect"
