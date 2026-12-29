@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Eads",
-  "completedResearchPasses": 103,
+  "next": "Eagle",
+  "completedResearchPasses": 104,
   "towns": [
     {
       "town": "Agate",
@@ -4029,6 +4029,43 @@
       "mug": "assets/town-mugs/durango-mug-kitchen.webp",
       "artwork": "assets/town-mugs/durango-cup-artwork-vivid.webp",
       "followUp": "All 17 town pages and four photo assets returned HTTP 200, byte-identical to source. Desktop width checked at 1348px on the core pages and 11 profiles. History timeline button and Food & Drink directory filter tested; full-width Google Map iframe immediately above footer (map rendering not confirmed). Existing custom author book main markup, author portrait/teaser and existing four maker listings retained. Verified seven business-owned websites (four retained makers plus three new businesses) and seven public business emails, plus three public visitor resources. Three current local events link directly to organizers. Four licensed photos with attribution; prior maker photos retained pending confirmation of rights; new businesses use text cards pending authorized images. Maria’s Bookshop and Taste HiFi Café omitted because secure source direct checks failed. Mobile checks, full visual review, authorization for existing and new business photos, additional appropriate businesses, map render and physical mug supplier fit/proof remain pending."
+    },
+    {
+      "town": "Eads",
+      "status": "Initial research pass published; 17 live desktop pages inspected; final QA pending",
+      "story": "eads-community.html#murdock-story",
+      "storySources": [
+        "https://www.coloradopreservation.org/projects/current-projects/murdock-building-rehabilitation/",
+        "https://www.nps.gov/sand/index.htm"
+      ],
+      "historySources": [
+        "https://www.nps.gov/sand/index.htm",
+        "https://sah-archipedia.org/essays/CO-01-0002-0015-0001",
+        "https://www.achp.gov/preserve-america/community/kiowa-county-colorado",
+        "https://www.coloradopreservation.org/projects/current-projects/murdock-building-rehabilitation/",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/13000607"
+      ],
+      "newProfiles": [
+        "profile-eads-auto-supply-hardware.html",
+        "profile-eads-community-church.html",
+        "profile-eads-consumers-supply.html",
+        "profile-eads-country-elegance.html",
+        "profile-eads-crow-luther-cultural-events-center.html",
+        "profile-eads-kiowa-county-independent.html",
+        "profile-eads-kiowa-county-press.html",
+        "profile-eads-kiowa-county-public-library.html",
+        "profile-eads-queens-state-wildlife-area.html",
+        "profile-eads-school-gymnasium.html",
+        "profile-eads-travelors-lodge.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://www.kiowacountypress.net/content/southeast-colorado-events-calendar-december-25-2026-january-3-2027"
+      ],
+      "mug": "assets/town-mugs/eads-mug.webp",
+      "artwork": "assets/town-mugs/eads-cup-artwork-vivid.webp",
+      "followUp": "All 17 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width checked on 17 pages. History includes full-width map iframe immediately above footer; map rendering not confirmed. Six business-owned websites verified and five public business emails located, plus five community/heritage/nearby recreation resources. Two dated local events from contemporary local newspaper; expired dated rows are filtered. Five licensed photos credited. Business-specific photos and logos not licensed or authorized in this pass, so labeled regional spotlight and text cards are used rather than misrepresenting photos. Mobile viewport testing, full visual review, additional appropriate businesses, map rendering and mug supplier physical fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"

@@ -11920,7 +11920,125 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 17 live desktop pages inspected; final QA pending",
+        "commit": "875bf6fdaf271dc43775b356dd60236447823826",
+        "newProfiles": 11,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 2,
+        "desktopPagesChecked": 17,
+        "liveRoutesHTTP200": 17,
+        "newImageAssetsHTTP200": 7,
+        "remaining": "All 17 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width checked on 17 pages. History includes full-width map iframe immediately above footer; map rendering not confirmed. Six business-owned websites verified and five public business emails located, plus five community/heritage/nearby recreation resources. Two dated local events from contemporary local newspaper; expired dated rows are filtered. Five licensed photos credited. Business-specific photos and logos not licensed or authorized in this pass, so labeled regional spotlight and text cards are used rather than misrepresenting photos. Mobile viewport testing, full visual review, additional appropriate businesses, map rendering and mug supplier physical fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1864",
+          "1887",
+          "1889",
+          "1902",
+          "1908",
+          "1916",
+          "1929",
+          "2013",
+          "2020"
+        ],
+        "sources": [
+          "https://www.nps.gov/sand/index.htm",
+          "https://sah-archipedia.org/essays/CO-01-0002-0015-0001",
+          "https://www.achp.gov/preserve-america/community/kiowa-county-colorado",
+          "https://www.coloradopreservation.org/projects/current-projects/murdock-building-rehabilitation/",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/13000607"
+        ],
+        "status": "Longmont-style history sections and full-width Google Map embed directly above footer in source; map rendering pending."
+      },
+      "mugEvidence": {
+        "status": "Original art and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/eads-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/eads-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_967c5b5f07f48191961c74e88c8180f5"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "eads-community.html#murdock-story",
+        "storySources": [
+          "https://www.coloradopreservation.org/projects/current-projects/murdock-building-rehabilitation/",
+          "https://www.nps.gov/sand/index.htm"
+        ],
+        "eventDatesVerified": 2,
+        "localEventsVerified": 2,
+        "eventSources": [
+          "https://www.kiowacountypress.net/content/southeast-colorado-events-calendar-december-25-2026-january-3-2027"
+        ],
+        "newProfiles": [
+          "profile-eads-auto-supply-hardware.html",
+          "profile-eads-community-church.html",
+          "profile-eads-consumers-supply.html",
+          "profile-eads-country-elegance.html",
+          "profile-eads-crow-luther-cultural-events-center.html",
+          "profile-eads-kiowa-county-independent.html",
+          "profile-eads-kiowa-county-press.html",
+          "profile-eads-kiowa-county-public-library.html",
+          "profile-eads-queens-state-wildlife-area.html",
+          "profile-eads-school-gymnasium.html",
+          "profile-eads-travelors-lodge.html"
+        ],
+        "businessOwnedWebsitesVerified": 6,
+        "publicBusinessEmails": 5,
+        "licensedPhotos": {
+          "downtown": [
+            "eads-downtown.jpg",
+            "Aerial view of downtown Eads and its grain elevators",
+            "Downtown Eads · 2026",
+            "Quintin Soloviev, 2026",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Eads%2C_Colorado_downtown.jpg",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "courthouse": [
+            "eads-courthouse.jpg",
+            "Kiowa County Courthouse exterior",
+            "Kiowa County Courthouse · 2020",
+            "Aualliso, 2020",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Kiowa_County_Courthouse_July_2020.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "church": [
+            "eads-church.jpg",
+            "Eads Community Church exterior",
+            "Eads Community Church · 2013",
+            "Jeffrey Beall, 2013",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Eads_Community_Church.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "school": [
+            "eads-school.jpg",
+            "Historic Eads School Gymnasium exterior",
+            "Eads School Gymnasium · 2013",
+            "Jeffrey Beall, 2013",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Eads_School_Gymnasium.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "visitor": [
+            "eads-visitor.jpg",
+            "Historic building housing the Sand Creek research and education center in Eads",
+            "Research and education center in Eads · 2024",
+            "Jeffrey Beall, 2024",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Sand_Creek_Massacre_National_Historic_Site_Visitor_and_Education_Center.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "eagle",
