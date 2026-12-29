@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Cortez",
-  "completedResearchPasses": 76,
+  "next": "Cotopaxi",
+  "completedResearchPasses": 77,
   "towns": [
     {
       "town": "Agate",
@@ -2913,6 +2913,49 @@
       "mug": "assets/town-mugs/copper-mountain-mug.webp",
       "artwork": "assets/town-mugs/copper-mountain-cup-artwork-vivid.webp",
       "followUp": "Mobile viewport verification, final external link audits, owner photo permissions and supplier wrap fit/physical proof pending. Fresh published 16 routes all desktop width 1348px without overflow; nav 53.64px, branding/shadow, correct canonicals, no missing completed images or HTTPS offsite links without new-tab targets. History map 1348px directly before footer; 2027 timeline selection worked. Community figure floats right at 480px, prose max-width none. Six local businesses, four community/attraction entries, five public emails, 11 dated local events and two credited Wikimedia photos. Cache-busting URL verified publication; the unqualified homepage still served the prior cached snapshot at check time."
+    },
+    {
+      "town": "Cortez",
+      "status": "Initial research pass published; 21 fresh live desktop routes checked",
+      "story": "cortez-community.html#heritage-museum-story",
+      "storySources": [
+        "https://montezumamuseum.org/about/",
+        "https://montezumamuseum.org/visit/"
+      ],
+      "historySources": [
+        "https://www.cortezco.gov/318/History-of-City",
+        "https://www.cortezco.gov/330/Historic-Preservation",
+        "https://www.coloradopreservation.org/endangered-place/montezuma-bank-building/",
+        "https://montezumamuseum.org/about/",
+        "https://www.utemountainutetribe.com/",
+        "https://www.nps.gov/meve/learn/historyculture/index.htm"
+      ],
+      "newProfiles": [
+        "profile-cortez-zu-gallery.html",
+        "profile-cortez-terra-firma-studios.html",
+        "profile-cortez-merriweather-home-market.html",
+        "profile-cortez-turquoise-raven.html",
+        "profile-cortez-notah-dineh.html",
+        "profile-cortez-silver-bean.html",
+        "profile-cortez-loungin-lizard.html",
+        "profile-cortez-esperanza-farmstead.html",
+        "profile-cortez-montezuma-heritage-museum.html",
+        "profile-cortez-cultural-center.html",
+        "profile-cortez-streetscapes-art-park.html",
+        "profile-cortez-public-library.html"
+      ],
+      "eventDatesVerified": 11,
+      "localEventsVerified": 11,
+      "eventSources": [
+        "https://cortezculturalcenter.org/event-6516790",
+        "https://www.ksjd.org/community-calendar?f0=0000017a-635f-d84c-a1fa-ffdf679e0000",
+        "https://www.ksjd.org/community-calendar/event/the-collective-jazz-series-presents-throwback-swing-16-12-2026-10-51-06",
+        "https://cortezculturalcenter.org/event-6912463",
+        "https://cortezculturalcenter.org/event-6936785"
+      ],
+      "mug": "assets/town-mugs/cortez-mug.webp",
+      "artwork": "assets/town-mugs/cortez-cup-artwork-vivid.webp",
+      "followUp": "Fresh 21 live desktop routes checked (1348px); no horizontal overflow, completed broken images, incorrect canonicals or HTTPS offsite links missing new-tab targets. Masthead shadow, 53.64px single-row navigation, full-page home layout and paired mug art visually checked. History map full width directly before footer; 2022 timeline selection works. Community figure floats right at 480px and prose max-width none. Arts directory filter returns five listings. Eight independent businesses, four community resources, three retained park profiles, eight public emails, 11 dated local events and two credited Wikimedia photos. Owner imagery permissions, physical mug proof/supplier print fit, mobile viewport and final external link audit pending."
     }
   ]
 }
