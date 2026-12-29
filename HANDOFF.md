@@ -363,3 +363,6 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 
 
 - 2026-12-29 — Eldorado Springs initial content pass: six town guides, four sourced profiles, two organizer-dated January events, source-backed art-center story and original editorial illustration, history milestones and full-width map, directory/search/sitemap updates. Existing custom mug request placeholder retained pending retrieval of recorded matching artwork. Live deployment, visual QA and auditor refresh pending. Next: Elizabeth.
+
+## 2026-12-29 — Full-width story and attribution text
+- Updated `profile-coal-creek-wild-spark-studio.html`, `guide.css`, `business-profile.css` and the durable site rules. Standalone paragraphs and gallery-wide credits use the main content width; contact cards and individual image captions retain their allocated columns. Source changes checked; confirm Pages deployment and desktop/mobile layout.

@@ -17,7 +17,7 @@ html{scroll-padding-top:186px}
 .co .story p:first-of-type{font:inherit;color:inherit}
 .co :is(.hero,.guide-heading,.town-title,.master-townhero,.townhero,.lead,.intro) p,.co .lead{font-size:clamp(1.12rem,1.7vw,1.35rem);line-height:1.45;max-width:68ch}
 .co :is(.hero,.guide-heading,.town-title,.townhero){margin:0 0 25px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.co :is(.town-history,.research,.history,.master-story,.basic-source,.source,.help,.note,.article-head,.next,.story)>p,.co.editorial>p,.co.profile>section>p,.co .profile-details>p{max-width:82ch}
+.co :is(.town-history,.research,.history,.master-story,.basic-source,.source,.help,.note,.article-head,.next,.story)>p,.co.editorial>p,.co.profile>section>p,.co .profile-details>p{max-width:none}
 .co .town-history p,.co .master-story p{font-size:1.15rem}
 .co :is(.town-sources,.source-ref,.source-note,.basic-source,.photo-credit,.image-credit,.credit){font-size:.91rem;line-height:1.55;color:#385664;margin:18px 0}
 .co :is(.master-facts,.quick-facts,.benefits){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:18px;margin:22px 0}
