@@ -86,3 +86,6 @@ const render=()=>{
  const select=i=>{selected=Math.max(0,Math.min(buttons.length-1,i));buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(selected===j)));milestones.forEach((m,j)=>m.hidden=selected!==j);slider.value=String(selected);slider.setAttribute('aria-valuetext',buttons[selected].textContent.trim());prev.disabled=selected===0;next.disabled=selected===buttons.length-1;};
  controls.append(prev,slider,next);years.before(controls);years.hidden=false;buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));prev.addEventListener('click',()=>select(selected-1));next.addEventListener('click',()=>select(selected+1));slider.addEventListener('input',()=>select(Number(slider.value)));select(0);
 });
+
+/* Load the shared event layout only on town event pages. */
+if(/-events\.html$/.test(location.pathname)&&document.querySelector('main.town-edition-detail')){const s=document.createElement('script');s.src='/assets/town-events-layout.js?v=20261229-v1';document.head.append(s);}
