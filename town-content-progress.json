@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Elbert",
-  "completedResearchPasses": 111,
+  "next": "Eldorado Springs",
+  "completedResearchPasses": 112,
   "towns": [
     {
       "town": "Agate",
@@ -4357,6 +4357,56 @@
       "mug": "assets/town-mugs/el-jebel-mug.webp",
       "artwork": "assets/town-mugs/el-jebel-cup-artwork-vivid.webp",
       "followUp": "All 19 town routes and six image assets returned HTTP 200, byte-identical to current source. Desktop width, one-row navigation, four relevant illustrative panels, masthead shadow and no broken loaded images checked on 19 pages. History timeline and directory filtering tested; community and things-to-do prose use full width with floating 464px images, and profile prose fills the intended contact-card split column. History includes a full-width map before the footer; actual map render pending. Six business-owned HTTPS websites directly checked, four active businesses sourced from the local commercial directory and corroborating current reports/listings (no business-owned website confirmed), one glass artist supported by exhibition biographies, two community resources. Three public business emails and one program email available. Official January 2027 county menu/newsletter calendar verified; no individual dated event confirmed separately. Crown Mountain Park official pages indexed but automated access 403. Three credited photos (two CC and one public-domain), an explicitly labelled AI coffee illustration and representative maker artwork; business-specific photography permissions pending. Mobile, actual map rendering, current contact reconfirmation and supplier print fit/proof remain pending."
+    },
+    {
+      "town": "Elbert",
+      "status": "Initial research pass published; all 23 live routes and 7 assets byte-verified; visual QA pending",
+      "story": "elbert-community.html#mercantile-story",
+      "storySources": [
+        "https://www.elberttowncommittee.com/history",
+        "https://www.elbertwomansclub.com/about-3",
+        "https://www.elbertwomansclub.com/"
+      ],
+      "historySources": [
+        "https://www.elberttowncommittee.com/history",
+        "https://www.elbertwomansclub.com/about-3",
+        "https://www.elbertwomansclub.com/",
+        "https://sah-archipedia.org/essays/CO-01-0001-0021-0003",
+        "https://pubs.usgs.gov/of/1979/1276/report.pdf#page=19",
+        "https://commons.wikimedia.org/wiki/File:Elbert,_Colorado_welcome_sign.JPG"
+      ],
+      "newProfiles": [
+        "profile-elbert-bluetrane-heritage-farm.html",
+        "profile-elbert-elbert-library.html",
+        "profile-elbert-elbert-town-committee.html",
+        "profile-elbert-mary-welty-ranch-gallery.html",
+        "profile-elbert-wildstone-ranch.html"
+      ],
+      "retainedProfiles": [
+        "profile-a-cowgirls-heart-boutique-and-gallery.html",
+        "profile-dancing-jaguar-coffee.html",
+        "profile-elbert-anchored-woodcraft.html",
+        "profile-elbert-bella-vista-bison.html",
+        "profile-elbert-city-limit-antiques-and-reclaimed-materials.html",
+        "profile-elbert-latigo-trails-equestrian-center.html",
+        "profile-elbert-russell-gates-mercantile.html",
+        "profile-elbert-sacred-heart-church.html",
+        "profile-elbert-south-40-bar-and-grill.html",
+        "profile-elbert-st-mark-united-presbyterian-church.html",
+        "profile-elbert-the-naked-goat-cafe-soap-shop-general-store.html",
+        "profile-elbert-wild-plains-yaks.html"
+      ],
+      "eventDatesVerified": 0,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.elbertwomansclub.com/",
+        "https://pplibraries.org/03a-activities-calendar/",
+        "https://www.elberttowncommittee.com/"
+      ],
+      "officialCalendarVerified": "Elbert Woman’s Club, Town Committee and Pines & Plains Libraries official calendars",
+      "mug": "assets/town-mugs/elbert-mug.webp",
+      "artwork": "assets/town-mugs/elbert-cup-artwork-vivid.webp",
+      "followUp": "23 town routes and seven images returned HTTP 200 byte-identical to published source. Source checked for canonical routes, four masthead panes, map placement before footer, source links and timeline; explicit Elbert-specific masthead overrides persisted. Desktop browser disconnected before live visual QA; navigation and image crops, actual map rendering and mobile QA pending. 12 existing profiles updated at their original URLs, five new profiles. Bella Vista Bison current status unverified, marked confirmation needed; no visit recommended. Ten business-owned websites, one restaurant merchant ordering site, one artist biography, four institutional resources, one unconfirmed historical listing. No individual future event date confirmed; three official calendars linked. Five CC credited contextual photos, representative maker imagery and retained gallery photograph; business photo permissions and physical mug production/fit proof pending."
     }
   ],
   "updated": "2026-12-29"

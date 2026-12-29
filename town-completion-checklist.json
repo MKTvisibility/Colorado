@@ -13023,7 +13023,130 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; all 23 live routes and 7 assets byte-verified; visual QA pending",
+        "commit": "68e3901cc68a47046879bbaa0b4281535251dda2",
+        "newProfiles": 5,
+        "retainedProfiles": 12,
+        "events": 0,
+        "localEventsVerified": 0,
+        "desktopPagesChecked": 0,
+        "liveRoutesHTTP200": 23,
+        "newImageAssetsHTTP200": 7,
+        "remaining": "23 town routes and seven images returned HTTP 200 byte-identical to published source. Source checked for canonical routes, four masthead panes, map placement before footer, source links and timeline; explicit Elbert-specific masthead overrides persisted. Desktop browser disconnected before live visual QA; navigation and image crops, actual map rendering and mobile QA pending. 12 existing profiles updated at their original URLs, five new profiles. Bella Vista Bison current status unverified, marked confirmation needed; no visit recommended. Ten business-owned websites, one restaurant merchant ordering site, one artist biography, four institutional resources, one unconfirmed historical listing. No individual future event date confirmed; three official calendars linked. Five CC credited contextual photos, representative maker imagery and retained gallery photograph; business photo permissions and physical mug production/fit proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1860s",
+          "1882",
+          "1889",
+          "1906",
+          "1925",
+          "Late 1920s",
+          "1935",
+          "2023"
+        ],
+        "sources": [
+          "https://www.elberttowncommittee.com/history",
+          "https://www.elbertwomansclub.com/about-3",
+          "https://www.elbertwomansclub.com/",
+          "https://sah-archipedia.org/essays/CO-01-0001-0021-0003",
+          "https://pubs.usgs.gov/of/1979/1276/report.pdf#page=19",
+          "https://commons.wikimedia.org/wiki/File:Elbert,_Colorado_welcome_sign.JPG"
+        ],
+        "status": "Longmont-style history and timeline; full-width map above footer in source; live interaction and map rendering pending."
+      },
+      "mugEvidence": {
+        "status": "Original art and illustrative mockup published; production fit and proof pending.",
+        "artwork": "assets/town-mugs/elbert-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/elbert-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_9986936333d881919c50e7a89fbc9a71"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "elbert-community.html#mercantile-story",
+        "storySources": [
+          "https://www.elberttowncommittee.com/history",
+          "https://www.elbertwomansclub.com/about-3",
+          "https://www.elbertwomansclub.com/"
+        ],
+        "eventDatesVerified": 0,
+        "localEventsVerified": 0,
+        "officialCalendarVerified": "Elbert Woman’s Club, Town Committee and Pines & Plains Libraries official calendars",
+        "eventSources": [
+          "https://www.elbertwomansclub.com/",
+          "https://pplibraries.org/03a-activities-calendar/",
+          "https://www.elberttowncommittee.com/"
+        ],
+        "newProfiles": [
+          "profile-elbert-bluetrane-heritage-farm.html",
+          "profile-elbert-elbert-library.html",
+          "profile-elbert-elbert-town-committee.html",
+          "profile-elbert-mary-welty-ranch-gallery.html",
+          "profile-elbert-wildstone-ranch.html"
+        ],
+        "retainedProfiles": [
+          "profile-a-cowgirls-heart-boutique-and-gallery.html",
+          "profile-dancing-jaguar-coffee.html",
+          "profile-elbert-anchored-woodcraft.html",
+          "profile-elbert-bella-vista-bison.html",
+          "profile-elbert-city-limit-antiques-and-reclaimed-materials.html",
+          "profile-elbert-latigo-trails-equestrian-center.html",
+          "profile-elbert-russell-gates-mercantile.html",
+          "profile-elbert-sacred-heart-church.html",
+          "profile-elbert-south-40-bar-and-grill.html",
+          "profile-elbert-st-mark-united-presbyterian-church.html",
+          "profile-elbert-the-naked-goat-cafe-soap-shop-general-store.html",
+          "profile-elbert-wild-plains-yaks.html"
+        ],
+        "confirmationNeeded": [
+          "profile-elbert-bella-vista-bison.html"
+        ],
+        "businessOwnedWebsitesVerified": 10,
+        "publicBusinessEmails": 6,
+        "licensedPhotos": {
+          "town": [
+            "elbert-town.jpg",
+            "Elbert town",
+            "Jared Winkler",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Elbert,_CO.jpg"
+          ],
+          "welcome": [
+            "elbert-welcome.jpg",
+            "Elbert welcome sign",
+            "Jeffrey Beall",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Elbert,_Colorado_welcome_sign.JPG"
+          ],
+          "water": [
+            "elbert-water.jpg",
+            "Elbert water tower",
+            "Jeffrey Beall",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Water_tower_in_Elbert,_Colorado.JPG"
+          ],
+          "creek": [
+            "elbert-creek.jpg",
+            "Kiowa Creek",
+            "Jeffrey Beall",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Kiowa_Creek_(Colorado).JPG"
+          ],
+          "school": [
+            "elbert-school.jpg",
+            "Elbert School",
+            "Jeffrey Beall",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Elbert_School.JPG"
+          ]
+        }
+      }
     },
     {
       "town": "eldorado-springs",
