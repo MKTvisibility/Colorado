@@ -8242,7 +8242,60 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1870",
+          "1881",
+          "1882",
+          "1884",
+          "1890",
+          "1890s",
+          "1923",
+          "1938",
+          "1939",
+          "1956",
+          "1997",
+          "2011"
+        ],
+        "sources": [
+          "https://royalgorgeregion.com/wp-content/uploads/western-fremont-county-tour.pdf#page=5",
+          "https://jgsco.org/Early-Jewish-History-in-CO",
+          "https://kehilalinks.jewishgen.org/cotopaxi/",
+          "https://digitalcommons.du.edu/cjs_faculty/24/",
+          "https://history.denverlibrary.org/neighborhood-history-guide/west-colfax-neighborhood-history",
+          "https://fremontheritage.com/wp-content/uploads/2023/04/cemetariesonline.pdf#page=31",
+          "https://www.hmdb.org/m.asp?m=134127",
+          "https://cotopaxistore.com/",
+          "https://westfremonthistory.com/"
+        ],
+        "status": "Fresh desktop timeline and full-width map immediately above footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative mockup published; original native 300 DPI masters saved. Supplier wrap fit/physical proof pending.",
+        "artwork": "assets/town-mugs/cotopaxi-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/cotopaxi-mug.webp",
+        "printMasterLibrary": "libfile_42290da71efc8191830c808288b9a0c7",
+        "alternateArtwork": "assets/town-mugs/cotopaxi-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/cotopaxi-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_9ffe76a5a7b08191851f55859bba8ecb",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; fresh desktop QA passed; final QA pending",
+        "commit": "ae236e1f721b16111e13c91f56c6110309d79d56",
+        "newProfiles": 6,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 2,
+        "browserRoutesChecked": 12,
+        "desktopPagesChecked": 12,
+        "desktopHorizontalOverflow": false,
+        "remaining": "Fresh 12 live desktop routes checked (1348px); all correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and 53.64px single-row navigation verified; paired town cup mockup visually checked after lazy load. History map full width directly before footer, 2011 timeline button works; community figure floats right at 480px and prose max-width none; Arts directory filter returns one listing. Four independent businesses, two local resources, five public emails, two dated school games (confirm visitor access with district), two credited Wikimedia photos. Owner imagery permissions, physical mug proof/supplier wrap fit, mobile viewport and final external link audit pending."
+      }
     },
     {
       "town": "cowdrey",

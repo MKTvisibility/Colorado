@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Cotopaxi",
-  "completedResearchPasses": 77,
+  "next": "Cowdrey",
+  "completedResearchPasses": 78,
   "towns": [
     {
       "town": "Agate",
@@ -2956,6 +2956,47 @@
       "mug": "assets/town-mugs/cortez-mug.webp",
       "artwork": "assets/town-mugs/cortez-cup-artwork-vivid.webp",
       "followUp": "Fresh 21 live desktop routes checked (1348px); no horizontal overflow, completed broken images, incorrect canonicals or HTTPS offsite links missing new-tab targets. Masthead shadow, 53.64px single-row navigation, full-page home layout and paired mug art visually checked. History map full width directly before footer; 2022 timeline selection works. Community figure floats right at 480px and prose max-width none. Arts directory filter returns five listings. Eight independent businesses, four community resources, three retained park profiles, eight public emails, 11 dated local events and two credited Wikimedia photos. Owner imagery permissions, physical mug proof/supplier print fit, mobile viewport and final external link audit pending."
+    },
+    {
+      "town": "Cotopaxi",
+      "status": "Initial research pass published; 12 fresh live desktop routes checked",
+      "story": "cotopaxi-community.html#family-store-story",
+      "storySources": [
+        "https://cotopaxistore.com/"
+      ],
+      "historySources": [
+        "https://royalgorgeregion.com/wp-content/uploads/western-fremont-county-tour.pdf#page=5",
+        "https://jgsco.org/Early-Jewish-History-in-CO",
+        "https://kehilalinks.jewishgen.org/cotopaxi/",
+        "https://digitalcommons.du.edu/cjs_faculty/24/",
+        "https://history.denverlibrary.org/neighborhood-history-guide/west-colfax-neighborhood-history",
+        "https://fremontheritage.com/wp-content/uploads/2023/04/cemetariesonline.pdf#page=31",
+        "https://www.hmdb.org/m.asp?m=134127",
+        "https://cotopaxistore.com/",
+        "https://westfremonthistory.com/"
+      ],
+      "newProfiles": [
+        "profile-cotopaxi-cotopaxi-store.html",
+        "profile-cotopaxi-soz-bazaar.html",
+        "profile-cotopaxi-oswald-cattle-company.html",
+        "profile-cotopaxi-arkansas-river-tours.html",
+        "profile-cotopaxi-mullins-history-center.html",
+        "profile-cotopaxi-consolidated-schools.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://www.maxpreps.com/co/basketball/game/cotopaxi-vs-moffat/1-7-2027/?c=dc92db90-5791-4724-a0aa-05ea63391d9a",
+        "https://www.maxpreps.com/co/basketball/game/antonito-vs-cotopaxi/1-22-2027/?c=0a408850-e287-49dc-9430-536bb353d7b1",
+        "https://www.cotopaxire3.org/page/athletic-schedules",
+        "https://www.cotopaxire3.org/events",
+        "https://westfremonthistory.com/",
+        "https://www.sozbazaar.com/pages/events"
+      ],
+      "mug": "assets/town-mugs/cotopaxi-mug.webp",
+      "artwork": "assets/town-mugs/cotopaxi-cup-artwork-vivid.webp",
+      "followUp": "Fresh 12 live desktop routes checked (1348px); all correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and 53.64px single-row navigation verified; paired town cup mockup visually checked after lazy load. History map full width directly before footer, 2011 timeline button works; community figure floats right at 480px and prose max-width none; Arts directory filter returns one listing. Four independent businesses, two local resources, five public emails, two dated school games (confirm visitor access with district), two credited Wikimedia photos. Owner imagery permissions, physical mug proof/supplier wrap fit, mobile viewport and final external link audit pending."
     }
-  ]
+  ],
+  "updated": "2026-12-29"
 }
