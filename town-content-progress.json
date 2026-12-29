@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Crawford",
-  "completedResearchPasses": 79,
+  "next": "Creede",
+  "completedResearchPasses": 80,
   "towns": [
     {
       "town": "Agate",
@@ -3032,6 +3032,48 @@
       "mug": "assets/town-mugs/cowdrey-mug.webp",
       "artwork": "assets/town-mugs/cowdrey-cup-artwork-vivid.webp",
       "followUp": "Fresh 9 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and 53.64px single-row navigation verified, paired town cup mockup visually checked after lazy load. History map full width directly before footer, 2022 timeline control works; community figure floats right at 480px, prose max-width none; Travel & Outdoors filter returns three listings. One independent business north of town, two nearby public recreation places, two dated regional events explicitly labeled nearby; no dated events in Cowdrey itself or public business email confirmed. Three credited Wikimedia images. Owner imagery permissions, supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+    },
+    {
+      "town": "Crawford",
+      "status": "Initial research pass published; 15 fresh live desktop routes checked",
+      "story": "crawford-community.html#stone-house-story",
+      "storySources": [
+        "https://www.stonehouseinn.net/story-stone-house-inn.html",
+        "https://www.kvnf.org/community-calendar/event/crawford-christmas-festival-14-11-2026-14-26-11"
+      ],
+      "historySources": [
+        "https://deltacountyhistoricalsociety.wordpress.com/2012/07/26/newsletter-crawford-colorado/",
+        "https://spl.cde.state.co.us/artemis/umcserials/umc319internet/umc319v2n21987internet.pdf#page=65",
+        "https://www.usbr.gov/projects/index.php?id=446&lang=en",
+        "https://www.stonehouseinn.net/story-stone-house-inn.html",
+        "https://www.usbr.gov/uc/DocLibrary/Reports/HistoricDocumentation/20200124-AspenCanalDeltaCountyColorado-LevelIIHistoricResourceDocumentation-508-WCAO.pdf#page=12",
+        "https://cpw.state.co.us/state-parks/crawford-state-park",
+        "https://www.crawfordpioneerdays.com/",
+        "https://www.kvnf.org/community-calendar/event/crawford-christmas-festival-14-11-2026-14-26-11",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=77",
+        "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111924internet.pdf#page=188"
+      ],
+      "newProfiles": [
+        "profile-crawford-martin-gerdin-glass.html",
+        "profile-crawford-north-rim-glass.html",
+        "profile-crawford-lucky-horseshoe.html",
+        "profile-crawford-sunshine-beef.html",
+        "profile-crawford-wrich-ranches.html",
+        "profile-crawford-stone-house-inn.html",
+        "profile-crawford-crawford-library.html",
+        "profile-crawford-crawford-state-park.html",
+        "profile-crawford-needle-rock.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://www.deltalibraries.org/event/crawford-storytime-286",
+        "https://www.deltalibraries.org/hours-locations/crawford",
+        "https://www.crawfordpioneerdays.com/"
+      ],
+      "mug": "assets/town-mugs/crawford-mug.webp",
+      "artwork": "assets/town-mugs/crawford-cup-artwork-vivid.webp",
+      "followUp": "Fresh 15 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns two listings. Six independent businesses and three public places, six sourced public emails; two local event listings (Pioneer Days confirmed dates, Library storytime confirm holiday schedule). Three credited Wikimedia images; business imagery authorization pending. North Rim Glass and Wrich Ranches direct website rechecks pending due verification interstitials. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
     }
   ],
   "updated": "2026-12-29"

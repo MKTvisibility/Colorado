@@ -8413,7 +8413,65 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1881",
+          "1882",
+          "1883",
+          "1899",
+          "1907",
+          "1910–11",
+          "1924",
+          "1948",
+          "1950",
+          "1962",
+          "1963",
+          "1965",
+          "1978",
+          "1982",
+          "2000",
+          "2026"
+        ],
+        "sources": [
+          "https://deltacountyhistoricalsociety.wordpress.com/2012/07/26/newsletter-crawford-colorado/",
+          "https://spl.cde.state.co.us/artemis/umcserials/umc319internet/umc319v2n21987internet.pdf#page=65",
+          "https://www.usbr.gov/projects/index.php?id=446&lang=en",
+          "https://www.stonehouseinn.net/story-stone-house-inn.html",
+          "https://www.usbr.gov/uc/DocLibrary/Reports/HistoricDocumentation/20200124-AspenCanalDeltaCountyColorado-LevelIIHistoricResourceDocumentation-508-WCAO.pdf#page=12",
+          "https://cpw.state.co.us/state-parks/crawford-state-park",
+          "https://www.crawfordpioneerdays.com/",
+          "https://www.kvnf.org/community-calendar/event/crawford-christmas-festival-14-11-2026-14-26-11",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=77",
+          "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111924internet.pdf#page=188"
+        ],
+        "status": "Fresh desktop timeline and full-width map immediately above footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative mockup published; original native 300 DPI masters saved. Supplier wrap fit/physical proof pending.",
+        "artwork": "assets/town-mugs/crawford-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/crawford-mug.webp",
+        "printMasterLibrary": "libfile_4c49411ba8c08191b62022bd7ca66fa8",
+        "alternateArtwork": "assets/town-mugs/crawford-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/crawford-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_bab9ed13220c8191a5e23f3da3428945",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; fresh desktop QA passed; final QA pending",
+        "commit": "b980168aec8061c1ddf6aed16141fb3288f41872",
+        "newProfiles": 9,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 2,
+        "browserRoutesChecked": 15,
+        "desktopPagesChecked": 15,
+        "desktopHorizontalOverflow": false,
+        "remaining": "Fresh 15 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns two listings. Six independent businesses and three public places, six sourced public emails; two local event listings (Pioneer Days confirmed dates, Library storytime confirm holiday schedule). Three credited Wikimedia images; business imagery authorization pending. North Rim Glass and Wrich Ranches direct website rechecks pending due verification interstitials. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+      }
     },
     {
       "town": "creede",
