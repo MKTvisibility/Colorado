@@ -315,6 +315,14 @@ def transform(source,path,site,town_ids):
     scan=Scan(source);nodes=scan.nodes
     header=first(nodes,lambda n:n.tag=='header' and bool(n.classes & HEADER) and n.end)
     masts=[n for n in nodes if n.tag in {'section','div'} and n.classes & MASTS and n.end]
+    # Approved branded profile: its custom concert hero replaces the generic banner.
+    if site=='colorado' and path.as_posix()=='profile-skunk-draggin.html' and any('skunk-concert-hero' in n.classes for n in nodes):
+        outer=[n for n in masts if not any(o.start<n.start<o.end for o in masts)]
+        for n in reversed(outer):
+            source=source[:n.start]+source[n.end:]
+        source=re.sub(r'(<body\\b[^>]*)(>)',lambda m:m[0] if 'data-lc-custom-masthead=' in m[1] else m[1]+' data-lc-custom-masthead="true"'+m[2],source,count=1,flags=re.I)
+        source=re.sub(r'<link\\b[^>]*data-lc-theme-css=["\']true["\'][^>]*>','',source,flags=re.I)
+        return source,{'status':'approved-custom-masthead','theme':'custom-concert'}
     # Only standard community navigation is modified. Custom-branded partner
     # microsites and ordinary redirect/error documents are not community pages.
     if not header and not masts:return source,{'status':'non-community-template'}
@@ -369,7 +377,7 @@ def main():
         try:
             source=p.read_text(encoding='utf8')
             updated,item=transform(source,path,args.site,town_ids)
-            if item['status']=='verified-static' and updated!=source:
+            if item['status'] in {'verified-static','approved-custom-masthead'} and updated!=source:
                 p.write_text(updated,encoding='utf8');changed+=1
             if item['status']=='needs-review': errors.append(str(path)+': '+item.get('reason',''))
         except Exception as e:
