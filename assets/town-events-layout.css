@@ -37,3 +37,12 @@ main.lc-events-layout .lc-history-grid>.lc-history-card p{font-size:.94rem;line-
 main.lc-events-layout .lc-history-grid>.lc-history-card a{font-size:.9rem;font-weight:700;margin-top:auto;display:inline-block}
 @media(max-width:900px){main.lc-events-layout .lc-history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){main.lc-events-layout .lc-history-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* Each visual in this locally hosted atlas is a separate, clearly labeled event-theme photograph. */
+main.lc-events-layout .lc-event-picture.lc-event-atlas{aspect-ratio:16/10;position:relative;overflow:hidden;background:#eef3f3}
+main.lc-events-layout .lc-event-picture.lc-event-atlas>.lc-event-image{position:absolute;top:var(--lc-atlas-y);left:var(--lc-atlas-x);width:400%!important;height:400%!important;max-width:none!important;max-height:none!important;aspect-ratio:auto;object-fit:fill!important;border-radius:0;margin:0;display:block}
+main.lc-events-layout .lc-event-picture.lc-event-atlas>.lc-event-image-note{z-index:1}
+main.lc-events-layout .lc-history-grid{grid-template-columns:repeat(var(--lc-resource-cols,4),minmax(0,1fr))}
+@media(max-width:900px){main.lc-events-layout .lc-history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){main.lc-events-layout .lc-history-grid{grid-template-columns:minmax(0,1fr)}}
+main.lc-events-layout .lc-history-grid:has(>.lc-history-card:only-child){grid-template-columns:minmax(0,1fr)}
