@@ -7971,10 +7971,10 @@
           "https://www.coloradojudicial.gov/courts/trial-courts/conejos-county?language=en",
           "https://www.cpr.org/2026/07/12/adobe-labyrinth-conejos-san-luis-valley/"
         ],
-        "status": "Committed; public deployment and desktop/mobile interaction verification pending."
+        "status": "Live desktop timeline interaction verified, 1348px Google map directly before footer; mobile pending."
       },
       "mugEvidence": {
-        "status": "Original classic and vivid artwork preserved, exact-pixel 300 DPI PNG masters saved, matching illustrative WebP mockups committed; live verification and supplier wrap fit pending.",
+        "status": "Matching illustrative mockups now live; original 300 DPI masters saved. Supplier wrap fit and physical proof pending.",
         "artwork": "assets/town-mugs/conejos-cup-artwork-vivid.webp",
         "mockup": "assets/town-mugs/conejos-mug.webp",
         "printMasterLibrary": "libfile_cbd3d2641fac8191b5e66bdc2ea15a3d",
@@ -7985,13 +7985,16 @@
         "dpi": 300
       },
       "partialDeployment": {
-        "status": "Committed, public deployment still pending",
+        "status": "Initial researched pass published; desktop browser QA passed; final QA pending",
         "commit": "9918c7e06b6e2fd4ea6e2daa5b4ad29aabc8909d",
         "newProfiles": 4,
         "events": 3,
         "localEventsVerified": 0,
-        "browserRoutesChecked": 0,
-        "remaining": "Live canonical routes, desktop/mobile QA, map/timeline interaction, image crops, independent local businesses, supplier fit. Four village civic/heritage profiles; four separately labeled existing Antonito-area businesses, three nearby organizer-listed events; no current dates confirmed within Conejos itself."
+        "browserRoutesChecked": 10,
+        "remaining": "Mobile viewport and image crops, full external link audit, owner approvals and supplier fit pending. All 10 live pages at 1348px with no overflow, 53.64px nav, canonical URLs, zero missing completed image loads and zero HTTPS offsite links without new-tab targets. History map 1348px directly above footer and 2025 timeline selection worked; community image floats right at 480px and prose max-width none. Three nearby Antonito events; no local dated events verified. Four local civic/heritage and four existing nearby businesses separately labeled. Two credited Wikimedia photographs. No business hours.",
+        "desktopPagesChecked": 10,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Travel & Outdoors: 2 listings"
       }
     },
     {

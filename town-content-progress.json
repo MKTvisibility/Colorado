@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "order": "Alphabetical by town",
-  "next": "Conejos",
-  "completedResearchPasses": 73,
+  "next": "Conifer",
+  "completedResearchPasses": 74,
   "towns": [
     {
       "town": "Agate",
@@ -2790,20 +2790,42 @@
       ],
       "published": "3792d8af6d898d33249631330f3dbd486d1da63c",
       "followUp": "All 20 live town/profile routes checked at 1348px desktop, no horizontal overflow, 53.64px single-line navigation, masthead shadow, correct canonical links and no completed failed image loads. Community story and refuge profile float image right; profile prose uncapped. History 2007 selected and 1348px Google map immediately above footer; Arts & Culture filter returns three makers. Eight independent business listings, two distinct nonprofit café locations and four civic/visitor resources; 11 publicly listed contact emails. No hours published; no unlicensed logos/photos, two credited USFWS public-domain images. Five organizer-listed future events (one civic meeting and four February library events) with official links; January library closure noted. Original classic and vivid artwork preserved, exact-pixel 300 DPI copies saved and matching illustrative mockups published. Mobile live viewport, owner confirmations/image permissions, full external link audit, image crops and physical supplier proof pending."
+    },
+    {
+      "town": "Conejos",
+      "status": "Initial research pass published; ten live routes desktop checked",
+      "story": "conejos-community.html#adobe-sanctuary-story",
+      "storySources": [
+        "https://www.ologp.com/about-us.html",
+        "https://www.ologp.com/contact-us.html",
+        "https://labyrinthlocator.org/labyrinth/santuario-de-los-pobladores/",
+        "https://www.cpr.org/2026/07/12/adobe-labyrinth-conejos-san-luis-valley/"
+      ],
+      "historySources": [
+        "https://pubs.usgs.gov/imap/2745/report.pdf#page=24",
+        "https://sah-archipedia.org/buildings/CO-01-CN13",
+        "https://sangreheritage.org/conejos-county/",
+        "https://sah-archipedia.org/buildings/CO-01-CN01",
+        "https://www.coloradopreservation.org/endangered-place/lafayette-head-home-ute-indian-agency/",
+        "https://www.ologp.com/about-us.html",
+        "https://www.coloradojudicial.gov/courts/trial-courts/conejos-county?language=en",
+        "https://www.cpr.org/2026/07/12/adobe-labyrinth-conejos-san-luis-valley/"
+      ],
+      "newProfiles": [
+        "profile-conejos-our-lady-of-guadalupe.html",
+        "profile-conejos-santuario-de-los-pobladores.html",
+        "profile-conejos-lafayette-head-home.html",
+        "profile-conejos-county-motor-vehicle-office.html"
+      ],
+      "eventDatesVerified": 3,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.cactushillfarm.com/event-details/fiber-circle-2026-11-14-13-00",
+        "https://www.cactushillfarm.com/"
+      ],
+      "mug": "assets/town-mugs/conejos-mug.webp",
+      "artwork": "assets/town-mugs/conejos-cup-artwork-vivid.webp",
+      "followUp": "Mobile viewport and image crops, full external link audit, owner approvals and supplier fit pending. All 10 live pages at 1348px with no overflow, 53.64px nav, canonical URLs, zero missing completed image loads and zero HTTPS offsite links without new-tab targets. History map 1348px directly above footer and 2025 timeline selection worked; community image floats right at 480px and prose max-width none. Three nearby Antonito events; no local dated events verified. Four local civic/heritage and four existing nearby businesses separately labeled. Two credited Wikimedia photographs. No business hours."
     }
-  ],
-  "pendingBatch": {
-    "town": "Conejos",
-    "commit": "9918c7e06b6e2fd4ea6e2daa5b4ad29aabc8909d",
-    "status": "Committed; public deployment and live QA pending",
-    "story": "conejos-community.html#adobe-sanctuary-story",
-    "newProfiles": [
-      "profile-conejos-our-lady-of-guadalupe.html",
-      "profile-conejos-santuario-de-los-pobladores.html",
-      "profile-conejos-lafayette-head-home.html",
-      "profile-conejos-county-motor-vehicle-office.html"
-    ],
-    "eventDatesVerified": 3,
-    "localEventsVerified": 0
-  }
+  ]
 }
