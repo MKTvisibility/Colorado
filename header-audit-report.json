@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3619,
+  "scanned": 3620,
   "status_counts": {
-    "verified-static": 3427,
+    "verified-static": 3428,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -13,7 +13,7 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 114,
+    "farm": 115,
     "community": 1182,
     "events": 775,
     "history": 501,
@@ -9468,6 +9468,11 @@
       "status": "verified-static",
       "theme": "community",
       "classification": "town-home"
+    },
+    "previews/4-eagle-ranch-7f32c9b6d4.html": {
+      "status": "verified-static",
+      "theme": "farm",
+      "classification": "profile-name"
     },
     "pritchett-community.html": {
       "status": "verified-static",
