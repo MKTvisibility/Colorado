@@ -1,4 +1,4 @@
-/* Shared editorial town-home pattern, based on Loving Longmont. Opt in with .town-editorial. */
+/* Canonical Loving Colorado town-home layout: Loving Durango (2026-12-29). Opt in with .town-editorial. */
 .town-editorial .mkt-network-community-mast{box-shadow:0 8px 15px #062f521b;position:relative;z-index:1}
 .te-home{width:min(1160px,82%);margin:0 auto;padding:clamp(30px,4vw,52px) 0 45px;color:#092d43;box-sizing:border-box;font-family:Arial,sans-serif;overflow:visible}
 .te-home *{box-sizing:border-box}
@@ -82,7 +82,7 @@
 @media(max-width:650px){.te-cove{box-shadow:none;clip-path:none}.te-cove-inner{width:90%}}
 
 
-/* Shared Loving Longmont editorial pattern for all town homepages. */
+/* Consistent missing-media fallbacks for the Durango editorial layout. */
 .te-home .te-spotlight-text{background:linear-gradient(140deg,#0d5163,#092d43 68%);min-height:235px}
 .te-spotlight-text:after{background:none}
 .te-spotlight-text .te-spotlight-copy{position:absolute;top:auto;bottom:0;padding:clamp(20px,3vw,34px)}
@@ -128,3 +128,43 @@
 @media(min-width:641px) and (max-width:1049px){.town-editorial .nav{gap:0}.town-editorial .nav>a,.town-editorial .te-folder-drop summary{padding:10px 6px;font-size:12px}}
 @media(max-width:900px){.town-editorial .footer-links,.town-editorial .footer .partners{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.town-editorial .te-folder-panel{position:static;box-shadow:none}.town-editorial .te-folder-drop summary{padding:12px 15px}.town-editorial .footer-links,.town-editorial .footer .partners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Durango town homepage standard — photo-first, identical section flow across town homepages.
+   Keep local content and source credits; never substitute unrelated photography for missing media. */
+.te-home .te-intro{grid-template-columns:minmax(0,1fr) minmax(0,1.13fr);align-items:center;gap:clamp(25px,5vw,64px)}
+.te-home .te-intro>div,.te-home .te-intro>section{min-width:0}
+.te-home .te-spotlight:not(.te-spotlight-text){aspect-ratio:1.78;min-height:0!important}
+.te-home .te-spotlight>img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:cover;display:block}
+.te-home .te-spotlight-text{min-height:235px;aspect-ratio:1.78}
+.te-home .te-story-events{position:relative;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);align-items:start}
+.te-home .te-story-events>.te-story,.te-home .te-story-events>.te-events{min-width:0}
+.te-home .te-story-events>.te-anchor{position:absolute;left:0;top:0;width:0;height:0}
+.te-home .te-story img,.te-home .te-story .ce-story-image img,.te-home .te-story .ce-photo-wrap img{display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1.84;object-fit:cover;margin:0 0 9px;border-radius:2px}
+.te-home .te-story .ce-story-image,.te-home .te-story>figure{margin:0 0 9px;float:none;width:100%}
+.te-home .te-story .ce-story-image>a{display:block}
+.te-home .te-story-copy p{width:100%;max-width:none}
+.te-home .te-story-text{min-height:0}
+.te-home .te-photo-credit,.te-home .te-story figcaption{font:400 11px/1.45 Arial,sans-serif;color:#516b75;margin:5px 0 9px;overflow-wrap:anywhere}
+.te-home .te-photo-credit a,.te-home .te-story figcaption a{color:#006975;text-decoration:underline}
+.te-home .te-shop{grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);align-items:stretch;border-radius:4px}
+.te-home .te-shop>a:not(.te-shop-empty){position:relative;display:block;min-width:0;min-height:0;aspect-ratio:1.5;overflow:hidden;background:#f5f9fa}
+.te-home .te-shop>a:not(.te-shop-empty)>img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;margin:0;border-radius:0}
+.te-home .te-shop>div{align-self:center;min-width:0}
+.te-home .te-maker-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}
+.te-home .te-maker:has(>img){background:transparent!important;border:0!important;padding:0!important;border-radius:0!important;min-height:0!important}
+.te-home .te-maker img{display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1.6;object-fit:cover;object-position:center;margin:0 0 12px;border-radius:2px}
+.te-home .te-maker:not(:has(img)){background:#eef7f7!important;border:0!important;border-top:3px solid #009bb4!important;padding:14px!important;border-radius:3px!important;min-height:0!important}
+.te-home .te-maker .te-card-text-media{display:block;aspect-ratio:auto;min-height:0;padding:0;margin:0 0 8px;text-align:left;background:transparent;font:700 11px/1.4 Arial,sans-serif;color:#006975}
+.te-home .te-maker .te-card-text-media span{overflow-wrap:anywhere}
+.te-home .ce-photo-sources{font-size:12px;line-height:1.45;color:#516b75;margin:12px 0 0}
+.te-home .ce-photo-sources summary{cursor:pointer;font-weight:600;color:#006975}
+.te-home .ce-photo-sources a{text-decoration:underline}
+@media(max-width:900px){.te-home .te-maker-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+  .te-home .te-intro,.te-home .te-story-events,.te-home .te-shop{grid-template-columns:minmax(0,1fr);gap:20px}
+  .te-home .te-shop{gap:0}
+  .te-home .te-spotlight:not(.te-spotlight-text){aspect-ratio:1.5;min-height:220px!important}
+  .te-home .te-spotlight-text{aspect-ratio:1.5;min-height:220px}
+  .te-home .te-shop>a:not(.te-shop-empty){height:auto;aspect-ratio:1.5}
+}
+@media(max-width:420px){.te-home .te-maker-grid{grid-template-columns:minmax(0,1fr)}}
