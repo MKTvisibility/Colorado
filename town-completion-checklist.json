@@ -10608,14 +10608,14 @@
         "things-to-do": true,
         "history": true,
         "events": true,
-        "community": false
+        "community": true
       },
       "checks": {},
       "status": "pending",
       "eventResearchPartial": {
         "date": "2026-12-29",
         "commit": "eb3311b965ffabfeed4032d89563892d2fb82c3a",
-        "status": "Ten current events verified against organizer pages; homepage and events source changes committed and read back exactly. Live deployment and visual review pending because executor disconnected and public web retrieval returned inaccessible.",
+        "status": "Dated events incorporated into published Denver initial research pass; final QA pending.",
         "events": [
           {
             "title": "Open Craft Night",
@@ -10670,6 +10670,74 @@
         ],
         "storySource": "https://www.culturachocolate.com/our-story.html",
         "remaining": "Complete new community page, history, shared styling/navigation, mug, profile and directory verification; update Ground Control after deployment; do not count this as a completed initial research pass."
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; four live desktop pages inspected; final QA pending",
+        "commit": "bd1e8f9f3e7b9aa3a439a16f5963f151a6e7198d",
+        "newProfiles": 0,
+        "retainedProfiles": 40,
+        "events": 10,
+        "localEventsVerified": 10,
+        "desktopPagesChecked": 4,
+        "desktopHorizontalOverflow": false,
+        "remaining": "58 active HTML routes updated, 40 retained profiles, no new duplicates. 33/40 official websites returned HTTP 200 (one password wall), 24 existing emails matched checked pages; seven access errors require follow-up, not closure claims. Five licensed or public-domain place images credited; existing business photos retained pending authorization, missing business photo placeholders remain. Live desktop homepage, community, history and directory inspected at 1333px content width; navigation fits, text wraps, full-width Google Map rendered immediately above footer. Source asset checks 56/56 HTTP 200. Actual mobile, all live route renderings, physical print fit/proof and final audit pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          1858,
+          1860,
+          1870,
+          1881,
+          1889,
+          1910,
+          1914,
+          1956,
+          1970,
+          2014
+        ],
+        "sources": [
+          "https://www.nps.gov/articles/federal-courthouses-and-post-offices-symbols-of-pride-and-permanence-in-american-communities-teaching-with-historic-places.htm",
+          "https://www.achp.gov/preserve-america/community/denver-colorado",
+          "https://www.denverlibrary.org/content/dpl-history",
+          "https://history.denverlibrary.org/building/union-station",
+          "https://www.denverunionstation.com/about/our-history/",
+          "https://history.denverlibrary.org/news/what-happened-denvers-chinatown-and-its-residents"
+        ],
+        "status": "Live desktop history page and full-width Google Map above footer visually confirmed."
+      },
+      "mugEvidence": {
+        "status": "Original vivid art and matching illustrative single mug, by request; supplier fit and physical proof pending.",
+        "artwork": "assets/town-mugs/denver-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/denver-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_fac5bf53e7cc8191a118c53c5a7d6263"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "denver/community.html",
+        "storySources": [
+          "https://www.culturachocolate.com/our-story.html"
+        ],
+        "eventDatesVerified": 10,
+        "localEventsVerified": 10,
+        "eventSources": [
+          "https://www.thelambshoppe.com/c/upcoming-classes.php",
+          "https://asld.org/events",
+          "https://asld.org/events",
+          "https://elitchgardens.com/elitch-holidays/",
+          "https://www.botanicgardens.org/events/public-events/blossoms-light",
+          "https://nationalwestern.com/special-events/",
+          "https://rebelbreadco.com/cafe",
+          "https://nationalwestern.com/schedule/",
+          "https://westsidebooks.com/event/2027-01-12/curios-bookclub-meeting",
+          "https://www.mattymiller.com/products/beaded-glasses-chain-workshop-2027-01-17"
+        ],
+        "retainedProfiles": 40,
+        "officialWebsitesHTTP200": 33,
+        "publicEmailMatched": 24
       }
     },
     {
