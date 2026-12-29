@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Dumont",
-  "completedResearchPasses": 101,
+  "next": "Durango",
+  "completedResearchPasses": 102,
   "towns": [
     {
       "town": "Agate",
@@ -3953,6 +3953,45 @@
       "mug": "assets/town-mugs/drake-mug.webp",
       "artwork": "assets/town-mugs/drake-cup-artwork-vivid.webp",
       "followUp": "All 15 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Four independent businesses and five public/organization resources; four secure official business sites and four public business emails verified. No dated future town event confirmed; official recurring information linked without invented dates. Six credited licensed place photos; text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks, all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
+    },
+    {
+      "town": "Dumont",
+      "status": "Initial research pass published; fourteen live desktop pages inspected; final QA pending",
+      "story": "dumont-community.html#school-story",
+      "storySources": [
+        "https://npgallery.nps.gov/GetAsset/e8e4de44-bc0b-440c-bdbd-97d65237a063",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/96000201",
+        "https://forum.clearcreekcounty.us/a-planning-project-for-dumont-lawson-downieville"
+      ],
+      "historySources": [
+        "https://npgallery.nps.gov/GetAsset/e8e4de44-bc0b-440c-bdbd-97d65237a063",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/09000250",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/96000201",
+        "https://forum.clearcreekcounty.us/a-planning-project-for-dumont-lawson-downieville",
+        "https://digital.denverlibrary.org/nodes/view/1415209",
+        "https://visitclearcreek.com/towns/dumont-colorado/"
+      ],
+      "newProfiles": [
+        "profile-dumont-atv-tours-colorado.html",
+        "profile-dumont-blind-burro-coffee.html",
+        "profile-dumont-bonsai-creations-colorado.html",
+        "profile-dumont-downstream-adventures.html",
+        "profile-dumont-idaho-springs-rafting-company.html",
+        "profile-dumont-mill-city-house.html",
+        "profile-dumont-school.html",
+        "profile-dumont-upper-dumont-open-space.html"
+      ],
+      "retainedProfiles": 0,
+      "eventDatesVerified": 3,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://cccld.org/event/ispl-new-years-craft-countdown-2/",
+        "https://cccld.org/event/ispl-snow-white-storytime/",
+        "https://cccld.org/event/ispl-book-group-18/2027-01-11/"
+      ],
+      "mug": "assets/town-mugs/dumont-mug.webp",
+      "artwork": "assets/town-mugs/dumont-cup-artwork-vivid.webp",
+      "followUp": "All 14 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Fourteen live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Five independent businesses and three public resources; five secure business-owned websites and three public business emails verified. Three dated upcoming Idaho Springs library events are explicitly labeled nearby; no dated Dumont event confirmed. Six credited licensed photos (one bonsai example); text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks (local Chromium executable missing), all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
     }
   ],
   "updated": "2026-12-29"

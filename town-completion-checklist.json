@@ -11646,7 +11646,137 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; fourteen live desktop pages inspected; final QA pending",
+        "commit": "52ec317e43dc5b82b00a87b071443fa96f8a0223",
+        "newProfiles": 8,
+        "retainedProfiles": 0,
+        "events": 3,
+        "localEventsVerified": 0,
+        "desktopPagesChecked": 14,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 14,
+        "newImageAssetsHTTP200": 8,
+        "remaining": "All 14 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Fourteen live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Five independent businesses and three public resources; five secure business-owned websites and three public business emails verified. Three dated upcoming Idaho Springs library events are explicitly labeled nearby; no dated Dumont event confirmed. Six credited licensed photos (one bonsai example); text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks (local Chromium executable missing), all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1859–1860",
+          "1868",
+          "1877",
+          "1880",
+          "1909",
+          "1959",
+          "1996",
+          "2009",
+          "2024"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/GetAsset/e8e4de44-bc0b-440c-bdbd-97d65237a063",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/09000250",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/96000201",
+          "https://forum.clearcreekcounty.us/a-planning-project-for-dumont-lawson-downieville",
+          "https://digital.denverlibrary.org/nodes/view/1415209",
+          "https://visitclearcreek.com/towns/dumont-colorado/"
+        ],
+        "status": "Desktop history structure and full-width Google Map embed directly above footer inspected; map rendering pending."
+      },
+      "mugEvidence": {
+        "status": "Original art and matching illustrative mug by request; actual supplier fit and physical print proof pending.",
+        "artwork": "assets/town-mugs/dumont-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/dumont-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_27cddb4210188191b6e7c418ad8db465"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "dumont-community.html#school-story",
+        "storySources": [
+          "https://npgallery.nps.gov/GetAsset/e8e4de44-bc0b-440c-bdbd-97d65237a063",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/96000201",
+          "https://forum.clearcreekcounty.us/a-planning-project-for-dumont-lawson-downieville"
+        ],
+        "eventDatesVerified": 3,
+        "localEventsVerified": 0,
+        "eventSources": [
+          "https://cccld.org/event/ispl-new-years-craft-countdown-2/",
+          "https://cccld.org/event/ispl-snow-white-storytime/",
+          "https://cccld.org/event/ispl-book-group-18/2027-01-11/"
+        ],
+        "newProfiles": [
+          "profile-dumont-atv-tours-colorado.html",
+          "profile-dumont-blind-burro-coffee.html",
+          "profile-dumont-bonsai-creations-colorado.html",
+          "profile-dumont-downstream-adventures.html",
+          "profile-dumont-idaho-springs-rafting-company.html",
+          "profile-dumont-mill-city-house.html",
+          "profile-dumont-school.html",
+          "profile-dumont-upper-dumont-open-space.html"
+        ],
+        "retainedProfiles": 0,
+        "businessOwnedWebsitesVerified": 5,
+        "publicBusinessEmails": 3,
+        "licensedPhotos": {
+          "peak": [
+            "dumont-town.jpg",
+            "Dumont and forested Clear Creek valley from Interstate 70",
+            "Dumont · 2014",
+            "Jeffrey Beall, 2014",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Dumont,_Colorado.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "river": [
+            "dumont-bonsai.jpg",
+            "An example of a cultivated indoor bonsai tree",
+            "Bonsai example · not the shop’s inventory",
+            "GalacticCuriosity, 2019",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Indoor_bonsai_tree.jpg",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "archive": [
+            "dumont-school.jpg",
+            "Historic brick schoolhouse at Dumont with green roof and bell tower",
+            "Dumont School · 2014",
+            "Jeffrey Beall, 2014",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Dumont_School.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "entrance": [
+            "dumont-house.jpg",
+            "Mill City House exterior with inset front view",
+            "Mill City House · 2014",
+            "Jeffrey Beall, 2014",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Mill_City_House.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "flood": [
+            "dumont-highway.jpg",
+            "Interstate 70 passing near Dumont exit 234",
+            "Dumont highway corridor · 2012",
+            "Bidgee, 2012",
+            "CC BY-SA 3.0 AU",
+            "https://commons.wikimedia.org/wiki/File:I-70_West_near_exit_234_in_Dumont,_CO_(1).jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/au/"
+          ],
+          "canyon": [
+            "dumont-lake.jpg",
+            "Forested mountain terrain photographed in the Dumont area",
+            "Regional landscape · 2011",
+            "Jacob Montgomery, 2011",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Bill_Moore_Lake_-_panoramio.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ]
+        }
+      }
     },
     {
       "town": "durango",
