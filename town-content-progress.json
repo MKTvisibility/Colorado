@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Dove Creek",
-  "completedResearchPasses": 99,
+  "next": "Drake",
+  "completedResearchPasses": 100,
   "towns": [
     {
       "town": "Agate",
@@ -3877,6 +3877,43 @@
       "mug": "assets/town-mugs/dolores-mug.webp",
       "artwork": "assets/town-mugs/dolores-cup-artwork-vivid.webp",
       "followUp": "All 18 town routes and seven new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map full-width immediately above footer. Masthead crop and spotlight imagery refined and visually checked; same-town anchors and external target policy checked. Seven independent businesses and five public/organization resources, all seven business-owned HTTPS websites loaded (six via HTTP 200 and OddCat via live browser; initial automated access returned 406); public business email found for all seven. Three dated events from library and public radio calendars. Five credited licensed/no-known-restrictions place and archive photos; text-only maker cards and labeled regional view because business-specific image permissions not confirmed. Actual mobile viewport checks, individual profile visual audit, business image permissions, supplier print-template fit and proof pending."
+    },
+    {
+      "town": "Dove Creek",
+      "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+      "story": "dove-creek-community.html#adobe-story",
+      "storySources": [
+        "https://www.anasazibeans.com/",
+        "https://sjrnews.com/food-adventures-comfort-cook/adobe-milling-beans-and-more"
+      ],
+      "historySources": [
+        "https://www.historycolorado.org/taxonomy/term/629",
+        "https://www.region9edd.org/uploads/Dolores_2021_CEDS.pdf#page=13",
+        "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111919internet.pdf#page=79",
+        "https://www.anasazibeans.com/",
+        "https://www.dovecreekinn.com/",
+        "https://www.nps.gov/olsp/index.htm"
+      ],
+      "newProfiles": [
+        "profile-dove-creek-adobe-milling.html",
+        "profile-dove-creek-carhart-customs.html",
+        "profile-dove-creek-carhart-feed-seed.html",
+        "profile-dove-creek-dolores-county-library.html",
+        "profile-dove-creek-dolores-river-overlook.html",
+        "profile-dove-creek-inn.html",
+        "profile-dove-creek-mountain-sheep-point.html",
+        "profile-dove-creek-rock.html"
+      ],
+      "retainedProfiles": 0,
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://sites.google.com/dc2j.org/dolores-county-library/library",
+        "https://www.ourayschool.org/apps/events/2027/1/?id=2"
+      ],
+      "mug": "assets/town-mugs/dove-creek-mug.webp",
+      "artwork": "assets/town-mugs/dove-creek-cup-artwork-vivid.webp",
+      "followUp": "All 14 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Responsive card grid and historic photo containment added after initial visual inspection. Four independent businesses and four public/organization resources; four secure official storefronts verified (one public business email; two additional organization emails). Two dated future events sourced from library and school calendars. Six credited licensed place photos; text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks, all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
     }
   ],
   "updated": "2026-12-29"

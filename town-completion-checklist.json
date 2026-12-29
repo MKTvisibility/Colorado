@@ -11348,7 +11348,134 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+        "commit": "c149f13d7772e4753d7566250001d54605eb9d1e",
+        "newProfiles": 8,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 2,
+        "desktopPagesChecked": 7,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 14,
+        "newImageAssetsHTTP200": 8,
+        "remaining": "All 14 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Responsive card grid and historic photo containment added after initial visual inspection. Four independent businesses and four public/organization resources; four secure official storefronts verified (one public business email; two additional organization emails). Two dated future events sourced from library and school calendars. Six credited licensed place photos; text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks, all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "11th–13th centuries",
+          "1776",
+          "1870s",
+          "1914",
+          "1919",
+          "1946",
+          "1983",
+          "2024"
+        ],
+        "sources": [
+          "https://www.historycolorado.org/taxonomy/term/629",
+          "https://www.region9edd.org/uploads/Dolores_2021_CEDS.pdf#page=13",
+          "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111919internet.pdf#page=79",
+          "https://www.anasazibeans.com/",
+          "https://www.dovecreekinn.com/",
+          "https://www.nps.gov/olsp/index.htm"
+        ],
+        "status": "Desktop history structure and full-width Google Map embed directly above footer inspected; map rendering pending."
+      },
+      "mugEvidence": {
+        "status": "Original art and matching illustrative mug by request; actual supplier fit and physical print proof pending.",
+        "artwork": "assets/town-mugs/dove-creek-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/dove-creek-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_2b5e866a42048191812109eab2a8a588"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "dove-creek-community.html#adobe-story",
+        "storySources": [
+          "https://www.anasazibeans.com/",
+          "https://sjrnews.com/food-adventures-comfort-cook/adobe-milling-beans-and-more"
+        ],
+        "eventDatesVerified": 2,
+        "localEventsVerified": 2,
+        "eventSources": [
+          "https://sites.google.com/dc2j.org/dolores-county-library/library",
+          "https://www.ourayschool.org/apps/events/2027/1/?id=2"
+        ],
+        "newProfiles": [
+          "profile-dove-creek-adobe-milling.html",
+          "profile-dove-creek-carhart-customs.html",
+          "profile-dove-creek-carhart-feed-seed.html",
+          "profile-dove-creek-dolores-county-library.html",
+          "profile-dove-creek-dolores-river-overlook.html",
+          "profile-dove-creek-inn.html",
+          "profile-dove-creek-mountain-sheep-point.html",
+          "profile-dove-creek-rock.html"
+        ],
+        "retainedProfiles": 0,
+        "businessOwnedWebsitesVerified": 4,
+        "publicBusinessEmails": 1,
+        "licensedPhotos": {
+          "peak": [
+            "dove-creek-aerial.jpg",
+            "Aerial view of Dove Creek in 2023",
+            "Dove Creek · 2023",
+            "Murphpics, 2023",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:DoveCreek2023.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "tower": [
+            "dove-creek-tower.jpg",
+            "Historic grain elevator near Dove Creek",
+            "Historic elevator · 2021",
+            "Mx. Granger, 2021",
+            "CC0",
+            "https://commons.wikimedia.org/wiki/File:Bean_Tower_1.jpg",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "courthouse": [
+            "dove-creek-courthouse.jpg",
+            "Dolores County Courthouse",
+            "County courthouse · 2021",
+            "Mx. Granger, 2021",
+            "CC0",
+            "https://commons.wikimedia.org/wiki/File:Dolores_County_Courthouse.jpg",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "creek": [
+            "dove-creek-creek.jpg",
+            "Dove Creek in Colorado",
+            "Dove Creek · 2020",
+            "Jeffrey Beall, 2020",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Dove_Creek_(Colorado).JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "countryside": [
+            "dove-creek-countryside.jpg",
+            "Fields and canyon country near Dove Creek",
+            "Dove Creek area · 2006",
+            "Ken Lund, 2006",
+            "CC BY-SA 2.0",
+            "https://commons.wikimedia.org/wiki/File:Dove_Creek,_Colorado_(101369134).jpg",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ],
+          "canyon": [
+            "dove-creek-canyon.jpg",
+            "Winter aerial view of Dolores Canyon",
+            "Regional Dolores Canyon aerial",
+            "Northwalker",
+            "CC0",
+            "https://commons.wikimedia.org/wiki/File:Dolores_Canyon,_Colorado_from_the_air_in_winter.jpg",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ]
+        }
+      }
     },
     {
       "town": "drake",
