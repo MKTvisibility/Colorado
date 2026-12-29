@@ -92,3 +92,5 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 
 ## 2026-12-29 — Inline playback exceptions
 - Skunk Draggin’ and Memories Old Time Portraits: play inside their existing custom header on desktop and mobile. Do not add the expanded-player overlay or a separate larger-video button; retain Memories’ end card and Replay behavior.
+
+- Skunk Draggin’ starts automatically, muted, with inline playback; keep the existing loop and allow viewers to unmute using the player.
