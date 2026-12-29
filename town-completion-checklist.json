@@ -10759,7 +10759,152 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; four live desktop pages inspected; final QA pending",
+        "commit": "03ab865571a9c5f2139929e99434314aca164f6f",
+        "newProfiles": 11,
+        "retainedProfiles": 1,
+        "events": 4,
+        "localEventsVerified": 4,
+        "desktopPagesChecked": 4,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 18,
+        "newImageAssetsHTTP200": 7,
+        "remaining": "All 18 live routes and seven new image assets returned HTTP 200, byte-identical to source. Four desktop pages verified at 1348px with no horizontal overflow; community prose full-width with floated editorial photo. History map spans 1348px immediately above footer. Eight independent businesses (seven new, one existing corrected), four new public attractions; eight business official websites HTTP 200, public email when listed; marina/park/ticket site access errors need follow-up. Five credited licensed or CC0 place photos, business-specific photo permissions missing; text-only maker cards. Actual mobile render, business photo approvals, physical print fit/proof, all subpage visuals and final verification pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          1882,
+          1883,
+          1910,
+          1956,
+          1961,
+          1963,
+          1972,
+          1973,
+          2026
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0004-0002-0002",
+          "https://www.dillonco.gov/home/showpublisheddocument/6587/636404787107400000#page=15",
+          "https://summithistorical.org/1883-dillon-school-house/",
+          "https://summithistorical.org/landscapes/townsites/dillon/",
+          "https://www.denverwater.org/recreation/dillon-resevoir",
+          "https://content.govdelivery.com/accounts/CODILLON/bulletins/413436f"
+        ],
+        "status": "Desktop history and full-width Google Map immediately above footer visually verified."
+      },
+      "mugEvidence": {
+        "status": "Original art and matching illustrative mug by request; physical supplier fit and print proof pending.",
+        "artwork": "assets/town-mugs/dillon-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/dillon-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_9eb36be5d48c81918c51fb19a5468d2f"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "dillon-community.html",
+        "storySources": [
+          "https://www.quirksofartco.com/brand-and-business-collabs",
+          "https://content.govdelivery.com/accounts/CODILLON/bulletins/413436f"
+        ],
+        "events": [
+          {
+            "date": "2026-12-31",
+            "title": "New Year’s Eve hockey viewing party",
+            "source": "https://www.tixr.com/groups/dillonamp/events/nhl-winter-classic-viewing-party-211724"
+          },
+          {
+            "date": "2027-01-05",
+            "title": "Summit Historical Society annual members meeting",
+            "source": "https://summithistorical.org/events/annual-members-meeting/"
+          },
+          {
+            "date": "2027-07-24",
+            "title": "Rainbow Kitten Surprise with Mon Rovîa",
+            "source": "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-216921"
+          },
+          {
+            "date": "2027-07-25",
+            "title": "Rainbow Kitten Surprise with Mon Rovîa",
+            "source": "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-217327"
+          }
+        ],
+        "eventDatesVerified": 4,
+        "localEventsVerified": 4,
+        "eventSources": [
+          "https://www.tixr.com/groups/dillonamp/events/nhl-winter-classic-viewing-party-211724",
+          "https://summithistorical.org/events/annual-members-meeting/",
+          "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-216921",
+          "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-217327"
+        ],
+        "newProfiles": [
+          "profile-dillon-quirks-of-art.html",
+          "profile-dillon-erika-donaghy-creative-studio.html",
+          "profile-dillon-electric-light-tattoo.html",
+          "profile-dillon-everything-colorado.html",
+          "profile-dillon-chimayo-grill.html",
+          "profile-dillon-bistro-north.html",
+          "profile-dillon-dam-brewery.html",
+          "profile-dillon-summit-historic-park.html",
+          "profile-dillon-marina.html",
+          "profile-dillon-amphitheater.html",
+          "profile-dillon-town-park.html"
+        ],
+        "retainedProfiles": 1,
+        "officialBusinessWebsitesHTTP200": 8,
+        "licensedPhotos": {
+          "pano": [
+            "dillon-pano-2021.jpg",
+            "Dillon Reservoir seen from Sapphire Point in 2021",
+            "Sapphire Point view · 2021",
+            "Dicklyon, 2021",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Dillon_Reservoir_pano_from_Sapphire_Point.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "lake": [
+            "dillon-lake-2017.jpg",
+            "Dillon Reservoir seen from the Ptarmigan Peak Trail in 2017",
+            "Reservoir from Ptarmigan Peak Trail · 2017",
+            "Mcphail492, 2017",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Dillon_Reservoir,_Colorado.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "amph": [
+            "dillon-amphitheater-2022.jpg",
+            "Dillon Amphitheater at the waterfront in 2022",
+            "Dillon Amphitheater · 2022",
+            "Pbritti, 2022",
+            "CC0",
+            "https://commons.wikimedia.org/wiki/File:Dillon_Amphitheater,_2022.jpg",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "dam": [
+            "dillon-dam-2021.jpg",
+            "Sailboats on Dillon Reservoir with the dam in the distance in 2021",
+            "Dillon Dam and sailboats · 2021",
+            "Dicklyon, 2021",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Dillon_Reservoir_dam_and_boating.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "buffalo": [
+            "dillon-buffalo-2011.jpg",
+            "Snow-streaked Buffalo Mountain above Dillon Reservoir in 2011",
+            "Buffalo Mountain · 2011",
+            "kelley.tara, 2011",
+            "CC BY 2.0",
+            "https://commons.wikimedia.org/wiki/File:Buffalo_Mountain,_Colorado.jpg",
+            "https://creativecommons.org/licenses/by/2.0/"
+          ]
+        }
+      }
     },
     {
       "town": "dinosaur",
