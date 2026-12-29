@@ -8316,7 +8316,62 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1820",
+          "1874",
+          "1882",
+          "1886",
+          "1903",
+          "1906",
+          "1909",
+          "1911",
+          "1938",
+          "1940",
+          "1963",
+          "1967",
+          "2022"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0001-0010-0002",
+          "https://history.denverlibrary.org/sites/history/files/JW_Directory.pdf#page=1437",
+          "https://pubs.usgs.gov/bul/0596/report.pdf#page=21",
+          "https://www.nppioneermuseum.com/history",
+          "https://www.nppioneermuseum.com/museum",
+          "https://sah-archipedia.org/buildings/CO-01-JC04",
+          "https://denverposse.org/wp-content/uploads/2021/08/1967-Roundup-Magazine.pdf",
+          "https://collaborativeconservation.org/north-sand-creek-2/",
+          "https://www.fws.gov/refuge/arapaho",
+          "https://www.bohlenderfuneralchapel.com/obituaries/josphine-willford"
+        ],
+        "status": "Fresh desktop timeline and full-width map immediately above footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative mockup published; original native 300 DPI masters saved. Supplier wrap fit/physical proof pending.",
+        "artwork": "assets/town-mugs/cowdrey-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/cowdrey-mug.webp",
+        "printMasterLibrary": "libfile_fbaff2f30168819183ad17f11cb20656",
+        "alternateArtwork": "assets/town-mugs/cowdrey-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/cowdrey-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_19724c1853dc81919fc81a7cab43b87c",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; fresh desktop QA passed; final QA pending",
+        "commit": "b5564944bd43ca3278f65d741f1204179d9922d4",
+        "newProfiles": 3,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 0,
+        "browserRoutesChecked": 9,
+        "desktopPagesChecked": 9,
+        "desktopHorizontalOverflow": false,
+        "remaining": "Fresh 9 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and 53.64px single-row navigation verified, paired town cup mockup visually checked after lazy load. History map full width directly before footer, 2022 timeline control works; community figure floats right at 480px, prose max-width none; Travel & Outdoors filter returns three listings. One independent business north of town, two nearby public recreation places, two dated regional events explicitly labeled nearby; no dated events in Cowdrey itself or public business email confirmed. Three credited Wikimedia images. Owner imagery permissions, supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+      }
     },
     {
       "town": "craig",
