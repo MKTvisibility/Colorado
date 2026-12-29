@@ -12357,7 +12357,140 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 14 live desktop pages inspected; final QA pending",
+        "commit": "8eb44a1a4a783b629dfdd71af966c11cae3a2dfb",
+        "newProfiles": 8,
+        "retainedProfiles": 0,
+        "events": 1,
+        "localEventsVerified": 1,
+        "eventDatesIndexedOfficial": 1,
+        "desktopPagesChecked": 14,
+        "liveRoutesHTTP200": 14,
+        "newImageAssetsHTTP200": 8,
+        "remaining": "All 14 town routes and eight new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation verified on 14 pages without horizontal overflow; timeline and directory category filtering tested, community prose measured full article width with right-floating photo. History includes a full-width map iframe immediately above the footer; map rendering pending. Six independent local business listings, three owned secure websites and three third-party regional listings (Wag’s current operation needs direct confirmation; owned site unavailable), two community resources, four public business email addresses. March 20–21 2027 Eckert Crane Days confirmed on official organizer site. Six licensed and public-domain photos with credits; permission for business-owned photos not assumed. Mobile, actual map rendering, business photo permissions, current operation of the third-party listings, and supplier print fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1891",
+          "1912",
+          "1913",
+          "1915",
+          "1916",
+          "1919",
+          "1920",
+          "1921",
+          "1927",
+          "1943",
+          "1993",
+          "2006",
+          "2011"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/GetAsset/432ac4b6-9492-47a3-93d4-bfa2996cf2b5",
+          "https://www.orchardcityco.org/26/History",
+          "https://wcopresbytery.org/congregations/eckert-presbyterian-church",
+          "https://www.oldeckert.com/",
+          "https://sah-archipedia.org/buildings/CO-01-DT17",
+          "https://www.orchardcityco.org/36/Orchard-City-Town-Park"
+        ],
+        "status": "Longmont-style timeline and history sections, full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/eckert-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/eckert-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_377a5f1485588191acc80a2a24e942db"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "eckert-community.html#stone-story",
+        "storySources": [
+          "https://wcopresbytery.org/congregations/eckert-presbyterian-church",
+          "https://npgallery.nps.gov/GetAsset/432ac4b6-9492-47a3-93d4-bfa2996cf2b5",
+          "https://sah-archipedia.org/buildings/CO-01-DT17"
+        ],
+        "eventDatesVerified": 1,
+        "eventDatesIndexedOfficial": 1,
+        "localEventsVerified": 1,
+        "eventSources": [
+          "https://blackcanyonaudubon.org/sandhill-cranes"
+        ],
+        "newProfiles": [
+          "profile-eckert-andersons-saddlery.html",
+          "profile-eckert-artwest-creations.html",
+          "profile-eckert-orchard-city-town-park.html",
+          "profile-eckert-presbyterian-church.html",
+          "profile-eckert-root-rock-farm.html",
+          "profile-eckert-the-farmiore.html",
+          "profile-eckert-two-mean-goats.html",
+          "profile-eckert-wags-world-orchards.html"
+        ],
+        "retainedProfiles": [],
+        "businessOwnedWebsitesVerified": 3,
+        "publicBusinessEmails": 4,
+        "licensedPhotos": {
+          "church": [
+            "eckert-church.jpg",
+            "Native stone Eckert Presbyterian Church",
+            "Eckert Presbyterian Church · 2013",
+            "Jeffrey Beall · 28 March 2013",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:First_Presbyterian_Church_of_Eckert.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "church2": [
+            "eckert-church2.jpg",
+            "Historic Eckert Presbyterian Church exterior",
+            "Eckert church · 2013",
+            "Jeffrey Beall  from Colorado, USA · 28 March 2013, 11:45",
+            "CC BY-SA 2.0",
+            "https://commons.wikimedia.org/wiki/File:First_Presbyterian_Church_of_Eckert_(8669118828).jpg",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ],
+          "aerial": [
+            "eckert-aerial.jpg",
+            "Aerial landscape of Orchard City, Colorado",
+            "Orchard City regional aerial · 2014",
+            "formulanone · 10 November 2014, 12:44:16",
+            "CC BY-SA 2.0",
+            "https://commons.wikimedia.org/wiki/File:Orchard_City_Colorado_Aerial.jpg",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ],
+          "mesa": [
+            "eckert-mesa.jpg",
+            "Landscape looking south from Grand Mesa",
+            "Grand Mesa regional landscape · 2012",
+            "Jaknelaps · 3 September 2012",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Grand_Mesa_South.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "peach": [
+            "eckert-peach.jpg",
+            "Peaches growing in a Delta County orchard, photographed in 1940",
+            "Delta County peach harvest · 1940",
+            "Lee, Russell, 1903-1986, photographer · 1940",
+            "Public domain",
+            "https://commons.wikimedia.org/wiki/File:A_branch_of_peaches_in_an_orchard,_Delta_County,_Colo._LCCN2017877609.jpg",
+            "https://www.loc.gov/pictures/collection/fsa/"
+          ],
+          "harvest": [
+            "eckert-harvest.jpg",
+            "Workers picking peaches in a Delta County orchard in 1940",
+            "Delta County peach pickers · 1940",
+            "Lee, Russell, 1903-1986, photographer · September 1940",
+            "Public domain",
+            "https://commons.wikimedia.org/wiki/File:Pickers_in_a_peach_orchard,_Delta_County,_Colo._LCCN2017877606.jpg",
+            "https://www.loc.gov/pictures/collection/fsa/"
+          ]
+        }
+      }
     },
     {
       "town": "eckley",

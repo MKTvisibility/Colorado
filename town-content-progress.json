@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Eckert",
-  "completedResearchPasses": 106,
+  "next": "Eckley",
+  "completedResearchPasses": 107,
   "towns": [
     {
       "town": "Agate",
@@ -4155,6 +4155,44 @@
       "mug": "assets/town-mugs/eaton-mug.webp",
       "artwork": "assets/town-mugs/eaton-cup-artwork-vivid.webp",
       "followUp": "All 18 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation verified on 18 pages without horizontal overflow; chronology selection and directory category filter tested, community prose measured full article width with right-floating photo. History includes a full-width map iframe immediately above the footer; map rendering pending. Five existing local business profiles and ten existing credited images retained; nine business-owned secure websites verified in total, seven public business email addresses found or reconfirmed. Four added independent businesses and three community/heritage resources. Four January 2027 dates found in official indexed library listings; direct organizer site returns HTTP 403 to the verifier, so direct event route/date reconfirmation pending. Five licensed and public-domain photos credited; no new business photo permissions assumed. Existing business photo authorization needs final review. Mobile, actual map rendering and supplier mug fit/proof remain pending."
+    },
+    {
+      "town": "Eckert",
+      "status": "Initial research pass published; 14 live desktop pages inspected; final QA pending",
+      "story": "eckert-community.html#stone-story",
+      "storySources": [
+        "https://wcopresbytery.org/congregations/eckert-presbyterian-church",
+        "https://npgallery.nps.gov/GetAsset/432ac4b6-9492-47a3-93d4-bfa2996cf2b5",
+        "https://sah-archipedia.org/buildings/CO-01-DT17"
+      ],
+      "historySources": [
+        "https://npgallery.nps.gov/GetAsset/432ac4b6-9492-47a3-93d4-bfa2996cf2b5",
+        "https://www.orchardcityco.org/26/History",
+        "https://wcopresbytery.org/congregations/eckert-presbyterian-church",
+        "https://www.oldeckert.com/",
+        "https://sah-archipedia.org/buildings/CO-01-DT17",
+        "https://www.orchardcityco.org/36/Orchard-City-Town-Park"
+      ],
+      "newProfiles": [
+        "profile-eckert-andersons-saddlery.html",
+        "profile-eckert-artwest-creations.html",
+        "profile-eckert-orchard-city-town-park.html",
+        "profile-eckert-presbyterian-church.html",
+        "profile-eckert-root-rock-farm.html",
+        "profile-eckert-the-farmiore.html",
+        "profile-eckert-two-mean-goats.html",
+        "profile-eckert-wags-world-orchards.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 1,
+      "eventDatesIndexedOfficial": 1,
+      "localEventsVerified": 1,
+      "eventSources": [
+        "https://blackcanyonaudubon.org/sandhill-cranes"
+      ],
+      "mug": "assets/town-mugs/eckert-mug.webp",
+      "artwork": "assets/town-mugs/eckert-cup-artwork-vivid.webp",
+      "followUp": "All 14 town routes and eight new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation verified on 14 pages without horizontal overflow; timeline and directory category filtering tested, community prose measured full article width with right-floating photo. History includes a full-width map iframe immediately above the footer; map rendering pending. Six independent local business listings, three owned secure websites and three third-party regional listings (Wag’s current operation needs direct confirmation; owned site unavailable), two community resources, four public business email addresses. March 20–21 2027 Eckert Crane Days confirmed on official organizer site. Six licensed and public-domain photos with credits; permission for business-owned photos not assumed. Mobile, actual map rendering, business photo permissions, current operation of the third-party listings, and supplier print fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"
