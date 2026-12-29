@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Eldorado Springs",
-  "completedResearchPasses": 112,
+  "next": "Elizabeth",
+  "completedResearchPasses": 113,
   "towns": [
     {
       "town": "Agate",
@@ -4407,6 +4407,34 @@
       "mug": "assets/town-mugs/elbert-mug.webp",
       "artwork": "assets/town-mugs/elbert-cup-artwork-vivid.webp",
       "followUp": "23 town routes and seven images returned HTTP 200 byte-identical to published source. Source checked for canonical routes, four masthead panes, map placement before footer, source links and timeline; explicit Elbert-specific masthead overrides persisted. Desktop browser disconnected before live visual QA; navigation and image crops, actual map rendering and mobile QA pending. 12 existing profiles updated at their original URLs, five new profiles. Bella Vista Bison current status unverified, marked confirmation needed; no visit recommended. Ten business-owned websites, one restaurant merchant ordering site, one artist biography, four institutional resources, one unconfirmed historical listing. No individual future event date confirmed; three official calendars linked. Five CC credited contextual photos, representative maker imagery and retained gallery photograph; business photo permissions and physical mug production/fit proof pending."
+    },
+    {
+      "town": "Eldorado Springs",
+      "status": "Initial content research pass committed; final live deployment and visual QA pending",
+      "story": "eldorado-springs-community.html#art-center-story",
+      "storySources": [
+        "https://eldoradospringsartcenter.com/",
+        "https://www.gallerygiuseppe.com/esac"
+      ],
+      "historySources": [
+        "https://www.eldoradosprings.com/history-of-eldorado-springs-resort",
+        "https://www.eldoradosprings.com/the-proud-history-of-eldo",
+        "https://www.eldoradosprings.com/eldorado-natural-spring-water",
+        "https://www.eldoradosprings.com/swimming-pool"
+      ],
+      "newProfiles": [
+        "profile-eldorado-springs-art-center.html",
+        "profile-eldorado-springs-historic-resort.html",
+        "profile-eldorado-springs-canyon-state-park.html",
+        "profile-eldorado-springs-action-committee.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://cpwconnect.state.co.us/D/ECSP/CalendarList"
+      ],
+      "artworkStatus": "Existing print master recorded in checklist; publication pending",
+      "followUp": "Existing checklist identifies an original mug print master in Library and a generated matching preview; neither published asset was located at the standard paths. Keep existing request-only placeholder until exact art and preview can be retrieved; separate artwork task lookup unavailable. No duplicate artwork generated. Licensed Commons photo identified but thumbnail retrieval failed; original labeled editorial SVG used instead. Business imagery, mobile/desktop and map rendering, supplier print fit pending. Four listings: two local businesses, a public park and stewardship nonprofit. Other candidates held pending email/duplicate verification. Auditor write tool unavailable."
     }
   ],
   "updated": "2026-12-29"

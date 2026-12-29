@@ -13400,6 +13400,28 @@
           "status": "Original artwork saved; matching mockup generated, workspace offline prior to publishing. Physical production proof pending."
         },
         "nextSteps": "Recheck dated events, business websites and photo crops; complete page build once workspace reconnects; publish, verify live routes and mobile/desktop, then refresh Ground Control preserving review records."
+      },
+      "researchPass": {
+        "date": "2026-12-29",
+        "status": "Initial content pass committed; live deployment pending",
+        "newProfiles": [
+          "profile-eldorado-springs-art-center.html",
+          "profile-eldorado-springs-historic-resort.html",
+          "profile-eldorado-springs-canyon-state-park.html",
+          "profile-eldorado-springs-action-committee.html"
+        ],
+        "events": [
+          [
+            "2027-01-01",
+            "First Day Hike"
+          ],
+          [
+            "2027-01-08",
+            "Stargazing at Eldorado Canyon"
+          ]
+        ],
+        "story": "eldorado-springs-community.html#art-center-story",
+        "remaining": "Existing checklist identifies an original mug print master in Library and a generated matching preview; neither published asset was located at the standard paths. Keep existing request-only placeholder until exact art and preview can be retrieved; separate artwork task lookup unavailable. No duplicate artwork generated. Licensed Commons photo identified but thumbnail retrieval failed; original labeled editorial SVG used instead. Business imagery, mobile/desktop and map rendering, supplier print fit pending. Four listings: two local businesses, a public park and stewardship nonprofit. Other candidates held pending email/duplicate verification. Auditor write tool unavailable."
       }
     },
     {

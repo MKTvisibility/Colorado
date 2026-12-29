@@ -369,3 +369,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Consolidated StreetScapes Art Park under Cortez (official physical location). Preserved the Dolores URL as a noindex redirect and removed its duplicate directory and sitemap records and Dolores cards.
 
 - 2026-12-29 — Refreshed published contact information on reviewed business profiles using current official/contact sources; used official telephone or contact pages when no reliable substitute address was available. Preserved profile layouts and existing directory indicators.
+
+
+- 2026-12-29 — Eldorado Springs initial content pass: six town guides, four sourced profiles, two organizer-dated January events, source-backed art-center story and original editorial illustration, history milestones and full-width map, directory/search/sitemap updates. Existing custom mug request placeholder retained pending retrieval of recorded matching artwork. Live deployment, visual QA and auditor refresh pending. Next: Elizabeth.
