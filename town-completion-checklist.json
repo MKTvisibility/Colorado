@@ -9516,7 +9516,197 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1901",
+          "1908",
+          "1920",
+          "1930s",
+          "1946",
+          "1969",
+          "1970s",
+          "1983",
+          "2001",
+          "2004",
+          "2024"
+        ],
+        "sources": [
+          "https://daconoco.gov/879/Dacono-History",
+          "https://www.daconoco.gov/DocumentCenter/View/8033/Subsidence-Investigation-PDF#page=9",
+          "https://history.weld.gov/County-150/Weld-County-Towns/Incorporated-Towns-of-Weld-County",
+          "https://stvrainblock.com/",
+          "https://www.daconoco.gov/DocumentCenter/View/3965/Dacono-Potable-Water-Master-Plan--pdf#page=61",
+          "https://www.carbonvalleyrec.gov/about-us",
+          "https://www.daconoco.gov/873/BMX-Track",
+          "https://www.eshsgrocery.com/dacono",
+          "https://stitchmethis.com/pages/about-me"
+        ],
+        "status": "Live desktop 1348px full-width map immediately before footer; 2001 timeline selection worked."
+      },
+      "mugEvidence": {
+        "status": "Matching vivid-only illustrative preview published; original native 300 DPI master saved. Supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/dacono-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/dacono-mug.webp",
+        "printMasterLibrary": "libfile_36fca7322a8881918ab3ce773161d052",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 18 fresh live desktop routes checked; final QA pending",
+        "commit": "51c7652d445e09c2f5afe87557325bd1d78bceb1",
+        "newProfiles": 12,
+        "retainedProfiles": 0,
+        "events": 8,
+        "localEventsVerified": 8,
+        "browserRoutesChecked": 18,
+        "remaining": "Twelve new local profiles, six verified independent businesses, 11 public contact emails, two recreation resources. Eight future dated events backed by organizer sources; ARCA official event announcement found in web index, direct automated request returned 403, accessible venue schedule used as link. Replaced county PDF direct 404 with official county history page. Eleven sourced timeline milestones, two actual licensed city hall photos with name banners and credit; not business images. No fabricated business photographs, owner photo permission remains pending. Vivid-only mockup and native pixel-identical 300 DPI master saved; supplier fit, physical proof, authentic business photos and mobile viewport QA pending. All six guide pages and twelve profiles freshly rendered at 1348px desktop with correct canonical routes, single-row navigation, masthead shadow, one H1, no horizontal overflow, no broken loaded images and no offsite HTTPS links missing new-tab target. Arts & Culture filter returned Casey Horn Sculpture and Stitch Me This. Community article and prose 1160px, max-width none, right-floated 480px photo. Vivid-only mug loaded 1000×1250, displayed 380×420. Homepage spotlight and maker listings use text rather than unauthorized imagery. Mobile viewport and production physical proof pending.",
+        "desktopPagesChecked": 18,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "dacono-community.html",
+        "storySources": [
+          "https://www.daconoco.gov/873/BMX-Track",
+          "https://www.carbonvalleyrec.gov/about-us",
+          "https://www.daconoco.gov/1222/City-Center-Vision-Plan"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-dacono-casey-horn-sculpture.html",
+            "officialOrTourismSource": "https://www.cghstudios.com/",
+            "source": "https://www.cghstudios.com/contact-info",
+            "publicEmail": "CaseyHornSculpture@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-stitch-me-this.html",
+            "officialOrTourismSource": "https://stitchmethis.com/",
+            "source": "https://stitchmethis.com/pages/about-me",
+            "publicEmail": "info@stitchmethis.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-hops-honey-colorado.html",
+            "officialOrTourismSource": "https://www.hopsandhoneycolorado.com/",
+            "source": "https://www.hopsandhoneycolorado.com/contact",
+            "publicEmail": "HopsandHoneyColorado@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-aw-auto-studio.html",
+            "officialOrTourismSource": "https://awautostudio.com/",
+            "source": "https://awautostudio.com/about",
+            "publicEmail": "awautostudio@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-st-vrain-block.html",
+            "officialOrTourismSource": "https://stvrainblock.com/",
+            "source": "https://stvrainblock.com/",
+            "publicEmail": "colleen@stvrainblock.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-eshs-grocery.html",
+            "officialOrTourismSource": "https://www.eshsgrocery.com/dacono",
+            "source": "https://www.eshsgrocery.com/",
+            "publicEmail": "Eshsdacono@gmail.com",
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-mustang-indian-nepali-cuisine.html",
+            "officialOrTourismSource": "https://mustangcuisine.com/",
+            "source": "https://mustangcuisine.com/terms",
+            "publicEmail": "contacttokhalti@gmail.com",
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-old-school-industries.html",
+            "officialOrTourismSource": "https://www.osi-incorp.com/",
+            "source": "https://www.osi-incorp.com/prototyping/",
+            "publicEmail": "info@osi-incorp.com",
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-dacono-bmx.html",
+            "officialOrTourismSource": "https://www.daconoco.gov/873/BMX-Track",
+            "source": "https://www.usabmx.com/tracks/co-dacono-bmx/contact",
+            "publicEmail": "daconobmxtrack@gmail.com",
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-colorado-national-speedway.html",
+            "officialOrTourismSource": "https://www.coloradospeedway.com/",
+            "source": "https://www.coloradospeedway.com/contact",
+            "publicEmail": "info@coloradospeedway.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-imi-motorsports-complex.html",
+            "officialOrTourismSource": "https://imimotorsports.com/",
+            "source": "https://imimotorsports.com/contact-us/",
+            "publicEmail": "imimotorsports@hotmail.com",
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          },
+          {
+            "path": "profile-dacono-clem-dufor-park.html",
+            "officialOrTourismSource": "https://daconoco.gov/942/City-Parks",
+            "source": "https://www.daconoco.gov/253/Parks-Recreation",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized profile photos pending."
+          }
+        ],
+        "eventDatesVerified": 8,
+        "localEventsVerified": 8,
+        "eventSources": [
+          "https://www.usabmx.com/events/656517",
+          "https://www.usabmx.com/events/656496",
+          "https://www.usabmx.com/events/656518",
+          "https://www.usabmx.com/events/656498",
+          "https://www.coloradospeedway.com/racing-schedule",
+          "https://www.carstourwest.com/supers-wenatchee-may",
+          "https://www.carstourwest.com/nwpro-evergreen-august",
+          "https://muddydash.com/locations/muddy-dash/denver",
+          "https://www.daconoco.gov/Calendar.aspx",
+          "https://www.arcaracing.com/2026/11/23/arca-menards-series-west-at-colorado-national-speedway-3/"
+        ],
+        "photos": {
+          "front": [
+            "dacono-city-hall-2015.jpg",
+            "Dacono City Hall, photographed in 2015",
+            "Dacono City Hall · 2015",
+            "Jeffrey Beall, 2015",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Dacono,_Colorado.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "angle": [
+            "dacono-city-hall-2018.jpg",
+            "Dacono City Hall, photographed in 2018",
+            "Dacono City Hall · 2018",
+            "Mycro, 2018",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:DaconoCityHall.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "de-beque",
