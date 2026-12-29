@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3613,
+  "scanned": 3617,
   "status_counts": {
-    "verified-static": 3422,
+    "verified-static": 3426,
     "redirect": 104,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -16,13 +16,13 @@
     "farm": 114,
     "community": 1182,
     "events": 775,
-    "history": 500,
+    "history": 501,
     "pets": 2,
     "education": 10,
-    "arts": 232,
+    "arts": 233,
     "trades": 19,
     "food": 189,
-    "outdoors": 235,
+    "outdoors": 237,
     "shopping": 112,
     "auto": 10,
     "professional": 16,
@@ -13969,6 +13969,26 @@
       "status": "verified-static",
       "theme": "events",
       "classification": "reviewed-override"
+    },
+    "profile-eldorado-springs-action-committee.html": {
+      "status": "verified-static",
+      "theme": "outdoors",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-eldorado-springs-art-center.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "profile-name"
+    },
+    "profile-eldorado-springs-canyon-state-park.html": {
+      "status": "verified-static",
+      "theme": "outdoors",
+      "classification": "profile-name"
+    },
+    "profile-eldorado-springs-historic-resort.html": {
+      "status": "verified-static",
+      "theme": "history",
+      "classification": "profile-name"
     },
     "profile-elitch-gardens-theme-water-park.html": {
       "status": "redirect"
