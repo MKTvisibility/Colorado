@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Deckers",
-  "completedResearchPasses": 90,
+  "next": "Deer Trail",
+  "completedResearchPasses": 91,
   "towns": [
     {
       "town": "Agate",
@@ -3519,6 +3519,43 @@
       "mug": "assets/town-mugs/de-beque-mug.webp",
       "artwork": "assets/town-mugs/de-beque-cup-artwork-vivid.webp",
       "followUp": "Ten new profiles (seven local businesses and three resources), seven public business contacts. Six dated activities associated with one May 14–16, 2027 Wild Horse weekend; other future town and library events not confirmed, official calendar links used. 29 of 30 unique checked source URLs returned HTTP 200; town government domain returned automated 403, official address retained as announcement resource without claiming access verification. History source disagreement (CML 1885 vs NPS 1890) disclosed rather than inventing certainty. Twelve sourced timeline entries, including one explicitly scheduled future event. Four actual licensed/archive photographs (2013 Minter Avenue, 2013 and 1973 IOOF Hall, 2012 Colorado River) with credit. Original stylized vivid mug art and matching single mug illustrative preview, 1122×1402 native 300 DPI metadata master saved; stylized street scene not exact architectural rendering, supplier print fit and physical proof pending. Authentic business photo permission, mobile viewport and final QA pending. All six guide pages and ten new profiles rendered at 1348px desktop with one H1, canonical routes, single-row navigation, masthead shadow, no horizontal overflow, no broken loaded images, and no offsite HTTPS links missing new-tab target. Arts & Culture filter returned Honey and Gold Jewelry and IOOF Hall. Community story and prose 1160px, no max-width, right-floated 480px photo. Homepage visual checked; spotlight intentionally text-only pending permission. Mobile and physical print proof pending."
+    },
+    {
+      "town": "Deckers",
+      "status": "Initial research pass published; 12 fresh live desktop routes checked",
+      "story": "deckers-community.html",
+      "storySources": [
+        "https://discoverdeckers.com/about-us/",
+        "https://www.flies-n-lies.com/",
+        "https://deckershangout.com/",
+        "https://www.colorado.com/cities-and-towns/deckers"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0001-0004-0006",
+        "https://www.denverwater.org/tap/cheesman-reservoir-first-mountains",
+        "https://commons.wikimedia.org/wiki/File:Cheesman_Dam_and_Lake_CO-A-0046.jpg",
+        "https://www.flies-n-lies.com/",
+        "https://discoverdeckers.com/about-us/",
+        "https://commons.wikimedia.org/wiki/File:Deckers,_Colorado.JPG"
+      ],
+      "newProfiles": [
+        "profile-deckers-flies-and-lies.html",
+        "profile-deckers-hangout-at-deckers.html",
+        "profile-deckers-discover-deckers.html",
+        "profile-deckers-ramah-in-the-rockies.html",
+        "profile-deckers-lone-rock-campground.html",
+        "profile-deckers-cheesman-reservoir.html"
+      ],
+      "eventDatesVerified": 1,
+      "localEventsVerified": 1,
+      "eventSources": [
+        "https://www.ramahoutdoors.org/dates-and-rates/",
+        "https://deckershangout.com/",
+        "https://discoverdeckers.com/"
+      ],
+      "mug": "assets/town-mugs/deckers-mug.webp",
+      "artwork": "assets/town-mugs/deckers-cup-artwork-vivid.webp",
+      "followUp": "Six new local listings (three independent businesses/visitor guide, three public/nonprofit resources), four public contact emails. Flies & Lies and its lodging combined; Lost Valley Ranch closed for renovation until 2028, excluded. One dated prospective-camper visiting day on May 2 2027; recurring Hangout trivia, karaoke and fellowship listed without invented dates. Official calendars linked. 20 of 21 unique source URLs HTTP 200; Colorado Tourism returned automated 403 but search result corroborated local visitor information. Two actual licensed photographs of Deckers (2018) and Cheesman Dam (1926 postcard) credited. Eight source-backed timeline milestones. Original vivid mug art, 1122×1402 native 300 DPI metadata master saved, matching single illustrative mug; stylized canyon rather than exact photograph, physical proof and print fit pending. Authentic business imagery permission and mobile viewport checks pending. All six guides and six listings rendered at 1348px desktop with one H1, correct canonical, single-row navigation, masthead shadow, no horizontal overflow, no broken loaded images, and no offsite HTTPS links missing new-tab target. Travel & Outdoors filter returned three listings; community article/prose 1160px with no max-width and right-floated 480px editorial photo. Single vivid mug loaded 1000×1250, displayed 380×420; no classic request links. Initial masthead crop showed road with sign clipped; adjust all twelve pages' image position from 62% to 35% and check fresh deployment. Business imagery permission, mobile viewport and physical proof pending."
     }
   ],
   "updated": "2026-12-29"
