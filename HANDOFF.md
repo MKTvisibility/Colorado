@@ -387,3 +387,5 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 - 2026-12-29 — Memories Old Time Portraits now references `estes-park/assets/videos/memories-old-time-portraits-promo-v2.mp4`; uploaded blob matches the supplied MP4. Custom layout and player settings unchanged. Verify live playback after Pages deploy.
 
 - 2026-12-29 — Disabled Memories video looping. An extracted address still covers the original final fade at 31.2 seconds and remains after playback; Replay restarts the unchanged MP4. Verify live end-card behavior and replay after deploying.
+
+- 2026-12-29 — Skunk Draggin’ (`profile-skunk-draggin.html`) and Memories (`estes-park/memories-old-time-portraits.html`) use their original inline players without the mobile modal. Source verified; live phone playback and deployment verification remain pending. Other custom video profiles unchanged.
