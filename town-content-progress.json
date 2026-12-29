@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Dillon",
-  "completedResearchPasses": 95,
+  "next": "Dinosaur",
+  "completedResearchPasses": 96,
   "towns": [
     {
       "town": "Agate",
@@ -3718,6 +3718,48 @@
       "mug": "assets/town-mugs/denver-mug.webp",
       "artwork": "assets/town-mugs/denver-cup-artwork-vivid.webp",
       "followUp": "58 active HTML routes updated, 40 retained profiles, no new duplicates. 33/40 official websites returned HTTP 200 (one password wall), 24 existing emails matched checked pages; seven access errors require follow-up, not closure claims. Five licensed or public-domain place images credited; existing business photos retained pending authorization, missing business photo placeholders remain. Live desktop homepage, community, history and directory inspected at 1333px content width; navigation fits, text wraps, full-width Google Map rendered immediately above footer. Source asset checks 56/56 HTTP 200. Actual mobile, all live route renderings, physical print fit/proof and final audit pending."
+    },
+    {
+      "town": "Dillon",
+      "status": "Initial research pass published; four live desktop pages inspected; final QA pending",
+      "story": "dillon-community.html",
+      "storySources": [
+        "https://www.quirksofartco.com/brand-and-business-collabs",
+        "https://content.govdelivery.com/accounts/CODILLON/bulletins/413436f"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0004-0002-0002",
+        "https://www.dillonco.gov/home/showpublisheddocument/6587/636404787107400000#page=15",
+        "https://summithistorical.org/1883-dillon-school-house/",
+        "https://summithistorical.org/landscapes/townsites/dillon/",
+        "https://www.denverwater.org/recreation/dillon-resevoir",
+        "https://content.govdelivery.com/accounts/CODILLON/bulletins/413436f"
+      ],
+      "newProfiles": [
+        "profile-dillon-quirks-of-art.html",
+        "profile-dillon-erika-donaghy-creative-studio.html",
+        "profile-dillon-electric-light-tattoo.html",
+        "profile-dillon-everything-colorado.html",
+        "profile-dillon-chimayo-grill.html",
+        "profile-dillon-bistro-north.html",
+        "profile-dillon-dam-brewery.html",
+        "profile-dillon-summit-historic-park.html",
+        "profile-dillon-marina.html",
+        "profile-dillon-amphitheater.html",
+        "profile-dillon-town-park.html"
+      ],
+      "retainedProfiles": 1,
+      "eventDatesVerified": 4,
+      "localEventsVerified": 4,
+      "eventSources": [
+        "https://www.tixr.com/groups/dillonamp/events/nhl-winter-classic-viewing-party-211724",
+        "https://summithistorical.org/events/annual-members-meeting/",
+        "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-216921",
+        "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-217327"
+      ],
+      "mug": "assets/town-mugs/dillon-mug.webp",
+      "artwork": "assets/town-mugs/dillon-cup-artwork-vivid.webp",
+      "followUp": "All 18 live routes and seven new image assets returned HTTP 200, byte-identical to source. Four desktop pages verified at 1348px with no horizontal overflow; community prose full-width with floated editorial photo. History map spans 1348px immediately above footer. Eight independent businesses (seven new, one existing corrected), four new public attractions; eight business official websites HTTP 200, public email when listed; marina/park/ticket site access errors need follow-up. Five credited licensed or CC0 place photos, business-specific photo permissions missing; text-only maker cards. Actual mobile render, business photo approvals, physical print fit/proof, all subpage visuals and final verification pending."
     }
   ],
   "updated": "2026-12-29"
