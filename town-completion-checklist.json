@@ -10407,7 +10407,190 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1828",
+          "1882",
+          "1912",
+          "1928",
+          "1992",
+          "1993",
+          "2015"
+        ],
+        "sources": [
+          "https://www.nps.gov/places/fort-uncompahgre-interpretive-center.htm",
+          "https://cityofdelta.net/399/History-of-Delta",
+          "https://www.davisclothingcompany.com/about-us.htm",
+          "https://www.deltaegyptian.org/about",
+          "https://cityofdelta.net/Facilities/Facility/Details/Confluene-Park-3",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/93000575"
+        ],
+        "status": "Live timeline and mug inspected; source confirms full-width Delta Google map immediately before footer; actual mobile and bottom-of-page visual map inspection pending."
+      },
+      "mugEvidence": {
+        "status": "New original vivid art and matching single-mug illustrative preview published; native 300 DPI master saved; supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/delta-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/delta-mug.webp",
+        "printMasterLibrary": "libfile_b4ab54d9566c8191871de10f7973b5e2",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 3 fresh live desktop routes checked; final QA pending",
+        "commit": "bc7c027b483c85bf231929aea64d80a394893bb2",
+        "newProfiles": 10,
+        "retainedProfiles": 0,
+        "events": 4,
+        "localEventsVerified": 4,
+        "browserRoutesChecked": 3,
+        "remaining": "Ten new profiles, five independent businesses and five nonprofit or public community resources; official source and website links checked HTTP 200. Four dated upcoming events sourced to organizers or Delta County Tourism; conflicting Fort January and car show dates omitted. Four licensed or public-domain actual place photographs credited; no new unlicensed business images, so other maker cards remain text-only until appropriate media can be secured. Seven history milestones and nonprofit theater restoration story with primary sources. Original vivid mug art with theater and confluence reference photo credits; montage not literal geography. Native 1122×1402 300 DPI master saved; matching illustrative single mug, request only. Supplier proof/fit, business photo permissions, actual mobile and final audit pending. 24 changed HTML routes returned HTTP 200 with fresh content. Desktop homepage, community and history top sections inspected; brand, header shadow, river crop, spotlight, navigation, wrapped article image and matching single mug visible. No horizontal overflow visible in these desktop views. Actual mobile and full-page visual inspection pending.",
+        "desktopPagesChecked": 3,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "delta-community.html",
+        "storySources": [
+          "https://www.deltaegyptian.org/about",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/93000575",
+          "https://sah-archipedia.org/buildings/CO-01-DT05",
+          "https://banff-gj.com/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-delta-arts-on-main.html",
+            "officialOrTourismSource": "https://artsonmain.net/",
+            "source": "https://artsonmain.net/community-hub",
+            "publicEmail": "artsonmaindelta@gmail.com",
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-brave-sole.html",
+            "officialOrTourismSource": "https://bravesoleleatherandrepair.com/",
+            "source": "https://bravesoleleatherandrepair.com/about-custom-cowboy-boots",
+            "publicEmail": "Kolin@bravesoleleatherandrepair.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-cocos-flowers.html",
+            "officialOrTourismSource": "https://www.cocos-flowers.com/",
+            "source": "https://www.cocos-flowers.com/portfolio",
+            "publicEmail": "contact@cocos-flowers.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-drosts-chocolates.html",
+            "officialOrTourismSource": "https://www.drostco.com/",
+            "source": "https://deltacountycolorado.com/places/drost-chocolates-delta/",
+            "publicEmail": null,
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-the-grove.html",
+            "officialOrTourismSource": "https://grovedelta.com/",
+            "source": "https://grovedelta.com/about",
+            "publicEmail": "events@grovedelta.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-davis-clothing.html",
+            "officialOrTourismSource": "https://www.davisclothingcompany.com/",
+            "source": "https://www.davisclothingcompany.com/about-us.htm",
+            "publicEmail": "davisclothingco@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-egyptian-theater.html",
+            "officialOrTourismSource": "https://www.deltaegyptian.org/",
+            "source": "https://www.deltaegyptian.org/about",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-fort-uncompahgre.html",
+            "officialOrTourismSource": "https://www.nps.gov/places/fort-uncompahgre-interpretive-center.htm",
+            "source": "https://www.nps.gov/places/fort-uncompahgre-interpretive-center.htm",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-confluence-park.html",
+            "officialOrTourismSource": "https://cityofdelta.net/Facilities/Facility/Details/Confluene-Park-3",
+            "source": "https://cityofdelta.net/Facilities/Facility/Details/Confluene-Park-3",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-delta-delta-innovation-workspace.html",
+            "officialOrTourismSource": "https://www.deltainnovationworkspace.org/",
+            "source": "https://www.deltainnovationworkspace.org/membership",
+            "publicEmail": "makerspace@cityofdelta.net",
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          }
+        ],
+        "eventDatesVerified": 4,
+        "localEventsVerified": 4,
+        "eventSources": [
+          "https://deltacountycolorado.com/event/new-years-eve-chili-on-the-rocks-bouldering-wall-fundraiser/",
+          "https://banff-gj.com/",
+          "https://deltacountycolorado.com/event/delta-montrose-community-concert-association-2026-2027-concert-series/2027-02-27/",
+          "https://deltacountycolorado.com/organizer/city-of-delta/",
+          "https://deltacountycolorado.com/events/",
+          "https://www.deltalibraries.org/hours-locations/delta",
+          "https://www.deltainnovationworkspace.org/eventcalendar"
+        ],
+        "photos": {
+          "angle": [
+            "delta-confluence-2020.jpg",
+            "Actual confluence of the Gunnison and Uncompahgre rivers in Delta, photographed 2020",
+            "Confluence Park · 2020",
+            "Jeffrey Beall, 2020",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Confluence_of_the_Gunnison_and_Uncompahgre_rivers.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "theater": [
+            "delta-theater-2012.jpg",
+            "Egyptian Theatre facade on Main Street in 2012",
+            "Egyptian Theatre · 2012",
+            "Originalgum, 2012",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Egyptian_Theatre_on_Main_St,_Delta,_Colorado..JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "bank": [
+            "delta-bank-2013.jpg",
+            "Former Delta County Bank building, now home of Arts On Main, photographed in 2013",
+            "Historic bank building · 2013",
+            "Jeffrey Beall, 2013",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Delta_County_Bank_Building.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "fort": [
+            "delta-fort-2021.jpg",
+            "Fort Uncompahgre Interpretive Center entrance in 2021",
+            "Fort Uncompahgre · 2021",
+            "BLM Utah, 2021",
+            "Public domain",
+            "https://commons.wikimedia.org/wiki/File:Fort_Uncompahgre_Interpretive_Center_(51022759908).jpg",
+            "https://commons.wikimedia.org/wiki/File:Fort_Uncompahgre_Interpretive_Center_(51022759908).jpg"
+          ]
+        }
+      }
     },
     {
       "town": "denver",

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Delta",
-  "completedResearchPasses": 93,
+  "next": "Denver",
+  "completedResearchPasses": 94,
   "towns": [
     {
       "town": "Agate",
@@ -3638,6 +3638,51 @@
       "mug": "assets/town-mugs/del-norte-mug.webp",
       "artwork": "assets/town-mugs/del-norte-cup-artwork-vivid.webp",
       "followUp": "Eight new profiles (six businesses, museum and public trails) plus two retained maker profiles, preserving existing photo references and canonical URLs. Two dated town meetings and Rhythms on the Rio July 29–Aug 1 2027; official ticket page HTTP 200; dates of other recurring events unconfirmed. Three actual licensed Wikimedia photos credited, Windsor preservation story and nine milestones; conflicting municipal incorporation sources acknowledged. All official business websites HTTP 200. Original vivid artwork refined against the Windsor Hotel photo by Jeffrey Beall CC BY 4.0; stylistic composition not literal geography. Single matching mug mockup; native 300 DPI master saved. Supplier proof/fit, business photo rights and actual mobile viewport pending. 23 changed public HTML routes HTTP 200 with fresh content. Desktop homepage, community and history top sections visually inspected: correct town masthead and brand logo loaded, drop shadow, header crop, navigation, feature image, photo wrapping and single history mug. No horizontal overflow visible in those desktop views. Actual mobile and full-page visual QA pending."
+    },
+    {
+      "town": "Delta",
+      "status": "Initial research pass published; 3 fresh live desktop routes checked",
+      "story": "delta-community.html",
+      "storySources": [
+        "https://www.deltaegyptian.org/about",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/93000575",
+        "https://sah-archipedia.org/buildings/CO-01-DT05",
+        "https://banff-gj.com/"
+      ],
+      "historySources": [
+        "https://www.nps.gov/places/fort-uncompahgre-interpretive-center.htm",
+        "https://cityofdelta.net/399/History-of-Delta",
+        "https://www.davisclothingcompany.com/about-us.htm",
+        "https://www.deltaegyptian.org/about",
+        "https://cityofdelta.net/Facilities/Facility/Details/Confluene-Park-3",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/93000575"
+      ],
+      "newProfiles": [
+        "profile-delta-arts-on-main.html",
+        "profile-delta-brave-sole.html",
+        "profile-delta-cocos-flowers.html",
+        "profile-delta-drosts-chocolates.html",
+        "profile-delta-the-grove.html",
+        "profile-delta-davis-clothing.html",
+        "profile-delta-egyptian-theater.html",
+        "profile-delta-fort-uncompahgre.html",
+        "profile-delta-confluence-park.html",
+        "profile-delta-delta-innovation-workspace.html"
+      ],
+      "eventDatesVerified": 4,
+      "localEventsVerified": 4,
+      "eventSources": [
+        "https://deltacountycolorado.com/event/new-years-eve-chili-on-the-rocks-bouldering-wall-fundraiser/",
+        "https://banff-gj.com/",
+        "https://deltacountycolorado.com/event/delta-montrose-community-concert-association-2026-2027-concert-series/2027-02-27/",
+        "https://deltacountycolorado.com/organizer/city-of-delta/",
+        "https://deltacountycolorado.com/events/",
+        "https://www.deltalibraries.org/hours-locations/delta",
+        "https://www.deltainnovationworkspace.org/eventcalendar"
+      ],
+      "mug": "assets/town-mugs/delta-mug.webp",
+      "artwork": "assets/town-mugs/delta-cup-artwork-vivid.webp",
+      "followUp": "Ten new profiles, five independent businesses and five nonprofit or public community resources; official source and website links checked HTTP 200. Four dated upcoming events sourced to organizers or Delta County Tourism; conflicting Fort January and car show dates omitted. Four licensed or public-domain actual place photographs credited; no new unlicensed business images, so other maker cards remain text-only until appropriate media can be secured. Seven history milestones and nonprofit theater restoration story with primary sources. Original vivid mug art with theater and confluence reference photo credits; montage not literal geography. Native 1122×1402 300 DPI master saved; matching illustrative single mug, request only. Supplier proof/fit, business photo permissions, actual mobile and final audit pending. 24 changed HTML routes returned HTTP 200 with fresh content. Desktop homepage, community and history top sections inspected; brand, header shadow, river crop, spotlight, navigation, wrapped article image and matching single mug visible. No horizontal overflow visible in these desktop views. Actual mobile and full-page visual inspection pending."
     }
   ],
   "updated": "2026-12-29"
