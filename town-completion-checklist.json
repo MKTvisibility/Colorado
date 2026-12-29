@@ -11496,7 +11496,136 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+        "commit": "0caa9df6f0303a8cf19d7d06e9c0bc98199d0c4f",
+        "newProfiles": 9,
+        "retainedProfiles": 0,
+        "events": 0,
+        "localEventsVerified": 0,
+        "desktopPagesChecked": 7,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 15,
+        "newImageAssetsHTTP200": 8,
+        "remaining": "All 15 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Four independent businesses and five public/organization resources; four secure official business sites and four public business emails verified. No dated future town event confirmed; official recurring information linked without invented dates. Six credited licensed place photos; text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks, all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1905",
+          "1909",
+          "Late 1930s",
+          "1948",
+          "1967–1968",
+          "1976",
+          "2013",
+          "2026"
+        ],
+        "sources": [
+          "https://www.drakecsia.com/history",
+          "https://www.loc.gov/item/90709661/",
+          "https://pubs.usgs.gov/publication/gip35",
+          "https://www.codot.gov/projects/archives/us-34-big-thompson-canyon-1",
+          "https://www.1976bigthompsonflood.org/"
+        ],
+        "status": "Desktop history structure and full-width Google Map embed directly above footer inspected; map rendering pending."
+      },
+      "mugEvidence": {
+        "status": "Original art and matching illustrative mug by request; actual supplier fit and physical print proof pending.",
+        "artwork": "assets/town-mugs/drake-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/drake-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_4150fb01c4e081918f1bd2fbf0cb3ff9"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "drake-community.html#fobbie-story",
+        "storySources": [
+          "https://www.fobbie.com/about",
+          "https://iamamaker.co/",
+          "https://giftshopmag.com/news/stationery_show_awards_best_new_products/"
+        ],
+        "eventDatesVerified": 0,
+        "localEventsVerified": 0,
+        "eventSources": [
+          "https://www.drakecsia.com/history",
+          "https://www.drakecsia.com/events",
+          "https://www.1976bigthompsonflood.org/"
+        ],
+        "newProfiles": [
+          "profile-drake-annies-mountain-retreat.html",
+          "profile-drake-big-thompson-canyon-volunteer-fire.html",
+          "profile-drake-big-thompson-flood-memorial.html",
+          "profile-drake-cedar-springs-improvement-association.html",
+          "profile-drake-elk-crossing-cabins.html",
+          "profile-drake-fobbie.html",
+          "profile-drake-forks-park.html",
+          "profile-drake-rustic-river-cabins.html",
+          "profile-drake-sleepy-hollow-park.html"
+        ],
+        "retainedProfiles": 0,
+        "businessOwnedWebsitesVerified": 4,
+        "publicBusinessEmails": 4,
+        "licensedPhotos": {
+          "peak": [
+            "drake-road.jpg",
+            "The highway through Big Thompson Canyon",
+            "Big Thompson Canyon · 2010",
+            "Maarten Heerlien, 2010",
+            "CC BY 2.0",
+            "https://commons.wikimedia.org/wiki/File:Big_Thompson_Canyon_road_1_(6452979303).jpg",
+            "https://creativecommons.org/licenses/by/2.0/"
+          ],
+          "river": [
+            "drake-river.jpg",
+            "The Big Thompson River east of Estes Park",
+            "Big Thompson River · 2014",
+            "Paul Hermans, 2014",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Big_Thompson_River_17-09-2014_10-50-55.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "archive": [
+            "drake-archive.jpg",
+            "Historic photograph of Devils Curve in Big Thompson Canyon",
+            "Devils Curve · 1909",
+            "Wiswall (attributed), Library of Congress, 1909",
+            "Public domain / no known restrictions",
+            "https://www.loc.gov/item/90709661/",
+            "https://creativecommons.org/publicdomain/mark/1.0/"
+          ],
+          "entrance": [
+            "drake-entrance.jpg",
+            "East entrance of Big Thompson Canyon",
+            "Canyon east entrance · 2007",
+            "Chris Light, 2007",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Big_Thompson_Canyon_(East_entrance).jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "flood": [
+            "drake-flood.jpg",
+            "Flood damage and the canal siphon at the east end of Big Thompson Canyon",
+            "Big Thompson Canyon flood · 2013",
+            "Bureau of Reclamation, 2013",
+            "CC BY-SA 2.0",
+            "https://commons.wikimedia.org/wiki/File:Big_Thompson_Canyon_(9787131984).jpg",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ],
+          "canyon": [
+            "drake-canyon.jpg",
+            "A winding road through the steep granite walls of Big Thompson Canyon",
+            "Big Thompson Canyon · 2010",
+            "Elmschrat, 2010",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Big-thompson-canyon-2.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ]
+        }
+      }
     },
     {
       "town": "dumont",
