@@ -365,3 +365,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Added Precision Plumbing, Heating, Cooling & Electric in Loving Louisville, using official website contact facts and locally hosted logo/photo. Linked under Home & Garden in Louisville and statewide directories, search index and sitemap. No business hours or confirmation badge added.
 
 2026-12-28 — Precision Plumbing listing consent confirmed; added one business-confirmation star to the Louisville profile and directory links. No story or video indicator added.
+
+- 2026-12-29 — Consolidated StreetScapes Art Park under Cortez (official physical location). Preserved the Dolores URL as a noindex redirect and removed its duplicate directory and sitemap records and Dolores cards.
