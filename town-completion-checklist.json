@@ -10087,7 +10087,126 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1869",
+          "1875",
+          "1903",
+          "1920",
+          "1965",
+          "2012",
+          "2014",
+          "2018"
+        ],
+        "sources": [
+          "https://files.arapahoeco.gov/business_detail_T15_R93.php",
+          "https://sah-archipedia.org/essays/CO-01-0001-0003-0011",
+          "https://commons.wikimedia.org/wiki/File:President_Theodore_Roosevelt_in_Deer_Trail,_Colorado_(14994554289).jpg",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=86",
+          "https://pubs.usgs.gov/sir/2008/5164/pdf/sir20085164_EastBijouCreek.pdf#page=1",
+          "https://commons.wikimedia.org/wiki/File:Deer_Trail_Colorado.JPG",
+          "https://deertrailmeatco.com/about/",
+          "https://piercelandandbison.com/pages/about-us"
+        ],
+        "status": "History timeline and matching single mug viewed on live desktop; full-width Google Maps iframe before footer verified in source, interactive map visual pending."
+      },
+      "mugEvidence": {
+        "status": "New original vivid art and matching single-mug illustrative preview published; native 300 DPI master saved, supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/deer-trail-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/deer-trail-mug.webp",
+        "printMasterLibrary": "libfile_7c1b987b9d44819198604425b099c0cd",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 3 fresh live desktop routes checked; final QA pending",
+        "commit": "993f9897f151d26dfe83a1b0745bf48089213681",
+        "newProfiles": 4,
+        "retainedProfiles": 5,
+        "events": 4,
+        "localEventsVerified": 4,
+        "browserRoutesChecked": 3,
+        "remaining": "Four new profiles (three independent businesses and library); five existing profiles updated without changing their canonical URLs. Four dated January library events linked. Two original licensed archival photos credited. Eight milestones; official county history PDF and local visitor site failed direct access and replaced; USGS source documented through search, direct automated access denied. Jess bakery official social access and museum current visitor access remain pending; White Peaks Bison held for location verification. No invented business photos or business hours. Original vivid artwork and single mug preview with 300 DPI native master; supplier proof/fit, actual mobile checks and business photo rights pending. 20/20 changed HTML routes HTTP 200 with fresh expected content. Three desktop pages visually inspected: homepage, history, community; single-row navigation, drop shadow and correct article text/photo wrap. Masthead water tower initially clipped; crop adjusted from 30% to 6%, fresh visual recheck pending. Remaining desktop routes and mobile viewport pending.",
+        "desktopPagesChecked": 3,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "deer-trail-community.html",
+        "storySources": [
+          "https://sah-archipedia.org/essays/CO-01-0001-0003-0011",
+          "https://files.arapahoeco.gov/business_detail_T15_R93.php",
+          "https://piercelandandbison.com/pages/about-us",
+          "https://deertrailmeatco.com/about/",
+          "https://arapahoelibraries.org/locations/da/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-deer-trail-pierce-land-bison.html",
+            "officialOrTourismSource": "https://piercelandandbison.com/",
+            "source": "https://piercelandandbison.com/pages/about-us",
+            "publicEmail": "contact@piercelandandbison.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-deer-trail-custom-cuts.html",
+            "officialOrTourismSource": "https://www.deertrailcustomcuts.com/",
+            "source": "https://deertrailmeatco.com/about/",
+            "publicEmail": null,
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-deer-trail-ms-processing.html",
+            "officialOrTourismSource": "https://msprocessing.com/",
+            "source": "https://hornandfin.com/ms-processing/",
+            "publicEmail": "msprocessing24@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-deer-trail-davies-library.html",
+            "officialOrTourismSource": "https://arapahoelibraries.org/locations/da/",
+            "source": "https://arapahoelibraries.org/locations/da/",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          }
+        ],
+        "eventDatesVerified": 4,
+        "localEventsVerified": 4,
+        "eventSources": [
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b0ee0f3a2cc91003a51786e",
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b23138f2cd39e4978127474",
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6aea6ea58389bd86bfa46cc5",
+          "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eef50821b6e002c0d6a24",
+          "https://arapahoelibraries.org/locations/da/"
+        ],
+        "photos": {
+          "angle": [
+            "deer-trail-town-2012.jpg",
+            "Deer Trail water tower and historic Brown Derby storefront, photographed 2012",
+            "Deer Trail · 2012",
+            "ERoss99, 2012",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Deer_Trail_Colorado.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "roosevelt": [
+            "deer-trail-roosevelt-1903.jpg",
+            "President Theodore Roosevelt in Deer Trail in May 1903",
+            "Deer Trail · May 1903",
+            "Underwood & Underwood, SMU Libraries, Doris and Lawrence Budner Theodore Roosevelt collection",
+            "No known copyright restrictions",
+            "https://commons.wikimedia.org/wiki/File:President_Theodore_Roosevelt_in_Deer_Trail,_Colorado_(14994554289).jpg",
+            "https://www.flickr.com/commons/usage/"
+          ]
+        }
+      }
     },
     {
       "town": "del-norte",

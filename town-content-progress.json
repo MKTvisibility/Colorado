@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Deer Trail",
-  "completedResearchPasses": 91,
+  "next": "Del Norte",
+  "completedResearchPasses": 92,
   "towns": [
     {
       "town": "Agate",
@@ -3556,6 +3556,46 @@
       "mug": "assets/town-mugs/deckers-mug.webp",
       "artwork": "assets/town-mugs/deckers-cup-artwork-vivid.webp",
       "followUp": "Six new local listings (three independent businesses/visitor guide, three public/nonprofit resources), four public contact emails. Flies & Lies and its lodging combined; Lost Valley Ranch closed for renovation until 2028, excluded. One dated prospective-camper visiting day on May 2 2027; recurring Hangout trivia, karaoke and fellowship listed without invented dates. Official calendars linked. 20 of 21 unique source URLs HTTP 200; Colorado Tourism returned automated 403 but search result corroborated local visitor information. Two actual licensed photographs of Deckers (2018) and Cheesman Dam (1926 postcard) credited. Eight source-backed timeline milestones. Original vivid mug art, 1122×1402 native 300 DPI metadata master saved, matching single illustrative mug; stylized canyon rather than exact photograph, physical proof and print fit pending. Authentic business imagery permission and mobile viewport checks pending. All six guides and six listings rendered at 1348px desktop with one H1, correct canonical, single-row navigation, masthead shadow, no horizontal overflow, no broken loaded images, and no offsite HTTPS links missing new-tab target. Travel & Outdoors filter returned three listings; community article/prose 1160px with no max-width and right-floated 480px editorial photo. Single vivid mug loaded 1000×1250, displayed 380×420; no classic request links. Initial masthead crop showed road with sign clipped; adjust all twelve pages' image position from 62% to 35% and check fresh deployment. Business imagery permission, mobile viewport and physical proof pending."
+    },
+    {
+      "town": "Deer Trail",
+      "status": "Initial research pass published; 3 fresh live desktop routes checked",
+      "story": "deer-trail-community.html",
+      "storySources": [
+        "https://sah-archipedia.org/essays/CO-01-0001-0003-0011",
+        "https://files.arapahoeco.gov/business_detail_T15_R93.php",
+        "https://piercelandandbison.com/pages/about-us",
+        "https://deertrailmeatco.com/about/",
+        "https://arapahoelibraries.org/locations/da/"
+      ],
+      "historySources": [
+        "https://files.arapahoeco.gov/business_detail_T15_R93.php",
+        "https://sah-archipedia.org/essays/CO-01-0001-0003-0011",
+        "https://commons.wikimedia.org/wiki/File:President_Theodore_Roosevelt_in_Deer_Trail,_Colorado_(14994554289).jpg",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=86",
+        "https://pubs.usgs.gov/sir/2008/5164/pdf/sir20085164_EastBijouCreek.pdf#page=1",
+        "https://commons.wikimedia.org/wiki/File:Deer_Trail_Colorado.JPG",
+        "https://deertrailmeatco.com/about/",
+        "https://piercelandandbison.com/pages/about-us"
+      ],
+      "newProfiles": [
+        "profile-deer-trail-pierce-land-bison.html",
+        "profile-deer-trail-custom-cuts.html",
+        "profile-deer-trail-ms-processing.html",
+        "profile-deer-trail-davies-library.html"
+      ],
+      "eventDatesVerified": 4,
+      "localEventsVerified": 4,
+      "eventSources": [
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0ee0f3a2cc91003a51786e",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b23138f2cd39e4978127474",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6aea6ea58389bd86bfa46cc5",
+        "https://arapahoelibraries.bibliocommons.com/v2/events/6b0eef50821b6e002c0d6a24",
+        "https://arapahoelibraries.org/locations/da/"
+      ],
+      "mug": "assets/town-mugs/deer-trail-mug.webp",
+      "artwork": "assets/town-mugs/deer-trail-cup-artwork-vivid.webp",
+      "followUp": "Four new profiles (three independent businesses and library); five existing profiles updated without changing their canonical URLs. Four dated January library events linked. Two original licensed archival photos credited. Eight milestones; official county history PDF and local visitor site failed direct access and replaced; USGS source documented through search, direct automated access denied. Jess bakery official social access and museum current visitor access remain pending; White Peaks Bison held for location verification. No invented business photos or business hours. Original vivid artwork and single mug preview with 300 DPI native master; supplier proof/fit, actual mobile checks and business photo rights pending. 20/20 changed HTML routes HTTP 200 with fresh expected content. Three desktop pages visually inspected: homepage, history, community; single-row navigation, drop shadow and correct article text/photo wrap. Masthead water tower initially clipped; crop adjusted from 30% to 6%, fresh visual recheck pending. Remaining desktop routes and mobile viewport pending."
     }
   ],
   "updated": "2026-12-29"
