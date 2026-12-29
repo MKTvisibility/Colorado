@@ -379,3 +379,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-29 — Fairplay business profiles
 - Relocated an artist profile from Conifer to Fairplay with a legacy redirect; added a separate local engraving profile and updated town, statewide, search and sitemap listings. Applied confirmed indicators and full-width story layout.
+
+- 2026-12-29 — Full-width profile flow: the shared 5280 profile layout now places the business story after the top introduction and contact/photo rail, spanning the complete content grid. Preserve the upper-right rail, original story content, related galleries, links, custom book/video layouts and responsive stacking. JavaScript syntax checked; live representative QA after deployment.
