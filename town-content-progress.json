@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Eaton",
-  "completedResearchPasses": 105,
+  "next": "Eckert",
+  "completedResearchPasses": 106,
   "towns": [
     {
       "town": "Agate",
@@ -4108,6 +4108,53 @@
       "mug": "assets/town-mugs/eagle-mug.webp",
       "artwork": "assets/town-mugs/eagle-cup-artwork-vivid.webp",
       "followUp": "All 20 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation checked on 20 pages with no horizontal overflow; timeline milestone selection and directory category filtering tested. History includes full-width map iframe immediately above footer; map rendering not confirmed. Seven business-owned websites verified and four public business emails located, plus seven community, arts, heritage and nearby recreation resources. Two confirmed dated local events link directly to organizers. Five licensed photos credited; old downtown photo explicitly dated 2005 and regional masthead labeled Sylvan Lake. Business-specific photos and logos not authorized in this pass; labeled regional/historic images and text cards avoid misrepresenting businesses. Mobile, final visual review, further local business and image research, map rendering and actual mug supplier fit/proof remain pending."
+    },
+    {
+      "town": "Eaton",
+      "status": "Initial research pass published; 18 live desktop pages inspected; final QA pending",
+      "story": "eaton-community.html#museum-story",
+      "storySources": [
+        "https://historicaleatonco.org/",
+        "https://poudreheritage.org/locations/a-j-eaton-house-museum/",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/06000949"
+      ],
+      "historySources": [
+        "https://sah-archipedia.org/essays/CO-01-0001-0012-0003",
+        "https://poudreheritage.org/locations/a-j-eaton-house-museum/",
+        "https://www.eatonco.org/media/9171#page=83",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/06000949",
+        "https://historicaleatonco.org/",
+        "https://cdm17357.contentdm.oclc.org/digital/collection/algermemorial",
+        "https://npgallery.nps.gov/GetAsset/bcc2ba03-8f0c-40e5-8991-6ebac8fc2131"
+      ],
+      "newProfiles": [
+        "profile-eaton-aj-eaton-house-museum.html",
+        "profile-eaton-alger-memorial-church.html",
+        "profile-eaton-elliotts-cafe.html",
+        "profile-eaton-leffler-family-farms.html",
+        "profile-eaton-mccartys.html",
+        "profile-eaton-public-library.html",
+        "profile-eaton-wilde-flour-bakery.html"
+      ],
+      "retainedProfiles": [
+        "profile-eaton-angel-designs-by-denise.html",
+        "profile-eaton-hana-floral-artistry.html",
+        "profile-eaton-hip-bag-company.html",
+        "profile-eaton-lone-tree-antiques.html",
+        "profile-eaton-what-the-fudge.html"
+      ],
+      "eventDatesVerified": 0,
+      "eventDatesIndexedOfficial": 4,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.eatonco.org/library/page/bookmobile-visit-eaton-commons-park-0",
+        "https://www.eatonco.org/library/page/craft-cafe",
+        "https://www.eatonco.org/library/page/book-movie-book-club-registration-required-0",
+        "https://www.eatonco.org/library/page/teentween-snow-globes"
+      ],
+      "mug": "assets/town-mugs/eaton-mug.webp",
+      "artwork": "assets/town-mugs/eaton-cup-artwork-vivid.webp",
+      "followUp": "All 18 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation verified on 18 pages without horizontal overflow; chronology selection and directory category filter tested, community prose measured full article width with right-floating photo. History includes a full-width map iframe immediately above the footer; map rendering pending. Five existing local business profiles and ten existing credited images retained; nine business-owned secure websites verified in total, seven public business email addresses found or reconfirmed. Four added independent businesses and three community/heritage resources. Four January 2027 dates found in official indexed library listings; direct organizer site returns HTTP 403 to the verifier, so direct event route/date reconfirmation pending. Five licensed and public-domain photos credited; no new business photo permissions assumed. Existing business photo authorization needs final review. Mobile, actual map rendering and supplier mug fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"

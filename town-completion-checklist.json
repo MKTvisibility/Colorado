@@ -12204,7 +12204,139 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 18 live desktop pages inspected; final QA pending",
+        "commit": "8954c230a4d58af226344da3aee864bb6ced1853",
+        "newProfiles": 7,
+        "retainedProfiles": 5,
+        "events": 4,
+        "localEventsVerified": 0,
+        "eventDatesIndexedOfficial": 4,
+        "desktopPagesChecked": 18,
+        "liveRoutesHTTP200": 18,
+        "newImageAssetsHTTP200": 7,
+        "remaining": "All 18 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation verified on 18 pages without horizontal overflow; chronology selection and directory category filter tested, community prose measured full article width with right-floating photo. History includes a full-width map iframe immediately above the footer; map rendering pending. Five existing local business profiles and ten existing credited images retained; nine business-owned secure websites verified in total, seven public business email addresses found or reconfirmed. Four added independent businesses and three community/heritage resources. Four January 2027 dates found in official indexed library listings; direct organizer site returns HTTP 403 to the verifier, so direct event route/date reconfirmation pending. Five licensed and public-domain photos credited; no new business photo permissions assumed. Existing business photo authorization needs final review. Mobile, actual map rendering and supplier mug fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1883",
+          "1887–88",
+          "1892",
+          "1898",
+          "1902",
+          "1905",
+          "1925",
+          "1927",
+          "1991",
+          "2004",
+          "2006",
+          "2021"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0001-0012-0003",
+          "https://poudreheritage.org/locations/a-j-eaton-house-museum/",
+          "https://www.eatonco.org/media/9171#page=83",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/06000949",
+          "https://historicaleatonco.org/",
+          "https://cdm17357.contentdm.oclc.org/digital/collection/algermemorial",
+          "https://npgallery.nps.gov/GetAsset/bcc2ba03-8f0c-40e5-8991-6ebac8fc2131"
+        ],
+        "status": "Longmont-style timeline and history sections, full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/eaton-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/eaton-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_5f1091bb98588191a015a3afef167c38"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "eaton-community.html#museum-story",
+        "storySources": [
+          "https://historicaleatonco.org/",
+          "https://poudreheritage.org/locations/a-j-eaton-house-museum/",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/06000949"
+        ],
+        "eventDatesVerified": 0,
+        "eventDatesIndexedOfficial": 4,
+        "localEventsVerified": 0,
+        "eventSources": [
+          "https://www.eatonco.org/library/page/bookmobile-visit-eaton-commons-park-0",
+          "https://www.eatonco.org/library/page/craft-cafe",
+          "https://www.eatonco.org/library/page/book-movie-book-club-registration-required-0",
+          "https://www.eatonco.org/library/page/teentween-snow-globes"
+        ],
+        "newProfiles": [
+          "profile-eaton-aj-eaton-house-museum.html",
+          "profile-eaton-alger-memorial-church.html",
+          "profile-eaton-elliotts-cafe.html",
+          "profile-eaton-leffler-family-farms.html",
+          "profile-eaton-mccartys.html",
+          "profile-eaton-public-library.html",
+          "profile-eaton-wilde-flour-bakery.html"
+        ],
+        "retainedProfiles": [
+          "profile-eaton-angel-designs-by-denise.html",
+          "profile-eaton-hana-floral-artistry.html",
+          "profile-eaton-hip-bag-company.html",
+          "profile-eaton-lone-tree-antiques.html",
+          "profile-eaton-what-the-fudge.html"
+        ],
+        "businessOwnedWebsitesVerified": 9,
+        "publicBusinessEmails": 7,
+        "licensedPhotos": {
+          "town": [
+            "eaton-town.jpg",
+            "Panoramic view of Eaton, Colorado in 2007",
+            "Eaton panorama · 2007",
+            "Charles M. Sauer -- Charlessauer · 17 May 2007",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Eatoncolorado.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "church": [
+            "eaton-church.jpg",
+            "Historic Alger Memorial church building in Eaton",
+            "Alger Memorial church · 2012",
+            "Jeffrey Beall · Taken on 16 August 2012",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Amanda_K._Alger_Memorial_Methodist_Episcopal_Church.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "barn": [
+            "eaton-barn.jpg",
+            "Barn and farmland near Eaton in 2007",
+            "Eaton-area farmland · 2007",
+            "Charles M. Sauer -- Charlessauer · 19 May 2007",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Barnineatonco.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "farm1": [
+            "eaton-farm1.jpg",
+            "Rows of harvested alfalfa in a field outside Eaton",
+            "Farm country near Eaton · 2019",
+            "Preston Keres / USDA · 12 August 2019, 12:34:21",
+            "Public domain (USDA)",
+            "https://commons.wikimedia.org/wiki/File:20190812-USDA-OC-PSD-0136_Agriculture_in_the_United_States.jpg",
+            "https://www.usa.gov/government-works"
+          ],
+          "farm2": [
+            "eaton-farm2.jpg",
+            "Wheat growing outside Eaton in 2019",
+            "Wheat near Eaton · 2019",
+            "Preston Keres / USDA · 12 August 2019, 13:11:13",
+            "Public domain (USDA)",
+            "https://commons.wikimedia.org/wiki/File:20190812-USDA-OC-PSD-0137_Agriculture_in_the_United_States.jpg",
+            "https://www.usa.gov/government-works"
+          ]
+        }
+      }
     },
     {
       "town": "eckert",
