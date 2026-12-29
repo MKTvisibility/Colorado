@@ -231,105 +231,135 @@
       const logo=document.createElement('img');logo.src=new URL('loving-colorado-logo.webp?v=20261228',script.src).href;logo.alt='LovingColorado.org';logo.width=820;logo.height=344;brand.replaceChildren(logo);
     });
 
-    // Index-style editorial image strip for every Loving Colorado community page.
-    // Do not modify Loving Longmont or replace separately designed book/video features.
-    if(current!=='longmont'&&!/^(?:www\.)?lovinglongmont\.com$/i.test(location.hostname)&&!/^\/longmont(?:[/.\-]|$)/i.test(location.pathname)){
-      const home=/^\/(?:index\.html)?$/.test(location.pathname);
-      const master=new URL('headers/meet-the-makers-source.webp',script.src).href;
-      const logoSrc=new URL('loving-colorado-logo.webp?v=20261228',script.src).href;
-      const make=(tag,cls)=>{const el=document.createElement(tag);if(cls)el.className=cls;return el};
-      let mast=header.nextElementSibling;
-      if(!mast?.matches('.mkt-network-community-mast,.community-mast,.mkt-makers-header')){
-        mast=document.querySelector('.mkt-network-community-mast,.community-mast');
-      }
-      let previousPhoto=mast?.querySelector('.mkt-mast-visual>img,.community-mast-visual>img');
-      if(!mast){
-        mast=make('section','mkt-network-community-mast');
-        header.after(mast);
-      }
-      // The statewide homepage is the reference design; its artwork remains unchanged.
-      if(!home){
-        mast.className='mkt-network-community-mast lc-index-mast';
-        mast.setAttribute('aria-label','Loving Colorado — Discover the People Behind the Places');
-        const copy=make('div','mkt-mast-copy');
-        const brand=make('a','mkt-mast-brand colorado-communities-brand');
-        brand.href='https://lovingcolorado.org/';
-        brand.setAttribute('aria-label','LovingColorado.org home');
-        const logo=make('img');logo.src=logoSrc;logo.alt='LovingColorado.org';logo.width=820;logo.height=344;brand.append(logo);
-        const tagline=make('div','mkt-mast-tagline');
-        tagline.innerHTML='<span>Discover the People</span><span>Behind the Places</span>';
-        copy.append(brand,tagline);
-        const visual=make('div','mkt-mast-visual');
-        visual.setAttribute('aria-hidden','true');
-        const ns='http://www.w3.org/2000/svg';
-        function masterCrop(box){
-          const svg=document.createElementNS(ns,'svg');
-          svg.setAttribute('viewBox',box);svg.setAttribute('preserveAspectRatio','xMidYMid slice');
-          svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');
-          const im=document.createElementNS(ns,'image');im.setAttribute('href',master);im.setAttribute('width','2172');im.setAttribute('height','724');svg.append(im);return svg;
-        }
-        visual.append(masterCrop('840 208 1332 273'));
-        mast.replaceChildren(copy,visual);
-        const style=make('style');style.textContent=`
-          .mkt-network-community-mast.lc-index-mast{box-shadow:0 8px 15px #062f521b;position:relative;z-index:1}
-          .lc-index-mast .mkt-mast-visual{position:relative;min-width:0;min-height:0;background:#fff}
-          .lc-index-mast .lc-photo-strip{position:relative;overflow:hidden;width:100%;height:100%;--slant:clamp(14px,2.3vw,36px);--seam:4px;background:#fff}
-          .lc-index-mast .lc-photo-pane{position:absolute;top:0;bottom:0;overflow:hidden;left:var(--left);width:var(--width);clip-path:polygon(var(--slant) 0,100% 0,calc(100% - var(--slant)) 100%,0 100%)}
-          .lc-index-mast .lc-photo-pane:first-child{clip-path:polygon(0 0,100% 0,calc(100% - var(--slant)) 100%,0 100%)}
-          .lc-index-mast .lc-photo-pane:last-child{clip-path:polygon(var(--slant) 0,100% 0,100% 100%,0 100%)}
-          .lc-index-mast .lc-photo-pane :is(img,svg){display:block;width:100%;height:100%;margin:0;max-width:none;object-fit:cover;object-position:var(--focus,center 50%);aspect-ratio:auto;border:0;border-radius:0}
-          @media(max-width:800px){.lc-index-mast .mkt-mast-visual{height:auto;aspect-ratio:4.88}.lc-index-mast .mkt-mast-visual>svg{width:100%;height:100%;aspect-ratio:auto}.lc-index-mast .lc-photo-strip{--slant:clamp(9px,2.4vw,19px);--seam:3px}}
-        `;document.head.append(style);
-        // Build the strip from already published, relevant editorial photographs rather
-        // than implying that generated faces or buildings depict a real listed business.
-        const main=document.querySelector('main');
-        const profile=main?.matches('.profile,.author-page,[data-ll-profile]')||/\/profile-/.test(location.pathname);
-        const candidates=[],seen=new Set();
-        function add(im){
-          if(!im)return;
-          const raw=im.getAttribute('src');
-          if(!raw||!(/\.(?:jpe?g|png|webp|avif)(?:[?#]|$)/i.test(raw)))return;
-          if(/(?:logo|favicon|sprite|icon|placeholder|no-photo|default|badge|mug|printify|covescapes|coffee-support|qr-code|map[-_.]|headshot-logo)/i.test(raw+' '+im.alt))return;
-          if(im.closest('.related,.related-listings,.mkt-shop-scene,.ll-covescapes,.co-partners,.partners,footer'))return;
-          if((Number(im.getAttribute('width'))>0&&Number(im.getAttribute('width'))<120)||(Number(im.getAttribute('height'))>0&&Number(im.getAttribute('height'))<100))return;
-          let url;try{url=new URL(raw,document.baseURI)}catch{return}if(url.protocol!=='https:'&&url.origin!==location.origin)return;
-          if(seen.has(url.href))return;seen.add(url.href);
-          candidates.push({url:url.href,focus:/portrait|headshot|author|person/i.test(im.alt+' '+raw)?'center 30%':im.style.objectPosition||'center 50%'});
-        }
-        if(profile){
-          main?.querySelectorAll('.tsw-intro img,.tsw-story img,.tsw-details img,.profile-top img,.profile-media img,.profile-image img,.network-profile-photo img,img.network-profile-photo,.ashley-book-section img,.author-intro img,.author-cover-card img,.business-profile .story img,.business-profile .profile-details img,.motp-flow figure img').forEach(add);
-        }else{
-          add(previousPhoto);
-          main?.querySelectorAll('.te-spotlight img,.te-story img,.lc-history-intro img,.lc-history-photo img,.dc-picture img,.event img,.event-card img,.community-story img,.hero img,.story img,.feature img,.guide-photo img,figure img,.card img').forEach(add);
-        }
-        // One real page photo is paired with two generic editorial photographs;
-        // two to four real photos fill the strip without unrelated stock scenes.
-        const primary=candidates.slice(0,4);
-        if(primary.length){
-          Promise.all(primary.map(candidate=>new Promise(resolve=>{
-            const im=new Image();im.alt='';im.decoding='async';im.onload=()=>resolve({im,focus:candidate.focus});im.onerror=()=>resolve(null);im.src=candidate.url;
-            setTimeout(()=>resolve(null),3500);
-          }))).then(results=>{
-            const photos=results.filter(Boolean);if(!photos.length||!mast.isConnected)return;
-            const panes=photos.map(p=>({node:p.im,focus:p.focus}));
-            if(panes.length===1){
-              panes.push({node:masterCrop('1245 216 225 255')},{node:masterCrop('1890 216 280 255')});
-            }
-            const strip=make('div','lc-photo-strip');
-            const n=panes.length;
-            panes.forEach((p,i)=>{
-              const panel=make('div','lc-photo-pane');
-              const start=(100*i/n).toFixed(5)+'%',size=(100/n).toFixed(5)+'%';
-              panel.style.setProperty('--left',i===0?'0px':'calc('+start+' - var(--slant) + var(--seam))');
-              panel.style.setProperty('--width',i===0?size:'calc('+size+' + var(--slant) - var(--seam))');
-              if(p.focus)panel.style.setProperty('--focus',p.focus);
-              panel.append(p.node);strip.append(panel);
-            });
-            visual.replaceChildren(strip);
-          });
-        }
-      }
-    }
   }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Loving Colorado / Loving Longmont: four illustrative industry photographs. */
+;(function lcThemedMasthead(){
+  'use strict';
+  const source=document.currentScript?.src;
+  if(!source)return;
+  const themes={
+    authors:['creative',0],arts:['creative',1],food:['creative',2],shopping:['creative',3],
+    professional:['services',0],trades:['services',1],wellness:['services',2],farm:['services',3],
+    outdoors:['community',0],events:['community',1],history:['community',2],community:['community',3],
+    pets:['specialty',0],auto:['specialty',1],education:['specialty',2],photography:['specialty',3]
+  };
+  const css=`
+  .mkt-network-community-mast.lc-theme-mast{display:grid;grid-template-columns:minmax(350px,39%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:clamp(118px,11.5vw,180px);align-items:stretch;background:#062b40;color:#fff;overflow:hidden;border:0;border-bottom:1px solid #d8e4e4;margin:0;padding:0;box-shadow:0 8px 15px #062f521b;position:relative;z-index:1;width:100%;max-width:none;box-sizing:border-box}
+  .lc-theme-mast .mkt-mast-copy{min-width:0;min-height:0;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.55fr);gap:clamp(12px,1.4vw,23px);padding:clamp(12px,1.5vw,25px);align-items:center}
+  .lc-theme-mast .mkt-mast-brand{display:flex;align-items:center;justify-content:center;min-width:0;color:#fff;text-decoration:none;border-right:2px solid #e5b74d;padding:6px clamp(9px,1.15vw,18px) 6px 0;line-height:1}
+  .lc-theme-mast .mkt-mast-brand img{display:block;width:100%;height:auto;max-width:205px;object-fit:contain;aspect-ratio:820/344;mix-blend-mode:lighten;border-radius:0;margin:0}
+  .lc-theme-mast .mkt-mast-tagline{font:700 clamp(19px,2vw,32px)/1.13 Georgia,serif;letter-spacing:-.015em;color:#fff}
+  .lc-theme-mast .mkt-mast-tagline span{display:block}
+  .lc-theme-mast .mkt-mast-visual{height:100%;min-width:0;min-height:0;position:relative;overflow:hidden;background:#fff;--slant:clamp(14px,2.4vw,36px);--seam:4px}
+  .lc-theme-mast .lc-theme-pane{position:absolute;top:0;bottom:0;overflow:hidden;left:var(--left);width:var(--width);clip-path:polygon(var(--slant) 0,100% 0,calc(100% - var(--slant)) 100%,0 100%)}
+  .lc-theme-mast .lc-theme-pane:first-child{clip-path:polygon(0 0,100% 0,calc(100% - var(--slant)) 100%,0 100%)}
+  .lc-theme-mast .lc-theme-pane:last-child{clip-path:polygon(var(--slant) 0,100% 0,100% 100%,0 100%)}
+  .lc-theme-mast .lc-theme-pane svg{display:block;width:100%;height:100%;margin:0;max-width:none;aspect-ratio:auto;overflow:hidden}
+  @media(max-width:800px){
+    .mkt-network-community-mast.lc-theme-mast{height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto}
+    .lc-theme-mast .mkt-mast-copy{padding:13px 18px;min-height:92px;gap:15px}
+    .lc-theme-mast .mkt-mast-tagline{font-size:clamp(19px,4.2vw,28px)}
+    .lc-theme-mast .mkt-mast-visual{height:auto;aspect-ratio:4.88;--slant:clamp(9px,2.4vw,19px);--seam:3px}
+  }`;
+  const clean=s=>(s||'').toLowerCase().replace(/[-_]/g,' ');
+  function pick(s){
+    // The most specific profession wins over a broad directory label.
+    if(/\bauthors?\b|\bnovelist\b|publishing|writer|science fiction|fantasy author|book writing|poetry/.test(s))return 'authors';
+    if(/photograph|portrait studio|portraits|videograph|film production|video production|camera studio/.test(s))return 'photography';
+    if(/\bpets?\b|animal hospital|veterinar|dog groom|dog walk|kennel|pet care|animal rescue|animal shelter|wildlife rehab/.test(s))return 'pets';
+    if(/automotive|auto repair|car repair|vehicle|mechanic|tire shop|auto detail|car detailing|collision repair|body shop/.test(s))return 'auto';
+    if(/plumb|electrician|electrical contractor|roof|locksmith|carpenter|construction|handyman|hvac|heating|remodel|home repair|painting contractor|home improvement|home garden|landscap|house cleaning/.test(s))return 'trades';
+    if(/yoga|pilates|wellness|fitness|gym|massage|spa|salon|barber|skincare|beauty|dental|dentist|medical|health|therapy|chiropract|tattoo/.test(s))return 'wellness';
+    if(/\bfarm\b|farming|ranch|orchard|grower|agricultur|produce farm|farmers market|nursery|florist|flower farm|local essentials/.test(s))return 'farm';
+    if(/coffee|cafe|café|barista|bakery|baker|restaurant|bistro|catering|food|brewery|brewpub|distill|winery|chocolat|\bdeli\b|ice cream|\bchef\b|pizza|tavern|\bdin(er|ing)\b|\bbar\b/.test(s))return 'food';
+    if(/arts? (?:and |& )?culture|art studio|arts? and crafts|art gallery|artisan|artists?|makers?|pottery|ceramic|stained glass|glass art|jewelry|crafts?|handmade|tailor|alterations|sewing|embroidery|woodwork|sculpt|painting|creative studio|textiles|weaving|yarn/.test(s))return 'arts';
+    if(/schools?|education|learning|tutor|classes|lessons|childcare|daycare|music instruction|training|preschool/.test(s))return 'education';
+    if(/history|historic|heritage|museum|railroad depot|archives/.test(s))return 'history';
+    if(/events?|festival|concert|music venue|theat[er]+|cinema|performing arts|entertainment|fairground|wedding|live music|arcade/.test(s))return 'events';
+    if(/outdoor|recreation|hiking|ski|snowboard|bike|bicycle|cycling|campground|camping|travel|adventure|nature|park\b|kayak|rafting|fishing|hotel|lodging|\binn\b|resort/.test(s))return 'outdoors';
+    if(/retail|shopping|shop\b|boutique|bookstore|bookshop|antiques?|vintage|gift|apparel|clothing|records|comic|specialty store|furniture|marketplace/.test(s))return 'shopping';
+    if(/professional|account|financial|insurance|legal|attorney|marketing|consult|staffing|realtor|real estate|architect|engineering|tax service|bookkeep|business service|software|technology|employment|web design/.test(s))return 'professional';
+    if(/community|nonprofit|non profit|volunteer|charity|church|library|public service|resources|food rescue|food bank/.test(s))return 'community';
+    return null;
+  }
+  function routeTheme(slug){
+    const rules=[
+      ['authors',/(?:^| )(?:for authors|authors|books)$/],
+      ['pets',/(?:^| )(?:animals|animals pets|pets)$/],
+      ['arts',/(?:^| )(?:makers|arts crafts makers|arts culture)$/],
+      ['community',/(?:^| )(?:community|community resources|about|contact|get involved|become a contributor)$/],
+      ['education',/(?:^| )(?:education|classes learning|education learning)$/],
+      ['events',/(?:^| )(?:events|entertainment|entertainment recreation|things to do)$/],
+      ['farm',/(?:^| )(?:farms local essentials|farms)$/],
+      ['food',/(?:^| )(?:food drink|food and drink)$/],
+      ['wellness',/(?:^| )(?:health wellness|sports fitness equipment|sports fitness)$/],
+      ['trades',/(?:^| )(?:home garden gifts|home garden)$/],
+      ['professional',/(?:^| )(?:professional services|professional business services|claim your business|careers|jobs)$/],
+      ['shopping',/(?:^| )(?:shopping specialty stores|shopping|shop)$/],
+      ['outdoors',/(?:^| )(?:outdoor recreation adventure|travel outdoors|regions|mountain towns|front range|eastern plains|western slope|southern colorado)$/],
+      ['history',/(?:^| )history$/],
+      ['photography',/(?:^| )photography$/],
+      ['community',/(?:^| )(?:directory|businesses|towns|site map|search|spotlight|blog)$/]
+    ];
+    return rules.find(x=>x[1].test(slug))?.[0]||null;
+  }
+  function init(){
+    if(window.__lcThemedMastheadApplied)return;
+    if(/\/(?:archive|archives|design-draft|backup)(?:\/|$)/i.test(location.pathname))return;
+    const header=document.querySelector('header.lln-header,.lln-header');
+    if(!header)return;
+    const word=header.querySelector('.lln-wordmark,.wordmark')?.textContent||'';
+    if(!/loving (?:colorado|longmont|denver|estes park)|loving /i.test(word)&&!header.dataset.communityTown)return;
+    const main=document.querySelector('main');
+    const page=location.pathname.split('/').filter(Boolean).pop()||'index.html';
+    const slug=clean(page.replace(/\.html$/i,''));
+    // The existing statewide homepage is already the exact four-photo reference.
+    if(!header.dataset.communityTown&&/^loving colorado\s*[★♥]?\s*$/i.test(word.trim())&&slug==='index')return;
+    window.__lcThemedMastheadApplied=true;
+    const isProfile=main?.matches('[data-ll-profile],.profile,.author-page,.community-new-profile')||/^profile /.test(slug)||!!main?.querySelector('.identity,.tsw-intro,.author-intro');
+    const isHome=main?.matches('.te-home')||slug==='index'||(header.dataset.communityTown&&slug===clean(header.dataset.communityTown));
+    const label=main?.querySelector('.tsw-tag,.identity .ey,.tag,.profile-kicker,.eyebrow,.ey');
+    const title=main?.querySelector('h1')?.textContent||document.title;
+    const desc=document.querySelector('meta[name="description"]')?.content||'';
+    const crumb=main?.querySelector('.crumb,.tsw-breadcrumb,.co-crumb')?.textContent||'';
+    const summary=main?.querySelector('.profile-summary,.summary,.intro p')?.textContent||'';
+    const specific=clean([title,label?.textContent,desc,summary].join(' ')).replace(/\bestes park\b|\bcolorado springs\b|\bwoodland park\b|\bwinter park\b|\bmountain village\b/g,'');
+    const theme=isHome?'community':isProfile?(pick(specific)||pick(clean(crumb))||'professional'):(routeTheme(slug)||pick(clean(title))||'community');
+    const [atlas,row]=themes[theme];
+    const imageURL=new URL('headers/lc-theme-'+atlas+'.webp',source).href;
+    const logoURL=new URL('loving-colorado-logo.webp',source).href;
+    const el=(tag,cls)=>{const node=document.createElement(tag);if(cls)node.className=cls;return node};
+    let mast=header.nextElementSibling;
+    if(!mast?.matches('.mkt-network-community-mast,.community-mast,.ll-live-banner,.mkt-makers-header'))mast=document.querySelector('.mkt-network-community-mast,.community-mast,.ll-live-banner,.mkt-makers-header');
+    if(!mast){mast=el('section');header.after(mast)}
+    mast.className='mkt-network-community-mast lc-theme-mast';
+    mast.dataset.theme=theme;
+    mast.setAttribute('aria-label','Loving Colorado — Discover the People Behind the Places');
+    const copy=el('div','mkt-mast-copy'),brand=el('a','mkt-mast-brand colorado-communities-brand');
+    brand.href='https://lovingcolorado.org/';brand.setAttribute('aria-label','LovingColorado.org home');
+    const logo=el('img');logo.src=logoURL;logo.alt='LovingColorado.org';logo.width=820;logo.height=344;brand.append(logo);
+    const tagline=el('div','mkt-mast-tagline');tagline.innerHTML='<span>Discover the People</span><span>Behind the Places</span>';copy.append(brand,tagline);
+    const visual=el('div','mkt-mast-visual');visual.setAttribute('aria-hidden','true');
+    // Each SVG viewport isolates exactly one photographic tile from the optimized
+    // stock-photo contact sheet. No business-specific images enter the masthead.
+    const ns='http://www.w3.org/2000/svg';
+    const dims=ATLAS_DIMENSIONS[atlas];
+    const tw=dims[0]/4,th=dims[1]/4;
+    for(let i=0;i<4;i++){
+      const pane=el('div','lc-theme-pane');
+      pane.style.setProperty('--left',i===0?'0px':'calc('+i*25+'% - var(--slant) + var(--seam))');
+      pane.style.setProperty('--width',i===0?'25%':'calc(25% + var(--slant) - var(--seam))');
+      const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',[i*tw+2,row*th+2,tw-4,th-4].join(' '));svg.setAttribute('preserveAspectRatio','xMidYMid slice');svg.setAttribute('focusable','false');
+      const image=document.createElementNS(ns,'image');image.setAttribute('href',imageURL);image.setAttribute('width',dims[0]);image.setAttribute('height',dims[1]);svg.append(image);pane.append(svg);visual.append(pane);
+    }
+    mast.replaceChildren(copy,visual);
+    // Remove only obsolete masthead-specific source notes, not profile photo credits.
+    document.querySelectorAll('footer p').forEach(p=>{if(/^Masthead(?: photograph| portrait and book artwork)?:/i.test(p.textContent.trim()))p.remove()});
+    if(!document.getElementById('lc-theme-mast-style')){const style=el('style');style.id='lc-theme-mast-style';style.textContent=css;document.head.append(style)}
+  }
+  const ATLAS_DIMENSIONS={"creative":[1448,1086],"services":[1448,1086],"community":[1448,1086],"specialty":[1448,1086]};
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
