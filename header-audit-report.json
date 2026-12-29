@@ -12,17 +12,17 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 115,
-    "community": 1183,
-    "events": 775,
-    "history": 499,
+    "farm": 114,
+    "community": 1182,
+    "events": 776,
+    "history": 500,
     "pets": 2,
     "education": 10,
-    "arts": 231,
+    "arts": 232,
     "trades": 19,
     "food": 189,
     "outdoors": 235,
-    "shopping": 113,
+    "shopping": 112,
     "auto": 10,
     "professional": 16,
     "wellness": 12,
@@ -13902,8 +13902,8 @@
     },
     "profile-elbert-bluetrane-heritage-farm.html": {
       "status": "verified-static",
-      "theme": "history",
-      "classification": "profile-name"
+      "theme": "farm",
+      "classification": "reviewed-override"
     },
     "profile-elbert-city-limit-antiques-and-reclaimed-materials.html": {
       "status": "verified-static",
@@ -13917,8 +13917,8 @@
     },
     "profile-elbert-elbert-town-committee.html": {
       "status": "verified-static",
-      "theme": "history",
-      "classification": "profile-description"
+      "theme": "community",
+      "classification": "reviewed-override"
     },
     "profile-elbert-historic-elbert.html": {
       "status": "redirect"
@@ -13930,18 +13930,18 @@
     },
     "profile-elbert-mary-welty-ranch-gallery.html": {
       "status": "verified-static",
-      "theme": "farm",
-      "classification": "profile-name"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-elbert-russell-gates-mercantile.html": {
       "status": "verified-static",
-      "theme": "shopping",
-      "classification": "profile-name"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-elbert-sacred-heart-church.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-name"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-elbert-south-40-bar-and-grill.html": {
       "status": "verified-static",
@@ -13950,8 +13950,8 @@
     },
     "profile-elbert-st-mark-united-presbyterian-church.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-name"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-elbert-the-naked-goat-cafe-soap-shop-general-store.html": {
       "status": "verified-static",
@@ -13965,8 +13965,8 @@
     },
     "profile-elbert-wildstone-ranch.html": {
       "status": "verified-static",
-      "theme": "farm",
-      "classification": "profile-name"
+      "theme": "events",
+      "classification": "reviewed-override"
     },
     "profile-elitch-gardens-theme-water-park.html": {
       "status": "redirect"
