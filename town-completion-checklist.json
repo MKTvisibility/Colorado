@@ -8492,7 +8492,69 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1840s",
+          "1870s",
+          "1883",
+          "1889–90",
+          "1891–92",
+          "June 1892",
+          "1893",
+          "1903",
+          "1942",
+          "1966",
+          "1970",
+          "1984–85",
+          "1990–92",
+          "1994",
+          "2008",
+          "2026"
+        ],
+        "sources": [
+          "https://www.creede.com/history",
+          "https://cityofcreede.gov/pages/about-us",
+          "https://creederep.org/creede-history/",
+          "https://hermes.cde.state.co.us/islandora/object/co%3A1195/datastream/OBJ/download/Directory_of_railroad_properties_in_the_Colorado_state_register_of_historic_properties.pdf#page=7",
+          "https://creederep.org/about/history/",
+          "https://undergroundminingmuseum.com/about-the-museum",
+          "https://www.mineralcountycolorado.com/underground-mining-museum",
+          "https://quillergallery.com/",
+          "https://www.thestudiosatbristol.com/studios-at-bristol",
+          "https://www.museumtrail.org/history-of-creede",
+          "https://sah-archipedia.org/essays/CO-01-0003-0005",
+          "https://creede.com/taste-of-creede",
+          "https://commons.wikimedia.org/wiki/File:Main_Street,_Creede,_Colorado1a34857v.jpg"
+        ],
+        "status": "Fresh desktop timeline and full-width map immediately above footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative mockup published; original native 300 DPI masters saved. Supplier wrap fit/physical proof pending.",
+        "artwork": "assets/town-mugs/creede-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/creede-mug.webp",
+        "printMasterLibrary": "libfile_df4a068d90f48191bc354ed9002d0886",
+        "alternateArtwork": "assets/town-mugs/creede-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/creede-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_2bfaef070cdc8191bf1f8cad8a6c051d",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; fresh desktop QA passed; final QA pending",
+        "commit": "66ce32d20f022718d929e4f52416bc37eedc8b9d",
+        "newProfiles": 11,
+        "retainedProfiles": 0,
+        "events": 4,
+        "localEventsVerified": 4,
+        "browserRoutesChecked": 17,
+        "desktopPagesChecked": 17,
+        "desktopHorizontalOverflow": false,
+        "remaining": "Fresh 17 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and prose max-width none; Arts & Culture filter returns six listings. Six independent businesses, five community/public resources, eight sourced public emails; four dated local event listings. County closure notice was indexed but direct web-open recheck inaccessible; museum remains listed as closed and Woodcarvers moved to school. Four credited licensed/public-domain Wikimedia images; owner imagery permissions pending. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+      }
     },
     {
       "town": "crested-butte",
