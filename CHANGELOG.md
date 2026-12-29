@@ -388,3 +388,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Added an owner email contact panel to the Fairplay engraving profile; no phone or separate website was added.
 
 - 2026-12-29 — Corrected standard profile contact-rail flow: separate service/expectation descriptions now follow the introduction rather than occupying a column inside the contact card. Updated the Alma farm-stand example and profile rules.
+
+- 2026-12-29 — Replaced Central City Opera’s generic profile masthead with an organization-specific video showcase, three supplied photographs, photo credits, supplied About Us content and confirmed/story/video indicators.

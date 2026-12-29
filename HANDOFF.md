@@ -381,3 +381,5 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 - 2026-12-29 — Engraving profile now links to the owner's existing email address only. A separate company email or phone has not been confirmed; retain the separate photography listing.
 
 - 2026-12-29 — Standard profile contact rail: move recognized non-contact, media-free descriptive sections into the introduction column; keep the contact card single-column, and retain full-width stories and media placement. Verify responsive rendered result after Pages deploy.
+
+- 2026-12-29 — Central City Opera custom video header and media profile staged with supplied content. Preserve its custom masthead and image credits; verify live playback, image layout and mobile stacking on deployment. No email sent.
