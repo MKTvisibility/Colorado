@@ -376,3 +376,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Removed standalone text width caps in the Wild Spark Studio profile and shared guide/profile styles, including gallery-wide credits and source notes. Documented the full-width rule in `AGENTS.md` and `DECISIONS.md`; preserved existing media/contact columns and responsive gutters.
 
 - 2026-12-29 — Source-audited 1,220 profile/legacy listing URLs; 1,160 active profile pages. Applied full-width story, small-print and attribution styling through shared profile CSS across the active templates. No listing facts, links, indicators, media, navigation or archived redirects changed.
+
+## 2026-12-29 — Fairplay business profiles
+- Relocated an artist profile from Conifer to Fairplay with a legacy redirect; added a separate local engraving profile and updated town, statewide, search and sitemap listings. Applied confirmed indicators and full-width story layout.

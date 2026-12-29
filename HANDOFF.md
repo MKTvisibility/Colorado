@@ -369,3 +369,6 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 
 ## 2026-12-29 — Profile text-width rollout
 - Checked the active profile templates and legacy paths. Shared profile styles now remove arbitrary text caps throughout content sections and intentional columns. Source audit complete; check deployment and representative desktop/mobile rendering. Preserve redirects and custom book/video layouts.
+
+## 2026-12-29 — Fairplay profiles
+- Updated Fairplay and Conifer town listings, statewide arts directory, search index, sitemap and profile routes. Original route redirects to the new town profile. Verify published desktop/mobile and redirect; no third-party communications sent.
