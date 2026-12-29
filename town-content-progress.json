@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Denver",
-  "completedResearchPasses": 94,
+  "next": "Dillon",
+  "completedResearchPasses": 95,
   "towns": [
     {
       "town": "Agate",
@@ -850,6 +850,30 @@
       "followUp": "No verified independent customer-facing business site or upcoming dated event found; continue owner confirmation. Mobile and all-page layout verification, authorized photos and physical print proof pending."
     },
     {
+      "town": "Cañon City",
+      "status": "Research pass published: 18 guide and profile pages and four image assets verified direct HTTP 200. Five independent listings plus regional museum added, six listings retained, four dated events.",
+      "story": "canon-city-community.html#artists-community",
+      "newProfiles": [
+        "profile-canon-city-artists-gallery.html",
+        "profile-canon-city-hobby-hut-ceramics.html",
+        "profile-canon-city-the-cracked-pot.html",
+        "profile-canon-city-canon-city-mugs.html",
+        "profile-canon-city-kaleidoscope-inspiration.html",
+        "profile-canon-city-royal-gorge-museum.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
+        "https://fremontcountyconcerts.com/concert_4.htm",
+        "https://www.ccblossomfestival.com/highschoolconcerts",
+        "https://www.canoncity.org/Calendar.aspx",
+        "https://www.fremontarts.org/events"
+      ],
+      "mug": "assets/town-mugs/canon-city-mug.webp",
+      "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
+      "followUp": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
+    },
+    {
       "town": "Carbonate",
       "status": "Research pass published; six guide pages and four image assets direct HTTP 200; eight source-backed timeline milestones, community story, regional resource directory, official calendars, original artwork and matching mug mockup.",
       "story": "carbonate-community.html#county-seat-story",
@@ -1042,30 +1066,6 @@
       ],
       "published": "34f9fbd745235d310f3217f1d59f1a8de1cfa8e7",
       "followUp": "Confirm mobile and full secondary page layout, story photo float and category filter interaction, asset route checks, owner-authorized photos for new businesses, exact supplier production art and physical proof. Town official sources available via web search, automated curl 403."
-    },
-    {
-      "town": "Cañon City",
-      "status": "Research pass published: 18 guide and profile pages and four image assets verified direct HTTP 200. Five independent listings plus regional museum added, six listings retained, four dated events.",
-      "story": "canon-city-community.html#artists-community",
-      "newProfiles": [
-        "profile-canon-city-artists-gallery.html",
-        "profile-canon-city-hobby-hut-ceramics.html",
-        "profile-canon-city-the-cracked-pot.html",
-        "profile-canon-city-canon-city-mugs.html",
-        "profile-canon-city-kaleidoscope-inspiration.html",
-        "profile-canon-city-royal-gorge-museum.html"
-      ],
-      "eventDatesVerified": 4,
-      "eventSources": [
-        "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
-        "https://fremontcountyconcerts.com/concert_4.htm",
-        "https://www.ccblossomfestival.com/highschoolconcerts",
-        "https://www.canoncity.org/Calendar.aspx",
-        "https://www.fremontarts.org/events"
-      ],
-      "mug": "assets/town-mugs/canon-city-mug.webp",
-      "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
-      "followUp": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
     },
     {
       "town": "Cedaredge",
@@ -3683,6 +3683,41 @@
       "mug": "assets/town-mugs/delta-mug.webp",
       "artwork": "assets/town-mugs/delta-cup-artwork-vivid.webp",
       "followUp": "Ten new profiles, five independent businesses and five nonprofit or public community resources; official source and website links checked HTTP 200. Four dated upcoming events sourced to organizers or Delta County Tourism; conflicting Fort January and car show dates omitted. Four licensed or public-domain actual place photographs credited; no new unlicensed business images, so other maker cards remain text-only until appropriate media can be secured. Seven history milestones and nonprofit theater restoration story with primary sources. Original vivid mug art with theater and confluence reference photo credits; montage not literal geography. Native 1122×1402 300 DPI master saved; matching illustrative single mug, request only. Supplier proof/fit, business photo permissions, actual mobile and final audit pending. 24 changed HTML routes returned HTTP 200 with fresh content. Desktop homepage, community and history top sections inspected; brand, header shadow, river crop, spotlight, navigation, wrapped article image and matching single mug visible. No horizontal overflow visible in these desktop views. Actual mobile and full-page visual inspection pending."
+    },
+    {
+      "town": "Denver",
+      "status": "Initial research pass published; four live desktop pages inspected",
+      "story": "denver/community.html",
+      "storySources": [
+        "https://www.culturachocolate.com/our-story.html"
+      ],
+      "historySources": [
+        "https://www.nps.gov/articles/federal-courthouses-and-post-offices-symbols-of-pride-and-permanence-in-american-communities-teaching-with-historic-places.htm",
+        "https://www.achp.gov/preserve-america/community/denver-colorado",
+        "https://www.denverlibrary.org/content/dpl-history",
+        "https://history.denverlibrary.org/building/union-station",
+        "https://www.denverunionstation.com/about/our-history/",
+        "https://history.denverlibrary.org/news/what-happened-denvers-chinatown-and-its-residents"
+      ],
+      "newProfiles": [],
+      "retainedProfiles": 40,
+      "eventDatesVerified": 10,
+      "localEventsVerified": 10,
+      "eventSources": [
+        "https://www.thelambshoppe.com/c/upcoming-classes.php",
+        "https://asld.org/events",
+        "https://asld.org/events",
+        "https://elitchgardens.com/elitch-holidays/",
+        "https://www.botanicgardens.org/events/public-events/blossoms-light",
+        "https://nationalwestern.com/special-events/",
+        "https://rebelbreadco.com/cafe",
+        "https://nationalwestern.com/schedule/",
+        "https://westsidebooks.com/event/2027-01-12/curios-bookclub-meeting",
+        "https://www.mattymiller.com/products/beaded-glasses-chain-workshop-2027-01-17"
+      ],
+      "mug": "assets/town-mugs/denver-mug.webp",
+      "artwork": "assets/town-mugs/denver-cup-artwork-vivid.webp",
+      "followUp": "58 active HTML routes updated, 40 retained profiles, no new duplicates. 33/40 official websites returned HTTP 200 (one password wall), 24 existing emails matched checked pages; seven access errors require follow-up, not closure claims. Five licensed or public-domain place images credited; existing business photos retained pending authorization, missing business photo placeholders remain. Live desktop homepage, community, history and directory inspected at 1333px content width; navigation fits, text wraps, full-width Google Map rendered immediately above footer. Source asset checks 56/56 HTTP 200. Actual mobile, all live route renderings, physical print fit/proof and final audit pending."
     }
   ],
   "updated": "2026-12-29"
