@@ -385,3 +385,5 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 - 2026-12-29 — Central City Opera custom video header and media profile staged with supplied content. Preserve its custom masthead and image credits; verify live playback, image layout and mobile stacking on deployment. No email sent.
 
 - 2026-12-29 — Memories Old Time Portraits now references `estes-park/assets/videos/memories-old-time-portraits-promo-v2.mp4`; uploaded blob matches the supplied MP4. Custom layout and player settings unchanged. Verify live playback after Pages deploy.
+
+- 2026-12-29 — Disabled Memories video looping. An extracted address still covers the original final fade at 31.2 seconds and remains after playback; Replay restarts the unchanged MP4. Verify live end-card behavior and replay after deploying.
