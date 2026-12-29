@@ -102,3 +102,7 @@ main.denver-detail p,main.denver-community p,main.denver-history p{overflow-wrap
 @media(min-width:1101px){.town-editorial .nav{display:flex!important;flex-wrap:nowrap!important;gap:0}}
 @media(max-width:1100px){.town-editorial .nav{display:none!important;flex-direction:column;align-items:stretch;gap:0;padding:8px 0;width:calc(100% - 30px)}.town-editorial .nav.open{display:flex!important}.town-editorial .menu{display:block;width:100%;color:white;background:#062f52;border:0;text-align:left;padding:10px 16px;font-weight:bold;cursor:pointer}.town-editorial .te-folder-panel{position:static;box-shadow:none}.town-editorial .nav>a,.town-editorial .te-folder-drop summary{padding:12px 15px;font-size:14px}.town-editorial .nav-band:has(.nav.open){max-height:65vh;overflow-y:auto}}
 @media(max-width:800px){.town-editorial .community-mast-visual img{aspect-ratio:3.25;object-fit:cover;object-position:center 46%;height:auto}}
+
+
+/* Full-width profile story and credits; the intro/contact grid keeps its columns. */
+main.wrap.profile :is(.article,p,small,.credit,.photo-credit,.image-credit,.source-links,.profile-return){max-width:none!important}

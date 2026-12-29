@@ -70,3 +70,6 @@
 /* Full-width standalone profile prose, including small-print credits and source notes. */
 .co.profile > :is(.tsw-story,.ce-story,.wild-story,.story,.profile-info){max-width:none}
 .co.profile > section > p,.co.profile > :is(.tsw-story,.ce-story,.wild-story,.story,.profile-info) :is(p,.tsw-source,.wild-credit),.co.profile > :is(.tsw-source,.wild-credit){max-width:none}
+
+/* Legacy profiles retain their own columns; text has no artificial cap. */
+main.co.profile .profile-info,main.co.profile :is(p,small,.tsw-source,.basic-source,.wild-credit):not(:where(.book-hero *, .upright-author-scene *)){max-width:none!important}

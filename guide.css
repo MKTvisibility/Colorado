@@ -148,3 +148,11 @@ html{scroll-padding-top:186px}
 
 /* Spotlight article copy fills the full editorial content width. */
 .co.editorial:has(article.story) :is(.article-head-inner,article.story) p,.co.editorial:has(article.story)>p{max-width:none}
+
+
+/* Full-width profile text: fill the allocated content column, never the viewport.
+   Explicitly override legacy per-profile character/740px limits; keep media, grids,
+   float wrapping, book scenes, individual-image dimensions and page gutters intact. */
+main.co.profile :is(p,small,.credit,.photo-credit,.image-credit,.tsw-source,.basic-source,.wild-credit,.source-links,.cr-sources,.profile-return):not(:where(.book-hero *, .upright-author-scene *)),
+main.co.profile :is(.tsw-story,.ce-story,.wild-story,.story,.cr-profile-story,.cr-profile-text,.profile-info,.author-story-copy):not(:where(.book-hero *, .upright-author-scene *)),
+main.michelle-author .ms-content :is(p,small,.credit,.photo-credit,.image-credit,.source-links){max-width:none!important}

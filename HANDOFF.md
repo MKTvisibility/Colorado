@@ -366,3 +366,6 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 
 ## 2026-12-29 — Full-width story and attribution text
 - Updated `profile-coal-creek-wild-spark-studio.html`, `guide.css`, `business-profile.css` and the durable site rules. Standalone paragraphs and gallery-wide credits use the main content width; contact cards and individual image captions retain their allocated columns. Source changes checked; confirm Pages deployment and desktop/mobile layout.
+
+## 2026-12-29 — Profile text-width rollout
+- Checked the active profile templates and legacy paths. Shared profile styles now remove arbitrary text caps throughout content sections and intentional columns. Source audit complete; check deployment and representative desktop/mobile rendering. Preserve redirects and custom book/video layouts.

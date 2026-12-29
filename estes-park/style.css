@@ -43,3 +43,7 @@ main :is(h2, .pet-group h3, .info h3, .story h3, .article h3, .tsw-story h3, .pr
   pointer-events: none;
 }
 main.profile > .section{margin-top:clamp(72px,7vw,104px)}
+
+
+/* Full-width profile story and credits; the intro/contact grid keeps its columns. */
+main.wrap.profile :is(.article,p,small,.credit,.photo-credit,.image-credit,.source-links,.profile-return){max-width:none!important}

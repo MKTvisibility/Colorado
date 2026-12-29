@@ -374,3 +374,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Eldorado Springs initial content pass: six town guides, four sourced profiles, two organizer-dated January events, source-backed art-center story and original editorial illustration, history milestones and full-width map, directory/search/sitemap updates. Existing custom mug request placeholder retained pending retrieval of recorded matching artwork. Live deployment, visual QA and auditor refresh pending. Next: Elizabeth.
 
 - 2026-12-29 — Removed standalone text width caps in the Wild Spark Studio profile and shared guide/profile styles, including gallery-wide credits and source notes. Documented the full-width rule in `AGENTS.md` and `DECISIONS.md`; preserved existing media/contact columns and responsive gutters.
+
+- 2026-12-29 — Source-audited 1,220 profile/legacy listing URLs; 1,160 active profile pages. Applied full-width story, small-print and attribution styling through shared profile CSS across the active templates. No listing facts, links, indicators, media, navigation or archived redirects changed.

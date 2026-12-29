@@ -84,3 +84,6 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 
 ## 2026-12-29 — Full-width text and small print
 - Full-width text: standalone story sections, introductions without a side panel, article paragraphs, source notes, gallery-wide credits, attributions and other standalone small print must span the full available main content column (the same left and right boundaries as the gallery). Do not impose an arbitrary paragraph/section max-width; keep the normal responsive page gutters. Text inside intentional cards, contact panels, individual-image captions and side-by-side media layouts fills its own column, not the entire page; retain responsive stacking and image wraps. Apply through `guide.css` and `business-profile.css`; remove conflicting local caps when updating a page.
+
+## 2026-12-29 — Full-width existing business profiles
+- Full-width text: all existing and new business/author/resource profiles must use the full available main content or intentionally allocated panel width for prose, introductions, gallery-wide credits, attribution, notes, sources and small print. Retain page gutters, individual image captions, photo/video positioning, responsive contact columns and custom book scenes. Remove local width caps or use the shared profile-specific override; verify desktop/mobile when changing the layout.
