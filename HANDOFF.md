@@ -377,3 +377,5 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 
 ## 2026-12-29 — Fairplay profile clarity
 - Photography and engraving remain separate listings. Photography thumbnails reference the artist's official portfolio; engraving images and distinct contact details are awaiting owner selection. Confirm rendering after deployment and seek the owner's image preference in follow-up; no communications sent.
+
+- 2026-12-29 — Engraving profile now links to the owner's existing email address only. A separate company email or phone has not been confirmed; retain the separate photography listing.

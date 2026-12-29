@@ -384,3 +384,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-29 — Fairplay profile clarity
 - Simplified the two business profiles, added attributed official-site portfolio image links only to the photography profile, and removed the redundant empty contact panel from the engraving profile.
+
+- 2026-12-29 — Added an owner email contact panel to the Fairplay engraving profile; no phone or separate website was added.
