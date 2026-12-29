@@ -13167,7 +13167,240 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPreparation": {
+        "date": "2026-12-29",
+        "status": "Research prepared; editorial page build and deployment pending. Workspace offline; no town page changed.",
+        "existingTownProfileCount": 0,
+        "storyCandidates": [
+          {
+            "title": "From a repair shop to a community art center",
+            "summary": "Founded in 2000 by sculptor Giuseppe Palumbo, the Eldorado Springs Art Center adapted a former auto repair building into studios, galleries, outdoor sculpture garden, and a creative gathering place. Artist-in-residence programs support visiting artists while studio visits are arranged directly.",
+            "sources": [
+              "https://eldoradospringsartcenter.com/",
+              "https://eldoradospringsartcenter.com/art-introduction",
+              "https://www.gallerygiuseppe.com/esac"
+            ]
+          },
+          {
+            "title": "Neighbors earn Firewise recognition",
+            "summary": "Boulder County announced Eldorado Springs' Firewise USA designation in February 2026 following neighborhood-level mitigation planning supported by Wildfire Partners.",
+            "sources": [
+              "https://bouldercounty.gov/news/two-boulder-county-communities-achieve-firewise-designation/"
+            ]
+          },
+          {
+            "title": "Preserving the resort",
+            "summary": "The resort opened July 4, 1905; its history distinguishes the present pool added in 1906. After restoration the resort reopened the pool in 2025; the 2026 season is past and no 2027 date confirmed.",
+            "sources": [
+              "https://eldoradospringsresort.com/history/",
+              "https://www.eldoradosprings.com/swimming-pool",
+              "https://www.eldoradosprings.com/eldorado-news/eldorado-springs-pool-a-historic-colorado-landmark"
+            ]
+          }
+        ],
+        "eventCandidates": [
+          {
+            "name": "2027 First Day Hike",
+            "date": "2027-01-01",
+            "location": "Eldorado Canyon State Park",
+            "source": "https://cpwconnect.state.co.us/ActivityRegistration/f769dd3b-eefe-497d-8501-385af2b21011",
+            "note": "Official registration page confirmed; recheck availability and date before publishing."
+          },
+          {
+            "name": "Stargazing at Eldorado Canyon",
+            "date": "2027-01-08",
+            "location": "Eldorado Canyon State Park",
+            "source": "https://cpwconnect.state.co.us/ActivityRegistration/7e54b8c9-6e78-4269-902b-e765859f87c1",
+            "note": "Official organizer page confirmed; event start and orientation times differ, use date and link only. Recheck date and availability."
+          }
+        ],
+        "officialCalendar": "https://cpwconnect.state.co.us/D/ECSP/CalendarList",
+        "profileCandidates": [
+          {
+            "name": "Eldorado Springs Art Center and Gallery Giuseppe",
+            "type": "Art center and sculpture studio; single listing",
+            "address": "8 Chesebro Way, Eldorado Springs, CO 80025",
+            "email": "gallerygiuseppe@gmail.com",
+            "phone": "303-378-0454",
+            "site": "https://eldoradospringsartcenter.com/",
+            "source": "https://eldoradospringsartcenter.com/contact",
+            "note": "Combine associated gallery and sculptor founder; no duplication."
+          },
+          {
+            "name": "Eldorado Springs Resort – Historic Pool & Ballroom",
+            "type": "Historic pool and event venue; seasonal",
+            "address": "294 Artesian Drive, Eldorado Springs, CO 80025 (ballroom); pool site lists 255 Artesian Drive",
+            "phone": "303-604-3055 (pool)",
+            "site": "https://eldoradospringsresort.com/",
+            "source": "https://eldoradospringsresort.com/pool-home/",
+            "note": "Use official venue contact for specific services; 2027 swimming dates pending."
+          },
+          {
+            "name": "Ember & Ice",
+            "type": "Local sauna service",
+            "address": "294 Artesian Drive, Eldorado Springs, CO 80025",
+            "phone": "210-872-7170",
+            "site": "https://www.embernice.com/",
+            "source": "https://www.embernice.com/contact/",
+            "note": "Also Lyons location; one profile, link across relevant town pages, do not make health claims or publish hours."
+          },
+          {
+            "name": "Jody Bill",
+            "type": "Studio artist – painter and mixed media",
+            "site": "https://eldoradospringsartcenter.com/jody-bill",
+            "source": "https://eldoradospringsartcenter.com/artists-in-residence/2022/10/17/jody-bill",
+            "note": "Artist bio provided by art center, listed as full-time artist in 2022 and current studio roster; current availability requires inquiry through ESAC; no personal sensitive details."
+          },
+          {
+            "name": "Dona Laurita",
+            "type": "Boulder County photographer represented by ESAC",
+            "site": "https://donalaurita.com/",
+            "source": "https://boulder.art/artists/dona-laurita",
+            "note": "Do not imply local studio address; confirm own website and current representation, include as represented artist linked through ESAC as appropriate."
+          },
+          {
+            "name": "Eldorado Canyon State Park",
+            "type": "Public recreation resource",
+            "address": "9 Kneale Road, Eldorado Springs, CO 80025",
+            "phone": "303-494-3943",
+            "site": "https://cpw.state.co.us/state-parks/eldorado-canyon-state-park",
+            "source": "https://cpwconnect.state.co.us/D/ECSP/CalendarList"
+          },
+          {
+            "name": "Action Committee for Eldorado",
+            "type": "Climbing stewardship volunteer organization",
+            "site": "https://www.aceeldo.org/",
+            "source": "https://www.aceeldo.org/contact",
+            "email": "aceeldo@googlegroups.com"
+          },
+          {
+            "name": "Eldorado Springs Public Improvement District",
+            "type": "Local government community resource",
+            "site": "https://bouldercounty.gov/government/boards-and-commissions/eldorado-springs-public-improvement-district/",
+            "note": "Government meetings and notices; do not infer date."
+          }
+        ],
+        "holdOut": [
+          {
+            "name": "Old Hollows Atelier",
+            "why": "Current business-owned HTTPS site not confirmed; older local directories show Longmont and Lyons."
+          },
+          {
+            "name": "Naked Edge",
+            "why": "No current operator-owned site confirmed; directory source states it does not guide in Eldorado Canyon State Park."
+          },
+          {
+            "name": "Collen Nyanhongo",
+            "why": "Artist official contact identifies primary home in Zimbabwe; link gallery roster, do not claim Eldorado local resident."
+          },
+          {
+            "name": "Eldorado Natural Spring Water",
+            "why": "Business headquarters and bottling facility in Louisville; historical local connection belongs in resort/history story, avoid duplicate local business profile."
+          }
+        ],
+        "historyMilestones": [
+          [
+            "1904–1905",
+            "Moffat Lakes Resort Company prepared resort property; opened July 4, 1905.",
+            "https://localhistory.boulderlibrary.org/islandora/object/islandora%3A1072"
+          ],
+          [
+            "1906",
+            "Present pool added according to resort history.",
+            "https://eldoradospringsresort.com/history/"
+          ],
+          [
+            "1908",
+            "Grand Eldorado Hotel opened.",
+            "https://eldoradospringsresort.com/history/"
+          ],
+          [
+            "1938",
+            "Flood damaged ballroom, roads and cabins.",
+            "https://assets.bouldercounty.gov/wp-content/uploads/2018/07/hpab-agenda-and-packet-20180802.pdf#page=4"
+          ],
+          [
+            "1942",
+            "Jack Fowler began packaging spring water.",
+            "https://eldoradospringsresort.com/history/"
+          ],
+          [
+            "1960s",
+            "Community grew into major rock-climbing destination.",
+            "https://assets.bouldercounty.gov/wp-content/uploads/2018/07/hpab-agenda-and-packet-20180802.pdf#page=4"
+          ],
+          [
+            "1978",
+            "State acquired land and created Eldorado Canyon State Park.",
+            "https://assets.bouldercounty.gov/wp-content/uploads/2018/07/hpab-agenda-and-packet-20180802.pdf#page=4"
+          ],
+          [
+            "1983",
+            "Founders of Eldorado Artesian Springs purchased resort and water rights.",
+            "https://eldoradospringsresort.com/history/"
+          ],
+          [
+            "2000",
+            "Giuseppe Palumbo founded Eldorado Springs Art Center.",
+            "https://eldoradospringsartcenter.com/"
+          ],
+          [
+            "2025",
+            "Restored pool reopened after closure.",
+            "https://www.eldoradosprings.com/swimming-pool"
+          ],
+          [
+            "2026",
+            "Community earned Firewise USA designation.",
+            "https://bouldercounty.gov/news/two-boulder-county-communities-achieve-firewise-designation/"
+          ]
+        ],
+        "photoCandidates": [
+          [
+            "town",
+            "https://commons.wikimedia.org/wiki/File:Eldorado_Springs,_Colorado.JPG",
+            "Jeffrey Beall",
+            "CC BY 3.0",
+            "14 June 2014"
+          ],
+          [
+            "creek",
+            "https://commons.wikimedia.org/wiki/File:South_Boulder_Creek_(Colorado).JPG",
+            "Jeffrey Beall",
+            "CC BY 3.0",
+            "14 June 2014"
+          ],
+          [
+            "canyon",
+            "https://commons.wikimedia.org/wiki/File:Eldorado_Canyon.JPG",
+            "OMCV",
+            "Public domain",
+            "Date not verified"
+          ],
+          [
+            "station",
+            "https://commons.wikimedia.org/wiki/File:Eldorado_Canyon_State_Park.JPG",
+            "Jeffrey Beall",
+            "CC BY-SA 3.0",
+            "14 June 2014"
+          ],
+          [
+            "historic",
+            "https://commons.wikimedia.org/wiki/File:BOW_1-17_-_DPLA_-_3ba29d59f95d0336d4313b58704f6ef3.jpg",
+            "Public-domain historic photo; verify subject and attribution",
+            "Public domain",
+            "1938-05-08"
+          ]
+        ],
+        "mug": {
+          "printMasterLibrary": "libfile_7545f88f95fc8191b94b8d9738f0270f",
+          "nativePixels": "1122×1402",
+          "dpi": 300,
+          "status": "Original artwork saved; matching mockup generated, workspace offline prior to publishing. Physical production proof pending."
+        },
+        "nextSteps": "Recheck dated events, business websites and photo crops; complete page build once workspace reconnects; publish, verify live routes and mobile/desktop, then refresh Ground Control preserving review records."
+      }
     },
     {
       "town": "elizabeth",
