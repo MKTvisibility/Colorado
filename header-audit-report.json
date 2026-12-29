@@ -4,8 +4,8 @@
   "site": "colorado",
   "scanned": 3595,
   "status_counts": {
-    "verified-static": 3409,
-    "redirect": 103,
+    "verified-static": 3408,
+    "redirect": 104,
     "non-community-template": 2,
     "excluded-archive": 69,
     "excluded-partner-microsite": 11,
@@ -21,7 +21,7 @@
     "arts": 228,
     "trades": 19,
     "food": 185,
-    "outdoors": 235,
+    "outdoors": 234,
     "shopping": 111,
     "auto": 10,
     "professional": 15,
@@ -13285,9 +13285,7 @@
       "classification": "profile-name"
     },
     "profile-dolores-streetscapes-art-park.html": {
-      "status": "verified-static",
-      "theme": "outdoors",
-      "classification": "profile-name"
+      "status": "redirect"
     },
     "profile-dolores-tyson-atwell.html": {
       "status": "verified-static",
