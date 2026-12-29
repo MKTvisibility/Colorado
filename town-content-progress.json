@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "De Beque",
-  "completedResearchPasses": 89,
+  "next": "Deckers",
+  "completedResearchPasses": 90,
   "towns": [
     {
       "town": "Agate",
@@ -3474,6 +3474,51 @@
       "mug": "assets/town-mugs/dacono-mug.webp",
       "artwork": "assets/town-mugs/dacono-cup-artwork-vivid.webp",
       "followUp": "Twelve new local profiles, six verified independent businesses, 11 public contact emails, two recreation resources. Eight future dated events backed by organizer sources; ARCA official event announcement found in web index, direct automated request returned 403, accessible venue schedule used as link. Replaced county PDF direct 404 with official county history page. Eleven sourced timeline milestones, two actual licensed city hall photos with name banners and credit; not business images. No fabricated business photographs, owner photo permission remains pending. Vivid-only mockup and native pixel-identical 300 DPI master saved; supplier fit, physical proof, authentic business photos and mobile viewport QA pending. All six guide pages and twelve profiles freshly rendered at 1348px desktop with correct canonical routes, single-row navigation, masthead shadow, one H1, no horizontal overflow, no broken loaded images and no offsite HTTPS links missing new-tab target. Arts & Culture filter returned Casey Horn Sculpture and Stitch Me This. Community article and prose 1160px, max-width none, right-floated 480px photo. Vivid-only mug loaded 1000×1250, displayed 380×420. Homepage spotlight and maker listings use text rather than unauthorized imagery. Mobile viewport and production physical proof pending."
+    },
+    {
+      "town": "De Beque",
+      "status": "Initial research pass published; 16 fresh live desktop routes checked",
+      "story": "de-beque-community.html",
+      "storySources": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000200_text",
+        "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+        "https://geminiadventures.com/bike/wild-horse-gravel",
+        "https://www.roancreekbikes.com/",
+        "https://rootedvalleygj.com/artisans.html"
+      ],
+      "historySources": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000200_text",
+        "https://www.recklessroadhouse.com/about",
+        "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+        "https://commons.wikimedia.org/wiki/File:Odd_Fellows_hall,_De_Beque,_Colorado.jpg",
+        "https://www.visionfarms.org/about",
+        "https://geminiadventures.com/bike/wild-horse-gravel"
+      ],
+      "newProfiles": [
+        "profile-de-beque-honey-and-gold-jewelry.html",
+        "profile-de-beque-pinon-kitchen-co.html",
+        "profile-de-beque-roan-creek-bikeworks.html",
+        "profile-de-beque-vision-farms.html",
+        "profile-de-beque-high-lonesome-ranch.html",
+        "profile-de-beque-reckless-roadhouse.html",
+        "profile-de-beque-elk-mountain-trading-post.html",
+        "profile-de-beque-de-beque-branch-library.html",
+        "profile-de-beque-ioof-hall.html",
+        "profile-de-beque-little-book-cliffs.html"
+      ],
+      "eventDatesVerified": 6,
+      "localEventsVerified": 6,
+      "eventSources": [
+        "https://geminiadventures.com/bike/wild-horse-gravel",
+        "https://geminiadventures.com/run/wild-horse-run",
+        "https://mesacountylibraries.libcal.com/calendar/events/?cid=1159&t=g&cal=1159&cm=704",
+        "https://www.recklessroadhouse.com/events",
+        "https://www.pinonkitchenco.com/services",
+        "https://townofdebeque.colorado.gov/"
+      ],
+      "mug": "assets/town-mugs/de-beque-mug.webp",
+      "artwork": "assets/town-mugs/de-beque-cup-artwork-vivid.webp",
+      "followUp": "Ten new profiles (seven local businesses and three resources), seven public business contacts. Six dated activities associated with one May 14–16, 2027 Wild Horse weekend; other future town and library events not confirmed, official calendar links used. 29 of 30 unique checked source URLs returned HTTP 200; town government domain returned automated 403, official address retained as announcement resource without claiming access verification. History source disagreement (CML 1885 vs NPS 1890) disclosed rather than inventing certainty. Twelve sourced timeline entries, including one explicitly scheduled future event. Four actual licensed/archive photographs (2013 Minter Avenue, 2013 and 1973 IOOF Hall, 2012 Colorado River) with credit. Original stylized vivid mug art and matching single mug illustrative preview, 1122×1402 native 300 DPI metadata master saved; stylized street scene not exact architectural rendering, supplier print fit and physical proof pending. Authentic business photo permission, mobile viewport and final QA pending. All six guide pages and ten new profiles rendered at 1348px desktop with one H1, canonical routes, single-row navigation, masthead shadow, no horizontal overflow, no broken loaded images, and no offsite HTTPS links missing new-tab target. Arts & Culture filter returned Honey and Gold Jewelry and IOOF Hall. Community story and prose 1160px, no max-width, right-floated 480px photo. Homepage visual checked; spotlight intentionally text-only pending permission. Mobile and physical print proof pending."
     }
   ],
   "updated": "2026-12-29"

@@ -9727,7 +9727,195 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1889",
+          "1890",
+          "1899",
+          "1900",
+          "1906",
+          "1909",
+          "1920s",
+          "1971",
+          "1973",
+          "1993",
+          "2000",
+          "2027"
+        ],
+        "sources": [
+          "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000200_text",
+          "https://www.recklessroadhouse.com/about",
+          "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+          "https://commons.wikimedia.org/wiki/File:Odd_Fellows_hall,_De_Beque,_Colorado.jpg",
+          "https://www.visionfarms.org/about",
+          "https://geminiadventures.com/bike/wild-horse-gravel"
+        ],
+        "status": "Live desktop map 1348px full width immediately before footer; 1971 milestone button clicked, panel content not independently confirmed."
+      },
+      "mugEvidence": {
+        "status": "New original vivid art and matching single-mug illustrative preview published; native 300 DPI master saved. Supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/de-beque-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/de-beque-mug.webp",
+        "printMasterLibrary": "libfile_5d6e0fae4b3c8191b9c55f2d170bf72d",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 16 fresh live desktop routes checked; final QA pending",
+        "commit": "40f43c030dd78061c008e228ea09b933fc257fcf",
+        "newProfiles": 10,
+        "retainedProfiles": 0,
+        "events": 6,
+        "localEventsVerified": 6,
+        "browserRoutesChecked": 16,
+        "remaining": "Ten new profiles (seven local businesses and three resources), seven public business contacts. Six dated activities associated with one May 14–16, 2027 Wild Horse weekend; other future town and library events not confirmed, official calendar links used. 29 of 30 unique checked source URLs returned HTTP 200; town government domain returned automated 403, official address retained as announcement resource without claiming access verification. History source disagreement (CML 1885 vs NPS 1890) disclosed rather than inventing certainty. Twelve sourced timeline entries, including one explicitly scheduled future event. Four actual licensed/archive photographs (2013 Minter Avenue, 2013 and 1973 IOOF Hall, 2012 Colorado River) with credit. Original stylized vivid mug art and matching single mug illustrative preview, 1122×1402 native 300 DPI metadata master saved; stylized street scene not exact architectural rendering, supplier print fit and physical proof pending. Authentic business photo permission, mobile viewport and final QA pending. All six guide pages and ten new profiles rendered at 1348px desktop with one H1, canonical routes, single-row navigation, masthead shadow, no horizontal overflow, no broken loaded images, and no offsite HTTPS links missing new-tab target. Arts & Culture filter returned Honey and Gold Jewelry and IOOF Hall. Community story and prose 1160px, no max-width, right-floated 480px photo. Homepage visual checked; spotlight intentionally text-only pending permission. Mobile and physical print proof pending.",
+        "desktopPagesChecked": 16,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "de-beque-community.html",
+        "storySources": [
+          "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000200_text",
+          "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+          "https://geminiadventures.com/bike/wild-horse-gravel",
+          "https://www.roancreekbikes.com/",
+          "https://rootedvalleygj.com/artisans.html"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-de-beque-honey-and-gold-jewelry.html",
+            "officialOrTourismSource": "https://honeyandgoldjewelry.com/",
+            "source": "https://honeyandgoldjewelry.com/pages/about-us",
+            "publicEmail": "honeyandgoldjewelry@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-pinon-kitchen-co.html",
+            "officialOrTourismSource": "https://www.pinonkitchenco.com/",
+            "source": "https://www.pinonkitchenco.com/services",
+            "publicEmail": "pinonkitchenco@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-roan-creek-bikeworks.html",
+            "officialOrTourismSource": "https://www.roancreekbikes.com/",
+            "source": "https://geminiadventures.com/bike/wild-horse-gravel",
+            "publicEmail": "info@roancreekbikes.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-vision-farms.html",
+            "officialOrTourismSource": "https://www.visionfarms.org/",
+            "source": "https://www.visionfarms.org/about",
+            "publicEmail": "visionfarmsco@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-high-lonesome-ranch.html",
+            "officialOrTourismSource": "https://thehighlonesomeranch.com/",
+            "source": "https://thehighlonesomeranch.com/contact-2/",
+            "publicEmail": "info@thehighlonesomeranch.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-reckless-roadhouse.html",
+            "officialOrTourismSource": "https://www.recklessroadhouse.com/",
+            "source": "https://www.recklessroadhouse.com/about",
+            "publicEmail": "recklesscheffing@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-elk-mountain-trading-post.html",
+            "officialOrTourismSource": "https://www.elkmountaintradingpost.co/",
+            "source": "https://www.elkmountaintradingpost.co/services-1.html",
+            "publicEmail": "elkmountainllc@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending. Holiday reopening date unconfirmed for Elk Mountain Trading Post."
+          },
+          {
+            "path": "profile-de-beque-de-beque-branch-library.html",
+            "officialOrTourismSource": "https://mesacountylibraries.org/aboutus/hours/de-beque-branch/",
+            "source": "https://mesacountylibraries.libcal.com/calendar/events/?cid=1159&t=g&cal=1159&cm=704",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-ioof-hall.html",
+            "officialOrTourismSource": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93000200_text",
+            "source": "https://commons.wikimedia.org/wiki/File:IOOF_Hall_(De_Beque,_Colorado).JPG",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-de-beque-little-book-cliffs.html",
+            "officialOrTourismSource": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/colorado/little-book",
+            "source": "https://www.blm.gov/visit/little-book-cliffs-wsa",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local entity; owner confirmation and authorized business photos pending."
+          }
+        ],
+        "eventDatesVerified": 6,
+        "localEventsVerified": 6,
+        "eventSources": [
+          "https://geminiadventures.com/bike/wild-horse-gravel",
+          "https://geminiadventures.com/run/wild-horse-run",
+          "https://mesacountylibraries.libcal.com/calendar/events/?cid=1159&t=g&cal=1159&cm=704",
+          "https://www.recklessroadhouse.com/events",
+          "https://www.pinonkitchenco.com/services",
+          "https://townofdebeque.colorado.gov/"
+        ],
+        "photos": {
+          "angle": [
+            "de-beque-minter-2013.jpg",
+            "Minter Avenue in De Beque, photographed in 2013",
+            "Minter Avenue · 2013",
+            "Jeffrey Beall, 2013",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:De_Beque,_Colorado.JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "hall": [
+            "de-beque-ioof-2013.jpg",
+            "Historic Odd Fellows Hall on Curtis Street in 2013",
+            "Odd Fellows Hall · 2013",
+            "Jeffrey Beall, 2013",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:IOOF_Hall_(De_Beque,_Colorado).JPG",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "archive": [
+            "de-beque-ioof-1973.jpg",
+            "Odd Fellows Hall photographed in July 1973",
+            "Odd Fellows Hall · 1973",
+            "David Hiser, 1973 · U.S. National Archives",
+            "Public domain",
+            "https://commons.wikimedia.org/wiki/File:Odd_Fellows_hall,_De_Beque,_Colorado.jpg",
+            "https://commons.wikimedia.org/wiki/File:Odd_Fellows_hall,_De_Beque,_Colorado.jpg"
+          ],
+          "river": [
+            "de-beque-colorado-river.jpg",
+            "Colorado River valley at De Beque, photographed in 2012",
+            "Colorado River · 2012",
+            "Mike Allbee, 2012",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:Colorado_River,_DeBeque,_CO_-_panoramio.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ]
+        }
+      }
     },
     {
       "town": "deckers",
