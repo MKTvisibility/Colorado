@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Crested Butte",
-  "completedResearchPasses": 82,
+  "next": "Cripple Creek",
+  "completedResearchPasses": 83,
   "towns": [
     {
       "town": "Agate",
@@ -3168,6 +3168,52 @@
       "mug": "assets/town-mugs/creede-mug.webp",
       "artwork": "assets/town-mugs/creede-cup-artwork-vivid.webp",
       "followUp": "Fresh 17 live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and prose max-width none; Arts & Culture filter returns six listings. Six independent businesses, five community/public resources, eight sourced public emails; four dated local event listings. County closure notice was indexed but direct web-open recheck inaccessible; museum remains listed as closed and Woodcarvers moved to school. Four credited licensed/public-domain Wikimedia images; owner imagery permissions pending. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+    },
+    {
+      "town": "Crested Butte",
+      "status": "Initial research pass published; 18 fresh live desktop routes checked",
+      "story": "crested-butte-community.html#paragon-story",
+      "storySources": [
+        "https://paragonartgallery.com/",
+        "https://crestedbuttewildflowerfestival.org/contact-us/",
+        "https://crestedbuttewildflowerfestival.org/2027-festival-details/"
+      ],
+      "historySources": [
+        "https://www.crestedbutte-co.gov/vertical/sites/%7B6058FFBB-CB06-4864-B42F-B476F794BE07%7D/uploads/Comprehensive_E-Packet_9.3.2024.pdf#page=132",
+        "https://www.crestedbutte-co.gov/vertical/sites/%7B6058FFBB-CB06-4864-B42F-B476F794BE07%7D/uploads/Packet_2_part_2_Statement_and_Exhibits.pdf#page=102",
+        "https://npgallery.nps.gov/GetAsset/d1c49d14-a736-4e40-a2e6-329fd28293fa#page=98",
+        "https://npgallery.nps.gov/GetAsset/d1c49d14-a736-4e40-a2e6-329fd28293fa#page=110",
+        "https://www.crestedbutte-co.gov/vertical/sites/%7B6058FFBB-CB06-4864-B42F-B476F794BE07%7D/uploads/appendix.pdf#page=29",
+        "https://www.coloradogives.org/organization/Crested-Butte-Museum",
+        "https://crestedbuttewildflowerfestival.org/contact-us/",
+        "https://paragonartgallery.com/",
+        "https://crestedbuttewildflowerfestival.org/2027-festival-details/",
+        "https://www.denverlibrary.org/blog/cultural-inclusivity-equity-research/dodie/ute-removal-and-hunt-treaty-agreement-buffalo-makes"
+      ],
+      "newProfiles": [
+        "profile-crested-butte-paragon-art-gallery.html",
+        "profile-crested-butte-oh-be-joyful-gallery.html",
+        "profile-crested-butte-townie-books.html",
+        "profile-crested-butte-a-daily-dose.html",
+        "profile-crested-butte-pfisters-handworks.html",
+        "profile-crested-butte-first-ascent-coffee.html",
+        "profile-crested-butte-mountain-heritage-museum.html",
+        "profile-crested-butte-center-for-the-arts.html",
+        "profile-crested-butte-crested-butte-nordic.html",
+        "profile-crested-butte-wildflower-festival.html"
+      ],
+      "eventDatesVerified": 5,
+      "localEventsVerified": 5,
+      "eventSources": [
+        "https://crestedbuttearts.org/Performing-Arts/",
+        "https://crestedbuttearts.org/events/list/?eventDisplay=past&tribe-bar-date=2027-02-23",
+        "https://crestedbuttearts.org/Performing-Arts/",
+        "https://www.cbnordic.org/alley-loop",
+        "https://crestedbuttewildflowerfestival.org/2027-festival-details/"
+      ],
+      "mug": "assets/town-mugs/crested-butte-mug.webp",
+      "artwork": "assets/town-mugs/crested-butte-cup-artwork-vivid.webp",
+      "followUp": "18 fresh live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns four listings. Eight independent businesses, four resources, twelve sourced public email addresses, five dated events. Three credited licensed photos; retained owner imagery rights and new business imagery authorization pending. Museum official direct site inaccessible, organization ColoradoGives profile used; Wildflower homepage interstitial, indexed official event sources used. Four pre-existing duplicate directory paths elsewhere not introduced here. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
     }
   ],
   "updated": "2026-12-29"

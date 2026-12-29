@@ -8637,7 +8637,67 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1877–79",
+          "1880",
+          "1881",
+          "1883",
+          "1894",
+          "1910s",
+          "1930s",
+          "1952",
+          "1955",
+          "1961",
+          "1967",
+          "1974",
+          "1979",
+          "1993",
+          "2003",
+          "2012–16",
+          "2026"
+        ],
+        "sources": [
+          "https://www.crestedbutte-co.gov/vertical/sites/%7B6058FFBB-CB06-4864-B42F-B476F794BE07%7D/uploads/Comprehensive_E-Packet_9.3.2024.pdf#page=132",
+          "https://www.crestedbutte-co.gov/vertical/sites/%7B6058FFBB-CB06-4864-B42F-B476F794BE07%7D/uploads/Packet_2_part_2_Statement_and_Exhibits.pdf#page=102",
+          "https://npgallery.nps.gov/GetAsset/d1c49d14-a736-4e40-a2e6-329fd28293fa#page=98",
+          "https://npgallery.nps.gov/GetAsset/d1c49d14-a736-4e40-a2e6-329fd28293fa#page=110",
+          "https://www.crestedbutte-co.gov/vertical/sites/%7B6058FFBB-CB06-4864-B42F-B476F794BE07%7D/uploads/appendix.pdf#page=29",
+          "https://www.coloradogives.org/organization/Crested-Butte-Museum",
+          "https://crestedbuttewildflowerfestival.org/contact-us/",
+          "https://paragonartgallery.com/",
+          "https://crestedbuttewildflowerfestival.org/2027-festival-details/",
+          "https://www.denverlibrary.org/blog/cultural-inclusivity-equity-research/dodie/ute-removal-and-hunt-treaty-agreement-buffalo-makes"
+        ],
+        "status": "Fresh desktop timeline and full-width map immediately above footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative mockup published; original native 300 DPI masters saved. Supplier wrap fit/physical proof pending.",
+        "artwork": "assets/town-mugs/crested-butte-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/crested-butte-mug.webp",
+        "printMasterLibrary": "libfile_093abbce014c81918bc8c4938b5f35ac",
+        "alternateArtwork": "assets/town-mugs/crested-butte-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/crested-butte-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_013c95a5629481918ef9a01640bfcad9",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; fresh desktop QA passed; final QA pending",
+        "commit": "2be07a200e985a694cc440fb4fdaa892a06f194b",
+        "newProfiles": 10,
+        "retainedProfiles": 2,
+        "events": 5,
+        "localEventsVerified": 5,
+        "browserRoutesChecked": 18,
+        "desktopPagesChecked": 18,
+        "desktopHorizontalOverflow": false,
+        "remaining": "18 fresh live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns four listings. Eight independent businesses, four resources, twelve sourced public email addresses, five dated events. Three credited licensed photos; retained owner imagery rights and new business imagery authorization pending. Museum official direct site inaccessible, organization ColoradoGives profile used; Wildflower homepage interstitial, indexed official event sources used. Four pre-existing duplicate directory paths elsewhere not introduced here. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+      }
     },
     {
       "town": "crestone",
