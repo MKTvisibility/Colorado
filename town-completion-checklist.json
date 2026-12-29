@@ -11205,7 +11205,129 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+        "commit": "b17892f774f0084feaf150f32f808a58786d3e0c",
+        "newProfiles": 12,
+        "retainedProfiles": 0,
+        "events": 3,
+        "localEventsVerified": 3,
+        "desktopPagesChecked": 7,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 18,
+        "newImageAssetsHTTP200": 7,
+        "remaining": "All 18 town routes and seven new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map full-width immediately above footer. Masthead crop and spotlight imagery refined and visually checked; same-town anchors and external target policy checked. Seven independent businesses and five public/organization resources, all seven business-owned HTTPS websites loaded (six via HTTP 200 and OddCat via live browser; initial automated access returned 406); public business email found for all seven. Three dated events from library and public radio calendars. Five credited licensed/no-known-restrictions place and archive photos; text-only maker cards and labeled regional view because business-specific image permissions not confirmed. Actual mobile viewport checks, individual profile visual audit, business image permissions, supplier print-template fit and proof pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1120s",
+          "1890s",
+          "1931",
+          "1987",
+          "1991",
+          "1998",
+          "2000"
+        ],
+        "sources": [
+          "https://www.blm.gov/sites/blm.gov/files/uploads/CANM%20Brochure.pdf#page=1",
+          "https://www.gallopinggoose5.org/history",
+          "https://www.gallopinggoose5.org/what-we-do",
+          "https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients",
+          "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/89000018_text",
+          "https://www.fs.usda.gov/media/230364#page=8"
+        ],
+        "status": "Desktop history and full-width Google Map immediately above footer visually verified."
+      },
+      "mugEvidence": {
+        "status": "Original art and matching illustrative mug by request; actual supplier fit and physical print proof pending.",
+        "artwork": "assets/town-mugs/dolores-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/dolores-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_27a789a49b648191b9a572b3c54f4f2c"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "dolores-community.html#oddcat-story",
+        "storySources": [
+          "https://oddcatbooks.com/",
+          "https://bookshop.org/shop/oddcatbooks"
+        ],
+        "eventDatesVerified": 3,
+        "localEventsVerified": 3,
+        "eventSources": [
+          "https://www.doloreslibrary.org/2026-12-30-winter-break-fun-all-day",
+          "https://www.ksut.org/community-calendar/event/guitar-lessons-with-bill-inverso-01-12-2026-13-50-01",
+          "https://www.ksut.org/community-calendar/event/drbas-14th-annual-permit-party-14-12-2026-16-10-26"
+        ],
+        "newProfiles": [
+          "profile-dolores-oddcat-bookstore.html",
+          "profile-dolores-canyon-sewing.html",
+          "profile-dolores-tyson-atwell.html",
+          "profile-dolores-mesa-verde-farm-studio.html",
+          "profile-dolores-pleasantree-farm.html",
+          "profile-dolores-dolores-outfitters.html",
+          "profile-dolores-dolores-river-brewery.html",
+          "profile-dolores-streetscapes-art-park.html",
+          "profile-dolores-galloping-goose-museum.html",
+          "profile-dolores-canyons-of-the-ancients-museum.html",
+          "profile-dolores-dolores-public-library.html",
+          "profile-dolores-dolores-river-boating-advocates.html"
+        ],
+        "retainedProfiles": 0,
+        "businessOwnedWebsitesVerified": 7,
+        "publicBusinessEmails": 7,
+        "licensedPhotos": {
+          "peak": [
+            "dolores-depot.jpg",
+            "The replica railroad depot and Galloping Goose in Dolores",
+            "Dolores railroad museum · 2015",
+            "Carol M. Highsmith, Library of Congress, 2015",
+            "No known restrictions",
+            "https://www.loc.gov/item/2015632626/",
+            "https://www.loc.gov/rr/print/res/482_high.html"
+          ],
+          "goose": [
+            "dolores-goose.jpg",
+            "Galloping Goose No. 5 in Dolores",
+            "Galloping Goose No. 5 · 2015",
+            "Carol M. Highsmith, Library of Congress, 2015",
+            "No known restrictions",
+            "https://www.loc.gov/item/2015632628/",
+            "https://www.loc.gov/rr/print/res/482_high.html"
+          ],
+          "reservoir": [
+            "dolores-reservoir.jpg",
+            "McPhee Reservoir winding through wooded hills",
+            "McPhee Reservoir",
+            "Doc Searls",
+            "CC BY 2.0",
+            "https://commons.wikimedia.org/wiki/File:McPhee_Reservoir_(9382354510).jpg",
+            "https://creativecommons.org/licenses/by/2.0/"
+          ],
+          "canyon": [
+            "dolores-canyon.jpg",
+            "Dolores River canyon below McPhee Dam",
+            "Dolores River canyon",
+            "Jeffrey Beall",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Dolores_River_Canyon_below_McPhee_Dam.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "town": [
+            "dolores-town.jpg",
+            "Town view in Dolores, Colorado",
+            "Dolores · 2010",
+            "Ken Lund, 2010",
+            "CC BY-SA 2.0",
+            "https://commons.wikimedia.org/wiki/File:Dolores,_Colorado_2_(4855458763).jpg",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ]
+        }
+      }
     },
     {
       "town": "dove-creek",
