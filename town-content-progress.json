@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Dinosaur",
-  "completedResearchPasses": 96,
+  "next": "Divide",
+  "completedResearchPasses": 97,
   "towns": [
     {
       "town": "Agate",
@@ -3760,6 +3760,44 @@
       "mug": "assets/town-mugs/dillon-mug.webp",
       "artwork": "assets/town-mugs/dillon-cup-artwork-vivid.webp",
       "followUp": "All 18 live routes and seven new image assets returned HTTP 200, byte-identical to source. Four desktop pages verified at 1348px with no horizontal overflow; community prose full-width with floated editorial photo. History map spans 1348px immediately above footer. Eight independent businesses (seven new, one existing corrected), four new public attractions; eight business official websites HTTP 200, public email when listed; marina/park/ticket site access errors need follow-up. Five credited licensed or CC0 place photos, business-specific photo permissions missing; text-only maker cards. Actual mobile render, business photo approvals, physical print fit/proof, all subpage visuals and final verification pending."
+    },
+    {
+      "town": "Dinosaur",
+      "status": "Initial research pass published; four live desktop pages inspected; final QA pending",
+      "story": "dinosaur-community.html",
+      "storySources": [
+        "https://www.dinosaurstoneagestampede.com/event-schedule",
+        "https://www.visitmoffatcounty.com/events/dinosaur-stone-age-stampede/"
+      ],
+      "historySources": [
+        "https://www.nps.gov/dino/learn/historyculture/index.htm",
+        "https://www.nps.gov/im/ncpn/bpd-dino.htm",
+        "https://www.townofdinosaur.org/about-us",
+        "https://www.visitmoffatcounty.com/events/dinosaur-stone-age-stampede/",
+        "https://www.townofdinosaur.org/history"
+      ],
+      "newProfiles": [
+        "profile-dinosaur-bedrock-depot.html",
+        "profile-dinosaur-highway-bar-grill.html",
+        "profile-dinosaur-longs-hideout-rv-park.html",
+        "profile-dinosaur-t-rex-bedrock-inn.html",
+        "profile-dinosaur-library.html",
+        "profile-dinosaur-colorado-welcome-center.html",
+        "profile-dinosaur-stone-age-stampede.html",
+        "profile-dinosaur-harpers-corner.html",
+        "profile-dinosaur-echo-park.html"
+      ],
+      "retainedProfiles": 0,
+      "eventDatesVerified": 0,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.dinosaurstoneagestampede.com/",
+        "https://www.townofdinosaur.org/town-council-board-meetings",
+        "https://www.nps.gov/dino/planyourvisit/calendar.htm"
+      ],
+      "mug": "assets/town-mugs/dinosaur-mug.webp",
+      "artwork": "assets/town-mugs/dinosaur-cup-artwork-vivid.webp",
+      "followUp": "All 15 live routes and six new image assets returned HTTP 200, byte-identical to source. Four desktop pages verified at 1348px with no horizontal overflow; community prose full-width with floated editorial photo; Google Map spans 1348px immediately above footer. Four independent businesses listed through working town municipal pages; business-owned secure websites not verified, BedRock Depot domain HTTP 503, Elk Mountain Realty domain not substantive and omitted. Five public resources, four credited licensed/public-domain local photos. BedRock contact email confirmed in state tourism listing; public contact where sourced. 2026 festival is historical, 2027 date not confirmed, town/NPS/organizer calendars linked. No business-specific photo rights confirmed; text-only cards and clearly labeled town scenery. Actual mobile render, business owner website and image permission follow-up, physical print fit/proof, individual subpage visuals and final verification pending."
     }
   ],
   "updated": "2026-12-29"
