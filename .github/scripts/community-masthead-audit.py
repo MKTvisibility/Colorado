@@ -234,6 +234,17 @@ CO_OVERRIDES.update({
   "profile-branson-branson-school": "education"
 })
 
+# Reviewed Elbert-specific masthead categories.
+CO_OVERRIDES.update({
+    'profile-elbert-bluetrane-heritage-farm': 'farm',
+    'profile-elbert-mary-welty-ranch-gallery': 'arts',
+    'profile-elbert-elbert-town-committee': 'community',
+    'profile-elbert-russell-gates-mercantile': 'history',
+    'profile-elbert-sacred-heart-church': 'history',
+    'profile-elbert-st-mark-united-presbyterian-church': 'history',
+    'profile-elbert-wildstone-ranch': 'events',
+})
+
 def theme_for(nodes,path,town_ids,site):
     main=first(nodes,lambda n:n.tag=='main')
     title=first(nodes,lambda n:n.tag=='title')
