@@ -10129,7 +10129,7 @@
         "events": 4,
         "localEventsVerified": 4,
         "browserRoutesChecked": 3,
-        "remaining": "Four new profiles (three independent businesses and library); five existing profiles updated without changing their canonical URLs. Four dated January library events linked. Two original licensed archival photos credited. Eight milestones; official county history PDF and local visitor site failed direct access and replaced; USGS source documented through search, direct automated access denied. Jess bakery official social access and museum current visitor access remain pending; White Peaks Bison held for location verification. No invented business photos or business hours. Original vivid artwork and single mug preview with 300 DPI native master; supplier proof/fit, actual mobile checks and business photo rights pending. 20/20 changed HTML routes HTTP 200 with fresh expected content. Three desktop pages visually inspected: homepage, history, community; single-row navigation, drop shadow and correct article text/photo wrap. Masthead water tower initially clipped; crop adjusted from 30% to 6%, fresh visual recheck pending. Remaining desktop routes and mobile viewport pending.",
+        "remaining": "Four new profiles (three independent businesses and library); five existing profiles updated without changing their canonical URLs. Four dated January library events linked. Two original licensed archival photos credited. Eight milestones; official county history PDF and local visitor site failed direct access and replaced; USGS source documented through search, direct automated access denied. Jess bakery official social access and museum current visitor access remain pending; White Peaks Bison held for location verification. No invented business photos or business hours. Original vivid artwork and single mug preview with 300 DPI native master; supplier proof/fit, actual mobile checks and business photo rights pending. 20/20 changed HTML routes HTTP 200 with fresh expected content. Three desktop pages visually inspected: homepage, history, community; single-row navigation, drop shadow and correct article text/photo wrap. Masthead water tower initially clipped; crop adjusted from 30% to 6%, fresh visual recheck pending. Remaining desktop routes and mobile viewport pending. Header crop correction visually verified live at 03:50 UTC (water tower fully readable).",
         "desktopPagesChecked": 3,
         "desktopHorizontalOverflow": false
       },
@@ -10227,7 +10227,166 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1859",
+          "1872",
+          "1875",
+          "1881",
+          "1960",
+          "1988",
+          "1993",
+          "1996",
+          "2023"
+        ],
+        "sources": [
+          "https://sah-archipedia.org/essays/CO-01-0003-0004-0001",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=87",
+          "https://riograndecountymuseum.org/18-the-windsor-hotel/",
+          "https://riograndecountymuseum.org/1-rio-grande-county-museum/",
+          "https://windsorhoteldelnorte.com/our-history/",
+          "https://delnortechamber.org/the-history-of-del-norte-colorado/",
+          "https://commons.wikimedia.org/wiki/File:Windsor_Hotel_(Del_Norte,_Colorado).JPG"
+        ],
+        "status": "Live history timeline and individual vivid mug inspected; source confirms full-width Google map immediately before footer; actual mobile QA and bottom-of-page visual map inspection pending."
+      },
+      "mugEvidence": {
+        "status": "New original vivid art and matching single-mug illustrative preview published; native 300 DPI master saved, supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/del-norte-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/del-norte-mug.webp",
+        "printMasterLibrary": "libfile_c5e9d29badf48191b56bba27bd0faa17",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 3 fresh live desktop routes checked; final QA pending",
+        "commit": "69518e733c7e212a55ce6467bc0498f00fcc7be7",
+        "newProfiles": 8,
+        "retainedProfiles": 2,
+        "events": 3,
+        "localEventsVerified": 3,
+        "browserRoutesChecked": 3,
+        "remaining": "Eight new profiles (six businesses, museum and public trails) plus two retained maker profiles, preserving existing photo references and canonical URLs. Two dated town meetings and Rhythms on the Rio July 29–Aug 1 2027; official ticket page HTTP 200; dates of other recurring events unconfirmed. Three actual licensed Wikimedia photos credited, Windsor preservation story and nine milestones; conflicting municipal incorporation sources acknowledged. All official business websites HTTP 200. Original vivid artwork refined against the Windsor Hotel photo by Jeffrey Beall CC BY 4.0; stylistic composition not literal geography. Single matching mug mockup; native 300 DPI master saved. Supplier proof/fit, business photo rights and actual mobile viewport pending. 23 changed public HTML routes HTTP 200 with fresh content. Desktop homepage, community and history top sections visually inspected: correct town masthead and brand logo loaded, drop shadow, header crop, navigation, feature image, photo wrapping and single history mug. No horizontal overflow visible in those desktop views. Actual mobile and full-page visual QA pending.",
+        "desktopPagesChecked": 3,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "del-norte-community.html",
+        "storySources": [
+          "https://riograndecountymuseum.org/18-the-windsor-hotel/",
+          "https://windsorhoteldelnorte.com/our-history/",
+          "https://delnortechamber.org/the-history-of-del-norte-colorado/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-del-norte-the-cosmic-cloud.html",
+            "officialOrTourismSource": "https://thecosmiccloud.studio/",
+            "source": "https://www.colorado.com/businesses/the-cosmic-cloud",
+            "publicEmail": "thecosmiccloudllc@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-banner-art-studio.html",
+            "officialOrTourismSource": "https://bannerart.com/",
+            "source": "https://bannerart.com/about-us/",
+            "publicEmail": "mettje@bannerart.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-san-juan-mountain-roasters.html",
+            "officialOrTourismSource": "https://sanjuanmountainroasters.com/",
+            "source": "https://sanjuanmountainroasters.com/about/",
+            "publicEmail": "roaster@sanjuanmountainroasters.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-up-top-cafe.html",
+            "officialOrTourismSource": "https://www.uptopcafeco.com/",
+            "source": "https://www.uptopcafeco.com/",
+            "publicEmail": "uptopcafeco@gmail.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-three-barrel-brewing.html",
+            "officialOrTourismSource": "https://www.threebarrelbrew.com/",
+            "source": "https://www.threebarrelbrew.com/",
+            "publicEmail": "info@threebarrelbrew.com",
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-windsor-hotel.html",
+            "officialOrTourismSource": "https://windsorhoteldelnorte.com/",
+            "source": "https://windsorhoteldelnorte.com/our-history/",
+            "publicEmail": null,
+            "independent": true,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-rio-grande-county-museum.html",
+            "officialOrTourismSource": "https://riograndecountymuseum.org/",
+            "source": "https://riograndecountymuseum.org/1-rio-grande-county-museum/",
+            "publicEmail": "rgmuseum@riograndecounty.org",
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          },
+          {
+            "path": "profile-del-norte-riverwalk-and-lookout-mountain.html",
+            "officialOrTourismSource": "https://www.delnortetrails.org/del-norte-parks-trails/",
+            "source": "https://trails.colorado.gov/trails/river-walk-21995",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "Official source confirms local business or resource; business-owner confirmation and authorized business photos pending."
+          }
+        ],
+        "eventDatesVerified": 3,
+        "localEventsVerified": 3,
+        "eventSources": [
+          "https://www.delnortecolorado.com/event/town-board-meeting-6pm/2027-01-13/",
+          "https://www.delnortecolorado.com/event/town-board-meeting-6pm/2027-02-10/",
+          "https://events.humanitix.com/rhythmsontherio2027",
+          "https://delnortechamber.org/events/",
+          "https://www.delnortecolorado.com/events-calendar/",
+          "https://riograndecountymuseum.org/calendar/"
+        ],
+        "photos": {
+          "angle": [
+            "del-norte-town-2016.jpg",
+            "Del Norte and distant Sangre de Cristo Mountains in a snowy valley view",
+            "Del Norte · 2016",
+            "C caudill1, 2016",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Del_Norte_%26_Sangres.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "windsor": [
+            "del-norte-windsor-2023.jpg",
+            "The historic Windsor Hotel on Grand Avenue, photographed in 2023",
+            "Windsor Hotel · 2023",
+            "Jeffrey Beall, 2023",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Windsor_Hotel_(Del_Norte,_Colorado).JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "depot": [
+            "del-norte-depot-2018.jpg",
+            "Del Norte town hall in a former railroad depot, photographed 2018",
+            "Town Hall · former railroad depot",
+            "Jeffrey Beall, 2018",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Del_Norte,_Colorado_town_hall.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "delta",
