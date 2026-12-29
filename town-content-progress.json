@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Durango",
-  "completedResearchPasses": 102,
+  "next": "Eads",
+  "completedResearchPasses": 103,
   "towns": [
     {
       "town": "Agate",
@@ -3992,6 +3992,43 @@
       "mug": "assets/town-mugs/dumont-mug.webp",
       "artwork": "assets/town-mugs/dumont-cup-artwork-vivid.webp",
       "followUp": "All 14 town pages and eight new image assets returned HTTP 200, byte-identical to final source. Fourteen live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map embed full-width immediately above footer (actual map rendering not confirmed). Five independent businesses and three public resources; five secure business-owned websites and three public business emails verified. Three dated upcoming Idaho Springs library events are explicitly labeled nearby; no dated Dumont event confirmed. Six credited licensed photos (one bonsai example); text-only business cards and labeled regional image because business-image permissions were not confirmed. Actual mobile checks (local Chromium executable missing), all profiles visual audit, business photo permissions, more independently verified businesses where available, map render and physical print fit/proof pending."
+    },
+    {
+      "town": "Durango",
+      "status": "Initial research pass published; seventeen live desktop pages inspected; final QA pending",
+      "story": "durango-community.html#animas-story",
+      "retainedAuthorStory": "profile-durango-j-w-belmont.html",
+      "storySources": [
+        "https://animasmuseum.org/building.html",
+        "https://animasmuseum.org/",
+        "https://durangoco.gov/274/History"
+      ],
+      "historySources": [
+        "https://www.southernute-nsn.gov/history/",
+        "https://www.durango.org/press/fact-sheets/historic-walking-tour-facts/",
+        "https://durangoco.gov/274/History",
+        "https://strater.com/historic-strater-hotel/hotel-history/",
+        "https://animasmuseum.org/building.html"
+      ],
+      "newProfiles": [
+        "profile-durango-animas-chocolate-company.html",
+        "profile-durango-animas-museum.html",
+        "profile-durango-cafe-amor.html",
+        "profile-durango-durango-beer-and-ice.html",
+        "profile-durango-durango-silverton-railroad.html",
+        "profile-durango-the-powerhouse.html"
+      ],
+      "retainedProfiles": 5,
+      "eventDatesVerified": 3,
+      "localEventsVerified": 3,
+      "eventSources": [
+        "https://powsci.org/events/noon-years-eve-party-3/",
+        "https://durangotrain.com/events/the-polar-express-train-ride/",
+        "https://snowdown.org/"
+      ],
+      "mug": "assets/town-mugs/durango-mug-kitchen.webp",
+      "artwork": "assets/town-mugs/durango-cup-artwork-vivid.webp",
+      "followUp": "All 17 town pages and four photo assets returned HTTP 200, byte-identical to source. Desktop width checked at 1348px on the core pages and 11 profiles. History timeline button and Food & Drink directory filter tested; full-width Google Map iframe immediately above footer (map rendering not confirmed). Existing custom author book main markup, author portrait/teaser and existing four maker listings retained. Verified seven business-owned websites (four retained makers plus three new businesses) and seven public business emails, plus three public visitor resources. Three current local events link directly to organizers. Four licensed photos with attribution; prior maker photos retained pending confirmation of rights; new businesses use text cards pending authorized images. Maria’s Bookshop and Taste HiFi Café omitted because secure source direct checks failed. Mobile checks, full visual review, authorization for existing and new business photos, additional appropriate businesses, map render and physical mug supplier fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"

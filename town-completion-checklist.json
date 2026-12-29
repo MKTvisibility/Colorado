@@ -11797,7 +11797,109 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; seventeen live desktop pages inspected; final QA pending",
+        "commit": "a4379453d26aa0be01214dc091afc6c6ce198399",
+        "newProfiles": 6,
+        "retainedProfiles": 5,
+        "events": 3,
+        "localEventsVerified": 3,
+        "desktopPagesChecked": 17,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 17,
+        "newImageAssetsHTTP200": 4,
+        "remaining": "All 17 town pages and four photo assets returned HTTP 200, byte-identical to source. Desktop width checked at 1348px on the core pages and 11 profiles. History timeline button and Food & Drink directory filter tested; full-width Google Map iframe immediately above footer (map rendering not confirmed). Existing custom author book main markup, author portrait/teaser and existing four maker listings retained. Verified seven business-owned websites (four retained makers plus three new businesses) and seven public business emails, plus three public visitor resources. Three current local events link directly to organizers. Four licensed photos with attribution; prior maker photos retained pending confirmation of rights; new businesses use text cards pending authorized images. Maria’s Bookshop and Taste HiFi Café omitted because secure source direct checks failed. Mobile checks, full visual review, authorization for existing and new business photos, additional appropriate businesses, map render and physical mug supplier fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before 1800",
+          "1876",
+          "1880",
+          "1881",
+          "1887",
+          "1904–1905",
+          "1911",
+          "1948",
+          "1956",
+          "1965"
+        ],
+        "sources": [
+          "https://www.southernute-nsn.gov/history/",
+          "https://www.durango.org/press/fact-sheets/historic-walking-tour-facts/",
+          "https://durangoco.gov/274/History",
+          "https://strater.com/historic-strater-hotel/hotel-history/",
+          "https://animasmuseum.org/building.html"
+        ],
+        "status": "Desktop history structure, timeline selection, and full-width Google Map embed directly above footer inspected; map rendering pending."
+      },
+      "mugEvidence": {
+        "status": "Previously created town-specific original art and matching illustrative mug retained; actual supplier fit and physical print proof pending. Saved print master identified; DPI of saved master not reverified.",
+        "artwork": "assets/town-mugs/durango-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/durango-mug-kitchen.webp",
+        "nativePixels": "1122×1402",
+        "printMasterLibrary": "libfile_ab7ee6111fb481919a79507a0cde7554"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "durango-community.html#animas-story",
+        "retainedAuthorStory": "profile-durango-j-w-belmont.html",
+        "storySources": [
+          "https://animasmuseum.org/building.html",
+          "https://animasmuseum.org/",
+          "https://durangoco.gov/274/History"
+        ],
+        "eventDatesVerified": 3,
+        "localEventsVerified": 3,
+        "eventSources": [
+          "https://powsci.org/events/noon-years-eve-party-3/",
+          "https://durangotrain.com/events/the-polar-express-train-ride/",
+          "https://snowdown.org/"
+        ],
+        "newProfiles": [
+          "profile-durango-animas-chocolate-company.html",
+          "profile-durango-animas-museum.html",
+          "profile-durango-cafe-amor.html",
+          "profile-durango-durango-beer-and-ice.html",
+          "profile-durango-durango-silverton-railroad.html",
+          "profile-durango-the-powerhouse.html"
+        ],
+        "retainedProfiles": 5,
+        "businessOwnedWebsitesVerified": 7,
+        "publicBusinessEmails": 7,
+        "licensedPhotos": {
+          "downtown": [
+            "Downtown Durango, CO.jpg",
+            "Downtown Durango, Main Avenue",
+            "Maplemoths, October 2024",
+            "CC BY 4.0",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "river": [
+            "Animas River just north of downtown Durango, CO.jpg",
+            "Animas River north of downtown Durango",
+            "Ahodges7, June 2013",
+            "CC BY-SA 3.0",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "strater": [
+            "Strater Hotel.jpg",
+            "Historic Strater Hotel",
+            "Ken Lund, July 2010 (color correction by Hammersoft)",
+            "CC BY-SA 2.0",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ],
+          "rail": [
+            "Animas River DSRR.jpg",
+            "Animas River along the Durango–Silverton railway north of Lime Creek",
+            "Clyde frogg, May 2012",
+            "CC BY-SA 3.0",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ]
+        }
+      }
     },
     {
       "town": "eads",
