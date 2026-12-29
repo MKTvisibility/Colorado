@@ -8016,7 +8016,63 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1860",
+          "1865",
+          "1873",
+          "Late 1870s",
+          "1885",
+          "1896",
+          "Late 1890s",
+          "1911",
+          "1922",
+          "1923",
+          "1950",
+          "1955",
+          "1965",
+          "1987",
+          "1996",
+          "2012",
+          "2014",
+          "2015",
+          "2025"
+        ],
+        "sources": [
+          "https://www.coniferhistoricalsociety.org/conifer-area-history/",
+          "https://www.coniferhistoricalsociety.org/buildings-landmarks/",
+          "https://www.coniferhistoricalsociety.org/lws/",
+          "https://jeffcolibrary.org/locations/CF/",
+          "https://www.jeffco.us/DocumentCenter/View/9481/Historically-Jeffco-2014-PDF#page=47"
+        ],
+        "status": "Live desktop timeline verified, 1348px Google map directly before footer; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching illustrative mockups live; original 300 DPI masters saved. Supplier wrap fit and physical proof pending.",
+        "artwork": "assets/town-mugs/conifer-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/conifer-mug.webp",
+        "printMasterLibrary": "libfile_e337bdb50f0c8191a7e242d19a4458bc",
+        "alternateArtwork": "assets/town-mugs/conifer-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/conifer-classic-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_d15927c09d5081919f9c07f6ca4091cd",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; desktop browser QA passed; final QA pending",
+        "commit": "552a2beecf56aa6128a67cfc56431cfd716dfe4c",
+        "newProfiles": 12,
+        "events": 9,
+        "localEventsVerified": 9,
+        "browserRoutesChecked": 18,
+        "remaining": "Mobile viewport/image crops, final external link checks, owner photo permissions and supplier wrap fit/physical proof pending. All 18 live pages at 1348px with no overflow, 53.64px nav, consistent branding/shadow, canonical URLs, zero missing completed image loads and zero HTTPS offsite links without new-tab targets. History map 1348px immediately above footer; 2025 timeline selection worked. Community image floats right at 480px and prose max-width none. Arts & Culture filter returned 3 listings. Eight independent businesses and four community/open-space listings; seven public emails; nine dated local events; two credited Wikimedia images. No business hours.",
+        "desktopPagesChecked": 18,
+        "desktopHorizontalOverflow": false,
+        "directoryFilter": "Arts & Culture: 3 listings"
+      }
     },
     {
       "town": "copper-mountain",
@@ -14183,5 +14239,6 @@
     "format": "Full-width map after main and before footer, Google Maps link in new tab; lazy load",
     "audit": "All 368 canonical history routes HTTP 200 before change. Denver static map width 1348px at 1348px viewport immediately before footer, verified in cloud browser. Longmont exception verified with rendered map at 1348px; root guide.js corrected and versioned history template deployed. Root runtime individual checks pending.",
     "layout": "Longmont history reference: introductory mug, verified timeline where available, story cards, historic places, museums/archives, research resources, then map. Research and layout evidence required individually."
-  }
+  },
+  "date": "2026-12-29"
 }

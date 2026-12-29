@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Conifer",
-  "completedResearchPasses": 74,
+  "next": "Copper Mountain",
+  "completedResearchPasses": 75,
   "towns": [
     {
       "town": "Agate",
@@ -2826,6 +2826,52 @@
       "mug": "assets/town-mugs/conejos-mug.webp",
       "artwork": "assets/town-mugs/conejos-cup-artwork-vivid.webp",
       "followUp": "Mobile viewport and image crops, full external link audit, owner approvals and supplier fit pending. All 10 live pages at 1348px with no overflow, 53.64px nav, canonical URLs, zero missing completed image loads and zero HTTPS offsite links without new-tab targets. History map 1348px directly above footer and 2025 timeline selection worked; community image floats right at 480px and prose max-width none. Three nearby Antonito events; no local dated events verified. Four local civic/heritage and four existing nearby businesses separately labeled. Two credited Wikimedia photographs. No business hours."
+    },
+    {
+      "town": "Conifer",
+      "status": "Initial research pass published; 18 live routes desktop checked",
+      "story": "conifer-community.html#schoolhouse-story",
+      "storySources": [
+        "https://www.coniferhistoricalsociety.org/conifer-area-history/",
+        "https://www.coniferhistoricalsociety.org/lws/",
+        "https://www.coniferhistoricalsociety.org/buildings-landmarks/"
+      ],
+      "historySources": [
+        "https://www.coniferhistoricalsociety.org/conifer-area-history/",
+        "https://www.coniferhistoricalsociety.org/buildings-landmarks/",
+        "https://www.coniferhistoricalsociety.org/lws/",
+        "https://jeffcolibrary.org/locations/CF/",
+        "https://www.jeffco.us/DocumentCenter/View/9481/Historically-Jeffco-2014-PDF#page=47"
+      ],
+      "newProfiles": [
+        "profile-conifer-craft-schack.html",
+        "profile-conifer-lunas-mandala.html",
+        "profile-conifer-bounties-brew-haus.html",
+        "profile-conifer-houseplanthouse.html",
+        "profile-conifer-kings-emporium.html",
+        "profile-conifer-snowpack-taproom.html",
+        "profile-conifer-taspens-dragonfly.html",
+        "profile-conifer-open-range-studio.html",
+        "profile-conifer-historical-society.html",
+        "profile-conifer-library.html",
+        "profile-conifer-flying-j-ranch-park.html",
+        "profile-conifer-reynolds-park.html"
+      ],
+      "eventDatesVerified": 9,
+      "localEventsVerified": 9,
+      "eventSources": [
+        "https://www.bountiesbrewhaus.com/calendar",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/69f45d085c04bc0fc0641284",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/6b12e844bc2a23003354c8dc",
+        "https://business.goconifer.com/events/details/bingo-night-with-conifer-instumental-music-boosters-01-08-2027-48749",
+        "https://business.goconifer.com/events/details/monthly-meeting-01-09-2027-25655",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/6aa3442ea5dbde002aa3b253",
+        "https://business.goconifer.com/events/details/monthly-membership-meeting-01-14-2027-45405",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/6abfdb439dbc2b002c8bcab3"
+      ],
+      "mug": "assets/town-mugs/conifer-mug.webp",
+      "artwork": "assets/town-mugs/conifer-cup-artwork-vivid.webp",
+      "followUp": "Mobile viewport/image crops, final external link checks, owner photo permissions and supplier wrap fit/physical proof pending. All 18 live pages at 1348px with no overflow, 53.64px nav, consistent branding/shadow, canonical URLs, zero missing completed image loads and zero HTTPS offsite links without new-tab targets. History map 1348px immediately above footer; 2025 timeline selection worked. Community image floats right at 480px and prose max-width none. Arts & Culture filter returned 3 listings. Eight independent businesses and four community/open-space listings; seven public emails; nine dated local events; two credited Wikimedia images. No business hours."
     }
   ]
 }
