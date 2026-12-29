@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Edwards",
-  "completedResearchPasses": 109,
+  "next": "El Jebel",
+  "completedResearchPasses": 110,
   "towns": [
     {
       "town": "Agate",
@@ -4270,6 +4270,49 @@
       "mug": "assets/town-mugs/edgewater-mug.webp",
       "artwork": "assets/town-mugs/edgewater-cup-artwork-vivid.webp",
       "followUp": "All 14 town routes and six new image assets returned HTTP 200, byte-identical to source. Desktop width, single-row navigation, index-style masthead and shadow checked on 14 pages; timeline and directory filtering tested; community prose uses full width and a desktop-floating image. History includes a full-width map before the footer; actual map rendering pending. Seven independent local businesses have verified business-owned HTTPS websites, five public business emails, and one library resource. Five upcoming dates confirmed on official organizer pages. Three licensed regional photos credited and one explicitly labeled AI-generated fiber arts illustration; business photo permission pending. City history source confirmed through web index; municipal site returned access error to automated HTTP checks; county historical journal checked directly and noted conflicts in dates. Mobile and actual map rendering, current operation/contact reconfirmation, and supplier print fit/proof remain pending."
+    },
+    {
+      "town": "Edwards",
+      "status": "Initial research pass published; 15 live desktop pages inspected; final QA pending",
+      "story": "edwards-community.html#preserve-story",
+      "storySources": [
+        "https://evlt.org/place/eagle-river-preserve/",
+        "https://www.naco.org/resources/award-programs/eagle-river-preserve",
+        "https://evlt.org/welcome-to-the-conservation-center/"
+      ],
+      "historySources": [
+        "https://online.encodeplus.com/regs/eaglecounty-co-plan/doc-viewer.aspx?secid=211",
+        "https://evlt.org/place/eagle-river-preserve/",
+        "https://www.naco.org/resources/award-programs/eagle-river-preserve",
+        "https://evlt.org/welcome-to-the-conservation-center/"
+      ],
+      "newProfiles": [
+        "profile-edwards-alpine-arts-center.html",
+        "profile-edwards-bookworm-of-edwards.html",
+        "profile-edwards-claggett-rey-gallery.html",
+        "profile-edwards-eagle-river-preserve.html",
+        "profile-edwards-eagle-valley-land-trust.html",
+        "profile-edwards-hovey-and-harrison.html",
+        "profile-edwards-maker-and-stitch.html",
+        "profile-edwards-pinecones.html",
+        "profile-edwards-wild-heart.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 1,
+      "eventDatesIndexedOfficial": 6,
+      "localEventsVerified": 1,
+      "eventSources": [
+        "https://alpineartscenter.org/event/cocktails-canvas-120/",
+        "https://www.walkingmountains.org/event/sustainable-film-series-conservatives/",
+        "https://alpineartscenter.org/event/cocktails-clay-74/",
+        "https://alpineartscenter.org/event/pottery-31/",
+        "https://alpineartscenter.org/event/cocktails-clay-75/",
+        "https://alpineartscenter.org/event/cocktails-canvas-117/",
+        "https://alpineartscenter.org/event/paint-your-pet-18/"
+      ],
+      "mug": "assets/town-mugs/edwards-mug.webp",
+      "artwork": "assets/town-mugs/edwards-cup-artwork-vivid.webp",
+      "followUp": "All 15 town routes and five image assets returned HTTP 200, byte-identical to current source. Desktop width, single-row navigation, four relevant illustration panels and masthead shadow checked on 15 pages; timeline and directory filtering tested; community prose uses full width with a floating photo, and profile prose fills its contact-card layout column (purposeful split rather than arbitrary line cap). History includes a full-width map before the footer; actual map rendering pending. Five business-owned HTTPS websites checked directly; two official sites (Alpine Arts Center and Bookworm) verified by official indexed sources but returned automated 406 and 403 respectively. Seven public business emails and two local community resources. One organizer date directly confirmed; six official indexed Alpine Arts classes should be confirmed with organizer before making plans. Three licensed regional photos credited; business photo permissions pending. County history plan consulted through official indexed source and existing source-backed town history. Mobile and actual map rendering, direct access checks for two businesses, current contact reconfirmation, and supplier print fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"

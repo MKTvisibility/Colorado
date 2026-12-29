@@ -12764,7 +12764,115 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 15 live desktop pages inspected; final QA pending",
+        "commit": "1baff43d8e52ea4b00c232334bbbccc7c01c78ba",
+        "newProfiles": 9,
+        "retainedProfiles": 0,
+        "events": 7,
+        "localEventsVerified": 1,
+        "eventDatesIndexedOfficial": 6,
+        "desktopPagesChecked": 15,
+        "liveRoutesHTTP200": 15,
+        "newImageAssetsHTTP200": 5,
+        "remaining": "All 15 town routes and five image assets returned HTTP 200, byte-identical to current source. Desktop width, single-row navigation, four relevant illustration panels and masthead shadow checked on 15 pages; timeline and directory filtering tested; community prose uses full width with a floating photo, and profile prose fills its contact-card layout column (purposeful split rather than arbitrary line cap). History includes a full-width map before the footer; actual map rendering pending. Five business-owned HTTPS websites checked directly; two official sites (Alpine Arts Center and Bookworm) verified by official indexed sources but returned automated 406 and 403 respectively. Seven public business emails and two local community resources. One organizer date directly confirmed; six official indexed Alpine Arts classes should be confirmed with organizer before making plans. Three licensed regional photos credited; business photo permissions pending. County history plan consulted through official indexed source and existing source-backed town history. Mobile and actual map rendering, direct access checks for two businesses, current contact reconfirmation, and supplier print fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1879",
+          "1970",
+          "1980",
+          "1981",
+          "1993",
+          "2005",
+          "2006",
+          "2022",
+          "2024"
+        ],
+        "sources": [
+          "https://online.encodeplus.com/regs/eaglecounty-co-plan/doc-viewer.aspx?secid=211",
+          "https://evlt.org/place/eagle-river-preserve/",
+          "https://www.naco.org/resources/award-programs/eagle-river-preserve",
+          "https://evlt.org/welcome-to-the-conservation-center/"
+        ],
+        "status": "Longmont-style timeline and history sections, full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/edwards-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/edwards-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_1c051d03e73881918b84d29d796f2e4e"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "edwards-community.html#preserve-story",
+        "storySources": [
+          "https://evlt.org/place/eagle-river-preserve/",
+          "https://www.naco.org/resources/award-programs/eagle-river-preserve",
+          "https://evlt.org/welcome-to-the-conservation-center/"
+        ],
+        "eventDatesVerified": 1,
+        "eventDatesIndexedOfficial": 6,
+        "localEventsVerified": 1,
+        "eventSources": [
+          "https://alpineartscenter.org/event/cocktails-canvas-120/",
+          "https://www.walkingmountains.org/event/sustainable-film-series-conservatives/",
+          "https://alpineartscenter.org/event/cocktails-clay-74/",
+          "https://alpineartscenter.org/event/pottery-31/",
+          "https://alpineartscenter.org/event/cocktails-clay-75/",
+          "https://alpineartscenter.org/event/cocktails-canvas-117/",
+          "https://alpineartscenter.org/event/paint-your-pet-18/"
+        ],
+        "newProfiles": [
+          "profile-edwards-alpine-arts-center.html",
+          "profile-edwards-bookworm-of-edwards.html",
+          "profile-edwards-claggett-rey-gallery.html",
+          "profile-edwards-eagle-river-preserve.html",
+          "profile-edwards-eagle-valley-land-trust.html",
+          "profile-edwards-hovey-and-harrison.html",
+          "profile-edwards-maker-and-stitch.html",
+          "profile-edwards-pinecones.html",
+          "profile-edwards-wild-heart.html"
+        ],
+        "retainedProfiles": [],
+        "businessOwnedWebsitesVerified": 5,
+        "officialWebsitesIndexedOnly": 2,
+        "publicBusinessEmails": 7,
+        "licensedPhotos": {
+          "town": [
+            "edwards-town.jpg",
+            "Edwards welcome sign surrounded by trees",
+            "Edwards welcome sign · 2020",
+            "Jeffrey Beall · 19 October 2020",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Edwards,_Colorado.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "riverwalk": [
+            "edwards-riverwalk.jpg",
+            "Historic photo of the Riverwalk commercial district in Edwards",
+            "Riverwalk district · 2005",
+            "Matthew Trump · 28 April 2005",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:DSCN3023_edwardsriverwalk_e_600.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "river": [
+            "edwards-river.jpg",
+            "Eagle River valley west of Edwards",
+            "Eagle River regional landscape · 2021",
+            "Dicklyon · 19 August 2021, 14:29:07",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Eagle_River_from_I-70_w_Edwards_CO.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "el-jebel",
