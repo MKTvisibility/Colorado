@@ -12893,7 +12893,116 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 19 live desktop pages inspected; final QA pending",
+        "commit": "75912a16d92b3e8d8228ade2be04341ad1f417c0",
+        "newProfiles": 13,
+        "retainedProfiles": 0,
+        "events": 0,
+        "localEventsVerified": 0,
+        "desktopPagesChecked": 19,
+        "liveRoutesHTTP200": 19,
+        "newImageAssetsHTTP200": 6,
+        "remaining": "All 19 town routes and six image assets returned HTTP 200, byte-identical to current source. Desktop width, one-row navigation, four relevant illustrative panels, masthead shadow and no broken loaded images checked on 19 pages. History timeline and directory filtering tested; community and things-to-do prose use full width with floating 464px images, and profile prose fills the intended contact-card split column. History includes a full-width map before the footer; actual map render pending. Six business-owned HTTPS websites directly checked, four active businesses sourced from the local commercial directory and corroborating current reports/listings (no business-owned website confirmed), one glass artist supported by exhibition biographies, two community resources. Three public business emails and one program email available. Official January 2027 county menu/newsletter calendar verified; no individual dated event confirmed separately. Crown Mountain Park official pages indexed but automated access 403. Three credited photos (two CC and one public-domain), an explicitly labelled AI coffee illustration and representative maker artwork; business-specific photography permissions pending. Mobile, actual map rendering, current contact reconfirmation and supplier print fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1961",
+          "Early 1960s",
+          "1972–1983",
+          "1997",
+          "2002–2003",
+          "2005",
+          "2015",
+          "2021",
+          "2026"
+        ],
+        "sources": [
+          "https://soprissun.com/meet-the-hubbells-its-all-in-the-family/",
+          "https://gjartcenter.org/exhibitions/terry-shepherd-1-clay-vessels-2024",
+          "https://eaglecrestnursery.com/about/",
+          "https://crownmtn.org/wp-content/uploads/2025/07/Crown-Mtn-Park-2024-Audited-Financial-Stmt.pdf#page=6",
+          "https://commons.wikimedia.org/wiki/File:DSCN3436_eljebelsign_e_600.jpg",
+          "https://soprissun.com/getting-locd-out-at-circadian-coffee/"
+        ],
+        "status": "Longmont-style timeline and history sections; full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/el-jebel-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/el-jebel-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_96cf7f59784c8191837842230ef9e0d9"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "el-jebel-community.html#coffee-story",
+        "storySources": [
+          "https://soprissun.com/getting-locd-out-at-circadian-coffee/",
+          "https://www.circadiancoffee.co/"
+        ],
+        "eventDatesVerified": 0,
+        "localEventsVerified": 0,
+        "officialCalendarVerified": "January 2027 Eagle County monthly menus and newsletters",
+        "eventSources": [
+          "https://www.eaglecounty.us/departments___services/public_health/community_meals___menus.php",
+          "https://crownmtn.org/programs/",
+          "https://crownmtn.org/info/"
+        ],
+        "newProfiles": [
+          "profile-el-jebel-breakfast-in-america.html",
+          "profile-el-jebel-circadian-coffee.html",
+          "profile-el-jebel-crawford-properties.html",
+          "profile-el-jebel-crown-mountain-park.html",
+          "profile-el-jebel-dennise-york.html",
+          "profile-el-jebel-eagle-county-healthy-aging.html",
+          "profile-el-jebel-eagle-crest-nursery.html",
+          "profile-el-jebel-el-jebeverage.html",
+          "profile-el-jebel-los-cazadores.html",
+          "profile-el-jebel-thai-house-co-sushi.html",
+          "profile-el-jebel-trove.html",
+          "profile-el-jebel-vaughn-shafer-blacksmith.html",
+          "profile-el-jebel-viola-studio-dolls.html"
+        ],
+        "retainedProfiles": [],
+        "businessOwnedWebsitesVerified": 6,
+        "directorySourcedBusinesses": 4,
+        "exhibitionSourcedArtists": 1,
+        "publicBusinessEmails": 3,
+        "licensedPhotos": {
+          "town": [
+            "el-jebel-town.jpg",
+            "El Jebel welcome sign",
+            "El Jebel welcome sign · 2005",
+            "Matthew Trump (Decumanus) · 4 May 2005",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:DSCN3436_eljebelsign_e_600.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "sopris": [
+            "el-jebel-sopris.jpg",
+            "Mount Sopris from Colorado Highway 82",
+            "Mount Sopris from Highway 82 · 2009",
+            "Rudi Riet, crop and color correction Daniel Case · 7 February 2009",
+            "CC BY-SA 2.0",
+            "https://commons.wikimedia.org/wiki/File:Mt_Sopris_from_Colorado_State_Highway_82.jpg",
+            "https://creativecommons.org/licenses/by-sa/2.0/"
+          ],
+          "historic": [
+            "el-jebel-historic.jpg",
+            "Historic photochrom of Mount Sopris from Spring Gulch Mine",
+            "Mount Sopris regional landscape · circa 1898–1905",
+            "Detroit Publishing Company, Library of Congress LCCN 2008678074",
+            "Public domain",
+            "https://commons.wikimedia.org/wiki/File:Colorado._Mt._Sopris_from_Spring_Gulch_Mine-LCCN2008678074.jpg",
+            "https://www.loc.gov/pictures/item/2008678074/"
+          ]
+        }
+      }
     },
     {
       "town": "elbert",

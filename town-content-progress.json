@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "El Jebel",
-  "completedResearchPasses": 110,
+  "next": "Elbert",
+  "completedResearchPasses": 111,
   "towns": [
     {
       "town": "Agate",
@@ -4313,6 +4313,50 @@
       "mug": "assets/town-mugs/edwards-mug.webp",
       "artwork": "assets/town-mugs/edwards-cup-artwork-vivid.webp",
       "followUp": "All 15 town routes and five image assets returned HTTP 200, byte-identical to current source. Desktop width, single-row navigation, four relevant illustration panels and masthead shadow checked on 15 pages; timeline and directory filtering tested; community prose uses full width with a floating photo, and profile prose fills its contact-card layout column (purposeful split rather than arbitrary line cap). History includes a full-width map before the footer; actual map rendering pending. Five business-owned HTTPS websites checked directly; two official sites (Alpine Arts Center and Bookworm) verified by official indexed sources but returned automated 406 and 403 respectively. Seven public business emails and two local community resources. One organizer date directly confirmed; six official indexed Alpine Arts classes should be confirmed with organizer before making plans. Three licensed regional photos credited; business photo permissions pending. County history plan consulted through official indexed source and existing source-backed town history. Mobile and actual map rendering, direct access checks for two businesses, current contact reconfirmation, and supplier print fit/proof remain pending."
+    },
+    {
+      "town": "El Jebel",
+      "status": "Initial research pass published; 19 live desktop pages inspected; final QA pending",
+      "story": "el-jebel-community.html#coffee-story",
+      "storySources": [
+        "https://soprissun.com/getting-locd-out-at-circadian-coffee/",
+        "https://www.circadiancoffee.co/"
+      ],
+      "historySources": [
+        "https://soprissun.com/meet-the-hubbells-its-all-in-the-family/",
+        "https://gjartcenter.org/exhibitions/terry-shepherd-1-clay-vessels-2024",
+        "https://eaglecrestnursery.com/about/",
+        "https://crownmtn.org/wp-content/uploads/2025/07/Crown-Mtn-Park-2024-Audited-Financial-Stmt.pdf#page=6",
+        "https://commons.wikimedia.org/wiki/File:DSCN3436_eljebelsign_e_600.jpg",
+        "https://soprissun.com/getting-locd-out-at-circadian-coffee/"
+      ],
+      "newProfiles": [
+        "profile-el-jebel-breakfast-in-america.html",
+        "profile-el-jebel-circadian-coffee.html",
+        "profile-el-jebel-crawford-properties.html",
+        "profile-el-jebel-crown-mountain-park.html",
+        "profile-el-jebel-dennise-york.html",
+        "profile-el-jebel-eagle-county-healthy-aging.html",
+        "profile-el-jebel-eagle-crest-nursery.html",
+        "profile-el-jebel-el-jebeverage.html",
+        "profile-el-jebel-los-cazadores.html",
+        "profile-el-jebel-thai-house-co-sushi.html",
+        "profile-el-jebel-trove.html",
+        "profile-el-jebel-vaughn-shafer-blacksmith.html",
+        "profile-el-jebel-viola-studio-dolls.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 0,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.eaglecounty.us/departments___services/public_health/community_meals___menus.php",
+        "https://crownmtn.org/programs/",
+        "https://crownmtn.org/info/"
+      ],
+      "officialCalendarVerified": "January 2027 Eagle County monthly menus and newsletters",
+      "mug": "assets/town-mugs/el-jebel-mug.webp",
+      "artwork": "assets/town-mugs/el-jebel-cup-artwork-vivid.webp",
+      "followUp": "All 19 town routes and six image assets returned HTTP 200, byte-identical to current source. Desktop width, one-row navigation, four relevant illustrative panels, masthead shadow and no broken loaded images checked on 19 pages. History timeline and directory filtering tested; community and things-to-do prose use full width with floating 464px images, and profile prose fills the intended contact-card split column. History includes a full-width map before the footer; actual map render pending. Six business-owned HTTPS websites directly checked, four active businesses sourced from the local commercial directory and corroborating current reports/listings (no business-owned website confirmed), one glass artist supported by exhibition biographies, two community resources. Three public business emails and one program email available. Official January 2027 county menu/newsletter calendar verified; no individual dated event confirmed separately. Crown Mountain Park official pages indexed but automated access 403. Three credited photos (two CC and one public-domain), an explicitly labelled AI coffee illustration and representative maker artwork; business-specific photography permissions pending. Mobile, actual map rendering, current contact reconfirmation and supplier print fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"
