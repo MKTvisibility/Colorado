@@ -1,5 +1,6 @@
 {
   "version": "20261229-static-four-panels-v2",
+  "classification_revision": 3,
   "site": "colorado",
   "scanned": 3595,
   "status_counts": {
@@ -11,23 +12,23 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 108,
-    "community": 1189,
+    "farm": 112,
+    "community": 1181,
     "events": 775,
-    "history": 487,
-    "pets": 1,
-    "education": 15,
-    "arts": 223,
-    "trades": 15,
-    "food": 183,
-    "outdoors": 210,
-    "shopping": 108,
-    "auto": 9,
-    "professional": 60,
-    "wellness": 10,
+    "history": 497,
+    "pets": 2,
+    "education": 10,
+    "arts": 228,
+    "trades": 19,
+    "food": 185,
+    "outdoors": 235,
+    "shopping": 111,
+    "auto": 10,
+    "professional": 15,
+    "wellness": 12,
     "photography": 13,
     "general": 1,
-    "authors": 3
+    "authors": 4
   },
   "pages": {
     "7-anubis-farms.html": {
@@ -9647,13 +9648,13 @@
     },
     "profile-allenspark-bunce-school.html": {
       "status": "verified-static",
-      "theme": "education",
-      "classification": "profile-name"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-allenspark-chapel-on-the-rock.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-allenspark-eagle-plume-s.html": {
       "status": "verified-static",
@@ -9707,8 +9708,8 @@
     },
     "profile-alma-paris-mill.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-almont-gunnison-national-forest.html": {
       "status": "verified-static",
@@ -9777,8 +9778,8 @@
     },
     "profile-arapahoe-basin-loveland-pass.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-arapahoe-basin-mountain-view-sports.html": {
       "status": "verified-static",
@@ -9797,13 +9798,13 @@
     },
     "profile-arapahoe-basin-the-beach.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-argo-mill-tunnel.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-arriba-bhv-adventures.html": {
       "status": "verified-static",
@@ -10143,8 +10144,8 @@
     },
     "profile-avon-vail-valley-art-guild.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-bailey-aspen-peak-cellars.html": {
       "status": "verified-static",
@@ -10218,8 +10219,8 @@
     },
     "profile-basalt-the-art-base.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-basalt-the-posh-peacock.html": {
       "status": "verified-static",
@@ -10493,8 +10494,8 @@
     },
     "profile-bishop-castle.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-black-canyon-of-the-gunnison-national-park.html": {
       "status": "verified-static",
@@ -10656,8 +10657,8 @@
     },
     "profile-boulder-potters-guild.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-boulder-throwing-mud.html": {
       "status": "verified-static",
@@ -10690,12 +10691,12 @@
     "profile-branson-branson-school.html": {
       "status": "verified-static",
       "theme": "education",
-      "classification": "explicit-profile-tag"
+      "classification": "reviewed-override"
     },
     "profile-branson-casita-on-the-prairie.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-branson-louden-community-library.html": {
       "status": "verified-static",
@@ -11029,8 +11030,8 @@
     },
     "profile-burlington-downtown-meat-market.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "food",
+      "classification": "reviewed-override"
     },
     "profile-burlington-kit-carson-county-fair.html": {
       "status": "verified-static",
@@ -11069,8 +11070,8 @@
     },
     "profile-burlington-welcome-to-colorful-colorado.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-burlington-williams-floral-garden-gifts.html": {
       "status": "verified-static",
@@ -11277,8 +11278,8 @@
     },
     "profile-cascade-cascade-escapes.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-cascade-north-pole-santas-workshop.html": {
       "status": "verified-static",
@@ -11337,8 +11338,8 @@
     },
     "profile-castle-pines-form-and-feature-interiors.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-description"
+      "theme": "trades",
+      "classification": "reviewed-override"
     },
     "profile-castle-pines-keepsake-photography.html": {
       "status": "verified-static",
@@ -11500,8 +11501,8 @@
     },
     "profile-center-platinum-potato.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "farm",
+      "classification": "reviewed-override"
     },
     "profile-center-ponderosa-partnership.html": {
       "status": "verified-static",
@@ -12081,18 +12082,18 @@
     },
     "profile-commerce-city-se-shirts-and-hoodies.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-description"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-commerce-city-turtle-dream.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "trades",
+      "classification": "reviewed-override"
     },
     "profile-conejos-county-motor-vehicle-office.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "community",
+      "classification": "reviewed-override"
     },
     "profile-conejos-lafayette-head-home.html": {
       "status": "verified-static",
@@ -12394,8 +12395,8 @@
     },
     "profile-crawford-needle-rock.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-crawford-north-rim-glass.html": {
       "status": "verified-static",
@@ -12487,8 +12488,8 @@
     },
     "profile-crested-butte-crested-butte-nordic.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-crested-butte-first-ascent-coffee.html": {
       "status": "verified-static",
@@ -12567,8 +12568,8 @@
     },
     "profile-crestone-mountain-zen-center.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "wellness",
+      "classification": "reviewed-override"
     },
     "profile-crestone-sages-hearth.html": {
       "status": "verified-static",
@@ -12742,8 +12743,8 @@
     },
     "profile-cuchara-cuchara-vacation-rentals.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-cuchara-cuchara-valley-recreation.html": {
       "status": "verified-static",
@@ -12807,8 +12808,8 @@
     },
     "profile-dacono-dacono-bmx.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-dacono-eshs-grocery.html": {
       "status": "verified-static",
@@ -12817,13 +12818,13 @@
     },
     "profile-dacono-hops-honey-colorado.html": {
       "status": "verified-static",
-      "theme": "education",
-      "classification": "profile-description"
+      "theme": "farm",
+      "classification": "reviewed-override"
     },
     "profile-dacono-imi-motorsports-complex.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "auto",
+      "classification": "reviewed-override"
     },
     "profile-dacono-mustang-indian-nepali-cuisine.html": {
       "status": "verified-static",
@@ -12837,8 +12838,8 @@
     },
     "profile-dacono-st-vrain-block.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "trades",
+      "classification": "reviewed-override"
     },
     "profile-dacono-stitch-me-this.html": {
       "status": "verified-static",
@@ -12877,8 +12878,8 @@
     },
     "profile-de-beque-little-book-cliffs.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-de-beque-pinon-kitchen-co.html": {
       "status": "verified-static",
@@ -12907,8 +12908,8 @@
     },
     "profile-deckers-discover-deckers.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-deckers-flies-and-lies.html": {
       "status": "verified-static",
@@ -13185,8 +13186,8 @@
     },
     "profile-divide-cozybode.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-divide-dog-woodworkz.html": {
       "status": "verified-static",
@@ -13230,8 +13231,8 @@
     },
     "profile-divide-wolf-wildlife-center.html": {
       "status": "verified-static",
-      "theme": "education",
-      "classification": "explicit-profile-tag"
+      "theme": "pets",
+      "classification": "reviewed-override"
     },
     "profile-dolores-canyon-sewing.html": {
       "status": "verified-static",
@@ -13275,8 +13276,8 @@
     },
     "profile-dolores-river-boating-advocates.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-dolores-river-brewery.html": {
       "status": "verified-static",
@@ -13315,8 +13316,8 @@
     },
     "profile-dove-creek-dolores-county-library.html": {
       "status": "verified-static",
-      "theme": "education",
-      "classification": "profile-description"
+      "theme": "community",
+      "classification": "reviewed-override"
     },
     "profile-dove-creek-dolores-river-overlook.html": {
       "status": "verified-static",
@@ -13390,8 +13391,8 @@
     },
     "profile-dumont-atv-tours-colorado.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-dumont-blind-burro-coffee.html": {
       "status": "verified-static",
@@ -13420,13 +13421,13 @@
     },
     "profile-dumont-school.html": {
       "status": "verified-static",
-      "theme": "education",
-      "classification": "profile-name"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-dumont-upper-dumont-open-space.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-durango-animas-chocolate-company.html": {
       "status": "verified-static",
@@ -13560,8 +13561,8 @@
     },
     "profile-eagle-cycle-effect.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-eagle-flower-hound.html": {
       "status": "verified-static",
@@ -13798,13 +13799,13 @@
     },
     "profile-edwards-eagle-river-preserve.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-edwards-eagle-valley-land-trust.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-edwards-hovey-and-harrison.html": {
       "status": "verified-static",
@@ -13938,8 +13939,8 @@
     },
     "profile-florissant-fossil-beds-national-monument.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-frederick-flour-and-flower.html": {
       "status": "verified-static",
@@ -13961,8 +13962,8 @@
     },
     "profile-glenwood-caverns-cave-tours.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-golden-gate-canyon-state-park.html": {
       "status": "verified-static",
@@ -14023,8 +14024,8 @@
     },
     "profile-indian-hot-springs.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "wellness",
+      "classification": "reviewed-override"
     },
     "profile-indiana-jones-bed-breakfast.html": {
       "status": "redirect"
@@ -14064,8 +14065,8 @@
     },
     "profile-la-salle-hispano-appliances.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "trades",
+      "classification": "reviewed-override"
     },
     "profile-la-salle-jems-cafe.html": {
       "status": "verified-static",
@@ -14120,8 +14121,8 @@
     },
     "profile-leadville-precision-peaks.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-learn-from-colorado-growers.html": {
       "status": "verified-static",
@@ -14138,8 +14139,8 @@
     },
     "profile-longmont-michelle-skolyak.html": {
       "status": "verified-static",
-      "theme": "arts",
-      "classification": "directory-category"
+      "theme": "authors",
+      "classification": "reviewed-override"
     },
     "profile-longmont-museum.html": {
       "status": "redirect"
@@ -14213,8 +14214,8 @@
     },
     "profile-manitou-cliff-dwellings.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-mawas-kitchen.html": {
       "status": "verified-static",
@@ -14244,8 +14245,8 @@
     },
     "profile-miramont-castle.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-miss-bea-havin.html": {
       "status": "redirect"
@@ -14260,8 +14261,8 @@
     },
     "profile-mountain-grown-gardens.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "farm",
+      "classification": "reviewed-override"
     },
     "profile-mustang-mountain-coaster.html": {
       "status": "redirect"
@@ -14351,8 +14352,8 @@
     },
     "profile-ouray-hot-springs-pool.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-paint-mines-interpretive-park.html": {
       "status": "verified-static",
@@ -14396,8 +14397,8 @@
     },
     "profile-parmer-park-spaceship-park.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-patterson-glassworks-studio-gallery.html": {
       "status": "redirect"
@@ -14503,8 +14504,8 @@
     },
     "profile-simply-christmas.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "shopping",
+      "classification": "reviewed-override"
     },
     "profile-skunk-draggin.html": {
       "status": "verified-static",
@@ -14531,8 +14532,8 @@
     },
     "profile-strawberry-park-hot-springs.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-sunflower-farm.html": {
       "status": "redirect"
@@ -14549,8 +14550,8 @@
     },
     "profile-the-agate-a-gate.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-the-art-of-cheese-at-briar-gate-farm.html": {
       "status": "redirect"
@@ -14570,16 +14571,16 @@
     },
     "profile-the-downtown-oddity-parlor.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "shopping",
+      "classification": "reviewed-override"
     },
     "profile-the-flower-bin.html": {
       "status": "redirect"
     },
     "profile-the-howler-alpine-slide.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-the-kettle-cafe.html": {
       "status": "verified-static",
@@ -14588,8 +14589,8 @@
     },
     "profile-the-old-gallery.html": {
       "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-category-or-general"
+      "theme": "arts",
+      "classification": "reviewed-override"
     },
     "profile-the-ore-cart-rock-shop.html": {
       "status": "redirect"
@@ -14624,8 +14625,8 @@
     },
     "profile-trailhead-threads.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "shopping",
+      "classification": "reviewed-override"
     },
     "profile-tree-huggers-trading-company.html": {
       "status": "verified-static",
@@ -14682,8 +14683,8 @@
     },
     "profile-water-world.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "outdoors",
+      "classification": "reviewed-override"
     },
     "profile-watkins-stained-glass-studio.html": {
       "status": "verified-static",
@@ -14717,8 +14718,8 @@
     },
     "profile-westcliffe-westcliffe-honey.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "farm",
+      "classification": "reviewed-override"
     },
     "profile-westminster-full-moon-artisans.html": {
       "status": "verified-static",
@@ -14770,8 +14771,8 @@
     },
     "profile-wiley-wiley-processing.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "food",
+      "classification": "reviewed-override"
     },
     "profile-willowfly-anglers.html": {
       "status": "verified-static",
@@ -14876,8 +14877,8 @@
     },
     "profile-yucca-house-national-monument.html": {
       "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "theme": "history",
+      "classification": "reviewed-override"
     },
     "profile-yuma-artsy-fartsy-print-shop.html": {
       "status": "verified-static",
