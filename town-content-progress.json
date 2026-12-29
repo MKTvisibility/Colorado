@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Crook",
-  "completedResearchPasses": 86,
+  "next": "Crowley",
+  "completedResearchPasses": 87,
   "towns": [
     {
       "town": "Agate",
@@ -3299,6 +3299,48 @@
       "mug": "assets/town-mugs/cripple-creek-mug.webp",
       "artwork": "assets/town-mugs/cripple-creek-cup-artwork-vivid.webp",
       "followUp": "18 fresh live desktop routes checked (1348px), correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked after lazy load. History map spans full viewport immediately before footer; 1961 timeline control works. Community article figures float right at 480px with prose max-width none; Shopping filter returns four listings. Six independent businesses/shops and six community resources, eight public email addresses, two dated events, three credited archival/licensed images. City-confirmed shops Maudie’s and Mercantile have no verified standalone HTTPS site/email; museum direct website returned 503 and railway site returned 404, so profiles use verified city sources. Ice Festival date discrepancy noted. First-party business photo permissions, supplier fit/physical proof, mobile viewport and final external link QA pending."
+    },
+    {
+      "town": "Crook",
+      "status": "Initial research pass published; 15 fresh live desktop routes checked",
+      "story": "crook-community.html",
+      "storySources": [
+        "https://kuskieoil.com/about-us/",
+        "https://www.advancedagrisolutions.com/about-us",
+        "https://ringag.org/",
+        "https://www.exploresterling.com/history/"
+      ],
+      "historySources": [
+        "https://www.colorado.com/destinations/crook",
+        "https://www.exploresterling.com/history/",
+        "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111924internet.pdf#page=189",
+        "https://dnrweblink.state.co.us/cwcbsearch/0/edoc/216720/South_Platte-Metro_BIP_Volume2_2022.pdf#page=195",
+        "https://www.advancedagrisolutions.com/about-us",
+        "https://kuskieoil.com/about-us/",
+        "https://www.cml.org/docs/default-source/municipal-directory/cml_directory_2024_5_20.pdf#page=79"
+      ],
+      "newProfiles": [
+        "profile-crook-kuskie-fuel-services.html",
+        "profile-crook-advanced-agri-solutions.html",
+        "profile-crook-ring-ag.html",
+        "profile-crook-reatta-travel-stop.html",
+        "profile-crook-crook-museum.html",
+        "profile-crook-fire-protection-district.html",
+        "profile-crook-tamarack-ranch-swa.html",
+        "profile-crook-duck-creek-swa.html",
+        "profile-crook-jumbo-reservoir.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://www.coloradojrrodeo.com/schedule",
+        "https://www.logancountyco.gov/211/Logan-County-Fair-Fair-Rodeo",
+        "https://www.logancountychamber.com/local-events/",
+        "https://www.re1valleyschools.org/o/re-1-valley-school-district"
+      ],
+      "mug": "assets/town-mugs/crook-mug.webp",
+      "artwork": "assets/town-mugs/crook-cup-artwork-vivid.webp",
+      "followUp": "Source validation: 15 guide and profile routes; three independently identified local businesses, one travel stop with brand locator (ownership unverified), five community/outdoor resources, 4 public contact emails, two credited licensed town photos. All nine primary HTTPS sources reachable (museum uses regional tourism source). Two confirmed dated regional events in Sterling, clearly labeled; Crook Fair date not confirmed. Ten sourced history milestones, contradictory incorporation dates noted; state yearbook returned HTTP 503 to curl but text was available in research search. Full-width history map and vivid-only matching preview. Authentic current business photo permissions, mobile viewport, final QA and physical supplier proof still pending. All six main routes and nine profiles freshly rendered at desktop 1348px: no overflow, no broken loaded images, no offsite link missing new-tab target, masthead shadow and single-row navigation present. Community articles and prose 1160px max-width none; right-floated 480px photos. Vivid mug loaded 1000×1250, no classic link. Mobile viewport verification still pending."
     },
     {
       "town": "Cuchara",

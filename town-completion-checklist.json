@@ -8998,7 +8998,156 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before rail settlement",
+          "1874",
+          "1881",
+          "Late 1800s",
+          "1918",
+          "1920",
+          "1928",
+          "Late 1990s–2000s",
+          "2009",
+          "2023"
+        ],
+        "sources": [
+          "https://www.colorado.com/destinations/crook",
+          "https://www.exploresterling.com/history/",
+          "https://spl.cde.state.co.us/artemis/exserials/ex211internet/ex2111924internet.pdf#page=189",
+          "https://dnrweblink.state.co.us/cwcbsearch/0/edoc/216720/South_Platte-Metro_BIP_Volume2_2022.pdf#page=195",
+          "https://www.advancedagrisolutions.com/about-us",
+          "https://kuskieoil.com/about-us/",
+          "https://www.cml.org/docs/default-source/municipal-directory/cml_directory_2024_5_20.pdf#page=79"
+        ],
+        "status": "Live desktop: 1348px map immediately before footer, 2023 timeline control selected correctly."
+      },
+      "mugEvidence": {
+        "status": "Matching vivid-only illustrative preview published; original native 300 DPI master saved. Supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/crook-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/crook-mug.webp",
+        "printMasterLibrary": "libfile_f91d80b419d481919026d9cde1d9fe96",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 15 fresh live desktop routes checked; final QA pending",
+        "commit": "ab1f6072a2394f42558868e01938012a238c7f83",
+        "newProfiles": 9,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 0,
+        "browserRoutesChecked": 15,
+        "remaining": "Source validation: 15 guide and profile routes; three independently identified local businesses, one travel stop with brand locator (ownership unverified), five community/outdoor resources, 4 public contact emails, two credited licensed town photos. All nine primary HTTPS sources reachable (museum uses regional tourism source). Two confirmed dated regional events in Sterling, clearly labeled; Crook Fair date not confirmed. Ten sourced history milestones, contradictory incorporation dates noted; state yearbook returned HTTP 503 to curl but text was available in research search. Full-width history map and vivid-only matching preview. Authentic current business photo permissions, mobile viewport, final QA and physical supplier proof still pending. All six main routes and nine profiles freshly rendered at desktop 1348px: no overflow, no broken loaded images, no offsite link missing new-tab target, masthead shadow and single-row navigation present. Community articles and prose 1160px max-width none; right-floated 480px photos. Vivid mug loaded 1000×1250, no classic link. Mobile viewport verification still pending.",
+        "desktopPagesChecked": 15,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "crook-community.html",
+        "storySources": [
+          "https://kuskieoil.com/about-us/",
+          "https://www.advancedagrisolutions.com/about-us",
+          "https://ringag.org/",
+          "https://www.exploresterling.com/history/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-crook-kuskie-fuel-services.html",
+            "officialOrTourismSource": "https://kuskieoil.com/",
+            "source": "https://kuskieoil.com/about-us/",
+            "publicEmail": "susan@kuskieoil.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crook-advanced-agri-solutions.html",
+            "officialOrTourismSource": "https://www.advancedagrisolutions.com/",
+            "source": "https://www.advancedagrisolutions.com/about-us",
+            "publicEmail": "cowsncorn@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crook-ring-ag.html",
+            "officialOrTourismSource": "https://ringag.org/",
+            "source": "https://ringag.org/contact-us",
+            "publicEmail": "kristy@ringag.org",
+            "independent": true
+          },
+          {
+            "path": "profile-crook-reatta-travel-stop.html",
+            "officialOrTourismSource": "https://stations.sinclairoil.com/co/crook/29525-state-highway-55",
+            "source": "https://www.truckstopsandservices.com/location_details.php?id=1641",
+            "publicEmail": null,
+            "independent": false
+          },
+          {
+            "path": "profile-crook-crook-museum.html",
+            "officialOrTourismSource": "https://www.exploresterling.com/history/",
+            "source": "https://www.colorado.com/destinations/crook",
+            "publicEmail": null,
+            "independent": false
+          },
+          {
+            "path": "profile-crook-fire-protection-district.html",
+            "officialOrTourismSource": "https://www.crookfireprotectiondistrict.com/contact",
+            "source": "https://www.crookfireprotectiondistrict.com/",
+            "publicEmail": "crookfiremedicalservices@yahoo.com",
+            "independent": false
+          },
+          {
+            "path": "profile-crook-tamarack-ranch-swa.html",
+            "officialOrTourismSource": "https://cpw.state.co.us/state-wildlife-areas/tamarack-ranch-swa",
+            "source": "https://coloradobirdingtrail.com/site/tamarack-ranch-state-wildlife-area/",
+            "publicEmail": null,
+            "independent": false
+          },
+          {
+            "path": "profile-crook-duck-creek-swa.html",
+            "officialOrTourismSource": "https://coloradobirdingtrail.com/site/duck-creek-state-wildlife-area/",
+            "source": "https://cpw.state.co.us/sites/default/files/dam/tq92iwh5kl/duckcreekswa_geo.pdf",
+            "publicEmail": null,
+            "independent": false
+          },
+          {
+            "path": "profile-crook-jumbo-reservoir.html",
+            "officialOrTourismSource": "https://cpw.state.co.us/state-wildlife-areas/jumbo-julesburg-reservoir-swa",
+            "source": "https://www.colorado.com/destinations/crook",
+            "publicEmail": null,
+            "independent": false
+          }
+        ],
+        "eventDatesVerified": 2,
+        "localEventsVerified": 0,
+        "eventSources": [
+          "https://www.coloradojrrodeo.com/schedule",
+          "https://www.logancountyco.gov/211/Logan-County-Fair-Fair-Rodeo",
+          "https://www.logancountychamber.com/local-events/",
+          "https://www.re1valleyschools.org/o/re-1-valley-school-district"
+        ],
+        "photos": {
+          "town": [
+            "crook-town.jpg",
+            "Crook town limits sign along US 138, photographed in 2017",
+            "Crook, Colorado · town limits",
+            "Jeffrey Beall, 2017",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Crook,_Colorado.JPG",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "aerial": [
+            "crook-aerial.jpg",
+            "Aerial view of Crook and its surrounding agricultural landscape, December 2025",
+            "Crook and the surrounding plains",
+            "Pi.1415926535, 2025",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Crook,_Colorado,_December_2025.JPG",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "crowley",
