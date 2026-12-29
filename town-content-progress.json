@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Cripple Creek",
-  "completedResearchPasses": 83,
+  "next": "Cuchara",
+  "completedResearchPasses": 84,
   "towns": [
     {
       "town": "Agate",
@@ -3214,6 +3214,49 @@
       "mug": "assets/town-mugs/crested-butte-mug.webp",
       "artwork": "assets/town-mugs/crested-butte-cup-artwork-vivid.webp",
       "followUp": "18 fresh live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns four listings. Eight independent businesses, four resources, twelve sourced public email addresses, five dated events. Three credited licensed photos; retained owner imagery rights and new business imagery authorization pending. Museum official direct site inaccessible, organization ColoradoGives profile used; Wildflower homepage interstitial, indexed official event sources used. Four pre-existing duplicate directory paths elsewhere not introduced here. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+    },
+    {
+      "town": "Cripple Creek",
+      "status": "Initial research pass published; 18 fresh live desktop routes checked",
+      "story": "cripple-creek-community.html",
+      "storySources": [
+        "https://www.cripplecreekdonkeys.com/about",
+        "https://www.cityofcripplecreek.com/304/The-Butte-Theater",
+        "https://www.cityofcripplecreek.com/413/Cripple-Creek-and-Victor-Narrow-Gauge-Ra"
+      ],
+      "historySources": [
+        "https://www.cityofcripplecreek.com/390/History",
+        "https://www.culturaloffice.org/land-acknowledgement-for-the-arts-community/",
+        "https://www.nps.gov/subjects/nationalhistoriclandmarks/list-of-nhls-by-state.htm",
+        "https://www.coloradovirtuallibrary.org/resource-sharing/state-pubs-blog/time-machine-tuesday-the-victor-labor-war-of-1903-04/",
+        "https://www.cripplecreekdonkeys.com/about",
+        "https://www.cityofcripplecreek.com/414/Cripple-Creek-District-Museum",
+        "https://www.cityofcripplecreek.com/413/Cripple-Creek-and-Victor-Narrow-Gauge-Ra",
+        "https://www.cityofcripplecreek.com/304/The-Butte-Theater"
+      ],
+      "newProfiles": [
+        "profile-cripple-creek-adhd-craft-cabin.html",
+        "profile-cripple-creek-creations-everlasting.html",
+        "profile-cripple-creek-rascally-rabbit.html",
+        "profile-cripple-creek-hotel-st-nicholas.html",
+        "profile-cripple-creek-maudies-incredible-emporium.html",
+        "profile-cripple-creek-mercantile.html",
+        "profile-cripple-creek-aspen-mine-center-gift-shop.html",
+        "profile-cripple-creek-two-mile-high-club.html",
+        "profile-cripple-creek-district-museum.html",
+        "profile-cripple-creek-narrow-gauge-railroad.html",
+        "profile-cripple-creek-heritage-center.html",
+        "profile-cripple-creek-butte-theater.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://www.cityofcripplecreek.com/222/2027-Ice-Festival",
+        "https://www.cripplecreekdonkeys.com/donkeyderbydays"
+      ],
+      "mug": "assets/town-mugs/cripple-creek-mug.webp",
+      "artwork": "assets/town-mugs/cripple-creek-cup-artwork-vivid.webp",
+      "followUp": "18 fresh live desktop routes checked (1348px), correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked after lazy load. History map spans full viewport immediately before footer; 1961 timeline control works. Community article figures float right at 480px with prose max-width none; Shopping filter returns four listings. Six independent businesses/shops and six community resources, eight public email addresses, two dated events, three credited archival/licensed images. City-confirmed shops Maudie’s and Mercantile have no verified standalone HTTPS site/email; museum direct website returned 503 and railway site returned 404, so profiles use verified city sources. Ice Festival date discrepancy noted. First-party business photo permissions, supplier fit/physical proof, mobile viewport and final external link QA pending."
     }
   ],
   "updated": "2026-12-29"
