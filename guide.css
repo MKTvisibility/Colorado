@@ -145,3 +145,6 @@ html{scroll-padding-top:186px}
 
 /* Timeline controls match the town history reference; native slider is keyboard-operable. */
 .co.lc-history-edition .lc-history-controls{display:flex;align-items:center;gap:10px;margin:10px 0;min-width:0}.co.lc-history-edition .lc-history-controls button{flex:0 0 auto;background:#062f52;color:#fff;padding:7px 11px;font-size:.86rem;margin:0;white-space:nowrap}.co.lc-history-edition .lc-history-controls button:disabled{opacity:.45;cursor:default}.co.lc-history-edition .lc-history-controls input[type=range]{flex:1 1 auto;min-width:0;width:auto;accent-color:#168e9c;margin:0}.co.lc-history-edition .lc-history-years[hidden],.co.lc-history-edition .lc-history-milestone[hidden]{display:none!important}.co.lc-history-edition .lc-history-mug img{object-fit:contain;background:#fff}.co.lc-history-edition .lc-history-jump{display:flex;flex-wrap:wrap}.co.lc-history-edition .lc-history-section>p{max-width:none}.co.lc-history-edition .lc-history-controls button:focus-visible,.co.lc-history-edition .lc-history-years button:focus-visible{outline:3px solid #168e9c;outline-offset:2px}
+
+/* Spotlight article copy fills the full editorial content width. */
+.co.editorial:has(article.story) :is(.article-head-inner,article.story) p,.co.editorial:has(article.story)>p{max-width:none}
