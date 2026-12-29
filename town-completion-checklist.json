@@ -12638,7 +12638,112 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 14 live desktop pages inspected; final QA pending",
+        "commit": "336b8abdd14addc00ba1c9d4a2c63695ad837088",
+        "newProfiles": 8,
+        "retainedProfiles": 0,
+        "events": 5,
+        "localEventsVerified": 5,
+        "eventDatesIndexedOfficial": 0,
+        "desktopPagesChecked": 14,
+        "liveRoutesHTTP200": 14,
+        "newImageAssetsHTTP200": 6,
+        "remaining": "All 14 town routes and six new image assets returned HTTP 200, byte-identical to source. Desktop width, single-row navigation, index-style masthead and shadow checked on 14 pages; timeline and directory filtering tested; community prose uses full width and a desktop-floating image. History includes a full-width map before the footer; actual map rendering pending. Seven independent local businesses have verified business-owned HTTPS websites, five public business emails, and one library resource. Five upcoming dates confirmed on official organizer pages. Three licensed regional photos credited and one explicitly labeled AI-generated fiber arts illustration; business photo permission pending. City history source confirmed through web index; municipal site returned access error to automated HTTP checks; county historical journal checked directly and noted conflicts in dates. Mobile and actual map rendering, current operation/contact reconfirmation, and supplier print fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1861",
+          "1887",
+          "1889–91",
+          "1890",
+          "1895",
+          "1901",
+          "1903–04",
+          "1908",
+          "1920",
+          "Mid-20th century",
+          "2024"
+        ],
+        "sources": [
+          "https://www.edgewaterco.gov/living-here/welcome-to-edgewater/edgewater-history",
+          "https://www.jeffco.us/DocumentCenter/View/9467/Historically-Jeffco-2000-PDF#page=24",
+          "https://www.edgewaterco.gov/Home/Components/News/News/92/15?arch=1"
+        ],
+        "status": "Longmont-style timeline and history sections, full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/edgewater-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/edgewater-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_36832b54a0288191acd3befef4baa570"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "edgewater-community.html#fiber-story",
+        "storySources": [
+          "https://www.thetangledball.com/",
+          "https://bibamba.com/pages/contact-bibamba-chocolate",
+          "https://olivepatina.com/"
+        ],
+        "eventDatesVerified": 5,
+        "eventDatesIndexedOfficial": 0,
+        "localEventsVerified": 5,
+        "eventSources": [
+          "https://www.eventbrite.com/e/edgewater-self-care-night-free-pop-up-market-and-wellness-event-tickets-2006336444314",
+          "https://jeffcolibrary.bibliocommons.com/v2/events/6aa34851a5dbde002aa3b2e0",
+          "https://jeffcolibrary.bibliocommons.com/v2/events/6b27fe3c5c1b075ce04b0158",
+          "https://jeffcolibrary.bibliocommons.com/v2/events/6b27daa978fc406139877302",
+          "https://jeffcolibrary.bibliocommons.com/v2/events/69f44f3edeee9abd8ee98b09"
+        ],
+        "newProfiles": [
+          "profile-edgewater-bibamba-artisan-chocolate.html",
+          "profile-edgewater-black-box-bakery.html",
+          "profile-edgewater-edgewater-inn.html",
+          "profile-edgewater-edgewater-library.html",
+          "profile-edgewater-landfall-floral.html",
+          "profile-edgewater-olive-patina.html",
+          "profile-edgewater-sati-coffee.html",
+          "profile-edgewater-tangled-ball.html"
+        ],
+        "retainedProfiles": [],
+        "businessOwnedWebsitesVerified": 7,
+        "publicBusinessEmails": 5,
+        "licensedPhotos": {
+          "hall": [
+            "edgewater-hall.jpg",
+            "Former municipal building in Edgewater, photographed in 2008",
+            "Former municipal building · 2008",
+            "Jeffrey Beall · 9 March 2008",
+            "CC BY 3.0",
+            "https://commons.wikimedia.org/wiki/File:Edgewater.jpg",
+            "https://creativecommons.org/licenses/by/3.0/"
+          ],
+          "skyline": [
+            "edgewater-skyline.jpg",
+            "Denver skyline beyond Sloan Lake, viewed from the west",
+            "Sloan’s Lake and Denver skyline · 2026",
+            "Dough4872 · 24 October 2026",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Denver_skyline_from_Sloan_Lake.jpeg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "lake-west": [
+            "edgewater-lake-west.jpg",
+            "Sloan’s Lake viewed west from the south shore in Denver",
+            "Sloan’s Lake · 2026",
+            "Dough4872 · 24 October 2026",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Sloan_Lake_Denver_looking_west_from_south.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "edwards",

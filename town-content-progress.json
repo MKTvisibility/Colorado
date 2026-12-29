@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Edgewater",
-  "completedResearchPasses": 108,
+  "next": "Edwards",
+  "completedResearchPasses": 109,
   "towns": [
     {
       "town": "Agate",
@@ -4231,6 +4231,45 @@
       "mug": "assets/town-mugs/eckley-mug.webp",
       "artwork": "assets/town-mugs/eckley-cup-artwork-vivid.webp",
       "followUp": "All 12 town routes and five new image assets returned HTTP 200, byte-identical to source. Desktop width, single-row navigation, index-style masthead and drop shadow verified on 12 pages without horizontal overflow; timeline and directory filtering tested; community and things-to-do prose measured full article width with right-floating photos. History includes a full-width map iframe immediately before the footer; actual map rendering pending. Four independent local business listings: one verified owned site, one merchant ordering menu, one industry association listing and one federal carrier listing, plus two community/heritage resources. Two public business emails confirmed. No current dated Eckley event confirmed; historical 2026 Old Settlers reporting and official nearby Wray Chamber and county fair calendars linked; no guessed 2027 dates. Three licensed photos credited; business photo permission remains pending. Mobile and actual map rendering, current business operation/contact reconfirmation, and supplier print fit/proof remain pending."
+    },
+    {
+      "town": "Edgewater",
+      "status": "Initial research pass published; 14 live desktop pages inspected; final QA pending",
+      "story": "edgewater-community.html#fiber-story",
+      "storySources": [
+        "https://www.thetangledball.com/",
+        "https://bibamba.com/pages/contact-bibamba-chocolate",
+        "https://olivepatina.com/"
+      ],
+      "historySources": [
+        "https://www.edgewaterco.gov/living-here/welcome-to-edgewater/edgewater-history",
+        "https://www.jeffco.us/DocumentCenter/View/9467/Historically-Jeffco-2000-PDF#page=24",
+        "https://www.edgewaterco.gov/Home/Components/News/News/92/15?arch=1"
+      ],
+      "newProfiles": [
+        "profile-edgewater-bibamba-artisan-chocolate.html",
+        "profile-edgewater-black-box-bakery.html",
+        "profile-edgewater-edgewater-inn.html",
+        "profile-edgewater-edgewater-library.html",
+        "profile-edgewater-landfall-floral.html",
+        "profile-edgewater-olive-patina.html",
+        "profile-edgewater-sati-coffee.html",
+        "profile-edgewater-tangled-ball.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 5,
+      "eventDatesIndexedOfficial": 0,
+      "localEventsVerified": 5,
+      "eventSources": [
+        "https://www.eventbrite.com/e/edgewater-self-care-night-free-pop-up-market-and-wellness-event-tickets-2006336444314",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/6aa34851a5dbde002aa3b2e0",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/6b27fe3c5c1b075ce04b0158",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/6b27daa978fc406139877302",
+        "https://jeffcolibrary.bibliocommons.com/v2/events/69f44f3edeee9abd8ee98b09"
+      ],
+      "mug": "assets/town-mugs/edgewater-mug.webp",
+      "artwork": "assets/town-mugs/edgewater-cup-artwork-vivid.webp",
+      "followUp": "All 14 town routes and six new image assets returned HTTP 200, byte-identical to source. Desktop width, single-row navigation, index-style masthead and shadow checked on 14 pages; timeline and directory filtering tested; community prose uses full width and a desktop-floating image. History includes a full-width map before the footer; actual map rendering pending. Seven independent local businesses have verified business-owned HTTPS websites, five public business emails, and one library resource. Five upcoming dates confirmed on official organizer pages. Three licensed regional photos credited and one explicitly labeled AI-generated fiber arts illustration; business photo permission pending. City history source confirmed through web index; municipal site returned access error to automated HTTP checks; county historical journal checked directly and noted conflicts in dates. Mobile and actual map rendering, current operation/contact reconfirmation, and supplier print fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"
