@@ -4,13 +4,13 @@
   "site": "colorado",
   "scanned": 3613,
   "status_counts": {
-    "verified-static": 3425,
+    "verified-static": 3422,
     "redirect": 104,
     "non-community-template": 2,
     "excluded-archive": 69,
+    "approved-custom-masthead": 4,
     "excluded-partner-microsite": 11,
-    "approved-home-reference": 1,
-    "approved-custom-masthead": 1
+    "approved-home-reference": 1
   },
   "themes": {
     "farm": 114,
@@ -27,9 +27,11 @@
     "auto": 10,
     "professional": 16,
     "wellness": 12,
-    "photography": 13,
+    "photography": 12,
+    "custom-video": 1,
     "general": 1,
-    "authors": 4,
+    "authors": 2,
+    "custom-book": 2,
     "custom-concert": 1
   },
   "pages": {
@@ -4330,9 +4332,8 @@
       "classification": "page-type"
     },
     "estes-park/memories-old-time-portraits.html": {
-      "status": "verified-static",
-      "theme": "photography",
-      "classification": "profile-name"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "estes-park/mountain-berry-bakery.html": {
       "status": "verified-static",
@@ -13465,9 +13466,8 @@
       "classification": "explicit-profile-tag"
     },
     "profile-durango-j-w-belmont.html": {
-      "status": "verified-static",
-      "theme": "authors",
-      "classification": "profile-description"
+      "status": "approved-custom-masthead",
+      "theme": "custom-book"
     },
     "profile-durango-michi-pottery.html": {
       "status": "verified-static",
@@ -14228,9 +14228,8 @@
       "status": "redirect"
     },
     "profile-longmont-michelle-skolyak.html": {
-      "status": "verified-static",
-      "theme": "authors",
-      "classification": "reviewed-override"
+      "status": "approved-custom-masthead",
+      "theme": "custom-book"
     },
     "profile-longmont-museum.html": {
       "status": "redirect"
