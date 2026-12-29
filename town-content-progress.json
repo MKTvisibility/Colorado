@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Cuchara",
-  "completedResearchPasses": 84,
+  "next": "Crestone",
+  "completedResearchPasses": 85,
   "towns": [
     {
       "town": "Agate",
@@ -3257,6 +3257,52 @@
       "mug": "assets/town-mugs/cripple-creek-mug.webp",
       "artwork": "assets/town-mugs/cripple-creek-cup-artwork-vivid.webp",
       "followUp": "18 fresh live desktop routes checked (1348px), correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked after lazy load. History map spans full viewport immediately before footer; 1961 timeline control works. Community article figures float right at 480px with prose max-width none; Shopping filter returns four listings. Six independent businesses/shops and six community resources, eight public email addresses, two dated events, three credited archival/licensed images. City-confirmed shops Maudie’s and Mercantile have no verified standalone HTTPS site/email; museum direct website returned 503 and railway site returned 404, so profiles use verified city sources. Ice Festival date discrepancy noted. First-party business photo permissions, supplier fit/physical proof, mobile viewport and final external link QA pending."
+    },
+    {
+      "town": "Cuchara",
+      "status": "Initial research pass published; 20 fresh live desktop routes checked",
+      "story": "cuchara-community.html",
+      "storySources": [
+        "https://www.cucharafoundation.org/cuchara-mountain-park",
+        "https://cucharavalleyrec.com/summer-schedule/art-show/",
+        "https://cucharavalleyrec.com/"
+      ],
+      "historySources": [
+        "https://www.cucharafoundation.org/cuchara-village",
+        "https://www.cucharafoundation.org/cuchara-mountain-park",
+        "https://yellowpine.us/",
+        "https://cucharavalleyrec.com/summer-schedule/art-show/",
+        "https://cucharamountainpark.org/",
+        "https://www.cucharafoundation.org/cuchara-digital-history-project",
+        "https://cucharavalleyrec.com/"
+      ],
+      "newProfiles": [
+        "profile-cuchara-shawn-bridges-art.html",
+        "profile-cuchara-cuchara-mountain-mercantile.html",
+        "profile-cuchara-bears-den.html",
+        "profile-cuchara-cuchara-country-store.html",
+        "profile-cuchara-dog-bar-grill.html",
+        "profile-cuchara-cuchara-yacht-club.html",
+        "profile-cuchara-lokal-perks.html",
+        "profile-cuchara-cuchara-lokal.html",
+        "profile-cuchara-yellow-pine-guest-ranch.html",
+        "profile-cuchara-cuchara-vacation-rentals.html",
+        "profile-cuchara-hallowood-cabin.html",
+        "profile-cuchara-cuchara-mountain-park.html",
+        "profile-cuchara-cuchara-foundation.html",
+        "profile-cuchara-cuchara-valley-recreation.html"
+      ],
+      "eventDatesVerified": 1,
+      "localEventsVerified": 1,
+      "eventSources": [
+        "https://cucharamountainpark.org/",
+        "https://cucharavalleyrec.com/",
+        "https://cucharavalleyrec.com/summer-schedule/art-show/",
+        "https://cucharavalleyrec.com/summer-schedule/annual-family-fun-run/"
+      ],
+      "mug": "assets/town-mugs/cuchara-mug.webp",
+      "artwork": "assets/town-mugs/cuchara-cup-artwork-vivid.webp",
+      "followUp": "Source validation passed: 20 HTML routes (six guide pages, 14 profiles), each has one H1/main, unique IDs, canonical URL and offsite new-tab targets. History has 16 milestones, map embed. Eleven independent listings and three community resources, 12 public emails, three credited licensed photos, one dated New Year's Eve announcement; annual art show/fun run dates not yet confirmed. Bear’s Den and Country Store use verified regional tourism directory instead of inaccessible or absent official standalone site. Higher Ground/Mountain Escape sites returned 503; Dakota Dukes potentially shares store address, deferred pending identity verification. Business photo permissions, mobile viewport and supplier print proof still pending. Illustrative paired preview, not guaranteed exact physical print. All 20 fresh live desktop routes checked at 1348px: no overflow, one-row nav, masthead shadow, correct canonicals, no completed broken images or missing external new-tab links. History map full viewport immediately before footer; 2017 timeline button aria-pressed true; community figures float right 480px, article prose 1160px max-width none; shopping filter returns three. Both mugs visibly loaded. The spotlight credit placement could be improved in the final visual pass."
     }
   ],
   "updated": "2026-12-29"

@@ -8860,7 +8860,207 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "Late 1800s",
+          "1908",
+          "1910",
+          "1927",
+          "1950s",
+          "1981",
+          "1989–97",
+          "2000",
+          "2010",
+          "2016",
+          "2017",
+          "2020",
+          "2021",
+          "2023",
+          "2026"
+        ],
+        "sources": [
+          "https://www.cucharafoundation.org/cuchara-village",
+          "https://www.cucharafoundation.org/cuchara-mountain-park",
+          "https://yellowpine.us/",
+          "https://cucharavalleyrec.com/summer-schedule/art-show/",
+          "https://cucharamountainpark.org/",
+          "https://www.cucharafoundation.org/cuchara-digital-history-project",
+          "https://cucharavalleyrec.com/"
+        ],
+        "status": "Fresh desktop timeline button selection and full map immediately before footer verified; mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching paired illustrative preview published and visibly loaded; original 300 DPI masters saved. Supplier fit/physical proof pending.",
+        "artwork": "assets/town-mugs/cuchara-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/cuchara-mug.webp",
+        "printMasterLibrary": "libfile_c1600c150700819198e526d3fcfb9a28",
+        "alternateArtwork": "assets/town-mugs/cuchara-cup-artwork.webp",
+        "alternateMockup": "assets/town-mugs/cuchara-mug.webp",
+        "alternatePrintMasterLibrary": "libfile_b542bc86b4b08191b5a9d7f1e78a6772",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial researched pass published; live desktop QA passed; final QA pending",
+        "commit": "2c67dc7e5e9f4fb08d052930ebe3f1ced8f29b5c",
+        "newProfiles": 14,
+        "retainedProfiles": 0,
+        "events": 1,
+        "localEventsVerified": 1,
+        "browserRoutesChecked": 20,
+        "remaining": "Source validation passed: 20 HTML routes (six guide pages, 14 profiles), each has one H1/main, unique IDs, canonical URL and offsite new-tab targets. History has 16 milestones, map embed. Eleven independent listings and three community resources, 12 public emails, three credited licensed photos, one dated New Year's Eve announcement; annual art show/fun run dates not yet confirmed. Bear’s Den and Country Store use verified regional tourism directory instead of inaccessible or absent official standalone site. Higher Ground/Mountain Escape sites returned 503; Dakota Dukes potentially shares store address, deferred pending identity verification. Business photo permissions, mobile viewport and supplier print proof still pending. Illustrative paired preview, not guaranteed exact physical print. All 20 fresh live desktop routes checked at 1348px: no overflow, one-row nav, masthead shadow, correct canonicals, no completed broken images or missing external new-tab links. History map full viewport immediately before footer; 2017 timeline button aria-pressed true; community figures float right 480px, article prose 1160px max-width none; shopping filter returns three. Both mugs visibly loaded. The spotlight credit placement could be improved in the final visual pass.",
+        "desktopPagesChecked": 20,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "cuchara-community.html",
+        "storySources": [
+          "https://www.cucharafoundation.org/cuchara-mountain-park",
+          "https://cucharavalleyrec.com/summer-schedule/art-show/",
+          "https://cucharavalleyrec.com/"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-cuchara-shawn-bridges-art.html",
+            "officialOrTourismSource": "https://www.shawnbridges.com/",
+            "source": "https://www.lavetacreativedistrict.org/artists/shawn-bridges",
+            "publicEmail": "shawnkbridgesart@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-cuchara-mountain-mercantile.html",
+            "officialOrTourismSource": "https://cucharamountainmercantile.com/",
+            "source": "https://cucharamountainmercantile.com/",
+            "publicEmail": "cucharamountainadventure@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-bears-den.html",
+            "officialOrTourismSource": "https://spanishpeakscountry.com/business-directory/listing/the-bears-den-at-cuchara",
+            "source": "https://spanishpeakscountry.com/business-directory/listing/the-bears-den-at-cuchara",
+            "publicEmail": "thebearsdenatcuchara@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-cuchara-country-store.html",
+            "officialOrTourismSource": "https://spanishpeakscountry.com/business-directory/listing/cuchara-country-store",
+            "source": "https://spanishpeakscountry.com/business-directory/listing/cuchara-country-store",
+            "publicEmail": "fassiotto@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-dog-bar-grill.html",
+            "officialOrTourismSource": "https://www.dogbarandgrill.com/",
+            "source": "https://www.dogbarandgrill.com/say-hello",
+            "publicEmail": null,
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-cuchara-yacht-club.html",
+            "officialOrTourismSource": "https://www.cucharayachtclub.com/",
+            "source": "https://www.cucharayachtclub.com/",
+            "publicEmail": "cucharayc@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-lokal-perks.html",
+            "officialOrTourismSource": "https://www.cucharalokalhotel.com/lokal",
+            "source": "https://spanishpeakscountry.com/business-directory/categories/cuchara-dining",
+            "publicEmail": "cuchara.lokal.perks@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-cuchara-lokal.html",
+            "officialOrTourismSource": "https://www.cucharalokalhotel.com/",
+            "source": "https://www.cucharalokalhotel.com/about-us",
+            "publicEmail": "lokalcuchara@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-yellow-pine-guest-ranch.html",
+            "officialOrTourismSource": "https://yellowpine.us/",
+            "source": "https://yellowpine.us/",
+            "publicEmail": null,
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-cuchara-vacation-rentals.html",
+            "officialOrTourismSource": "https://www.cucharavacationrentals.com/",
+            "source": "https://spanishpeakscountry.com/business-directory/listing/cuchara-vacation-rentals",
+            "publicEmail": "cucharavacationrentals@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-hallowood-cabin.html",
+            "officialOrTourismSource": "https://hallowoodcabin.com/",
+            "source": "https://spanishpeakscountry.com/business-directory/",
+            "publicEmail": "hallowoodcabin@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-cuchara-cuchara-mountain-park.html",
+            "officialOrTourismSource": "https://cucharamountainpark.org/",
+            "source": "https://cucharamountainpark.org/pages/contact",
+            "publicEmail": "board@cucharamountainpark.org",
+            "independent": false
+          },
+          {
+            "path": "profile-cuchara-cuchara-foundation.html",
+            "officialOrTourismSource": "https://www.cucharafoundation.org/cuchara-village",
+            "source": "https://www.cucharafoundation.org/cuchara-digital-history-project",
+            "publicEmail": "CucharaFoundation@gmail.com",
+            "independent": false
+          },
+          {
+            "path": "profile-cuchara-cuchara-valley-recreation.html",
+            "officialOrTourismSource": "https://cucharavalleyrec.com/",
+            "source": "https://cucharavalleyrec.com/summer-schedule/art-show/",
+            "publicEmail": "cucharavalleyrec@gmail.com",
+            "independent": false
+          }
+        ],
+        "photographs": [
+          {
+            "asset": "assets/town-content/cuchara-mountain-park.jpg",
+            "alt": "Cuchara Mountain Park at the former ski area, photographed in 2018",
+            "name": "Cuchara Mountain Park",
+            "credit": "Jeffrey Beall, 2018 · CC BY 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuchara_Mountain_Park.JPG",
+            "license": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "asset": "assets/town-content/cuchara-valley.jpg",
+            "alt": "White Peaks and West Spanish Peak above Cuchara Valley, photographed in 2019",
+            "name": "Cuchara Valley",
+            "credit": "Jeffrey Beall, 2019 · CC BY 4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuchara_Valley_(Colorado).JPG",
+            "license": "https://creativecommons.org/licenses/by/4.0/"
+          },
+          {
+            "asset": "assets/town-content/cuchara-village.jpg",
+            "alt": "Highway 12 entering Cuchara village, winter 2012",
+            "name": "Cuchara village",
+            "credit": "Jeffrey Beall, 2012 · CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Cuchara,_Colorado.JPG",
+            "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+          }
+        ],
+        "events": [
+          [
+            "2026-12-31",
+            "2027-01-01",
+            "New Year’s Eve celebration",
+            "Cuchara Mountain Park",
+            "The mountain park’s official homepage announces a New Year’s Eve celebration on the lower mountain. Confirm current details and availability directly; the earlier dinner ticket page is no longer available.",
+            "https://cucharamountainpark.org/"
+          ]
+        ]
+      }
     },
     {
       "town": "dacono",
