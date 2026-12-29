@@ -2,10 +2,10 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3617,
+  "scanned": 3619,
   "status_counts": {
-    "verified-static": 3426,
-    "redirect": 104,
+    "verified-static": 3427,
+    "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
     "approved-custom-masthead": 4,
@@ -27,7 +27,7 @@
     "auto": 10,
     "professional": 16,
     "wellness": 12,
-    "photography": 12,
+    "photography": 13,
     "custom-video": 1,
     "general": 1,
     "authors": 2,
@@ -12154,9 +12154,7 @@
       "classification": "explicit-profile-tag"
     },
     "profile-conifer-open-range-studio.html": {
-      "status": "verified-static",
-      "theme": "arts",
-      "classification": "explicit-profile-tag"
+      "status": "redirect"
     },
     "profile-conifer-reynolds-park.html": {
       "status": "verified-static",
@@ -14008,6 +14006,16 @@
       "status": "verified-static",
       "theme": "events",
       "classification": "profile-name"
+    },
+    "profile-fairplay-open-range-studio.html": {
+      "status": "verified-static",
+      "theme": "photography",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-fairplay-sharpe-design.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
     },
     "profile-farm-fusion.html": {
       "status": "verified-static",
