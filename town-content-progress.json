@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Dolores",
-  "completedResearchPasses": 98,
+  "next": "Dove Creek",
+  "completedResearchPasses": 99,
   "towns": [
     {
       "town": "Agate",
@@ -3835,6 +3835,48 @@
       "mug": "assets/town-mugs/divide-mug.webp",
       "artwork": "assets/town-mugs/divide-cup-artwork-vivid.webp",
       "followUp": "All 17 live routes and eight new image assets returned HTTP 200, byte-identical to final source. Seven desktop pages inspected at 1348px with no horizontal overflow; full-width community and things-to-do prose and right-floated editorial figures; full-width history Google Map immediately above footer. Refined header image crop, date rows and profile contact cards after review; same-town anchors checked. Seven independent businesses plus four public/organization resources; all seven business-owned HTTPS sources returned HTTP 200, public contact emails included when sourced (six of seven independent businesses). Nine future dates confirmed from wildlife center calendar. Six credited licensed/public-domain/no-known-restrictions place and archive images; business-specific image permissions not confirmed; text-only maker cards and clearly labeled regional scene. Actual mobile viewport checks unavailable, business photo approval, physical supplier print-template fit/proof, individual profile visuals and final verification pending."
+    },
+    {
+      "town": "Dolores",
+      "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+      "story": "dolores-community.html#oddcat-story",
+      "storySources": [
+        "https://oddcatbooks.com/",
+        "https://bookshop.org/shop/oddcatbooks"
+      ],
+      "historySources": [
+        "https://www.blm.gov/sites/blm.gov/files/uploads/CANM%20Brochure.pdf#page=1",
+        "https://www.gallopinggoose5.org/history",
+        "https://www.gallopinggoose5.org/what-we-do",
+        "https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients",
+        "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/89000018_text",
+        "https://www.fs.usda.gov/media/230364#page=8"
+      ],
+      "newProfiles": [
+        "profile-dolores-oddcat-bookstore.html",
+        "profile-dolores-canyon-sewing.html",
+        "profile-dolores-tyson-atwell.html",
+        "profile-dolores-mesa-verde-farm-studio.html",
+        "profile-dolores-pleasantree-farm.html",
+        "profile-dolores-dolores-outfitters.html",
+        "profile-dolores-dolores-river-brewery.html",
+        "profile-dolores-streetscapes-art-park.html",
+        "profile-dolores-galloping-goose-museum.html",
+        "profile-dolores-canyons-of-the-ancients-museum.html",
+        "profile-dolores-dolores-public-library.html",
+        "profile-dolores-dolores-river-boating-advocates.html"
+      ],
+      "retainedProfiles": 0,
+      "eventDatesVerified": 3,
+      "localEventsVerified": 3,
+      "eventSources": [
+        "https://www.doloreslibrary.org/2026-12-30-winter-break-fun-all-day",
+        "https://www.ksut.org/community-calendar/event/guitar-lessons-with-bill-inverso-01-12-2026-13-50-01",
+        "https://www.ksut.org/community-calendar/event/drbas-14th-annual-permit-party-14-12-2026-16-10-26"
+      ],
+      "mug": "assets/town-mugs/dolores-mug.webp",
+      "artwork": "assets/town-mugs/dolores-cup-artwork-vivid.webp",
+      "followUp": "All 18 town routes and seven new image assets returned HTTP 200, byte-identical to final source. Seven live desktop pages inspected at 1348px without overflow; full-width community and things-to-do prose, right-floated editorial photos, history Google Map full-width immediately above footer. Masthead crop and spotlight imagery refined and visually checked; same-town anchors and external target policy checked. Seven independent businesses and five public/organization resources, all seven business-owned HTTPS websites loaded (six via HTTP 200 and OddCat via live browser; initial automated access returned 406); public business email found for all seven. Three dated events from library and public radio calendars. Five credited licensed/no-known-restrictions place and archive photos; text-only maker cards and labeled regional view because business-specific image permissions not confirmed. Actual mobile viewport checks, individual profile visual audit, business image permissions, supplier print-template fit and proof pending."
     }
   ],
   "updated": "2026-12-29"
