@@ -2,7 +2,7 @@
 /* Identify business and author photos without labeling generic category art. */
 (()=>{for(const a of document.querySelectorAll('.dc-picture,.category-photo,.dc-tile')){if(a.tagName!=='A')continue;const img=a.querySelector('img');if(!img||img.closest('.directory-image-frame'))continue;let label=a.dataset.clientName;const alt=a.getAttribute('aria-label')||'';if(!label&&a.matches('.dc-picture,.category-photo'))label=a.title||alt.replace(/^View\s+/i,'').replace(/\s+profile$/i,'')||img.alt;if(!label&&a.matches('.dc-tile')){const path=img.getAttribute('src')||'';label=({'77.webp':'Ollin Farms','102.webp':'The Flower Bin','50.webp':'Longmont Bicycle Company'})[path.split('/').pop()]}if(!label)continue;const wrap=document.createElement('span');wrap.className='directory-image-frame';img.before(wrap);wrap.append(img);const badge=document.createElement('span');badge.className='directory-image-label';badge.textContent=label;wrap.append(badge);const hide=()=>{badge.hidden=true};img.addEventListener('error',hide,{once:true});if(img.complete&&!img.naturalWidth)hide();}})();
 (()=>{
- const main=document.querySelector('main'),field=main.querySelector('.dc-filter input,[data-filter]'),status=main.querySelector('.dc-count')
+ const main=document.querySelector('main'),field=main.querySelector('.dc-filter input,[data-filter]')||(main.hasAttribute('data-unfiltered-directory')?document.createElement('input'):null),status=main.querySelector('.dc-count')
  if(!field||!status)return
  const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim()
  const sets=[...main.querySelectorAll('.dc-set,.category-section,.co-letter')].map(box=>{
