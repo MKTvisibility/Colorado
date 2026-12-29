@@ -68,6 +68,16 @@
       stories.forEach(story=>story.classList.add('network-profile-full-story'));
       if(stories.length)frame.after(...stories);
       removeJump(copy,stories[0]);
+      // Keep descriptive business information below the introduction, not inside the contact rail.
+      const contact=direct(details,'.tsw-contact,.profile-contact,.contact');
+      if(contact){
+        Array.from(details.children).filter(el=>{
+          if(el===contact||!el.matches('div,section,article')||el.matches('.profile-media,.profile-feature,.tsw-actions,.profile-info'))return false;
+          if(el.querySelector('img,video,iframe,form,address,a[href^="tel:"],a[href^="mailto:"]'))return false;
+          const heading=direct(el,'h2,h3');
+          return heading&&/^(what (to expect|you(?:’|')ll find|they offer|we offer)|services(?: offered)?|products(?: and services)?|specialties|amenities|about(?: the business)?)$/i.test(heading.textContent.trim().replace(/\s+/g,' '));
+        }).forEach(el=>{el.classList.add('network-profile-description');copy.append(el);});
+      }
       right.append(details);details.classList.add('network-profile-contact');
       const actions=direct(copy,'.tsw-actions');
       if(actions)details.append(actions);
@@ -108,6 +118,11 @@
       main[data-profile-layout="5280"] .network-profile-rail .credit{margin:-8px 0 18px}
       main[data-profile-layout="5280"] .network-profile-contact{display:block;box-sizing:border-box;background:#eaf7f8;border:0;border-top:4px solid #00a9bc;border-radius:0;margin:0;padding:clamp(18px,2vw,26px);width:100%;max-width:none}
       main[data-profile-layout="5280"] .network-profile-contact .tsw-contact{padding:16px 0 0;margin-top:16px;border:0;border-top:1px solid #c4dce0}
+      main[data-profile-layout="5280"] .network-profile-contact.tsw-details{display:block!important}
+      main[data-profile-layout="5280"] .network-profile-contact > :is(.tsw-contact,.profile-contact,.contact):first-child{padding:0;margin:0;border:0}
+      main[data-profile-layout="5280"] .network-profile-copy .network-profile-description{margin:22px 0 0;padding:0;max-width:none;width:auto;min-width:0}
+      main[data-profile-layout="5280"] .network-profile-copy .network-profile-description :is(h2,h3){margin:0 0 12px}
+      main[data-profile-layout="5280"] .network-profile-copy .network-profile-description p{margin:0 0 12px;max-width:none!important}
       main[data-profile-layout="5280"] .network-profile-contact :is(h2,h3){font-size:clamp(1.25rem,2vw,1.65rem);margin:0 0 12px}
       main[data-profile-layout="5280"] .network-profile-contact .tsw-actions{display:flex;flex-direction:column;margin-top:18px;gap:8px}
       main[data-profile-layout="5280"] .network-profile-contact :is(.tsw-actions a,a.button){display:block;width:100%;box-sizing:border-box;text-align:center;background:#0b2233;color:white;border:1px solid #0b2233;border-radius:3px;padding:12px 14px;margin:8px 0 0;font-weight:bold;text-decoration:none}
