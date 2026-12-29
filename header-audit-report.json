@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3595,
+  "scanned": 3608,
   "status_counts": {
-    "verified-static": 3408,
+    "verified-static": 3421,
     "redirect": 104,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -12,17 +12,17 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 112,
-    "community": 1181,
+    "farm": 113,
+    "community": 1183,
     "events": 775,
     "history": 497,
     "pets": 2,
     "education": 10,
-    "arts": 228,
+    "arts": 231,
     "trades": 19,
-    "food": 185,
-    "outdoors": 234,
-    "shopping": 111,
+    "food": 189,
+    "outdoors": 235,
+    "shopping": 113,
     "auto": 10,
     "professional": 15,
     "wellness": 12,
@@ -13823,6 +13823,71 @@
     "profile-edwards-wild-heart.html": {
       "status": "verified-static",
       "theme": "shopping",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-breakfast-in-america.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-circadian-coffee.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "profile-name"
+    },
+    "profile-el-jebel-crawford-properties.html": {
+      "status": "verified-static",
+      "theme": "community",
+      "classification": "profile-description"
+    },
+    "profile-el-jebel-crown-mountain-park.html": {
+      "status": "verified-static",
+      "theme": "outdoors",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-dennise-york.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-eagle-county-healthy-aging.html": {
+      "status": "verified-static",
+      "theme": "community",
+      "classification": "profile-description"
+    },
+    "profile-el-jebel-eagle-crest-nursery.html": {
+      "status": "verified-static",
+      "theme": "farm",
+      "classification": "profile-category-or-general"
+    },
+    "profile-el-jebel-el-jebeverage.html": {
+      "status": "verified-static",
+      "theme": "shopping",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-los-cazadores.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-thai-house-co-sushi.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-trove.html": {
+      "status": "verified-static",
+      "theme": "shopping",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-vaughn-shafer-blacksmith.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-el-jebel-viola-studio-dolls.html": {
+      "status": "verified-static",
+      "theme": "arts",
       "classification": "explicit-profile-tag"
     },
     "profile-elbert-anchored-woodcraft.html": {
