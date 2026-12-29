@@ -169,6 +169,71 @@ CO_OVERRIDES = {
  'profile-cotopaxi-consolidated-schools':'education','profile-cotopaxi-cotopaxi-store':'shopping'
 }
 
+CO_OVERRIDES.update({
+  "profile-allenspark-chapel-on-the-rock": "history",
+  "profile-alma-paris-mill": "history",
+  "profile-arapahoe-basin-loveland-pass": "outdoors",
+  "profile-arapahoe-basin-the-beach": "outdoors",
+  "profile-argo-mill-tunnel": "history",
+  "profile-avon-vail-valley-art-guild": "arts",
+  "profile-basalt-the-art-base": "arts",
+  "profile-bishop-castle": "outdoors",
+  "profile-boulder-potters-guild": "arts",
+  "profile-branson-casita-on-the-prairie": "outdoors",
+  "profile-burlington-downtown-meat-market": "food",
+  "profile-burlington-welcome-to-colorful-colorado": "outdoors",
+  "profile-cascade-cascade-escapes": "outdoors",
+  "profile-center-platinum-potato": "farm",
+  "profile-commerce-city-turtle-dream": "trades",
+  "profile-conejos-county-motor-vehicle-office": "community",
+  "profile-crawford-needle-rock": "outdoors",
+  "profile-crested-butte-crested-butte-nordic": "outdoors",
+  "profile-crestone-mountain-zen-center": "wellness",
+  "profile-cuchara-cuchara-vacation-rentals": "outdoors",
+  "profile-dacono-dacono-bmx": "outdoors",
+  "profile-dacono-hops-honey-colorado": "farm",
+  "profile-dacono-imi-motorsports-complex": "auto",
+  "profile-dacono-st-vrain-block": "trades",
+  "profile-de-beque-little-book-cliffs": "outdoors",
+  "profile-deckers-discover-deckers": "outdoors",
+  "profile-divide-cozybode": "outdoors",
+  "profile-divide-wolf-wildlife-center": "pets",
+  "profile-dolores-river-boating-advocates": "outdoors",
+  "profile-dumont-atv-tours-colorado": "outdoors",
+  "profile-dumont-upper-dumont-open-space": "outdoors",
+  "profile-eagle-cycle-effect": "outdoors",
+  "profile-edwards-eagle-river-preserve": "outdoors",
+  "profile-edwards-eagle-valley-land-trust": "outdoors",
+  "profile-florissant-fossil-beds-national-monument": "history",
+  "profile-glenwood-caverns-cave-tours": "outdoors",
+  "profile-indian-hot-springs": "wellness",
+  "profile-la-salle-hispano-appliances": "trades",
+  "profile-leadville-precision-peaks": "arts",
+  "profile-longmont-michelle-skolyak": "authors",
+  "profile-manitou-cliff-dwellings": "history",
+  "profile-miramont-castle": "history",
+  "profile-mountain-grown-gardens": "farm",
+  "profile-ouray-hot-springs-pool": "outdoors",
+  "profile-parmer-park-spaceship-park": "outdoors",
+  "profile-simply-christmas": "shopping",
+  "profile-strawberry-park-hot-springs": "outdoors",
+  "profile-the-agate-a-gate": "history",
+  "profile-the-downtown-oddity-parlor": "shopping",
+  "profile-the-howler-alpine-slide": "outdoors",
+  "profile-the-old-gallery": "arts",
+  "profile-trailhead-threads": "shopping",
+  "profile-water-world": "outdoors",
+  "profile-westcliffe-westcliffe-honey": "farm",
+  "profile-wiley-wiley-processing": "food",
+  "profile-yucca-house-national-monument": "history",
+  "profile-commerce-city-se-shirts-and-hoodies": "arts",
+  "profile-castle-pines-form-and-feature-interiors": "trades",
+  "profile-dove-creek-dolores-county-library": "community",
+  "profile-allenspark-bunce-school": "history",
+  "profile-dumont-school": "history",
+  "profile-branson-branson-school": "education"
+})
+
 def theme_for(nodes,path,town_ids,site):
     main=first(nodes,lambda n:n.tag=='main')
     title=first(nodes,lambda n:n.tag=='title')
@@ -301,7 +366,7 @@ def main():
         pages[str(path)]=item
     counts=Counter(x['status'] for x in pages.values())
     themes=Counter(x['theme'] for x in pages.values() if 'theme' in x)
-    report={'version':VERSION,'site':args.site,'scanned':len(pages),'status_counts':dict(counts),'themes':dict(themes),'pages':pages}
+    report={'version':VERSION,'classification_revision':3,'site':args.site,'scanned':len(pages),'status_counts':dict(counts),'themes':dict(themes),'pages':pages}
     (root/args.report).write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
     print(json.dumps({'scanned':len(pages),'changed':changed,'status_counts':counts,'themes':themes,'review':errors},indent=2))
     # Publish only a consistent audit; review exceptions are listed for manual handling.
