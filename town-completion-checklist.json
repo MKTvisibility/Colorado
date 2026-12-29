@@ -10611,7 +10611,66 @@
         "community": false
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "eventResearchPartial": {
+        "date": "2026-12-29",
+        "commit": "eb3311b965ffabfeed4032d89563892d2fb82c3a",
+        "status": "Ten current events verified against organizer pages; homepage and events source changes committed and read back exactly. Live deployment and visual review pending because executor disconnected and public web retrieval returned inaccessible.",
+        "events": [
+          {
+            "title": "Open Craft Night",
+            "date": "Dec 30, 2026",
+            "source": "https://www.thelambshoppe.com/c/upcoming-classes.php"
+          },
+          {
+            "title": "Winter Celebration Day",
+            "date": "Dec 31, 2026",
+            "source": "https://asld.org/events"
+          },
+          {
+            "title": "Winter Samplers",
+            "date": "Jan 2–3, 2027",
+            "source": "https://asld.org/events"
+          },
+          {
+            "title": "Elitch Holidays",
+            "date": "Selected dates through Jan 3, 2027",
+            "source": "https://elitchgardens.com/elitch-holidays/"
+          },
+          {
+            "title": "Blossoms of Light",
+            "date": "Selected dates through Jan 10, 2027",
+            "source": "https://www.botanicgardens.org/events/public-events/blossoms-light"
+          },
+          {
+            "title": "National Western Kick-off Parade",
+            "date": "Jan 7, 2027",
+            "source": "https://nationalwestern.com/special-events/"
+          },
+          {
+            "title": "Friday Night Pizza Returns",
+            "date": "Jan 8, 2027",
+            "source": "https://rebelbreadco.com/cafe"
+          },
+          {
+            "title": "National Western Stock Show",
+            "date": "Jan 9–24, 2027",
+            "source": "https://nationalwestern.com/schedule/"
+          },
+          {
+            "title": "Curios Bookclub Meeting",
+            "date": "Jan 12, 2027",
+            "source": "https://westsidebooks.com/event/2027-01-12/curios-bookclub-meeting"
+          },
+          {
+            "title": "Beaded Glasses Chain Workshop",
+            "date": "Jan 17, 2027",
+            "source": "https://www.mattymiller.com/products/beaded-glasses-chain-workshop-2027-01-17"
+          }
+        ],
+        "storySource": "https://www.culturachocolate.com/our-story.html",
+        "remaining": "Complete new community page, history, shared styling/navigation, mug, profile and directory verification; update Ground Control after deployment; do not count this as a completed initial research pass."
+      }
     },
     {
       "town": "dillon",
