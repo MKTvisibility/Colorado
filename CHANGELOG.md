@@ -367,3 +367,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Precision Plumbing listing consent confirmed; added one business-confirmation star to the Louisville profile and directory links. No story or video indicator added.
 
 - 2026-12-29 — Consolidated StreetScapes Art Park under Cortez (official physical location). Preserved the Dolores URL as a noindex redirect and removed its duplicate directory and sitemap records and Dolores cards.
+
+- 2026-12-29 — Refreshed published contact information on reviewed business profiles using current official/contact sources; used official telephone or contact pages when no reliable substitute address was available. Preserved profile layouts and existing directory indicators.
