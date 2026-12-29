@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Crestone",
-  "completedResearchPasses": 85,
+  "next": "Crook",
+  "completedResearchPasses": 86,
   "towns": [
     {
       "town": "Agate",
@@ -850,30 +850,6 @@
       "followUp": "No verified independent customer-facing business site or upcoming dated event found; continue owner confirmation. Mobile and all-page layout verification, authorized photos and physical print proof pending."
     },
     {
-      "town": "Cañon City",
-      "status": "Research pass published: 18 guide and profile pages and four image assets verified direct HTTP 200. Five independent listings plus regional museum added, six listings retained, four dated events.",
-      "story": "canon-city-community.html#artists-community",
-      "newProfiles": [
-        "profile-canon-city-artists-gallery.html",
-        "profile-canon-city-hobby-hut-ceramics.html",
-        "profile-canon-city-the-cracked-pot.html",
-        "profile-canon-city-canon-city-mugs.html",
-        "profile-canon-city-kaleidoscope-inspiration.html",
-        "profile-canon-city-royal-gorge-museum.html"
-      ],
-      "eventDatesVerified": 4,
-      "eventSources": [
-        "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
-        "https://fremontcountyconcerts.com/concert_4.htm",
-        "https://www.ccblossomfestival.com/highschoolconcerts",
-        "https://www.canoncity.org/Calendar.aspx",
-        "https://www.fremontarts.org/events"
-      ],
-      "mug": "assets/town-mugs/canon-city-mug.webp",
-      "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
-      "followUp": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
-    },
-    {
       "town": "Carbonate",
       "status": "Research pass published; six guide pages and four image assets direct HTTP 200; eight source-backed timeline milestones, community story, regional resource directory, official calendars, original artwork and matching mug mockup.",
       "story": "carbonate-community.html#county-seat-story",
@@ -1066,6 +1042,30 @@
       ],
       "published": "34f9fbd745235d310f3217f1d59f1a8de1cfa8e7",
       "followUp": "Confirm mobile and full secondary page layout, story photo float and category filter interaction, asset route checks, owner-authorized photos for new businesses, exact supplier production art and physical proof. Town official sources available via web search, automated curl 403."
+    },
+    {
+      "town": "Cañon City",
+      "status": "Research pass published: 18 guide and profile pages and four image assets verified direct HTTP 200. Five independent listings plus regional museum added, six listings retained, four dated events.",
+      "story": "canon-city-community.html#artists-community",
+      "newProfiles": [
+        "profile-canon-city-artists-gallery.html",
+        "profile-canon-city-hobby-hut-ceramics.html",
+        "profile-canon-city-the-cracked-pot.html",
+        "profile-canon-city-canon-city-mugs.html",
+        "profile-canon-city-kaleidoscope-inspiration.html",
+        "profile-canon-city-royal-gorge-museum.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventSources": [
+        "https://raceroster.com/events/2027/165313/2027-far-resolution-fun-run",
+        "https://fremontcountyconcerts.com/concert_4.htm",
+        "https://www.ccblossomfestival.com/highschoolconcerts",
+        "https://www.canoncity.org/Calendar.aspx",
+        "https://www.fremontarts.org/events"
+      ],
+      "mug": "assets/town-mugs/canon-city-mug.webp",
+      "artwork": "assets/town-mugs/canon-city-cup-artwork.webp",
+      "followUp": "Mobile and full visual inspection, owner-authorized business photos, original high-resolution print proof; Royal Gorge Bridge official website returned HTTP 503 on second attempt."
     },
     {
       "town": "Cedaredge",
@@ -3214,6 +3214,48 @@
       "mug": "assets/town-mugs/crested-butte-mug.webp",
       "artwork": "assets/town-mugs/crested-butte-cup-artwork-vivid.webp",
       "followUp": "18 fresh live desktop routes checked (1348px); correct canonicals, no horizontal overflow, completed broken images or HTTPS offsite links missing new-tab targets. Masthead shadow and single-row navigation verified; paired mug mockup visually checked. History map full width directly before footer; 2026 timeline control works. Community figure floats right at 480px and article prose max-width none; Arts & Culture filter returns four listings. Eight independent businesses, four resources, twelve sourced public email addresses, five dated events. Three credited licensed photos; retained owner imagery rights and new business imagery authorization pending. Museum official direct site inaccessible, organization ColoradoGives profile used; Wildflower homepage interstitial, indexed official event sources used. Four pre-existing duplicate directory paths elsewhere not introduced here. Supplier wrap fit/physical proof, mobile viewport and final external link audit pending."
+    },
+    {
+      "town": "Crestone",
+      "status": "Initial research pass published; 18 fresh live desktop routes checked",
+      "story": "crestone-community.html",
+      "storySources": [
+        "https://www.crestoneartisansgallery.com/",
+        "https://www.crestoneartists.com/",
+        "https://townofcrestone.gov/pages/museum"
+      ],
+      "historySources": [
+        "https://townofcrestone.gov/pages/about-us",
+        "https://townofcrestone.gov/pages/museum",
+        "https://csfs.colostate.edu/wp-content/uploads/2020/02/Baca-FWComAss-CWPP-12132019rdx.pdf",
+        "https://www.crestoneartists.com/",
+        "https://darksky.org/places/crestone-colorado-dark-sky-community/"
+      ],
+      "newProfiles": [
+        "profile-crestone-artisans-gallery.html",
+        "profile-crestone-stephen-austin-art.html",
+        "profile-crestone-sunflower-studios.html",
+        "profile-crestone-crestone-artists.html",
+        "profile-crestone-the-bliss.html",
+        "profile-crestone-sages-hearth.html",
+        "profile-crestone-coyote-retreat.html",
+        "profile-crestone-white-owl-inn.html",
+        "profile-crestone-coll-house.html",
+        "profile-crestone-crestone-museum.html",
+        "profile-crestone-mountain-zen-center.html",
+        "profile-crestone-baca-national-wildlife-refuge.html"
+      ],
+      "eventDatesVerified": 3,
+      "localEventsVerified": 3,
+      "eventSources": [
+        "https://www.dharmasangha.org/practice-events",
+        "https://www.dharmasangha.org/programs/zazenkai-february-2027",
+        "https://www.dharmasangha.org/programs/sesshin-spring-2027",
+        "https://www.crestoneartists.com/"
+      ],
+      "mug": "assets/town-mugs/crestone-mug.webp",
+      "artwork": "assets/town-mugs/crestone-cup-artwork-vivid.webp",
+      "followUp": "Source validation: 18 guide and profile routes, one main/H1 each, all primary official websites reachable by HTTPS, correct canonicals and external links open new tabs. Eight independent listings and four community resources, 9 public contact emails, three credited licensed photos, three verified 2027 dated Zen Center retreats; annual artist studio tour dates not confirmed. 12 sourced milestones; full-width history map, vivid-only matching mug mockup. Permission for authentic current business photos remains pending; do not use generic photos as businesses. Mobile viewport, supplier fit/physical print proof and final QA pending. All 18 fresh live desktop routes at 1348px checked: no horizontal overflow, 53.64px single-row nav, masthead shadow, correct canonicals, no completed broken images or external links missing new-tab targets. Timeline 2022 selected successfully; history map full width before footer; community figures float right 480px, prose width 1160px and no max-width; arts category returns four profiles. Vivid-only mug crop visibly loaded. DarkSky official research source returned 403 to curl although sourced research was available; recheck for alternate authoritative accessible citation."
     },
     {
       "town": "Cripple Creek",

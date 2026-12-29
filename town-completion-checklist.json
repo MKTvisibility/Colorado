@@ -8718,7 +8718,187 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "Late 1500s",
+          "1848",
+          "1880",
+          "1881",
+          "Late 1800s",
+          "1949",
+          "1971",
+          "1980s",
+          "2012",
+          "2021",
+          "2022"
+        ],
+        "sources": [
+          "https://townofcrestone.gov/pages/about-us",
+          "https://townofcrestone.gov/pages/museum",
+          "https://csfs.colostate.edu/wp-content/uploads/2020/02/Baca-FWComAss-CWPP-12132019rdx.pdf",
+          "https://www.crestoneartists.com/",
+          "https://darksky.org/places/crestone-colorado-dark-sky-community/"
+        ],
+        "status": "Fresh desktop timeline button 2022 aria-pressed true; full 1348px history map immediately before footer verified. Mobile pending."
+      },
+      "mugEvidence": {
+        "status": "Matching vivid illustrative preview published; existing native originals retained as 300 DPI masters. Supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/crestone-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/crestone-mug.webp",
+        "printMasterLibrary": "libfile_30489d077204819197126b5acf4ce96b",
+        "alternateArtwork": "assets/town-mugs/crestone-cup-artwork.webp",
+        "alternatePrintMasterLibrary": "libfile_037249eb40348191949db47b7756cdf1",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 18 fresh live desktop routes checked; final QA pending",
+        "commit": "7749f576faa105066b89ca67c5f4a7c9691ce493",
+        "newProfiles": 12,
+        "retainedProfiles": 0,
+        "events": 3,
+        "localEventsVerified": 3,
+        "browserRoutesChecked": 18,
+        "remaining": "Source validation: 18 guide and profile routes, one main/H1 each, all primary official websites reachable by HTTPS, correct canonicals and external links open new tabs. Eight independent listings and four community resources, 9 public contact emails, three credited licensed photos, three verified 2027 dated Zen Center retreats; annual artist studio tour dates not confirmed. 12 sourced milestones; full-width history map, vivid-only matching mug mockup. Permission for authentic current business photos remains pending; do not use generic photos as businesses. Mobile viewport, supplier fit/physical print proof and final QA pending. All 18 fresh live desktop routes at 1348px checked: no horizontal overflow, 53.64px single-row nav, masthead shadow, correct canonicals, no completed broken images or external links missing new-tab targets. Timeline 2022 selected successfully; history map full width before footer; community figures float right 480px, prose width 1160px and no max-width; arts category returns four profiles. Vivid-only mug crop visibly loaded. DarkSky official research source returned 403 to curl although sourced research was available; recheck for alternate authoritative accessible citation.",
+        "desktopPagesChecked": 18,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "crestone-community.html",
+        "storySources": [
+          "https://www.crestoneartisansgallery.com/",
+          "https://www.crestoneartists.com/",
+          "https://townofcrestone.gov/pages/museum"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-crestone-artisans-gallery.html",
+            "officialOrTourismSource": "https://www.crestoneartisansgallery.com/",
+            "source": "https://www.crestoneartisansgallery.com/contact",
+            "publicEmail": "cagallery2@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-stephen-austin-art.html",
+            "officialOrTourismSource": "https://stephenaustinart.com/",
+            "source": "https://stephenaustinart.com/",
+            "publicEmail": "steve@stephenaustinart.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-sunflower-studios.html",
+            "officialOrTourismSource": "https://www.sunflowerstudios.us.com/",
+            "source": "https://www.crestoneartists.com/lori-nagel-sunflower.html",
+            "publicEmail": "peacelorilove@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-crestone-artists.html",
+            "officialOrTourismSource": "https://www.crestoneartists.com/",
+            "source": "https://www.colorado.com/businesses/crestone-artists",
+            "publicEmail": "crestoneartists@gmail.com",
+            "independent": false
+          },
+          {
+            "path": "profile-crestone-the-bliss.html",
+            "officialOrTourismSource": "https://www.theblisscrestone.com/",
+            "source": "https://www.theblisscrestone.com/",
+            "publicEmail": "blisscafecrestone@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-sages-hearth.html",
+            "officialOrTourismSource": "https://www.sageshearth.com/",
+            "source": "https://www.sageshearth.com/",
+            "publicEmail": null,
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-coyote-retreat.html",
+            "officialOrTourismSource": "https://crestonecoyoteretreat.com/",
+            "source": "https://www.crestonecoyoteretreat.com/staywithus.php",
+            "publicEmail": "info@crestonecoyoteretreat.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-white-owl-inn.html",
+            "officialOrTourismSource": "https://whiteowlinn.com/",
+            "source": "https://whiteowlinn.com/about-us/",
+            "publicEmail": "info@whiteowlinn.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-coll-house.html",
+            "officialOrTourismSource": "https://collhouse.com/",
+            "source": "https://collhouse.com/",
+            "publicEmail": "collcrestone@gmail.com",
+            "independent": true
+          },
+          {
+            "path": "profile-crestone-crestone-museum.html",
+            "officialOrTourismSource": "https://townofcrestone.gov/pages/museum",
+            "source": "https://www.museumtrail.org/crestone-historical-museum",
+            "publicEmail": "mccalpin@geohaz.com",
+            "independent": false
+          },
+          {
+            "path": "profile-crestone-mountain-zen-center.html",
+            "officialOrTourismSource": "https://www.dharmasangha.org/",
+            "source": "https://www.dharmasangha.org/practice-events",
+            "publicEmail": null,
+            "independent": false
+          },
+          {
+            "path": "profile-crestone-baca-national-wildlife-refuge.html",
+            "officialOrTourismSource": "https://www.fws.gov/locations/baca-national-wildlife-refuge",
+            "source": "https://www.fws.gov/locations/baca-national-wildlife-refuge",
+            "publicEmail": null,
+            "independent": false
+          }
+        ],
+        "eventDatesVerified": 3,
+        "localEventsVerified": 3,
+        "eventSources": [
+          "https://www.dharmasangha.org/practice-events",
+          "https://www.dharmasangha.org/programs/zazenkai-february-2027",
+          "https://www.dharmasangha.org/programs/sesshin-spring-2027",
+          "https://www.crestoneartists.com/"
+        ],
+        "photos": {
+          "alder": [
+            "crestone-alder.jpg",
+            "Alder Street and Gibson Peak in Crestone, photographed 2010",
+            "Alder Street, Crestone",
+            "Fred Bauder, 2010",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:AlderStreetCrestone.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "market": [
+            "crestone-market.jpg",
+            "Saturday Market in Crestone, photographed September 2010",
+            "Crestone Saturday Market, 2010",
+            "Fred Bauder, 2010",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:SaturdayMarket.JPG",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "school": [
+            "crestone-school.jpg",
+            "Crestone School, now the museum, photographed 2017",
+            "Crestone Museum · Historic schoolhouse",
+            "Jeffrey Beall, 2017",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Crestone_School.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "cripple-creek",
