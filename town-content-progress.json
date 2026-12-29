@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Eagle",
-  "completedResearchPasses": 104,
+  "next": "Eaton",
+  "completedResearchPasses": 105,
   "towns": [
     {
       "town": "Agate",
@@ -4066,6 +4066,48 @@
       "mug": "assets/town-mugs/eads-mug.webp",
       "artwork": "assets/town-mugs/eads-cup-artwork-vivid.webp",
       "followUp": "All 17 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width checked on 17 pages. History includes full-width map iframe immediately above footer; map rendering not confirmed. Six business-owned websites verified and five public business emails located, plus five community/heritage/nearby recreation resources. Two dated local events from contemporary local newspaper; expired dated rows are filtered. Five licensed photos credited. Business-specific photos and logos not licensed or authorized in this pass, so labeled regional spotlight and text cards are used rather than misrepresenting photos. Mobile viewport testing, full visual review, additional appropriate businesses, map rendering and mug supplier physical fit/proof remain pending."
+    },
+    {
+      "town": "Eagle",
+      "status": "Initial research pass published; 20 live desktop pages inspected; final QA pending",
+      "story": "eagle-community.html#arts-story",
+      "storySources": [
+        "https://www.eaglearts.org/about",
+        "https://www.eaglearts.org/2ndfriday",
+        "https://downtowneagle.org/visiting/"
+      ],
+      "historySources": [
+        "https://eaglecountyhistoricalsociety.com/honoring-historic-eagle/county-courthouse-building/",
+        "https://townofeagle.org/DocumentCenter/View/14627/Town-of-Eagle-Welcome-Packet?bidId=",
+        "https://eaglecountyhistoricalsociety.com/honoring-historic-eagle/old-town-hall/",
+        "https://sah-archipedia.org/essays/CO-01-0004-0003-0001",
+        "https://www.eaglearts.org/about"
+      ],
+      "newProfiles": [
+        "profile-eagle-alpaca-yarn-shop.html",
+        "profile-eagle-artspace-workshop-gallery.html",
+        "profile-eagle-chambers-park-history-museum.html",
+        "profile-eagle-color-coffee.html",
+        "profile-eagle-cycle-effect.html",
+        "profile-eagle-flower-hound.html",
+        "profile-eagle-foodsmith.html",
+        "profile-eagle-mountain-market-supply.html",
+        "profile-eagle-old-county-courthouse.html",
+        "profile-eagle-old-town-hall.html",
+        "profile-eagle-public-library.html",
+        "profile-eagle-red-canyon-cafe.html",
+        "profile-eagle-sylvan-lake-state-park.html",
+        "profile-eagle-yetis-grind.html"
+      ],
+      "eventDatesVerified": 2,
+      "localEventsVerified": 2,
+      "eventSources": [
+        "https://www.walkingmountains.org/event/earthkeepers-eagle-2/2027-01-04/",
+        "https://www.eaglearts.org/2ndfriday"
+      ],
+      "mug": "assets/town-mugs/eagle-mug.webp",
+      "artwork": "assets/town-mugs/eagle-cup-artwork-vivid.webp",
+      "followUp": "All 20 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation checked on 20 pages with no horizontal overflow; timeline milestone selection and directory category filtering tested. History includes full-width map iframe immediately above footer; map rendering not confirmed. Seven business-owned websites verified and four public business emails located, plus seven community, arts, heritage and nearby recreation resources. Two confirmed dated local events link directly to organizers. Five licensed photos credited; old downtown photo explicitly dated 2005 and regional masthead labeled Sylvan Lake. Business-specific photos and logos not authorized in this pass; labeled regional/historic images and text cards avoid misrepresenting businesses. Mobile, final visual review, further local business and image research, map rendering and actual mug supplier fit/proof remain pending."
     }
   ],
   "updated": "2026-12-29"

@@ -12059,7 +12059,131 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; 20 live desktop pages inspected; final QA pending",
+        "commit": "99320055834be98947c7965dab1b2bf3497507d8",
+        "newProfiles": 14,
+        "retainedProfiles": 0,
+        "events": 2,
+        "localEventsVerified": 2,
+        "desktopPagesChecked": 20,
+        "liveRoutesHTTP200": 20,
+        "newImageAssetsHTTP200": 7,
+        "remaining": "All 20 town routes and seven new image assets returned HTTP 200, byte-identical to source. Desktop width and single-row navigation checked on 20 pages with no horizontal overflow; timeline milestone selection and directory category filtering tested. History includes full-width map iframe immediately above footer; map rendering not confirmed. Seven business-owned websites verified and four public business emails located, plus seven community, arts, heritage and nearby recreation resources. Two confirmed dated local events link directly to organizers. Five licensed photos credited; old downtown photo explicitly dated 2005 and regional masthead labeled Sylvan Lake. Business-specific photos and logos not authorized in this pass; labeled regional/historic images and text cards avoid misrepresenting businesses. Mobile, final visual review, further local business and image research, map rendering and actual mug supplier fit/proof remain pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "1883",
+          "1887",
+          "1903",
+          "1905",
+          "1918",
+          "1921",
+          "1932",
+          "1984",
+          "2018",
+          "2019"
+        ],
+        "sources": [
+          "https://eaglecountyhistoricalsociety.com/honoring-historic-eagle/county-courthouse-building/",
+          "https://townofeagle.org/DocumentCenter/View/14627/Town-of-Eagle-Welcome-Packet?bidId=",
+          "https://eaglecountyhistoricalsociety.com/honoring-historic-eagle/old-town-hall/",
+          "https://sah-archipedia.org/essays/CO-01-0004-0003-0001",
+          "https://www.eaglearts.org/about"
+        ],
+        "status": "Longmont-style timeline and history sections, full-width map directly above footer; actual map render pending."
+      },
+      "mugEvidence": {
+        "status": "Original artwork and illustrative mockup published; physical supplier fit and proof pending.",
+        "artwork": "assets/town-mugs/eagle-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/eagle-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_6748e56dba188191949ff9e7dc727e41"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "eagle-community.html#arts-story",
+        "storySources": [
+          "https://www.eaglearts.org/about",
+          "https://www.eaglearts.org/2ndfriday",
+          "https://downtowneagle.org/visiting/"
+        ],
+        "eventDatesVerified": 2,
+        "localEventsVerified": 2,
+        "eventSources": [
+          "https://www.walkingmountains.org/event/earthkeepers-eagle-2/2027-01-04/",
+          "https://www.eaglearts.org/2ndfriday"
+        ],
+        "newProfiles": [
+          "profile-eagle-alpaca-yarn-shop.html",
+          "profile-eagle-artspace-workshop-gallery.html",
+          "profile-eagle-chambers-park-history-museum.html",
+          "profile-eagle-color-coffee.html",
+          "profile-eagle-cycle-effect.html",
+          "profile-eagle-flower-hound.html",
+          "profile-eagle-foodsmith.html",
+          "profile-eagle-mountain-market-supply.html",
+          "profile-eagle-old-county-courthouse.html",
+          "profile-eagle-old-town-hall.html",
+          "profile-eagle-public-library.html",
+          "profile-eagle-red-canyon-cafe.html",
+          "profile-eagle-sylvan-lake-state-park.html",
+          "profile-eagle-yetis-grind.html"
+        ],
+        "businessOwnedWebsitesVerified": 7,
+        "publicBusinessEmails": 4,
+        "licensedPhotos": {
+          "downtown": [
+            "eagle-downtown.jpg",
+            "South along Broadway in downtown Eagle in 2005",
+            "Historic downtown Eagle · 2005",
+            "Matthew Trump, 2005",
+            "CC BY-SA 3.0",
+            "https://commons.wikimedia.org/wiki/File:DSCN3010_downtowneagle_e_600.jpg",
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+          ],
+          "lake": [
+            "eagle-lake.jpg",
+            "Sylvan Lake State Park southeast of Eagle",
+            "Nearby Sylvan Lake State Park · 2016",
+            "23countries, 2016",
+            "CC BY-SA 4.0",
+            "https://commons.wikimedia.org/wiki/File:Sylvan_Lake_in_September.jpg",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+          ],
+          "justice": [
+            "eagle-justice.jpg",
+            "Eagle County Justice Center on Chambers Avenue",
+            "Eagle County Justice Center · 2020",
+            "Jeffrey Beall, 2020",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Eagle_County_Justice_Center.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "courthouse": [
+            "eagle-courthouse.jpg",
+            "Former Eagle County Courthouse with an inset of its inscription",
+            "Former Eagle County Courthouse · 2020",
+            "Jeffrey Beall, 2020",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Old_Eagle_County_Court_House.JPG",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "caboose": [
+            "eagle-caboose.jpg",
+            "Historic railroad caboose at Eagle Visitor Center",
+            "Historic railroad caboose in Eagle · 2022",
+            "Just an image guy, 2022",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Denver_and_Rio_Grande_Western_Caboose_No._01461.jpg",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ]
+        }
+      }
     },
     {
       "town": "eaton",
