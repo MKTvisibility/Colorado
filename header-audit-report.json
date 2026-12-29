@@ -13,7 +13,7 @@
   },
   "themes": {
     "farm": 113,
-    "community": 1183,
+    "community": 1182,
     "events": 775,
     "history": 497,
     "pets": 2,
@@ -24,7 +24,7 @@
     "outdoors": 235,
     "shopping": 113,
     "auto": 10,
-    "professional": 15,
+    "professional": 16,
     "wellness": 12,
     "photography": 13,
     "general": 1,
@@ -13837,7 +13837,7 @@
     },
     "profile-el-jebel-crawford-properties.html": {
       "status": "verified-static",
-      "theme": "community",
+      "theme": "professional",
       "classification": "profile-description"
     },
     "profile-el-jebel-crown-mountain-park.html": {
