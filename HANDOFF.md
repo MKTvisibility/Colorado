@@ -374,3 +374,6 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 - Updated Fairplay and Conifer town listings, statewide arts directory, search index, sitemap and profile routes. Original route redirects to the new town profile. Verify published desktop/mobile and redirect; no third-party communications sent.
 
 - 2026-12-29 — Full-width profile flow: the shared 5280 profile layout now places the business story after the top introduction and contact/photo rail, spanning the complete content grid. Preserve the upper-right rail, original story content, related galleries, links, custom book/video layouts and responsive stacking. JavaScript syntax checked; live representative QA after deployment.
+
+## 2026-12-29 — Fairplay profile clarity
+- Photography and engraving remain separate listings. Photography thumbnails reference the artist's official portfolio; engraving images and distinct contact details are awaiting owner selection. Confirm rendering after deployment and seek the owner's image preference in follow-up; no communications sent.
