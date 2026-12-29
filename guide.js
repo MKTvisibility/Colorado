@@ -88,4 +88,4 @@ const render=()=>{
 });
 
 /* Load the shared event layout only on town event pages. */
-if(/-events\.html$/.test(location.pathname)&&document.querySelector('main.town-edition-detail')){const s=document.createElement('script');s.src='/assets/town-events-layout.js?v=20261229-v1';document.head.append(s);}
+if(/-events\.html$/.test(location.pathname)&&document.querySelector('main.town-edition-detail')){const s=document.createElement('script');s.src='/assets/town-events-layout.js?v=20261229-v2';document.head.append(s);}

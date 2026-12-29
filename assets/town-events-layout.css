@@ -28,3 +28,12 @@ main.lc-events-layout .town-local-content>section:has(.lc-event-grid){margin-bot
 main.lc-events-layout .lc-event-card a:focus-visible,main.lc-events-layout .lc-event-filter :focus-visible{outline:3px solid #0093a4;outline-offset:3px}
 @media(max-width:950px){main.lc-events-layout .lc-event-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:630px){main.lc-events-layout .lc-event-grid{grid-template-columns:minmax(0,1fr);gap:20px;margin:18px 0 24px}main.lc-events-layout .lc-event-card h3{font-size:1.4rem}main.lc-events-layout .lc-event-notice{margin:18px 0 15px}main.lc-events-layout .lc-event-filter button{padding:0 14px}}
+
+/* Official calendar resources use the statewide card treatment, four across on desktop. */
+main.lc-events-layout .lc-history-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch;margin:18px 0 24px;width:100%}
+main.lc-events-layout .lc-history-grid>.lc-history-card{display:flex;flex-direction:column;min-width:0;padding:16px;background:#eef8f8;border:1px solid #d7e7e8;border-top:3px solid #0797a6;border-radius:4px;overflow-wrap:anywhere}
+main.lc-events-layout .lc-history-grid>.lc-history-card h3{font:700 1.2rem/1.2 Georgia,serif;color:#06243a;margin:0 0 10px}
+main.lc-events-layout .lc-history-grid>.lc-history-card p{font-size:.94rem;line-height:1.5;margin:0 0 14px;max-width:none}
+main.lc-events-layout .lc-history-grid>.lc-history-card a{font-size:.9rem;font-weight:700;margin-top:auto;display:inline-block}
+@media(max-width:900px){main.lc-events-layout .lc-history-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){main.lc-events-layout .lc-history-grid{grid-template-columns:minmax(0,1fr)}}
