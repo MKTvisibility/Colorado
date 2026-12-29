@@ -19,13 +19,13 @@
     "history": 501,
     "pets": 2,
     "education": 10,
-    "arts": 233,
+    "arts": 232,
     "trades": 19,
     "food": 189,
     "outdoors": 237,
     "shopping": 112,
     "auto": 10,
-    "professional": 16,
+    "professional": 17,
     "wellness": 12,
     "photography": 13,
     "custom-video": 1,
@@ -14014,8 +14014,8 @@
     },
     "profile-fairplay-sharpe-design.html": {
       "status": "verified-static",
-      "theme": "arts",
-      "classification": "explicit-profile-tag"
+      "theme": "professional",
+      "classification": "profile-category-or-general"
     },
     "profile-farm-fusion.html": {
       "status": "verified-static",
