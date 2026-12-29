@@ -11057,7 +11057,134 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "partialDeployment": {
+        "status": "Initial research pass published; seven live desktop pages inspected; final QA pending",
+        "commit": "a6d2c7f951727491d71e58f580d7b8f54896abcc",
+        "newProfiles": 11,
+        "retainedProfiles": 0,
+        "events": 9,
+        "localEventsVerified": 9,
+        "desktopPagesChecked": 7,
+        "desktopHorizontalOverflow": false,
+        "liveRoutesHTTP200": 17,
+        "newImageAssetsHTTP200": 8,
+        "remaining": "All 17 live routes and eight new image assets returned HTTP 200, byte-identical to final source. Seven desktop pages inspected at 1348px with no horizontal overflow; full-width community and things-to-do prose and right-floated editorial figures; full-width history Google Map immediately above footer. Refined header image crop, date rows and profile contact cards after review; same-town anchors checked. Seven independent businesses plus four public/organization resources; all seven business-owned HTTPS sources returned HTTP 200, public contact emails included when sourced (six of seven independent businesses). Nine future dates confirmed from wildlife center calendar. Six credited licensed/public-domain/no-known-restrictions place and archive images; business-specific image permissions not confirmed; text-only maker cards and clearly labeled regional scene. Actual mobile viewport checks unavailable, business photo approval, physical supplier print-template fit/proof, individual profile visuals and final verification pending."
+      },
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "c. 1870",
+          "1883",
+          "1887",
+          "1899",
+          "Early 1900s",
+          "1927",
+          "1952",
+          "2025"
+        ],
+        "sources": [
+          "https://tellercounty.gov/395/Teller-County-History",
+          "https://gazette.com/2025/11/01/restoration-at-midland-depot-chugs-along/",
+          "https://www.utepasshs.org/product"
+        ],
+        "status": "Desktop history and full-width Google Map immediately above footer visually verified."
+      },
+      "mugEvidence": {
+        "status": "Original art and matching illustrative mug by request; actual supplier fit and physical print proof pending.",
+        "artwork": "assets/town-mugs/divide-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/divide-mug.webp",
+        "nativePixels": "1122×1402",
+        "dpi": 300,
+        "printMasterLibrary": "libfile_f16d9c8e55708191bf050d5f4473112b"
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "divide-community.html#midland-depot",
+        "storySources": [
+          "https://tellercounty.gov/395/Teller-County-History",
+          "https://gazette.com/2025/11/01/restoration-at-midland-depot-chugs-along/",
+          "https://www.utepasshs.org/product"
+        ],
+        "eventDatesVerified": 9,
+        "localEventsVerified": 9,
+        "eventSources": [
+          "https://www.wolfeducation.org/calendar"
+        ],
+        "newProfiles": [
+          "profile-divide-dog-woodworkz.html",
+          "profile-divide-among-the-aspens.html",
+          "profile-divide-pbj-cattle-co.html",
+          "profile-divide-phantom-creek-taxidermy.html",
+          "profile-divide-mcgintys.html",
+          "profile-divide-paradox.html",
+          "profile-divide-cozybode.html",
+          "profile-divide-golden-bell.html",
+          "profile-divide-wolf-wildlife-center.html",
+          "profile-divide-mueller-state-park.html",
+          "profile-divide-pikes-peak-community-center.html"
+        ],
+        "retainedProfiles": 0,
+        "businessOwnedWebsitesVerified": 7,
+        "publicBusinessEmails": 6,
+        "licensedPhotos": {
+          "peak": [
+            "divide-peak.jpg",
+            "Pikes Peak from north of Woodland Park, a regional view near Divide",
+            "Pikes Peak region · 2024",
+            "Jeffrey Beall, 2024",
+            "CC BY 4.0",
+            "https://commons.wikimedia.org/wiki/File:Pikes_Peak_Batholith.jpg",
+            "https://creativecommons.org/licenses/by/4.0/"
+          ],
+          "railmap": [
+            "divide-railmap.jpg",
+            "Historical map of the Colorado Midland Railway, circa 1900",
+            "Colorado Midland Railway · c. 1900",
+            "Unknown author, circa 1900",
+            "Public domain",
+            "https://commons.wikimedia.org/wiki/File:Colorado_Midland_Railway_map.jpg",
+            "https://creativecommons.org/publicdomain/mark/1.0/"
+          ],
+          "dome": [
+            "divide-dome.jpg",
+            "Dome Rock at Mueller State Park",
+            "Dome Rock · Mueller State Park",
+            "Dsdugan",
+            "CC0 1.0",
+            "https://commons.wikimedia.org/wiki/File:Dome_rock_meuller.jpg",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "meadow": [
+            "divide-meadow.jpg",
+            "Forest floor and trees at Mueller State Park near Divide",
+            "Mueller State Park · 2024",
+            "Mark Byzewski, 2024",
+            "CC BY 2.0",
+            "https://commons.wikimedia.org/wiki/File:2024-06-05_Mueller_State_Park_-_001.jpg",
+            "https://creativecommons.org/licenses/by/2.0/"
+          ],
+          "town": [
+            "divide-town.jpg",
+            "US Highway 24 through Divide, Colorado",
+            "Divide · historical town scene",
+            "Nationalparks at English Wikipedia",
+            "CC BY-SA 2.5",
+            "https://commons.wikimedia.org/wiki/File:Divfromute.JPG",
+            "https://creativecommons.org/licenses/by-sa/2.5/"
+          ],
+          "camp": [
+            "divide-camp.jpg",
+            "Historic photograph of Frontier Boys Camp in Divide, 1963",
+            "Frontier Boys Camp · 1963",
+            "Mennonite Church USA Archives",
+            "No known copyright restrictions",
+            "https://commons.wikimedia.org/wiki/File:View_of_Frontier_Boys_Camp_in_Rocky_Mountains_(14018613663).jpg",
+            "https://www.flickr.com/commons/usage/"
+          ]
+        }
+      }
     },
     {
       "town": "dolores",
@@ -16733,7 +16860,10 @@
   "finalAudit": {
     "status": "pending",
     "groundControl": "pending",
-    "completionNotification": "pending"
+    "completionNotification": "pending",
+    "remainingCrossTownChecks": [
+      "Check inherited footer Community Stories anchors against actual article IDs across earlier towns (Dinosaur #theater-story observed; Divide corrected). Check event-specific stylesheet and profile contact panel layout on prior and future towns."
+    ]
   },
   "historyMapPolicy": {
     "date": "2026-12-28",
