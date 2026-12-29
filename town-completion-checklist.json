@@ -9168,7 +9168,113 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "historyEditorialEvidence": {
+        "date": "2026-12-29",
+        "template": "lc-history-edition",
+        "milestones": [
+          "Before settlement",
+          "1910",
+          "1911",
+          "1913",
+          "1914",
+          "1918",
+          "1921",
+          "1950s",
+          "1960s",
+          "1993",
+          "1999",
+          "2007"
+        ],
+        "sources": [
+          "https://www.achp.gov/preserve-america/community/crowley-county-colorado",
+          "https://npgallery.nps.gov/GetAsset/3f268c3b-7162-43c4-8ea3-febc13ce11de#page=7",
+          "https://crowleyheritagecenter.com/index.php/heritage-center",
+          "https://sah-archipedia.org/buildings/CO-01-CW02",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=83",
+          "https://crowleyheritagecenter.com/index.php/about/history",
+          "https://catalog.archives.gov/id/84128761"
+        ],
+        "status": "Live desktop: 1348px full-width map immediately before footer; selecting 1999 timeline worked."
+      },
+      "mugEvidence": {
+        "status": "Matching vivid-only illustrative preview published; original native 300 DPI master saved. Supplier print fit and physical proof pending.",
+        "artwork": "assets/town-mugs/crowley-cup-artwork-vivid.webp",
+        "mockup": "assets/town-mugs/crowley-mug.webp",
+        "printMasterLibrary": "libfile_6df9b67f9cc88191bf3ec1f1fbc8d833",
+        "nativePixels": "1122×1402",
+        "dpi": 300
+      },
+      "partialDeployment": {
+        "status": "Initial research pass published; 8 fresh live desktop routes checked; final QA pending",
+        "commit": "ca71b461c3ade4c423ef6672a5773ffadf165ba7",
+        "newProfiles": 2,
+        "retainedProfiles": 0,
+        "events": 0,
+        "localEventsVerified": 0,
+        "browserRoutesChecked": 8,
+        "remaining": "Source checks: eight town/profile routes, one verified local museum and community center, one local café sourced from public directories (no official website or email verified, not marked confirmed or independent). Café kept out of statewide category listings pending official source. Jody’s Beauty Shop lead not published; current operation not verified. No local or regional exact future dates confirmed, official Heritage Center and CSU 4-H notices given; recurring board schedules differ, no invented dates. Twelve sourced milestones, two CC0 actual museum photos with name banners and credit. Fourteen primary research links returned 200. Vivid-only mockup and native pixel-identical 300 DPI master saved; stylized schoolhouse art is not an architectural rendering. Supplier fit, physical proof, authentic café photo permissions, mobile viewport and final QA remain pending. All six guide pages and two profiles freshly rendered at desktop 1348px with correct canonical routes, no overflow, no broken loaded images or offsite links missing new-tab target, masthead shadow and single-row navigation. Full-width article and prose 1160px, max-width none, right-floated 480px photos. Food & Drink filter returned The Coffee Shop only. Vivid-only mug loaded 1000×1250 and displayed 380×420, no classic link. Mobile/physical proof pending.",
+        "desktopPagesChecked": 8,
+        "desktopHorizontalOverflow": false
+      },
+      "researchEvidence": {
+        "date": "2026-12-29",
+        "story": "crowley-community.html",
+        "storySources": [
+          "https://crowleyheritagecenter.com/index.php/heritage-center",
+          "https://crowleyheritagecenter.com/index.php/about/history",
+          "https://www.crowleyheritagecenter.com/index.php/facilities/museum",
+          "https://www.achp.gov/preserve-america/community/crowley-county-colorado"
+        ],
+        "newProfiles": [
+          {
+            "path": "profile-crowley-heritage-center.html",
+            "officialOrTourismSource": "https://crowleyheritagecenter.com/",
+            "publicDirectorySource": null,
+            "source": "https://www.crowleyheritagecenter.com/index.php/facilities/museum",
+            "publicEmail": "heritage@crowleycounty.net",
+            "independent": false,
+            "verification": "official museum website"
+          },
+          {
+            "path": "profile-crowley-the-coffee-shop.html",
+            "officialOrTourismSource": null,
+            "publicDirectorySource": "https://joe.coffee/locations/co/crowley/the-coffee-shop-crowley-c154d4c3-91bf-4b3d-bfb6-80aa8a07a2a5/",
+            "source": "https://www.restaurantji.com/co/crowley/the-coffee-shop-/",
+            "publicEmail": null,
+            "independent": false,
+            "verification": "public directories only; owner-operated website, email, ownership and photo not verified"
+          }
+        ],
+        "eventDatesVerified": 0,
+        "localEventsVerified": 0,
+        "eventSources": [
+          "https://crowleyheritagecenter.com/",
+          "https://crowleyheritagecenter.com/index.php/heritage-center/history-purpose-2",
+          "https://extension.colostate.edu/southeast-area/offering/southeast-area-4-h/crowley-county-4-h/",
+          "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=83"
+        ],
+        "photos": {
+          "front": [
+            "crowley-school-s.jpg",
+            "Crowley County Heritage Center on Main Street, viewed from the south in 2012",
+            "Crowley County Heritage Center",
+            "Ammodramus, 2012",
+            "CC0 1.0",
+            "https://commons.wikimedia.org/wiki/File:Crowley_County_Heritage_Center_from_S_1.JPG",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ],
+          "angle": [
+            "crowley-school-se.jpg",
+            "Crowley County Heritage Center viewed from the southeast in 2012",
+            "Crowley School · 1914",
+            "Ammodramus, 2012",
+            "CC0 1.0",
+            "https://commons.wikimedia.org/wiki/File:Crowley_County_Heritage_Center_from_SE_1.JPG",
+            "https://creativecommons.org/publicdomain/zero/1.0/"
+          ]
+        }
+      }
     },
     {
       "town": "cuchara",

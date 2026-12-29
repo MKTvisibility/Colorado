@@ -1,8 +1,8 @@
 {
   "date": "2026-12-29",
   "order": "Alphabetical by town",
-  "next": "Crowley",
-  "completedResearchPasses": 87,
+  "next": "Dacono",
+  "completedResearchPasses": 88,
   "towns": [
     {
       "town": "Agate",
@@ -3341,6 +3341,41 @@
       "mug": "assets/town-mugs/crook-mug.webp",
       "artwork": "assets/town-mugs/crook-cup-artwork-vivid.webp",
       "followUp": "Source validation: 15 guide and profile routes; three independently identified local businesses, one travel stop with brand locator (ownership unverified), five community/outdoor resources, 4 public contact emails, two credited licensed town photos. All nine primary HTTPS sources reachable (museum uses regional tourism source). Two confirmed dated regional events in Sterling, clearly labeled; Crook Fair date not confirmed. Ten sourced history milestones, contradictory incorporation dates noted; state yearbook returned HTTP 503 to curl but text was available in research search. Full-width history map and vivid-only matching preview. Authentic current business photo permissions, mobile viewport, final QA and physical supplier proof still pending. All six main routes and nine profiles freshly rendered at desktop 1348px: no overflow, no broken loaded images, no offsite link missing new-tab target, masthead shadow and single-row navigation present. Community articles and prose 1160px max-width none; right-floated 480px photos. Vivid mug loaded 1000×1250, no classic link. Mobile viewport verification still pending."
+    },
+    {
+      "town": "Crowley",
+      "status": "Initial research pass published; 8 fresh live desktop routes checked",
+      "story": "crowley-community.html",
+      "storySources": [
+        "https://crowleyheritagecenter.com/index.php/heritage-center",
+        "https://crowleyheritagecenter.com/index.php/about/history",
+        "https://www.crowleyheritagecenter.com/index.php/facilities/museum",
+        "https://www.achp.gov/preserve-america/community/crowley-county-colorado"
+      ],
+      "historySources": [
+        "https://www.achp.gov/preserve-america/community/crowley-county-colorado",
+        "https://npgallery.nps.gov/GetAsset/3f268c3b-7162-43c4-8ea3-febc13ce11de#page=7",
+        "https://crowleyheritagecenter.com/index.php/heritage-center",
+        "https://sah-archipedia.org/buildings/CO-01-CW02",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=83",
+        "https://crowleyheritagecenter.com/index.php/about/history",
+        "https://catalog.archives.gov/id/84128761"
+      ],
+      "newProfiles": [
+        "profile-crowley-heritage-center.html",
+        "profile-crowley-the-coffee-shop.html"
+      ],
+      "eventDatesVerified": 0,
+      "localEventsVerified": 0,
+      "eventSources": [
+        "https://crowleyheritagecenter.com/",
+        "https://crowleyheritagecenter.com/index.php/heritage-center/history-purpose-2",
+        "https://extension.colostate.edu/southeast-area/offering/southeast-area-4-h/crowley-county-4-h/",
+        "https://www.cml.org/docs/default-source/municipal-directory/2026-municipal-directory.pdf#page=83"
+      ],
+      "mug": "assets/town-mugs/crowley-mug.webp",
+      "artwork": "assets/town-mugs/crowley-cup-artwork-vivid.webp",
+      "followUp": "Source checks: eight town/profile routes, one verified local museum and community center, one local café sourced from public directories (no official website or email verified, not marked confirmed or independent). Café kept out of statewide category listings pending official source. Jody’s Beauty Shop lead not published; current operation not verified. No local or regional exact future dates confirmed, official Heritage Center and CSU 4-H notices given; recurring board schedules differ, no invented dates. Twelve sourced milestones, two CC0 actual museum photos with name banners and credit. Fourteen primary research links returned 200. Vivid-only mockup and native pixel-identical 300 DPI master saved; stylized schoolhouse art is not an architectural rendering. Supplier fit, physical proof, authentic café photo permissions, mobile viewport and final QA remain pending. All six guide pages and two profiles freshly rendered at desktop 1348px with correct canonical routes, no overflow, no broken loaded images or offsite links missing new-tab target, masthead shadow and single-row navigation. Full-width article and prose 1160px, max-width none, right-floated 480px photos. Food & Drink filter returned The Coffee Shop only. Vivid-only mug loaded 1000×1250 and displayed 380×420, no classic link. Mobile/physical proof pending."
     },
     {
       "town": "Cuchara",
