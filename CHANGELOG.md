@@ -396,3 +396,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Memories Old Time Portraits video plays once; the clear address frame remains displayed in the existing video frame after playback, with a replay button.
 
 - 2026-12-29 — Removed mobile expanded-player buttons and overlays for Skunk Draggin’ and Memories Old Time Portraits; enabled inline YouTube playback and preserved the existing Memories end card.
+
+- 2026-12-29 — Enabled muted inline autoplay for Skunk Draggin’ without changing its custom header.
