@@ -393,3 +393,6 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 - 2026-12-29 — Skunk Draggin’ YouTube player uses autoplay=1, mute=1, playsinline=1 and autoplay permission; source verified, live browser playback remains pending. Memories unchanged.
 
 - 2026-12-29 — Compact standard profile flow and scoped prose cleanup implemented. JavaScript syntax checked; individual profile image editorial review and live desktop/mobile QA remain outstanding. Preserve custom and upgraded profiles.
+
+## 2026-12-29 — Profile content preservation
+- Updated the statewide search entry for Biscuit Mike’s to match its expanded canonical Loving Longmont profile and current public contact details. Added a content-preservation instruction for future profile edits. JSON parsed successfully; live search deployment still to be checked.
