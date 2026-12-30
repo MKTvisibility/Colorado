@@ -2,13 +2,13 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3620,
+  "scanned": 3621,
   "status_counts": {
     "verified-static": 3428,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
-    "approved-custom-masthead": 4,
+    "approved-custom-masthead": 5,
     "excluded-partner-microsite": 11,
     "approved-home-reference": 1
   },
@@ -28,7 +28,7 @@
     "professional": 17,
     "wellness": 12,
     "photography": 13,
-    "custom-video": 1,
+    "custom-video": 2,
     "general": 1,
     "authors": 2,
     "custom-book": 2,
@@ -16934,6 +16934,10 @@
     },
     "union-reservoir-nature-area.html": {
       "status": "redirect"
+    },
+    "upgrade/two-scents-worth-oils-and-incense.html": {
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "uravan-community.html": {
       "status": "verified-static",
