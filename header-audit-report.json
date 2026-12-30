@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3626,
+  "scanned": 3628,
   "status_counts": {
-    "verified-static": 3428,
+    "verified-static": 3430,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -30,7 +30,7 @@
     "photography": 13,
     "custom-video": 7,
     "general": 1,
-    "authors": 2,
+    "authors": 4,
     "custom-book": 2,
     "custom-concert": 1
   },
@@ -14104,6 +14104,11 @@
       "theme": "outdoors",
       "classification": "profile-name"
     },
+    "profile-greeley-marina-c-miller.html": {
+      "status": "verified-static",
+      "theme": "authors",
+      "classification": "explicit-profile-tag"
+    },
     "profile-harmels-on-the-taylor.html": {
       "status": "verified-static",
       "theme": "outdoors",
@@ -14160,6 +14165,11 @@
       "status": "verified-static",
       "theme": "arts",
       "classification": "profile-name"
+    },
+    "profile-johnstown-karin-rathert.html": {
+      "status": "verified-static",
+      "theme": "authors",
+      "classification": "explicit-profile-tag"
     },
     "profile-keenesburg-cantwell-farms.html": {
       "status": "verified-static",
