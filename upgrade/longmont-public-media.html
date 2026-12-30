@@ -289,9 +289,9 @@ main[data-ll-profile] :is(p,small,.story,.credit,.photo-credit,.image-credit,.so
 .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:65px;height:45px;background:#e62117;border-radius:12px;box-shadow:0 3px 20px #0008;display:grid;place-items:center;color:white;font-size:0;line-height:1}.play::after{content:'';width:0;height:0;border-top:9px solid transparent;border-bottom:9px solid transparent;border-left:15px solid white;margin-left:3px}
 #main.profile{max-width:1260px;width:calc(100% - 80px);margin:0 auto;padding:42px 0 48px;color:#203c46}
 #main.profile .crumb{font-size:14px;color:#277785;text-decoration:none;display:inline-block;margin:0 0 18px}
-#main.profile h1{font:700 clamp(34px,4vw,50px)/1.12 Georgia,serif;letter-spacing:-.02em;margin:6px 0 18px;color:#19424b;padding:0 0 14px;border-bottom:3px solid #3399aa}
-#main.profile h2{font:700 clamp(25px,2.5vw,33px)/1.2 Georgia,serif;color:#19424b;margin:0 0 18px;padding:0 0 12px;border-bottom:3px solid #3399aa}
-#main.profile .ey{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#368792;font-weight:700}#main.profile h2::after,#main.profile h1::after{content:none!important;display:none!important}#main.profile .ey::before{display:none!important;content:none!important}
+#main.profile h1{font:700 clamp(34px,4vw,50px)/1.12 Georgia,serif;letter-spacing:-.02em;margin:6px 0 18px;color:#19424b;padding:0 0 6px;border-bottom:1px solid #e1eaeb}
+#main.profile h2{font:700 clamp(25px,2.5vw,33px)/1.2 Georgia,serif;color:#19424b;margin:0 0 18px;padding:0 0 6px;border-bottom:1px solid #e1eaeb}
+#main.profile .ey{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#368792;font-weight:700}#main.profile :is(h1,h2)::after{content:"";display:block;width:min(100%,4.15em,13rem);aspect-ratio:240/19;margin:.14em 0 .32em;background:url("/section-sweep.svg") center / contain no-repeat;pointer-events:none}#main.profile .ey::before{display:none!important;content:none!important}
 #main.profile .lede{font:400 20px/1.65 Georgia,serif;max-width:none;margin:18px 0 30px}
 #main.profile .about{margin:0 0 34px}#main.profile .about p{max-width:none;margin:0 0 12px;font-size:17px}
 #main.profile .feature-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:16px 0 36px}
