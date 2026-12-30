@@ -4,11 +4,11 @@
   "site": "colorado",
   "scanned": 3626,
   "status_counts": {
-    "verified-static": 3428,
+    "verified-static": 3427,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
-    "approved-custom-masthead": 10,
+    "approved-custom-masthead": 11,
     "excluded-partner-microsite": 11,
     "approved-home-reference": 1
   },
@@ -25,10 +25,10 @@
     "outdoors": 237,
     "shopping": 112,
     "auto": 10,
-    "professional": 17,
+    "professional": 16,
     "wellness": 12,
     "photography": 13,
-    "custom-video": 7,
+    "custom-video": 8,
     "general": 1,
     "authors": 2,
     "custom-book": 2,
@@ -16928,9 +16928,8 @@
       "classification": "town-home"
     },
     "two-scents-worth-oils-and-incense.html": {
-      "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-category-or-general"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "union-reservoir-nature-area.html": {
       "status": "redirect"
