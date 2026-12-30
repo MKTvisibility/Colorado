@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "order": "Alphabetical by town",
-  "next": "Elizabeth",
-  "completedResearchPasses": 113,
+  "next": "Empire",
+  "completedResearchPasses": 114,
   "towns": [
     {
       "town": "Agate",
@@ -4435,7 +4435,55 @@
       ],
       "artworkStatus": "Existing print master recorded in checklist; publication pending",
       "followUp": "Existing checklist identifies an original mug print master in Library and a generated matching preview; neither published asset was located at the standard paths. Keep existing request-only placeholder until exact art and preview can be retrieved; separate artwork task lookup unavailable. No duplicate artwork generated. Licensed Commons photo identified but thumbnail retrieval failed; original labeled editorial SVG used instead. Business imagery, mobile/desktop and map rendering, supplier print fit pending. Four listings: two local businesses, a public park and stewardship nonprofit. Other candidates held pending email/duplicate verification. Auditor write tool unavailable."
+    },
+    {
+      "town": "Elizabeth",
+      "date": "2026-12-30",
+      "status": "Initial content research pass committed to main; deployment and visual QA pending",
+      "story": "elizabeth-community.html#main-street-story",
+      "storySources": [
+        "https://www.historicelizabethco.org/",
+        "https://www.townofelizabeth.org/cd/page/historic-advisory-board",
+        "https://www.townofelizabeth.org/cd/page/historic-preservation-records"
+      ],
+      "historySources": [
+        "https://www.historicelizabethco.org/",
+        "https://www.townofelizabeth.org/cd/page/historic-advisory-board",
+        "https://www.townofelizabeth.org/cd/page/historic-preservation-records",
+        "https://www.elizabethpr.com/casey-jones-park"
+      ],
+      "newProfiles": [
+        "profile-elizabeth-antelope-alpacas.html",
+        "profile-elizabeth-ross-family-farmstead.html",
+        "profile-elizabeth-abounding-grace-farms.html",
+        "profile-elizabeth-small-town-mini-donuts.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 3,
+      "localEventsVerified": 3,
+      "eventSources": [
+        "https://www.elizabethmainstreet.org/events/",
+        "https://www.elizabethstampede.com/"
+      ],
+      "eventDates": [
+        [
+          "2027-01-13",
+          "Elizabeth WIC Clinic"
+        ],
+        [
+          "2027-02-10",
+          "Elizabeth WIC Clinic"
+        ],
+        [
+          "2027-06-03–2027-06-06",
+          "Elizabeth Stampede"
+        ]
+      ],
+      "mug": "elizabeth-cup.webp",
+      "artworkStatus": "Existing product preview and shop link retained; print master and product availability not verified",
+      "storyImage": "assets/town-content/elizabeth-main-street-story.svg",
+      "followUp": "Direct live website and Commons image retrieval failed; original labeled SVG illustrations used instead of unverified image delivery. Colorado directory, supplemental network index and Loving Longmont source sitemap checked for duplicates; direct live Longmont directory unavailable. Business photo/logo permissions and mobile/desktop/map visual testing pending. Existing Elizabeth mug image and shop link preserved; availability and print fit not verified. Other candidates held where direct official site or public business email could not be confirmed. Ground Control write capability unavailable; no review records changed."
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

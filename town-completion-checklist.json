@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "reference": {
     "homepage": "aguilar.html",
     "design": "https://lovinglongmont.com/"
@@ -13443,7 +13443,33 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": {
+        "date": "2026-12-30",
+        "status": "Initial content pass committed; live deployment pending",
+        "newProfiles": [
+          "profile-elizabeth-antelope-alpacas.html",
+          "profile-elizabeth-ross-family-farmstead.html",
+          "profile-elizabeth-abounding-grace-farms.html",
+          "profile-elizabeth-small-town-mini-donuts.html"
+        ],
+        "events": [
+          [
+            "2027-01-13",
+            "Elizabeth WIC Clinic"
+          ],
+          [
+            "2027-02-10",
+            "Elizabeth WIC Clinic"
+          ],
+          [
+            "2027-06-03–2027-06-06",
+            "Elizabeth Stampede"
+          ]
+        ],
+        "story": "elizabeth-community.html#main-street-story",
+        "remaining": "Direct live website and Commons image retrieval failed; original labeled SVG illustrations used instead of unverified image delivery. Colorado directory, supplemental network index and Loving Longmont source sitemap checked for duplicates; direct live Longmont directory unavailable. Business photo/logo permissions and mobile/desktop/map visual testing pending. Existing Elizabeth mug image and shop link preserved; availability and print fit not verified. Other candidates held where direct official site or public business email could not be confirmed. Ground Control write capability unavailable; no review records changed."
+      }
     },
     {
       "town": "empire",
