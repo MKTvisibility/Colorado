@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3632,
+  "scanned": 3633,
   "status_counts": {
-    "verified-static": 3434,
+    "verified-static": 3435,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -19,7 +19,7 @@
     "history": 502,
     "pets": 2,
     "education": 10,
-    "arts": 233,
+    "arts": 234,
     "trades": 19,
     "food": 190,
     "outdoors": 237,
@@ -16988,6 +16988,11 @@
     "upgrade/two-scents-worth-renaissance-market.html": {
       "status": "approved-custom-masthead",
       "theme": "custom-video"
+    },
+    "upgrade/wild-spark-studio.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
     },
     "uravan-community.html": {
       "status": "verified-static",
