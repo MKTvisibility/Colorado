@@ -413,3 +413,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-30 — Profile research batch 2
 - Expanded 15 profiles identified in the AI research queue with official founder histories, products/services, local history, and visitor facts. Updated directory.json for statewide search. Added a verified CC BY 4.0 photograph of Alma Town Hall with author and license attribution (remote Wikimedia thumbnail; local downloads unavailable). Pending verified deployment; remaining media gaps require authorized assets. Existing owner content, links, confirmation and opening-hours policy preserved.
+
+
+## 2026-12-30 — Profile content consistency
+- Reconciled network search metadata with current public Longmont profile facts and categories.
