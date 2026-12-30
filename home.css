@@ -267,3 +267,27 @@ main.co.profile > :is(.related,.related-businesses,.related-listings,.more-busin
 main.co.profile > section:has(> h2 + .cards) {
   margin-top:clamp(72px,7vw,104px);
 }
+
+/* Compact shared desktop navigation — retain full-size mobile touch targets. */
+@media(min-width:1181px){
+  header.lln-header .lln-main,
+  header.lln-header[data-community-town] .lln-main{
+    align-items:center;min-height:40px;
+  }
+  header.lln-header .lln-main>a,
+  header.lln-header .lln-main>details>summary,
+  header.lln-header[data-community-town] .lln-main>a,
+  header.lln-header[data-community-town] .lln-main>details>summary{
+    font-size:13px!important;line-height:18px!important;
+    padding-block:11px!important;
+    padding-inline:clamp(10px,1.08vw,17px)!important;
+  }
+  header.lln-header .lln-main>a.lln-business-nav-link,
+  header.lln-header[data-community-town] .lln-main>a.lln-business-nav-link,
+  header.lln-header .lln-main>a.mkt-link{
+    font-size:13px!important;line-height:18px!important;
+    padding:7px 11px!important;margin:4px 5px!important;
+    min-height:0!important;border-radius:5px;
+  }
+  header.lln-header .lln-main>details>summary:after{margin-left:6px}
+}
