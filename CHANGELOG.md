@@ -400,3 +400,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Enabled muted inline autoplay for Skunk Draggin’ without changing its custom header.
 
 - 2026-12-29 — Updated the shared standard profile flow to use the space beneath introductions for the initial story, and added a scoped cleanup for redundant prose breaks, empty paragraphs, labelled hours and broken image figures. Preserved existing custom media profiles.
+
+## 2026-12-29 — Profile content preservation
+- Updated the statewide search entry for Biscuit Mike’s to match its expanded canonical Loving Longmont profile and current public contact details. Added a content-preservation instruction for future profile edits. JSON parsed successfully; live search deployment still to be checked.
