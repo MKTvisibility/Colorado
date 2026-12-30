@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3628,
+  "scanned": 3632,
   "status_counts": {
-    "verified-static": 3430,
+    "verified-static": 3434,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -13,15 +13,15 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 115,
+    "farm": 116,
     "community": 1182,
     "events": 775,
-    "history": 501,
+    "history": 502,
     "pets": 2,
     "education": 10,
-    "arts": 232,
+    "arts": 233,
     "trades": 19,
-    "food": 189,
+    "food": 190,
     "outdoors": 237,
     "shopping": 112,
     "auto": 10,
@@ -13995,6 +13995,26 @@
     },
     "profile-elitch-gardens-theme-water-park.html": {
       "status": "redirect"
+    },
+    "profile-elizabeth-abounding-grace-farms.html": {
+      "status": "verified-static",
+      "theme": "farm",
+      "classification": "profile-name"
+    },
+    "profile-elizabeth-antelope-alpacas.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "profile-name"
+    },
+    "profile-elizabeth-ross-family-farmstead.html": {
+      "status": "verified-static",
+      "theme": "history",
+      "classification": "profile-name"
+    },
+    "profile-elizabeth-small-town-mini-donuts.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "explicit-profile-tag"
     },
     "profile-estes-park-aerial-tram.html": {
       "status": "redirect"
