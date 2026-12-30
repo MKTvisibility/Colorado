@@ -2,13 +2,13 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3621,
+  "scanned": 3625,
   "status_counts": {
     "verified-static": 3428,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
-    "approved-custom-masthead": 5,
+    "approved-custom-masthead": 9,
     "excluded-partner-microsite": 11,
     "approved-home-reference": 1
   },
@@ -28,7 +28,7 @@
     "professional": 17,
     "wellness": 12,
     "photography": 13,
-    "custom-video": 2,
+    "custom-video": 6,
     "general": 1,
     "authors": 2,
     "custom-book": 2,
@@ -16935,7 +16935,23 @@
     "union-reservoir-nature-area.html": {
       "status": "redirect"
     },
+    "upgrade/two-scents-worth-aromatic-bartenders.html": {
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
+    },
+    "upgrade/two-scents-worth-celestial-alchemy.html": {
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
+    },
+    "upgrade/two-scents-worth-moonlit-garden.html": {
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
+    },
     "upgrade/two-scents-worth-oils-and-incense.html": {
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
+    },
+    "upgrade/two-scents-worth-renaissance-market.html": {
       "status": "approved-custom-masthead",
       "theme": "custom-video"
     },
