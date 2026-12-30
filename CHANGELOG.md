@@ -398,3 +398,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-29 — Removed mobile expanded-player buttons and overlays for Skunk Draggin’ and Memories Old Time Portraits; enabled inline YouTube playback and preserved the existing Memories end card.
 
 - 2026-12-29 — Enabled muted inline autoplay for Skunk Draggin’ without changing its custom header.
+
+- 2026-12-29 — Updated the shared standard profile flow to use the space beneath introductions for the initial story, and added a scoped cleanup for redundant prose breaks, empty paragraphs, labelled hours and broken image figures. Preserved existing custom media profiles.

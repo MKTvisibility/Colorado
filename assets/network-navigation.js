@@ -122,6 +122,34 @@
       const railLogo=left.querySelector('[data-profile-rail-logo]');
       if(railLogo){railLogo.classList.add('network-profile-rail-logo');right.prepend(railLogo);}
     }
+    // Keep the first prose section immediately beneath the introduction, beside the rail.
+    // Later sections, full-width media and galleries keep their original position.
+    if(main.hasAttribute('data-ll-profile')||main.matches('.wrap.profile')){
+      const container=main.querySelector('.network-profile-v2');
+      const first=container&&Array.from(container.children).find(el=>el.classList.contains('network-profile-full-story'))||
+        Array.from(main.children).find(el=>el.classList.contains('network-profile-full-story'));
+      if(first&&first.firstElementChild?.matches('h2,h3')){
+        const elements=Array.from(first.children);
+        let count=1, paragraphs=0;
+        while(count<elements.length){
+          const el=elements[count];
+          if(!el.matches('p,small,ul,ol,blockquote,.credit,.image-credit,.community-sweep')||el.querySelector('img,video,iframe,form'))break;
+          if(el.matches('p,ul,ol,blockquote')&&++paragraphs>2)break;
+          count++;
+        }
+        if(count>1){
+          let section=first;
+          if(count<elements.length){
+            section=first.cloneNode(false);
+            if(first.id){section.id=first.id;first.removeAttribute('id');}
+            elements.slice(0,count).forEach(el=>section.append(el));
+          }
+          section.classList.remove('network-profile-full-story');
+          section.classList.add('network-profile-story-lead');
+          left.append(section);
+        }
+      }
+    }
     main.dataset.profileLayout='5280';
     const style=document.createElement('style');style.id='network-profile-layout-5280';
     style.textContent=`

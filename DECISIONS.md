@@ -94,3 +94,6 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 - Skunk Draggin’ and Memories Old Time Portraits: play inside their existing custom header on desktop and mobile. Do not add the expanded-player overlay or a separate larger-video button; retain Memories’ end card and Replay behavior.
 
 - Skunk Draggin’ starts automatically, muted, with inline playback; keep the existing loop and allow viewers to unmute using the player.
+
+## 2026-12-29 — Compact business-profile flow
+- Standard profiles: place the first descriptive story section immediately after the introduction, using the available left-hand space beside the right photo/contact rail. Later story sections, gallery-wide captions and media span the full content width. Eliminate empty paragraphs, unnecessary hard line breaks in ordinary prose and blank media placeholders; preserve meaningful address lines, accessibility, owner-approved images and custom/upgraded video or book designs. Do not publish opening hours.

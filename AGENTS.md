@@ -30,3 +30,5 @@ For all website pages and templates in this repository:
 - Before adding a business, check its official About page, contact/store pages and current announcements for closure, relocation or changes to service availability. A working website alone does not establish that a business is open. Verify the public email and current local operations; skip uncertain listings and avoid duplicates.
 
 - Verify the official website opens securely via HTTPS and is functional before adding a listing. Do not classify bot blocks or isolated timeout errors as a permanent outage; confirm website configuration errors or closure before removal.
+
+- Standard profiles: place the first descriptive story section immediately after the introduction, using the available left-hand space beside the right photo/contact rail. Later story sections, gallery-wide captions and media span the full content width. Eliminate empty paragraphs, unnecessary hard line breaks in ordinary prose and blank media placeholders; preserve meaningful address lines, accessibility, owner-approved images and custom/upgraded video or book designs. Do not publish opening hours.

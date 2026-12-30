@@ -391,3 +391,5 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 - 2026-12-29 — Skunk Draggin’ (`profile-skunk-draggin.html`) and Memories (`estes-park/memories-old-time-portraits.html`) use their original inline players without the mobile modal. Source verified; live phone playback and deployment verification remain pending. Other custom video profiles unchanged.
 
 - 2026-12-29 — Skunk Draggin’ YouTube player uses autoplay=1, mute=1, playsinline=1 and autoplay permission; source verified, live browser playback remains pending. Memories unchanged.
+
+- 2026-12-29 — Compact standard profile flow and scoped prose cleanup implemented. JavaScript syntax checked; individual profile image editorial review and live desktop/mobile QA remain outstanding. Preserve custom and upgraded profiles.
