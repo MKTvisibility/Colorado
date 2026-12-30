@@ -2,13 +2,13 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3625,
+  "scanned": 3626,
   "status_counts": {
     "verified-static": 3428,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
-    "approved-custom-masthead": 9,
+    "approved-custom-masthead": 10,
     "excluded-partner-microsite": 11,
     "approved-home-reference": 1
   },
@@ -28,7 +28,7 @@
     "professional": 17,
     "wellness": 12,
     "photography": 13,
-    "custom-video": 6,
+    "custom-video": 7,
     "general": 1,
     "authors": 2,
     "custom-book": 2,
@@ -16940,6 +16940,10 @@
       "theme": "custom-video"
     },
     "upgrade/two-scents-worth-celestial-alchemy.html": {
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
+    },
+    "upgrade/two-scents-worth-incense-bartenders.html": {
       "status": "approved-custom-masthead",
       "theme": "custom-video"
     },
