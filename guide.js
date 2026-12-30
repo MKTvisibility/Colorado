@@ -33,26 +33,59 @@ if(filter){
 }
 const field=document.getElementById('query')
 if(!field)return
-field.value=new URLSearchParams(location.search).get('q')||''
 const results=document.getElementById('matches'),status=document.getElementById('status')
-status.textContent='Loading guides…'
-fetch('directory.json?v=20261226-longmont-direct').then(r=>r.json()).then(data=>{
-const render=()=>{
- const q=norm(field.value),words=q.split(/\s+/)
- results.replaceChildren()
- if(!q){status.textContent='Try a search such as “Estes Park” or “pottery”.';return}
- const browse=new URLSearchParams(location.search).has('browse')&&field.value===new URLSearchParams(location.search).get('q')
- const match=x=>{const hay=norm(x.slice(1).join(' '));return browse?(x[2]==='Businesses and attractions'&&words.some(w=>hay.includes(w==='shopping'?'shop':w))):words.every(w=>hay.includes(w))}
- const score=x=>norm(x[1]).startsWith(q)?0:norm(x[1]).includes(q)?1:2
- const found=data.filter(match).sort((a,b)=>score(a)-score(b)||a[1].localeCompare(b[1]))
- status.textContent=found.length?found.length+' result'+(found.length===1?'':'s'):'No matches. Try fewer words.'
- for(const [url,title,group] of found){
- const a=document.createElement('a'),b=document.createElement('small')
- const community=url.startsWith('https://lovinglongmont.com/')?'Loving Longmont':url.startsWith('https://lovingcolorado.org/estes-park/')?'Loving Estes Park':url.startsWith('https://lovingcolorado.org/denver/')?'Loving Denver':'';a.href=url;if(new URL(url,location.href).origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}a.textContent=title;if(Object.hasOwn(badges,title))a.insertAdjacentHTML("afterbegin",badges[title]);b.textContent=group+(community?' · '+community:'');a.append(b);results.append(a)
- }
-}
- field.addEventListener('input',render);render()
-}).catch(()=>{status.innerHTML='Search is unavailable. <a href="site-map.html">Browse the site map</a>.'})
+const params=new URLSearchParams(location.search)
+field.value=params.get('q')||''
+status.textContent='Loading the network-wide search…'
+const get=(path,type='json')=>fetch(path,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(path);return r[type]()})
+const canon=(value)=>{try{const u=new URL(value,'https://lovingcolorado.org/');u.hash='';u.search='';if(u.pathname.endsWith('/index.html'))u.pathname=u.pathname.slice(0,-10);return u.protocol==='https:'?u.href:null}catch{return null}}
+const safe=u=>u&&!/\/(?:archive|archives|draft|drafts|preview|previews|upgrade|upgrades|upgrade-previews|private|admin|downloads)\//i.test(u)&&!/(?:\/search|\/thank-you|\/form-confirmation|\/analytics-preferences|\/404)\.html$/i.test(u)
+const siteFor=u=>u.startsWith('https://lovingcolorado.org/denver/')?'Loving Denver':u.startsWith('https://lovingcolorado.org/estes-park/')?'Loving Estes Park':'Loving Colorado'
+const clean=s=>String(s||'').replace(/\s+/g,' ').trim()
+const normalized=s=>clean(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+const guess=u=>decodeURIComponent(new URL(u).pathname.split('/').filter(Boolean).pop()||'Loving Colorado').replace(/\.html$/,'').replace(/^profile-/,'').replace(/-/g,' ').replace(/\b\w/g,c=>c.toUpperCase())
+Promise.allSettled([get('/assets/network-search-index.json'),get('/directory.json'),get('/sitemap.xml','text')]).then(([extra,dir,map])=>{
+  const index=new Map()
+  const sitemap=new Set(map.status==='fulfilled'?[...new DOMParser().parseFromString(map.value,'text/xml').querySelectorAll('loc')].map(el=>canon(el.textContent)).filter(safe):[])
+  const add=(r)=>{if(safe(r.url)&&r.title)index.set(r.url,r)}
+  if(extra.status==='fulfilled')for(const [url,title,description,site,group,keywords] of extra.value){
+    const key=canon(url);add({url:key,title,description,site,group,keywords})
+  }
+  if(dir.status==='fulfilled')for(const [url,title,group,description] of dir.value){
+    const key=canon(url);if(!safe(key)||(!sitemap.has(key)&&!index.has(key)))continue
+    const existing=index.get(key)
+    if(existing){existing.group=existing.group||group;existing.keywords=[existing.keywords,description].filter(Boolean).join(' ');continue}
+    const desc=clean(description)
+    add({url:key,title,site:siteFor(key),group,description:desc.length>270?desc.slice(0,267)+'…':desc,keywords:desc})
+  }
+  for(const url of sitemap)if(!index.has(url)&&url!=='https://lovingcolorado.org/longmont.html')add({url,title:guess(url),site:siteFor(url),description:'',group:'Public page',keywords:''})
+  const partial=extra.status!=='fulfilled'||dir.status!=='fulfilled'||map.status!=='fulfilled'
+  const data=[...index.values()].map(row=>({...row,t:normalized(row.title),hay:normalized([row.title,row.description,row.site,row.group,row.keywords].join(' '))}))
+  function render(){
+    const q=normalized(field.value),words=q.split(/\s+/).filter(Boolean)
+    results.replaceChildren()
+    if(!q){status.textContent='Search by business name, town, product, topic or activity.';return}
+    const browse=params.has('browse')&&field.value===params.get('q')
+    const found=data.filter(r=>browse?r.group==='Businesses and attractions'&&words.some(w=>r.hay.includes(w==='shopping'?'shop':w)):words.every(w=>r.hay.includes(w)))
+    const rank=r=>r.t===q?0:r.t.startsWith(q)?1:r.t.includes(q)?2:words.every(w=>r.t.includes(w))?3:4
+    found.sort((a,b)=>rank(a)-rank(b)||a.title.localeCompare(b.title)||a.site.localeCompare(b.site))
+    status.textContent=(found.length?found.length+' result'+(found.length===1?'':'s'):'No matches. Try fewer words.')+(partial?' Some index sources could not load; results may be incomplete.':'')
+    const fragment=document.createDocumentFragment()
+    for(const row of found){
+      const a=document.createElement('a'),site=document.createElement('small')
+      a.href=row.url
+      if(new URL(row.url).origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}
+      a.textContent=row.title
+      if(Object.hasOwn(badges,row.title))a.insertAdjacentHTML('afterbegin',badges[row.title])
+      site.textContent=[row.site,row.group].filter(Boolean).join(' · ')
+      a.append(site)
+      if(row.description){const summary=document.createElement('small');summary.textContent=row.description;a.append(summary)}
+      fragment.append(a)
+    }
+    results.append(fragment)
+  }
+  field.addEventListener('input',render);render()
+}).catch(()=>{status.textContent='Search is temporarily unavailable. Please try again or browse the site map.'})
 })()
 
 /* History guides: full-bleed town map directly before the footer; no paid API. */
