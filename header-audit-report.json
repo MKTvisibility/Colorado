@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3620,
+  "scanned": 3621,
   "status_counts": {
-    "verified-static": 3428,
+    "verified-static": 3429,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -14,7 +14,7 @@
   },
   "themes": {
     "farm": 115,
-    "community": 1182,
+    "community": 1183,
     "events": 775,
     "history": 501,
     "pets": 2,
@@ -16934,6 +16934,11 @@
     },
     "union-reservoir-nature-area.html": {
       "status": "redirect"
+    },
+    "upgrade/longmont-public-media.html": {
+      "status": "verified-static",
+      "theme": "community",
+      "classification": "profile-name"
     },
     "uravan-community.html": {
       "status": "verified-static",
