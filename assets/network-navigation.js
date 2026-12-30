@@ -269,6 +269,27 @@
         document.head.append(brandStyle);
       }
     }
+    // Repeat the approved wordmark in the Creative Partners footer.
+    const footerPartner=document.querySelector('.ll-bottom .co-partners a[href="https://mktvisibility.com/"],.ll-bottom .co-partners a[href="https://mktvisibility.com"],.ll-bottom .partners.partners-text a[href="https://mktvisibility.com/"],.ll-bottom .partners.partners-text a[href="https://mktvisibility.com"]');
+    if(footerPartner){
+      footerPartner.classList.add('mkt-footer-brand');
+      const mark=document.createElement('strong');mark.className='mkt-footer-wordmark';mark.append(document.createTextNode('MKT '));
+      const visibility=document.createElement('span');visibility.className='mkt-footer-visibility';visibility.textContent='VISIBILITY';mark.append(visibility);
+      const tagline=document.createElement('span');tagline.className='mkt-footer-tagline';tagline.textContent='We Keep Your Business Visible.';
+      footerPartner.replaceChildren(mark,tagline);
+      footerPartner.href='https://mktvisibility.com/';footerPartner.target='_blank';footerPartner.rel='noopener noreferrer';
+      if(!document.getElementById('mkt-footer-wordmark-style')){
+        const style=document.createElement('style');style.id='mkt-footer-wordmark-style';
+        style.textContent=`
+          .ll-bottom .co-partners a.mkt-footer-brand,.ll-bottom .partners.partners-text a.mkt-footer-brand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}
+          .ll-bottom a.mkt-footer-brand .mkt-footer-wordmark{display:block;color:#fff;font:800 clamp(13px,1.3vw,19px)/1.1 Arial,Helvetica,sans-serif;letter-spacing:-.025em;white-space:nowrap}
+          .ll-bottom a.mkt-footer-brand .mkt-footer-visibility{display:inline;color:#7ec34b;font:inherit;letter-spacing:inherit}
+          .ll-bottom a.mkt-footer-brand .mkt-footer-tagline{display:block;color:#fff;font:400 12px/1.25 Arial,Helvetica,sans-serif;white-space:normal}
+          @media(max-width:550px){.ll-bottom a.mkt-footer-brand .mkt-footer-wordmark{font-size:13px}.ll-bottom a.mkt-footer-brand .mkt-footer-tagline{font-size:11px}}
+        `;
+        document.head.append(style);
+      }
+    }
     // Upgrade older pre-rendered statewide links without altering intentional portfolio links.
     bar.querySelectorAll('a[href]').forEach(a => {
       const label=a.textContent.trim();
