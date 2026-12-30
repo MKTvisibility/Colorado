@@ -417,3 +417,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-30 — Profile content consistency
 - Reconciled network search metadata with current public Longmont profile facts and categories.
+
+
+## 2026-12-30 — Author profile and image updates
+- Added two author profiles, town directory entries and statewide search/sitemap records. Restored the original Sunflower Farm spotlight image.

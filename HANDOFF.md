@@ -410,3 +410,7 @@ Added `profile-louisville-precision-plumbing.html`, two official-site images und
 
 ## 2026-12-30 — Profile content consistency
 Reconciled network search metadata with current public Longmont profile facts and categories. Source checks passed; deployment and remaining image checks pending.
+
+
+## 2026-12-30 — Author profiles
+- Added two public author listings using verified author-submitted/public professional details; portraits/book covers not yet supplied. No unverified confirmation indicators. Added directory and sitemap records; live deployment checks pending.
