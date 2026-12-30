@@ -4,17 +4,17 @@
   "site": "colorado",
   "scanned": 3621,
   "status_counts": {
-    "verified-static": 3429,
+    "verified-static": 3428,
     "redirect": 105,
     "non-community-template": 2,
     "excluded-archive": 69,
-    "approved-custom-masthead": 4,
+    "approved-custom-masthead": 5,
     "excluded-partner-microsite": 11,
     "approved-home-reference": 1
   },
   "themes": {
     "farm": 115,
-    "community": 1183,
+    "community": 1182,
     "events": 775,
     "history": 501,
     "pets": 2,
@@ -28,7 +28,7 @@
     "professional": 17,
     "wellness": 12,
     "photography": 13,
-    "custom-video": 1,
+    "custom-video": 2,
     "general": 1,
     "authors": 2,
     "custom-book": 2,
@@ -16936,9 +16936,8 @@
       "status": "redirect"
     },
     "upgrade/longmont-public-media.html": {
-      "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-name"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "uravan-community.html": {
       "status": "verified-static",
