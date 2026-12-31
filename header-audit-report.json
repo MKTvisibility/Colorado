@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3634,
+  "scanned": 3637,
   "status_counts": {
-    "verified-static": 3435,
+    "verified-static": 3438,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -19,10 +19,10 @@
     "history": 502,
     "pets": 2,
     "education": 10,
-    "arts": 234,
+    "arts": 235,
     "trades": 19,
     "food": 190,
-    "outdoors": 237,
+    "outdoors": 239,
     "shopping": 112,
     "auto": 10,
     "professional": 18,
@@ -14015,6 +14015,21 @@
       "status": "verified-static",
       "theme": "food",
       "classification": "explicit-profile-tag"
+    },
+    "profile-empire-glenbrook-gallery.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-empire-jones-pass-guides.html": {
+      "status": "verified-static",
+      "theme": "outdoors",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-empire-rocky-mountain-village-camp.html": {
+      "status": "verified-static",
+      "theme": "outdoors",
+      "classification": "profile-description"
     },
     "profile-estes-park-aerial-tram.html": {
       "status": "redirect"
