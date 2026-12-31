@@ -423,3 +423,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Added two author profiles, town directory entries and statewide search/sitemap records. Restored the original Sunflower Farm spotlight image.
 
 - 2026-12-30 — Elizabeth initial town enrichment: six town guide pages, four independent business profiles, three dated local calendar entries, source-backed Main Street story, original labeled illustrations, history timeline/map, directory/search and sitemap. Existing mug and CoveScapes retained; live deployment and visual checks pending.
+
+## 2026-12-30 — CopyCo custom header
+- Replaced the split hero with the approved small-business print scene and a perspective-aligned inline promotional video. Added narrow-screen crops and retained profile content and shared navigation. Live desktop playback verified; mobile artwork crop checked, live handset playback not verified.
