@@ -509,7 +509,7 @@
     }
     let mission=footer.querySelector('.lc-footer-mission');
     if(!mission){mission=document.createElement('p');mission.className='lc-footer-mission';}
-    mission.textContent='When local businesses thrive, Colorado thrives';
+    mission.textContent='When local businesses thrive, Colorado thrives.';
     mission.style.cssText='text-align:center!important;font-family:Georgia,serif!important;font-size:clamp(19px,2.3vw,27px)!important;font-weight:700!important;line-height:1.3!important;margin:12px auto 0!important;padding:0 12px 8px!important;width:100%;box-sizing:border-box;color:inherit;';
     footer.append(mission);
   }
