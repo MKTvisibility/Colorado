@@ -423,3 +423,5 @@ Reconciled network search metadata with current public Longmont profile facts an
 - 2026-12-30 — CopyCo profile contact rail moved beside the introduction. Responsive single-column layout at 720px and below; hours removed, contact/order links retained. Source and unchanged video markup checked; live deployment/mobile visual review pending.
 
 - 2026-12-30 — CopyCo story grid now spans both columns on desktop. Narrow-screen ordering remains introduction, contact, story. Source checked; live refresh pending.
+
+- 2026-12-30 — TinkerMill profile, relevant Longmont directory entries and statewide search metadata already contain the corrected information. Updated the separate statewide Spotlight article to remove obsolete robotics, unit and phone references. Source verified; Spotlight public refresh pending.
