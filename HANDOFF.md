@@ -419,3 +419,5 @@ Reconciled network search metadata with current public Longmont profile facts an
 
 ## 2026-12-30 — CopyCo immersive scene
 - `profile-fort-collins-copyco-quality-printing.html` and `assets/businesses/copyco-launch-scene.css` updated. Public desktop rendering and actual in-monitor video playback verified. Reviewed the 390px artwork crop; live handset playback remains to be checked (browser viewport override did not apply). Existing metadata and public listing links remain unchanged.
+
+- 2026-12-30 — CopyCo profile contact rail moved beside the introduction. Responsive single-column layout at 720px and below; hours removed, contact/order links retained. Source and unchanged video markup checked; live deployment/mobile visual review pending.
