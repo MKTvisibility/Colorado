@@ -770,3 +770,21 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Link identifiable company photos to the pictured listing, never to an unrelated category. */
+(function lovingColoradoDirectoryPhotoStandard(){
+  const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const labelOf=a=>{const explicit=a.dataset.clientName||a.querySelector('.community-business-label')?.textContent;if(explicit)return explicit.replace(/^[★♥\s]+/,'').trim();const copy=a.cloneNode(true);copy.querySelectorAll('small,[aria-hidden],.community-business-summary,.fc-video-heart').forEach(el=>el.remove());return copy.textContent.replace(/^[★♥\s]+/,'').trim()};
+  function init(){
+    for(const a of document.querySelectorAll('#town-groups .ll-photo')){
+      const img=a.querySelector('img');if(!img||a.dataset.clientName)continue;
+      const group=a.closest('.pet-group');if(!group)continue;
+      const src=img.getAttribute('src')||'';if(/(?:\/assets\/dir\/|\/town-content\/)/i.test(src))continue;
+      const key=norm(src+' '+img.alt);const matches=[...group.querySelectorAll('li a[href]')].map(link=>({link,name:labelOf(link)})).filter(({name})=>{const n=norm(name);return n.length>=5&&('-'+key+'-').includes('-'+n+'-')});
+      if(matches.length!==1)continue;
+      const {link,name}=matches[0];a.href=link.href;a.removeAttribute('target');a.dataset.clientName=name;a.setAttribute('aria-label','View '+name+' profile');
+      const badge=document.createElement('span');badge.className='directory-image-label';badge.textContent=name;a.append(badge);
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
