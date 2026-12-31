@@ -103,3 +103,6 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 - After adding or updating a public page or sibling site sitemap, refresh the supplemental index using `scripts/rebuild-network-search.py` (or equivalent verified source metadata) and check the shared search. No scheduled job was added. The initial index and current Colorado directory cover 4,456 listed public pages. JavaScript syntax and a representative media query passed locally; public deployment/mobile checks pending.
 
 - 2026-12-30 — Elizabeth town pass uses existing Durango editorial layout, the existing mug/shop link, source-linked local profiles without unverified badges or opening hours, and date-expiring local events. No duplicate supplemental search entries for pages covered by directory.json.
+
+## 2026-12-30 — CopyCo inline scene
+- Preserve the custom small-business print scene and its single native inline player, with projective monitor alignment and two art-directed crops at 720px and below. Keep the same 35-second source, normal controls, no autoplay or looping, and the scoped drop shadow.
