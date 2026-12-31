@@ -426,3 +426,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-30 — CopyCo custom header
 - Replaced the split hero with the approved small-business print scene and a perspective-aligned inline promotional video. Added narrow-screen crops and retained profile content and shared navigation. Live desktop playback verified; mobile artwork crop checked, live handset playback not verified.
+
+- 2026-12-30 — Moved CopyCo contact details to the upper-right profile card; stacked it below the introduction on narrow screens, removed opening hours and retained print-order links in the story section. Custom scene and video unchanged.
