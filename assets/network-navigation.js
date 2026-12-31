@@ -788,3 +788,19 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Shared standard for new or dynamically populated local-business photo cards. */
+(function lovingColoradoLocalBusinessPhoto(){
+ function init(){
+  for(const section of document.querySelectorAll('section.te-makers')){
+   const heading=section.querySelector('h2');if(!heading||!/^Meet the (?:local businesses|makers|businesses)\b/i.test(heading.textContent.trim()))continue;
+   for(const card of section.querySelectorAll('a.te-maker[href]')){
+    const img=card.querySelector(':scope > img'),title=card.querySelector('h3');if(!img||!title)continue;
+    const url=new URL(card.href,location.href);if(!/\.html$/i.test(url.pathname)||url.hash)continue;
+    const name=title.textContent.replace(/^[★♥\s]+/,'').trim();if(!name)continue;
+    const wrap=document.createElement('span');wrap.className='te-business-photo';const picture=document.createElement('span');picture.className='te-business-picture';const badge=document.createElement('span');badge.className='directory-image-label';badge.setAttribute('aria-hidden','true');badge.textContent=name;img.before(wrap);wrap.append(picture,badge);picture.append(img);
+   }
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();

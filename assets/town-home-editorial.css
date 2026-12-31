@@ -151,7 +151,7 @@
 .te-home .te-shop>a:not(.te-shop-empty)>img{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;margin:0;border-radius:0}
 .te-home .te-shop>div{align-self:center;min-width:0}
 .te-home .te-maker-grid{grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}
-.te-home .te-maker:has(>img){background:transparent!important;border:0!important;padding:0!important;border-radius:0!important;min-height:0!important}
+.te-home .te-maker:has(img){background:transparent!important;border:0!important;padding:0!important;border-radius:0!important;min-height:0!important}
 .te-home .te-maker img{display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:1.6;object-fit:cover;object-position:center;margin:0 0 12px;border-radius:2px}
 .te-home .te-maker:not(:has(img)){background:#eef7f7!important;border:0!important;border-top:3px solid #009bb4!important;padding:14px!important;border-radius:3px!important;min-height:0!important}
 .te-home .te-maker .te-card-text-media{display:block;aspect-ratio:auto;min-height:0;padding:0;margin:0 0 8px;text-align:left;background:transparent;font:700 11px/1.4 Arial,sans-serif;color:#006975}
@@ -199,3 +199,10 @@
 .te-home :is(#town-cup,#mkt-shop,.te-shop).te-shop .te-shop-empty,.lc-town-mug .te-shop-empty{min-height:116px!important}
 }
 @media(max-width:420px){.te-home :is(#town-cup,#mkt-shop,.te-shop).te-shop .te-buttons>a,.lc-town-mug .te-buttons>a{flex:1 1 100%}}
+
+/* Identifiable local business photos: direct profile link and compact bottom-right name. */
+.te-maker .te-business-photo{position:relative;display:block;overflow:hidden;border-radius:2px;margin:0 0 12px;min-width:0;line-height:0}
+.te-maker .te-business-picture{display:block;min-width:0;line-height:0}
+.te-home .te-maker .te-business-photo img{display:block;margin:0!important;width:100%!important}
+.te-maker .te-business-photo .directory-image-label{position:absolute;right:0;bottom:0;left:auto;max-width:100%;box-sizing:border-box;padding:5px 8px;background:#111;color:white;font:700 .8rem/1.25 Arial,sans-serif;text-align:right;overflow-wrap:anywhere;border-radius:5px 0 0 0;z-index:1}
+.te-maker .te-business-photo .directory-image-label[hidden]{display:none!important}
