@@ -428,3 +428,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Replaced the split hero with the approved small-business print scene and a perspective-aligned inline promotional video. Added narrow-screen crops and retained profile content and shared navigation. Live desktop playback verified; mobile artwork crop checked, live handset playback not verified.
 
 - 2026-12-30 — Moved CopyCo contact details to the upper-right profile card; stacked it below the introduction on narrow screens, removed opening hours and retained print-order links in the story section. Custom scene and video unchanged.
+
+- 2026-12-30 — CopyCo's Print with purpose section now spans both content columns below the introduction/contact row; mobile ordering and media unchanged.
