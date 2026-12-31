@@ -432,3 +432,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-30 — CopyCo's Print with purpose section now spans both content columns below the introduction/contact row; mobile ordering and media unchanged.
 
 - 2026-12-30 — Reconciled TinkerMill Spotlight with the confirmed Longmont listing: electronics, corrected Delaware Pl address, and email-only contact. No other story content changed.
+
+- 2026-12-30 — Consolidated TinkerMill's separate Spotlight page into its canonical Loving Longmont profile. Retained legacy redirect and Spotlight card with direct external destination; removed duplicate sitemap and search records and refreshed canonical searchable topics.
