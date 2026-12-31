@@ -4,8 +4,8 @@
   "site": "colorado",
   "scanned": 3634,
   "status_counts": {
-    "verified-static": 3436,
-    "redirect": 105,
+    "verified-static": 3435,
+    "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
     "approved-custom-masthead": 10,
@@ -14,7 +14,7 @@
   },
   "themes": {
     "farm": 116,
-    "community": 1182,
+    "community": 1181,
     "events": 775,
     "history": 502,
     "pets": 2,
@@ -16352,9 +16352,7 @@
       "classification": "heading"
     },
     "spotlight-tinkermill.html": {
-      "status": "verified-static",
-      "theme": "community",
-      "classification": "description-or-general"
+      "status": "redirect"
     },
     "spotlight.html": {
       "status": "verified-static",
