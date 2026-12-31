@@ -425,3 +425,5 @@ Reconciled network search metadata with current public Longmont profile facts an
 - 2026-12-30 — CopyCo story grid now spans both columns on desktop. Narrow-screen ordering remains introduction, contact, story. Source checked; live refresh pending.
 
 - 2026-12-30 — TinkerMill profile, relevant Longmont directory entries and statewide search metadata already contain the corrected information. Updated the separate statewide Spotlight article to remove obsolete robotics, unit and phone references. Source verified; Spotlight public refresh pending.
+
+- 2026-12-30 — TinkerMill's Spotlight URL is now a noindex redirect; its story is on the Longmont profile. Direct card link, sitemap, directory and supplemental search metadata reconciled. Live refresh and mobile visual checks pending.
