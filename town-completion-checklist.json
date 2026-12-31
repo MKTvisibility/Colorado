@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "reference": {
     "homepage": "aguilar.html",
     "design": "https://lovinglongmont.com/"
@@ -13490,7 +13490,24 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": {
+        "date": "2026-12-31",
+        "status": "Source content pass; deployment pending",
+        "newProfiles": [
+          "profile-empire-glenbrook-gallery.html",
+          "profile-empire-jones-pass-guides.html",
+          "profile-empire-rocky-mountain-village-camp.html"
+        ],
+        "story": "empire-community.html#town-hall-story",
+        "events": [
+          [
+            "2026-12-20–2027-01-14",
+            "Scenic snowcat tours"
+          ]
+        ],
+        "remaining": "Live Colorado and Longmont URL retrieval failed; checked Colorado directory, supplemental search index and Loving Longmont source sitemap for duplicates. No matching mug asset found in repository or exact-title Library search results; separate artwork automation and Printify inventory not accessible, so retained the existing request-only placeholder rather than risk duplication. Business and event photo permissions, print proof, mobile/desktop and deployment checks pending. Jones Pass contact page still displays 2025–26 season; county tourism calendar lists current series through Jan 14, 2027; confirm actual availability directly. Lewis Sweet Shop excluded because official homepage lists Superior as new location. Ground Control write capability unavailable; review notes untouched."
+      }
     },
     {
       "town": "englewood",

@@ -434,3 +434,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-30 — Reconciled TinkerMill Spotlight with the confirmed Longmont listing: electronics, corrected Delaware Pl address, and email-only contact. No other story content changed.
 
 - 2026-12-30 — Consolidated TinkerMill's separate Spotlight page into its canonical Loving Longmont profile. Retained legacy redirect and Spotlight card with direct external destination; removed duplicate sitemap and search records and refreshed canonical searchable topics.
+
+- 2026-12-31 — Empire six guide pages, three profiles, original story illustration, seasonal event, statewide directory/search and sitemap updates, progress ledger. Request-only mug placeholder retained; live QA pending.

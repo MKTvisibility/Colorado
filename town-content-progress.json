@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "order": "Alphabetical by town",
-  "next": "Empire",
-  "completedResearchPasses": 114,
+  "next": "Englewood",
+  "completedResearchPasses": 115,
   "towns": [
     {
       "town": "Agate",
@@ -4483,7 +4483,44 @@
       "artworkStatus": "Existing product preview and shop link retained; print master and product availability not verified",
       "storyImage": "assets/town-content/elizabeth-main-street-story.svg",
       "followUp": "Direct live website and Commons image retrieval failed; original labeled SVG illustrations used instead of unverified image delivery. Colorado directory, supplemental network index and Loving Longmont source sitemap checked for duplicates; direct live Longmont directory unavailable. Business photo/logo permissions and mobile/desktop/map visual testing pending. Existing Elizabeth mug image and shop link preserved; availability and print fit not verified. Other candidates held where direct official site or public business email could not be confirmed. Ground Control write capability unavailable; no review records changed."
+    },
+    {
+      "town": "Empire",
+      "date": "2026-12-31",
+      "status": "Initial sourced content pass; final visual and deployment checks pending",
+      "story": "empire-community.html#town-hall-story",
+      "storySources": [
+        "https://www.historycolorado.org/taxonomy/term/707",
+        "https://townofempire.colorado.gov/",
+        "https://www.visitclearcreek.com/towns/empire-colorado"
+      ],
+      "historySources": [
+        "https://www.historycolorado.org/taxonomy/term/707",
+        "https://npgallery.nps.gov/NRHP/GetAsset/b7bfb8c2-1226-4ea0-9c6f-e5cce844a5b2"
+      ],
+      "storyImage": "assets/town-content/empire-town-hall-story.svg",
+      "newProfiles": [
+        "profile-empire-glenbrook-gallery.html",
+        "profile-empire-jones-pass-guides.html",
+        "profile-empire-rocky-mountain-village-camp.html"
+      ],
+      "retainedProfiles": [],
+      "eventDatesVerified": 1,
+      "localEventsVerified": 1,
+      "eventDates": [
+        [
+          "2026-12-20–2027-01-14",
+          "Scenic snowcat tours (ongoing seasonal series)"
+        ]
+      ],
+      "eventSources": [
+        "https://www.visitclearcreek.com/events/scenic-snow-cat-tours-at-jones-pass",
+        "https://www.visitclearcreek.com/events",
+        "https://townofempire.colorado.gov/"
+      ],
+      "artworkStatus": "Existing request-only placeholder retained; matching art unverified",
+      "followUp": "Live Colorado and Longmont URL retrieval failed; checked Colorado directory, supplemental search index and Loving Longmont source sitemap for duplicates. No matching mug asset found in repository or exact-title Library search results; separate artwork automation and Printify inventory not accessible, so retained the existing request-only placeholder rather than risk duplication. Business and event photo permissions, print proof, mobile/desktop and deployment checks pending. Jones Pass contact page still displays 2025–26 season; county tourism calendar lists current series through Jan 14, 2027; confirm actual availability directly. Lewis Sweet Shop excluded because official homepage lists Superior as new location. Ground Control write capability unavailable; review notes untouched."
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
