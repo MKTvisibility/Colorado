@@ -494,3 +494,24 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',initEditorialNavigation,{once:true});else initEditorialNavigation();
 })();
+
+/* Loving Colorado footer mission line — shared across the statewide website. */
+(function lovingColoradoFooterMission(){
+  'use strict';
+  function init(){
+    if(/\/(?:archive|archives|design-draft|backup)(?:\/|$)/i.test(location.pathname))return;
+    const footer=document.querySelector('footer.ll-bottom');
+    if(!footer)return;
+    const copyright=Array.from(footer.children).find(el=>/^(?:©|Copyright\b)/i.test(el.textContent.trim()));
+    if(copyright){
+      copyright.classList.add('lc-footer-copyright');
+      copyright.style.cssText+=';text-align:center!important;font-size:13px!important;line-height:1.5;margin:12px auto 0!important;width:100%;';
+    }
+    let mission=footer.querySelector('.lc-footer-mission');
+    if(!mission){mission=document.createElement('p');mission.className='lc-footer-mission';}
+    mission.textContent='When local businesses thrive, Colorado thrives';
+    mission.style.cssText='text-align:center!important;font-family:Georgia,serif!important;font-size:clamp(19px,2.3vw,27px)!important;font-weight:700!important;line-height:1.3!important;margin:12px auto 0!important;padding:0 12px 8px!important;width:100%;box-sizing:border-box;color:inherit;';
+    footer.append(mission);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
