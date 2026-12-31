@@ -522,7 +522,7 @@
   const url="https://loving-colorado-shop-preview.mskolyak.chatgpt.site/";
   function init(){
     if(/\/(?:archive|archives|design-draft|backup|backups|upgrade-previews|upgrade|preview|previews)(?:\/|$)/i.test(location.pathname))return;
-    const rootShop=a=>{try{const u=new URL(a.href);return /^(mkt-colorado|lovinglongmont)\.printify\.me$/i.test(u.hostname)&&u.pathname==='/'&&!u.search&&!u.hash;}catch{return false;}};
+    const rootShop=a=>{try{const u=new URL(a.href);return /^(mkt-colorado|loving-colorado|lovinglongmont)\.printify\.me$/i.test(u.hostname)&&u.pathname==='/'&&!u.search&&!u.hash;}catch{return false;}};
     const isShop=a=>a.href===url;
     const footer=document.querySelector('footer.ll-bottom,footer.footer');
     const header=document.querySelector('header.lln-header,header.ll-live-header,header');
@@ -740,7 +740,7 @@
 /* Town mug catalog — exact products verified against the Printify pop-up shop, 2026-12-30. */
 (function lovingColoradoTownMugDisplay(){
   'use strict';
-  const catalog={"estes park":"https://mkt-colorado.printify.me/product/35046431","longmont":"https://mkt-colorado.printify.me/product/35019048","breckenridge":"https://mkt-colorado.printify.me/product/34670191","morrison":"https://mkt-colorado.printify.me/product/35019450","akron":"https://mkt-colorado.printify.me/product/32740779","alamosa":"https://mkt-colorado.printify.me/product/32741537","allenspark":"https://mkt-colorado.printify.me/product/32755237","alma":"https://mkt-colorado.printify.me/product/32776309","almont":"https://mkt-colorado.printify.me/product/32783024","antonito":"https://mkt-colorado.printify.me/product/32799411","arapahoe basin":"https://mkt-colorado.printify.me/product/32806764","arvada":"https://mkt-colorado.printify.me/product/32811787","aspen":"https://mkt-colorado.printify.me/product/34600719","atwood":"https://mkt-colorado.printify.me/product/34601055","ault":"https://mkt-colorado.printify.me/product/34602568","aurora":"https://mkt-colorado.printify.me/product/34603382","avon":"https://mkt-colorado.printify.me/product/34603882","bailey":"https://mkt-colorado.printify.me/product/34605605","basalt":"https://mkt-colorado.printify.me/product/34608381","battlement mesa":"https://mkt-colorado.printify.me/product/34609030","bayfield":"https://mkt-colorado.printify.me/product/34609506","beaver creek":"https://mkt-colorado.printify.me/product/34609795","bellvue":"https://mkt-colorado.printify.me/product/34610010","bennett":"https://mkt-colorado.printify.me/product/34612141","berthoud":"https://mkt-colorado.printify.me/product/34612457","beulah":"https://mkt-colorado.printify.me/product/34612918","black hawk":"https://mkt-colorado.printify.me/product/34613520","blanca":"https://mkt-colorado.printify.me/product/34617845","bond":"https://mkt-colorado.printify.me/product/34618110","boulder":"https://mkt-colorado.printify.me/product/34620462","bow mar":"https://mkt-colorado.printify.me/product/34620776","brighton":"https://mkt-colorado.printify.me/product/34670488","castle rock":"https://mkt-colorado.printify.me/product/35018592","elizabeth":"https://mkt-colorado.printify.me/product/35018717","kiowa":"https://mkt-colorado.printify.me/product/35018970","agate":"https://mkt-colorado.printify.me/product/36162837"};
+  const catalog={"estes park":"https://loving-colorado.printify.me/product/35046431","longmont":"https://loving-colorado.printify.me/product/35019048","breckenridge":"https://loving-colorado.printify.me/product/34670191","morrison":"https://loving-colorado.printify.me/product/35019450","akron":"https://loving-colorado.printify.me/product/32740779","alamosa":"https://loving-colorado.printify.me/product/32741537","allenspark":"https://loving-colorado.printify.me/product/32755237","alma":"https://loving-colorado.printify.me/product/32776309","almont":"https://loving-colorado.printify.me/product/32783024","antonito":"https://loving-colorado.printify.me/product/32799411","arapahoe basin":"https://loving-colorado.printify.me/product/32806764","arvada":"https://loving-colorado.printify.me/product/32811787","aspen":"https://loving-colorado.printify.me/product/34600719","atwood":"https://loving-colorado.printify.me/product/34601055","ault":"https://loving-colorado.printify.me/product/34602568","aurora":"https://loving-colorado.printify.me/product/34603382","avon":"https://loving-colorado.printify.me/product/34603882","bailey":"https://loving-colorado.printify.me/product/34605605","basalt":"https://loving-colorado.printify.me/product/34608381","battlement mesa":"https://loving-colorado.printify.me/product/34609030","bayfield":"https://loving-colorado.printify.me/product/34609506","beaver creek":"https://loving-colorado.printify.me/product/34609795","bellvue":"https://loving-colorado.printify.me/product/34610010","bennett":"https://loving-colorado.printify.me/product/34612141","berthoud":"https://loving-colorado.printify.me/product/34612457","beulah":"https://loving-colorado.printify.me/product/34612918","black hawk":"https://loving-colorado.printify.me/product/34613520","blanca":"https://loving-colorado.printify.me/product/34617845","bond":"https://loving-colorado.printify.me/product/34618110","boulder":"https://loving-colorado.printify.me/product/34620462","bow mar":"https://loving-colorado.printify.me/product/34620776","brighton":"https://loving-colorado.printify.me/product/34670488","castle rock":"https://loving-colorado.printify.me/product/35018592","elizabeth":"https://loving-colorado.printify.me/product/35018717","kiowa":"https://loving-colorado.printify.me/product/35018970","agate":"https://loving-colorado.printify.me/product/36162837"};
   const storeUrl='https://loving-colorado-shop-preview.mskolyak.chatgpt.site/';
   function setLink(a,href){if(!a)return;a.href=href;a.target='_blank';a.rel='noopener noreferrer';}
   function init(){
@@ -803,4 +803,16 @@
   }
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
+
+/* Route legacy Colorado storefront URLs to the renamed, verified Printify store. */
+(function lovingColoradoStoreDomain(){
+  'use strict';
+  function fix(a){
+    if(!a||!a.matches||!a.matches('a[href]'))return;
+    try{const u=new URL(a.getAttribute('href'),location.href);if(u.hostname==='mkt-colorado.printify.me'){u.hostname='loving-colorado.printify.me';a.href=u.href;}}catch{}
+  }
+  function scan(root){if(root.nodeType===1)fix(root);if(root.querySelectorAll)root.querySelectorAll('a[href*="mkt-colorado.printify.me"]').forEach(fix);}
+  function init(){scan(document);new MutationObserver(records=>{for(const r of records){if(r.type==='attributes')fix(r.target);else for(const n of r.addedNodes)scan(n);}}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:['href']});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
