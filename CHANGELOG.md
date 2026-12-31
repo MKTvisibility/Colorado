@@ -430,3 +430,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-30 — Moved CopyCo contact details to the upper-right profile card; stacked it below the introduction on narrow screens, removed opening hours and retained print-order links in the story section. Custom scene and video unchanged.
 
 - 2026-12-30 — CopyCo's Print with purpose section now spans both content columns below the introduction/contact row; mobile ordering and media unchanged.
+
+- 2026-12-30 — Reconciled TinkerMill Spotlight with the confirmed Longmont listing: electronics, corrected Delaware Pl address, and email-only contact. No other story content changed.
