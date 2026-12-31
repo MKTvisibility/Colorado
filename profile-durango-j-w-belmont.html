@@ -154,6 +154,23 @@ body .author-page #books.book-hero>.author-story-video video{display:block;width
  #books.book-hero .author-story-video,.ms-book-hero .ms-right,.opera-showcase .opera-stage-player{position:relative}
 }
 @media(min-width:1100px){body .lc-mobile-watch,body .lc-mobile-screen-tap,body .lc-mobile-player-dialog{display:none!important}}
+</style><style id="eryndor-mobile-book-restoration">
+@media(max-width:1099px){
+ body .author-page #books.book-hero>.bio-copy{align-self:center}
+ body .author-page #books.book-hero>.bio-copy>:not(h1):not(.book-byline){display:block!important}
+ body .author-page #books.book-hero>.bio-copy>.eryndor-ornament{display:flex!important;margin:.25vw 0}
+ body .author-page #books.book-hero .eryndor-ornament span{font-size:1.5vw;line-height:1}
+ body .author-page #books.book-hero .eryndor-ornament::before,body .author-page #books.book-hero .eryndor-ornament::after{height:1px}
+ body .author-page #books.book-hero .bio-copy p:not(.book-byline){font:400 1.04vw/1.23 Georgia,serif!important;color:#2b261c;margin:.37vw 0 0!important;max-width:none}
+ body .author-page #books.book-hero .bio-copy .book-kicker{font:700 .88vw/1.2 Arial,sans-serif!important;color:#2b5b3c;letter-spacing:.035em}
+ body .author-page #books.book-hero .book-amazon{font:700 1.04vw/1.2 Georgia,serif!important;margin:.5vw 0 .2vw!important;padding:.45vw .25vw!important;min-height:0!important;border-radius:2px;box-shadow:none}
+ body .author-page #books.book-hero .book-affiliate-disclosure{font:400 .75vw/1.18 Arial,sans-serif!important;margin:.2vw 0 0!important}
+ body .author-page #books.book-hero>.author-story-video{flex-direction:column!important;gap:0!important}
+ body .author-page #books.book-hero>.author-story-video figcaption{display:block!important;font:400 .88vw/1.2 Georgia,serif!important;color:#322a20;margin:.35vw 0 0!important;max-width:100%}
+ body .author-page #books.book-hero .lc-mobile-screen-tap,body .author-page #books.book-hero .lc-mobile-screen-tap:hover,body .author-page #books.book-hero .lc-mobile-screen-tap:active{display:flex;position:absolute;inset:0 auto auto 50%;transform:translateX(-50%);width:17.3vw;height:30.7556vw;min-height:0;margin:0!important;padding:0!important;border:0!important;border-radius:0;background:transparent!important;box-shadow:none!important}
+ body .author-page #books.book-hero+.lc-mobile-watch,body .author-page #books.book-hero+.lc-mobile-watch:hover,body .author-page #books.book-hero+.lc-mobile-watch:active{display:flex;width:min(calc(100% - 32px),420px);margin:10px auto 12px!important;background:#173c29!important;color:#fff!important}
+ .mobile-book-reading .mobile-reader-note{font-size:14px;color:#394951}
+}
 </style></head><body class="d1" data-lc-custom-masthead="true">
 <header class="ll-live-header lln-header" data-navigation-version="20261016" data-community-town="durango">
 <div class="lln-brandrow"><a class="lln-brand" href="durango.html" aria-label="Loving Durango home"><span class="lln-wordmark">Loving Durango<span class="lln-heart" aria-hidden="true">★</span></span></a><form class="lln-search" action="durango-directory.html" role="search"><label class="lln-sr" for="lln-search">Search Loving Durango</label><input id="lln-search" name="q" type="search" placeholder="Search Loving Durango"><button type="submit" aria-label="Search">Search</button><div class="results" aria-live="polite"></div></form><div class="lln-utility"><a href="about.html">About</a><a href="contact.html">Contact</a><a target="_blank" rel="noreferrer noopener" href="https://www.facebook.com/share/14o86J3YFEB/?mibextid=wwXIfr">Facebook</a></div></div>
@@ -176,7 +193,7 @@ body .author-page #books.book-hero>.author-story-video video{display:block;width
 
 <p>Available in Kindle, paperback and hardcover editions.</p>
 <a class="co-btn book-amazon" href="https://link.amazon/B02b16uK9" target="_blank" rel="sponsored noopener noreferrer" data-book="Eryndor: The Lost Song">Buy Now on Amazon</a><small class="book-affiliate-disclosure">As an Amazon Associate, we earn from qualifying purchases.</small>
-</section>
+<p class="mobile-reader-note"><strong>Reader content note:</strong> Intended primarily for adults; contains graphic fantasy violence, brutal battles and gruesome injuries. Not intended for children. Parents and guardians should review content before recommending it to readers under 18.</p></section>
 <nav class="co-crumb" aria-label="Breadcrumb"><a href="towns.html">Colorado A–Z</a> / <a href="durango.html">Durango</a> / J. W. Belmont</nav>
 <section class="author-section" id="story" aria-labelledby="meet-author-heading"><h2 id="meet-author-heading">Meet the Author</h2>
 <section class="author-intro"><figure><img src="assets/authors/j-w-belmont.webp" alt="Portrait of author J. W. Belmont" width="850" height="638" decoding="async"></figure>
@@ -212,8 +229,8 @@ body .author-page #books.book-hero>.author-story-video video{display:block;width
  const hero=document.querySelector(spec[0]),player=hero.querySelector(spec[1]);if(!player)return;
  const media=player.querySelector('video,iframe');if(!media)return;
  const create=(tag,cls,text)=>{const e=document.createElement(tag);e.className=cls;if(text)e.textContent=text;return e};
- const watch=create('button','lc-mobile-watch','▶  Watch larger video');watch.type='button';watch.setAttribute('aria-haspopup','dialog');
- const tap=create('button','lc-mobile-screen-tap');tap.type='button';tap.setAttribute('aria-label','Watch '+spec[2]+' in a larger video player');tap.setAttribute('aria-haspopup','dialog');const icon=create('span','','▶');icon.setAttribute('aria-hidden','true');tap.append(icon);
+ const watch=create('button','lc-mobile-watch','▶︎ Watch larger video');watch.type='button';watch.setAttribute('aria-haspopup','dialog');
+ const tap=create('button','lc-mobile-screen-tap');tap.type='button';tap.setAttribute('aria-label','Watch '+spec[2]+' in a larger video player');tap.setAttribute('aria-haspopup','dialog');const icon=create('span','','▶︎');icon.setAttribute('aria-hidden','true');tap.append(icon);
  hero.after(watch);player.append(tap);
  const dialog=create('dialog','lc-mobile-player-dialog');dialog.setAttribute('aria-label',spec[2]+' — video');
  const bar=create('div','lc-mobile-player-bar'),label=create('span','',spec[2]),close=create('button','lc-mobile-player-close','Close ×');close.type='button';bar.append(label,close);dialog.append(bar);document.body.append(dialog);
