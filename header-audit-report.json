@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3640,
+  "scanned": 3642,
   "status_counts": {
-    "verified-static": 3441,
+    "verified-static": 3443,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -25,7 +25,7 @@
     "outdoors": 239,
     "shopping": 112,
     "auto": 10,
-    "professional": 18,
+    "professional": 20,
     "wellness": 12,
     "photography": 13,
     "custom-video": 7,
@@ -9524,6 +9524,11 @@
       "theme": "professional",
       "classification": "profile-category-or-general"
     },
+    "profile-agate-networks.html": {
+      "status": "verified-static",
+      "theme": "professional",
+      "classification": "profile-category-or-general"
+    },
     "profile-aguilar-aguilar-mercantile.html": {
       "status": "verified-static",
       "theme": "shopping",
@@ -14579,6 +14584,11 @@
     },
     "profile-patterson-glassworks-studio-gallery.html": {
       "status": "redirect"
+    },
+    "profile-prairie-realty-llc-agate.html": {
+      "status": "verified-static",
+      "theme": "professional",
+      "classification": "profile-category-or-general"
     },
     "profile-rainbow-trout-ranch.html": {
       "status": "verified-static",
