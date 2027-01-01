@@ -468,3 +468,6 @@ Reconciled network search metadata with current public Longmont profile facts an
 - Highway map live check: the OSM iframe controls loaded but map tiles were blank. Added a static, illustrative road map and made the live embed expandable, with the external map and official sources still linked. Check the final live phone and desktop render.
 
 2027-01-01 — Favicon-only change: existing approved flag-heart artwork reused as SVG and raster ICO; shared navigation selects the versioned icon and fallback. Main entry pages explicitly declare both. Verify published icons after deployment and browser cache refresh.
+
+## 2027-01-01 — Agate verification follow-up
+- Confirmed the existing Wikimedia street photo source, date, geotag and CC BY-SA 3.0 license. Added it to the historic highway profile and attraction card with credits; the directory travel card links to the highway profile and uses the existing original schematic. Chamber and road-history photos without explicit reusable licenses remain links only. Recheck mobile and desktop after deployment. Continue research for current public-facing local operations and gate photography; do not publish uncertain information.

@@ -477,3 +477,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Added a locally hosted, clearly labeled original corridor schematic as a dependable map view; made the live external map optional because its background tiles did not load reliably during QA. Kept the highway profile’s existing visitor panel intact.
 
 2027-01-01 — Replaced the solid-red browser favicon with the approved Colorado flag-heart vector; updated shared navigation favicon cache key and multi-size ICO fallback, and added explicit current links on main entry pages. No site layout or content changed.
+
+## 2027-01-01 — Agate landmark photo verification
+- Reused the existing openly licensed, geotagged November 2012 Agate town street/post-office photograph on the Old U.S. Highway 40 profile and Things to Do card, with source/license credits. Added CDOT bridge history and the Chamber source links; travel directory image now uses the accurate, labeled corridor schematic instead of unrelated scenery. No verified freely reusable A-Gate image found. No unverified business listings added.
