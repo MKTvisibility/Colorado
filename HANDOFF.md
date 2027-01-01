@@ -464,3 +464,5 @@ Reconciled network search metadata with current public Longmont profile facts an
 - `profile-old-u-s-highway-40.html` has an interactive map centered on the verified Agate area, source/credit links, and current-condition guidance. `agate-history.html` now links the 1911 directory and 2010 USGS aerial topographic map. Verify deployed map, links, responsive viewport and prior client-image labels. Continue photo rights and current-business research; do not publish uncertain listings.
 
 - Mobile audit: Agate directory and community banners passed at 390 px; a slight history intro overflow was found and a scoped mobile sizing correction was committed. Recheck history after deployment.
+
+- Highway map live check: the OSM iframe controls loaded but map tiles were blank. Added a static, illustrative road map and made the live embed expandable, with the external map and official sources still linked. Check the final live phone and desktop render.

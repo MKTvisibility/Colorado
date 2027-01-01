@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-labelledby="title desc">
+<title id="title">Old U.S. Highway 40 near Agate</title><desc id="desc">Schematic of the old highway beside I-70 southwest of the interstate, with exits 336 and 340. Not to scale.</desc>
+<rect width="760" height="440" rx="10" fill="#f4f7ee"/>
+<path d="M0 107L760 107M0 220L760 220M0 332L760 332M140 0V440M310 0V440M480 0V440M650 0V440" stroke="#e2e7dc" stroke-width="1"/>
+<path d="M68 53L286 157Q375 205 440 233Q487 252 521 289L674 402" fill="none" stroke="#b7c0c2" stroke-width="13" stroke-linecap="round"/>
+<path d="M68 53L286 157Q375 205 440 233Q487 252 521 289L674 402" fill="none" stroke="#50606a" stroke-width="8" stroke-linecap="round"/>
+<path d="M39 117L240 217Q325 259 364 284L408 333L438 359" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39 117L240 217Q325 259 364 284L408 333L438 359" fill="none" stroke="#067986" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M183 109L143 169M521 289L438 359" fill="none" stroke="#8b9799" stroke-width="6" stroke-linecap="round"/>
+<g fill="#fff" stroke="#50606a" stroke-width="3"><circle cx="183" cy="109" r="7"/><circle cx="521" cy="289" r="7"/></g>
+<circle cx="438" cy="359" r="9" fill="#082d43" stroke="white" stroke-width="3"/>
+<g font-family="Arial,sans-serif" fill="#092f43" font-size="24" font-weight="700" paint-order="stroke" stroke="#f4f7ee" stroke-width="5" stroke-linejoin="round">
+<text x="28" y="31">Toward Deer Trail</text><text x="206" y="94">Exit 336</text><text x="205" y="121" font-size="20" font-weight="400">Lowland</text>
+<text x="393" y="175">I-70 / US 40 / US 287</text>
+<text x="36" y="211" fill="#067986">Old US 40</text><text x="36" y="237" font-size="20" font-weight="400">Frontage road</text>
+<text x="544" y="272">Exit 340</text><text x="445" y="325" font-size="20">Main St</text>
+<text x="278" y="347" font-size="20">1st Ave</text><text x="447" y="390" font-size="29">Agate</text>
+<text x="617" y="431" font-size="21">To Limon</text></g>
+<g transform="translate(700 24)" fill="#092f43" font-family="Arial,sans-serif" text-anchor="middle"><text x="0" y="17" font-weight="700" font-size="20">N</text><path d="M0 25L-9 49L0 43L9 49Z"/></g>
+<text x="24" y="417" font-size="17" fill="#50606a" font-family="Arial,sans-serif">Illustrative corridor map · not to scale</text>
+</svg>
