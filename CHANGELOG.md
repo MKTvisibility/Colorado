@@ -465,3 +465,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-31 — Approved bold editorial support-local masthead: larger white LovingColorado.org wordmark, teal signature sweep and smaller two-line slogan. Kept the existing imagery, desktop height, mobile stacking and banner exclusions; updated shared loader cache identifier and main entry pages.
 
 2026-12-31 — Fixed the statewide homepage's independently hard-coded upcoming-events panel: it now draws up to four non-expired dated events from `events.html`, with a date-filtered static fallback. Restored the still-running Blossoms of Light listing from Denver's current calendar, with labeled theme art; tightened town date filtering and rollover checks. No changes to annual resource listings or homepage layout.
+
+## 2027-01-01 — Agate directory and archive follow-up
+- Used the existing Mayberry Farm Kercher Ranch photograph in its directory/community cards with the required black name banner and profile link; distinguished the two category illustrations and credited 2012 town photo. Added the 1970 public-domain USGS map to Agate history resources. No shared layout changes. Documented the mandatory client-photo policy.

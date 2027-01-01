@@ -7,3 +7,5 @@ Only non-confidential, authorized technical work belongs here. Proposed business
 For each new technical task, include scope, relevant paths, status and acceptance checks. Mark completed items or move a concise result to `CHANGELOG.md`.
 
 - 2026-12-28 — Comprehensive Loving Colorado town completion checklist: `town-completion-checklist.json` tracks all 368 town homepages, subpages, directory profiles, navigation, artwork, source verification and live QA. Research-pass status remains distinct from full completion. Loving Longmont is the read-only design reference.
+
+- 2027-01-01 — Agate continued discovery: verify operating businesses through official current contact/service-area information, nonprofit/attraction leads and local event organizers; locate older historical photographs and obtain clear public-domain or openly licensed reuse evidence before adding images. Keep the 1921 archive link only unless rights are verified. Preserve the layout and apply the mandatory client-photo name banner and internal profile link.

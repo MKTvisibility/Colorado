@@ -122,3 +122,6 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 2026-12-31 — Use bold editorial typography for the shared support-local masthead: prominent white Georgia LovingColorado.org wordmark, signature teal sweep beneath, and smaller two-line slogan. No heart in this banner; existing town-name and footer hearts remain.
 
 2026-12-31 — The statewide homepage event preview is derived from the dated statewide events list (`#upcoming-business-events`), limited to four rows; dates expire after the last scheduled day in America/Denver. Never maintain an independent fixed week of featured events. On fetch failure, use only still-valid fallback entries; do not invent replacement dates. Town date filters retain existing local limits and search.
+
+## 2027-01-01 — Mandatory client photo banner
+- Reinforce the existing black lower-right exact business name banner and direct internal profile link for all authorized client listing photographs. Label unrelated category artwork and town photos accurately; preserve imagery credits and layout. See `AGENTS.md`.
