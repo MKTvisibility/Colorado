@@ -452,3 +452,5 @@ Reconciled network search metadata with current public Longmont profile facts an
 - Added a dedicated 8:5 storybook maker-card image for Kirsten Pederson Donner at `assets/authors/kirsten-donner/mead-maker-storybook.webp` and substituted it in the existing Meet the Makers thumbnail on `mead.html`; no changes to shared thumbnail sizes, spotlight, layout or links. Verify public rendering after deployment.
 
 2026-12-31 — Removed the support-local masthead emblem in `assets/headers/lc-support-local.js` and bumped the shared loader cache version. Existing town-name and footer flag-hearts preserved. Both scripts syntax-checked; live deployment to verify.
+
+2026-12-31 — Updated `assets/headers/lc-support-local.js` and `assets/network-navigation.js` for the approved bold editorial masthead and cache version. Both JavaScript files passed syntax validation. First public check showed cached previous version; verify deployed mobile/desktop masthead and unchanged photos after propagation.
