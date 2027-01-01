@@ -442,3 +442,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-31 — Mead souvenir mug
 - Added the vivid request-only Mead artwork at `assets/town-mugs/mead-cup-artwork.webp` and updated the slim mug card on `mead.html`. The 36-item live Printify catalog was checked; no Mead product was listed. The Tally request is prefilled with Mead and the artwork URL. Existing products and Kirsten’s spotlight are unchanged. Sources: https://www.meadhistoricalsociety.org/mead.html and https://www.historichighlandlakeinc.org/highland-lake-church. Verify Pages deployment, artwork and responsive card after publication; print area has not been validated.
+
+2026-12-31 — Updated the top 16:9 Loving Mead author spotlight with the approved enchanted woodland artwork featuring Kirsten Pederson Donner and her storybook characters. Preserved the card link, live text overlay, mobile aspect ratio, and lower directory section.
