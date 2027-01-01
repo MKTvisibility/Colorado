@@ -106,3 +106,6 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 
 ## 2026-12-30 — CopyCo inline scene
 - Preserve the custom small-business print scene and its single native inline player, with projective monitor alignment and two art-directed crops at 720px and below. Keep the same 35-second source, normal controls, no autoplay or looping, and the scoped drop shadow.
+
+## 2026-12-31 — Approved Colorado flag heart footer identity
+- Keep the white Georgia-style LovingColorado.org wordmark on navy with additional spacing before the red heart. The heart has a blue–white–blue Colorado flag band across its center, a right-opening red C around a complete gold disk, and red top and bottom. The inline vector in `assets/network-navigation.js` is the approved reference for future logo exploration; do not change header or favicon without approval.

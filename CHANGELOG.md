@@ -436,3 +436,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-30 — Consolidated TinkerMill's separate Spotlight page into its canonical Loving Longmont profile. Retained legacy redirect and Spotlight card with direct external destination; removed duplicate sitemap and search records and refreshed canonical searchable topics.
 
 - 2026-12-31 — Empire six guide pages, three profiles, original story illustration, seasonal event, statewide directory/search and sitemap updates, progress ledger. Request-only mug placeholder retained; live QA pending.
+
+## 2026-12-31 — Shared footer logo
+- Replaced the separate red heart and Colorado flag in `assets/network-navigation.js` with the approved combined vector emblem and added wordmark spacing; retained footer links, slogan, partners and responsive layout. JavaScript syntax checked; published visual verification pending.
