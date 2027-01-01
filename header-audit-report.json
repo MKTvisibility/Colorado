@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3638,
+  "scanned": 3639,
   "status_counts": {
-    "verified-static": 3439,
+    "verified-static": 3440,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -30,7 +30,7 @@
     "photography": 13,
     "custom-video": 7,
     "general": 1,
-    "authors": 5,
+    "authors": 6,
     "custom-book": 2,
     "custom-concert": 1
   },
@@ -16987,6 +16987,11 @@
     },
     "union-reservoir-nature-area.html": {
       "status": "redirect"
+    },
+    "upgrade/kirsten-pederson-donner.html": {
+      "status": "verified-static",
+      "theme": "authors",
+      "classification": "description-or-general"
     },
     "upgrade/two-scents-worth-aromatic-bartenders.html": {
       "status": "approved-custom-masthead",
