@@ -483,3 +483,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2027-01-01 — Aspen Mine Center nonprofit profile
 - Expanded the existing Cripple Creek thrift-shop route into a full nonprofit profile for Community of Caring. Added the approved original teal still-life hero, embedded supplied video with external fallback, program and visitor information, mobile stacking, and matching directory search metadata. Preserved original route and existing navigation. Verify public deployment and mobile render.
+
+2027-01-01 — Aspen Mine Center: replaced the previous teal design with the approved brick community-room video scene, expanded the nonprofit story and program information from its official sources, and made the scene first on mobile and desktop. Removed generic mastheads from other bespoke upgraded video scenes and video previews; preserved unique artwork and controls. Updated the masthead audit and instructions to preserve video-first structure.
