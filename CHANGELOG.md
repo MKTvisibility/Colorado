@@ -480,3 +480,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2027-01-01 — Agate landmark photo verification
 - Reused the existing openly licensed, geotagged November 2012 Agate town street/post-office photograph on the Old U.S. Highway 40 profile and Things to Do card, with source/license credits. Added CDOT bridge history and the Chamber source links; travel directory image now uses the accurate, labeled corridor schematic instead of unrelated scenery. No verified freely reusable A-Gate image found. No unverified business listings added.
+
+## 2027-01-01 — Aspen Mine Center nonprofit profile
+- Expanded the existing Cripple Creek thrift-shop route into a full nonprofit profile for Community of Caring. Added the approved original teal still-life hero, embedded supplied video with external fallback, program and visitor information, mobile stacking, and matching directory search metadata. Preserved original route and existing navigation. Verify public deployment and mobile render.

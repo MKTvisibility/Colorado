@@ -471,3 +471,6 @@ Reconciled network search metadata with current public Longmont profile facts an
 
 ## 2027-01-01 — Agate verification follow-up
 - Confirmed the existing Wikimedia street photo source, date, geotag and CC BY-SA 3.0 license. Added it to the historic highway profile and attraction card with credits; the directory travel card links to the highway profile and uses the existing original schematic. Chamber and road-history photos without explicit reusable licenses remain links only. Recheck mobile and desktop after deployment. Continue research for current public-facing local operations and gate photography; do not publish uncertain information.
+
+## 2027-01-01 — Aspen Mine Center nonprofit profile
+- Expanded the existing Cripple Creek thrift-shop route into a full nonprofit profile for Community of Caring. Added the approved original teal still-life hero, embedded supplied video with external fallback, program and visitor information, mobile stacking, and matching directory search metadata. Preserved original route and existing navigation. Verify public deployment and mobile render.
