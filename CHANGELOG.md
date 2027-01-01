@@ -457,3 +457,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-31 — Mead maker-card image
 - Added a dedicated 8:5 storybook maker-card image for Kirsten Pederson Donner at `assets/authors/kirsten-donner/mead-maker-storybook.webp` and substituted it in the existing Meet the Makers thumbnail on `mead.html`; no changes to shared thumbnail sizes, spotlight, layout or links. Verify public rendering after deployment.
+
+2026-12-31 — Removed the duplicate flag-heart from the statewide support-local photo banner only. The white LovingColorado.org wordmark, slogan, imagery and layout remain; town-name and footer hearts are unchanged.
