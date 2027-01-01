@@ -468,3 +468,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2027-01-01 — Agate directory and archive follow-up
 - Used the existing Mayberry Farm Kercher Ranch photograph in its directory/community cards with the required black name banner and profile link; distinguished the two category illustrations and credited 2012 town photo. Added the 1970 public-domain USGS map to Agate history resources. No shared layout changes. Documented the mandatory client-photo policy.
+
+## 2027-01-01 — Old U.S. Highway 40 map and Agate history
+- Added a responsive, credited OpenStreetMap embed of the Agate frontage-road corridor to the highway profile, with links to CDOT route data and the 1970 USGS map. Added a sourced summary of the 1911 business district and a link to the 2010 aerial topographic map on Agate history. No shared layout edits.

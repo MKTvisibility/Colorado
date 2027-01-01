@@ -459,3 +459,6 @@ Reconciled network search metadata with current public Longmont profile facts an
 
 ## 2027-01-01 — Agate follow-up
 - Agate directory and community cards use the existing verified farm image with its profile link and name banner. Generic arts/outdoors art is explicitly marked illustrative, and the 2012 Agate image retains attribution. History resources now link to the historic USGS map. The 1921 school photograph remains link-only because the archive has not evaluated its copyright. No new businesses added without sufficient current verification. Check the public deployment and mobile rendering.
+
+## 2027-01-01 — Highway map and Agate research
+- `profile-old-u-s-highway-40.html` has an interactive map centered on the verified Agate area, source/credit links, and current-condition guidance. `agate-history.html` now links the 1911 directory and 2010 USGS aerial topographic map. Verify deployed map, links, responsive viewport and prior client-image labels. Continue photo rights and current-business research; do not publish uncertain listings.
