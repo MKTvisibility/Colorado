@@ -475,3 +475,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Corrected a narrow-screen Agate history intro grid overflow using a page-scoped mobile rule; desktop layout unchanged.
 
 - Added a locally hosted, clearly labeled original corridor schematic as a dependable map view; made the live external map optional because its background tiles did not load reliably during QA. Kept the highway profile’s existing visitor panel intact.
+
+2027-01-01 — Replaced the solid-red browser favicon with the approved Colorado flag-heart vector; updated shared navigation favicon cache key and multi-size ICO fallback, and added explicit current links on main entry pages. No site layout or content changed.

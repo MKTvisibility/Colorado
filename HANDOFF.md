@@ -466,3 +466,5 @@ Reconciled network search metadata with current public Longmont profile facts an
 - Mobile audit: Agate directory and community banners passed at 390 px; a slight history intro overflow was found and a scoped mobile sizing correction was committed. Recheck history after deployment.
 
 - Highway map live check: the OSM iframe controls loaded but map tiles were blank. Added a static, illustrative road map and made the live embed expandable, with the external map and official sources still linked. Check the final live phone and desktop render.
+
+2027-01-01 — Favicon-only change: existing approved flag-heart artwork reused as SVG and raster ICO; shared navigation selects the versioned icon and fallback. Main entry pages explicitly declare both. Verify published icons after deployment and browser cache refresh.

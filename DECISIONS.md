@@ -125,3 +125,5 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 
 ## 2027-01-01 — Mandatory client photo banner
 - Reinforce the existing black lower-right exact business name banner and direct internal profile link for all authorized client listing photographs. Label unrelated category artwork and town photos accurately; preserve imagery credits and layout. See `AGENTS.md`.
+
+2027-01-01 — Use the approved `assets/colorado-flag-heart.svg` artwork for browser favicons across all public pages. Keep `/favicon.svg`, `/favicon.ico` (16/32/48/64 px), any migrated local favicon assets and shared navigation cache version in sync. Do not alter other site imagery or directory indicators.
