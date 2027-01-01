@@ -14,7 +14,7 @@
   },
   "themes": {
     "farm": 116,
-    "community": 1181,
+    "community": 1182,
     "events": 775,
     "history": 502,
     "pets": 2,
@@ -23,7 +23,7 @@
     "trades": 19,
     "food": 190,
     "outdoors": 239,
-    "shopping": 112,
+    "shopping": 111,
     "auto": 10,
     "professional": 20,
     "wellness": 12,
@@ -12614,8 +12614,8 @@
     },
     "profile-cripple-creek-aspen-mine-center-gift-shop.html": {
       "status": "verified-static",
-      "theme": "shopping",
-      "classification": "profile-name"
+      "theme": "community",
+      "classification": "profile-description"
     },
     "profile-cripple-creek-butte-theater.html": {
       "status": "verified-static",
