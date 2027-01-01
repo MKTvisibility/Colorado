@@ -449,3 +449,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 
 ## 2026-12-31 — Compact Mead mug feature
 - Replaced the tall flat artwork display on `mead.html` with a landscape, single-mug illustrative product mockup at `assets/town-mugs/mead-mug-kitchen.webp`. Preserved the approved flat art file, Tally design-image prefill and request button. Existing shared responsive slim-card styling and author spotlight are unchanged. Public rendering and production print fit are separate checks.
+
+## 2026-12-31 — Alamosa-style town mug display
+- Updated Mead's `mead.html` slim cup feature to a square outdoor product mockup (`assets/town-mugs/mead-mug-square.webp`). Preserved request form, flat print artwork and shop link. The approved Alamosa reference uses square imagery in the left 30% of the compact editorial card, with heading, short copy and buttons on the right; stack on narrow screens. Show a single vivid mug close to camera, centered and filling roughly 80–85% of the square, with visible margin on every side and no cropped handle, rim or base. No excessive scenery or edge-touching mugs. Preserve live products and existing buy links; request-only designs retain prefilled Tally request links. Apply the standard on future town mug updates without changing other listings indiscriminately.
