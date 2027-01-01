@@ -487,3 +487,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2027-01-01 — Aspen Mine Center: replaced the previous teal design with the approved brick community-room video scene, expanded the nonprofit story and program information from its official sources, and made the scene first on mobile and desktop. Removed generic mastheads from other bespoke upgraded video scenes and video previews; preserved unique artwork and controls. Updated the masthead audit and instructions to preserve video-first structure.
 
 2027-01-01 — Aspen Mine Center desktop hero now fits its complete panoramic artwork, video, text and buttons below the site navigation in one typical desktop viewport. The original artwork is preserved; desktop height adapts to the measured navigation and viewport, with a readable stacked mobile layout unchanged.
+
+2027-01-01 — Aspen Mine Center video: strengthened the layered downward frame shadow for a natural wall-mounted effect, without changing dimensions, content, or responsive layout.
