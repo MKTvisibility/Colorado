@@ -489,3 +489,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2027-01-01 — Aspen Mine Center desktop hero now fits its complete panoramic artwork, video, text and buttons below the site navigation in one typical desktop viewport. The original artwork is preserved; desktop height adapts to the measured navigation and viewport, with a readable stacked mobile layout unchanged.
 
 2027-01-01 — Aspen Mine Center video: strengthened the layered downward frame shadow for a natural wall-mounted effect, without changing dimensions, content, or responsive layout.
+
+2027-01-01 — Cripple Creek town homepage: replaced the museum hero spotlight card with Aspen Mine Center's supplied video, a wall-mounted television frame and shadow, and an internal profile link. Original town editorial layout, events, community story and other towns remain unchanged. This is a single-town prototype; do not apply across other towns before approval.
