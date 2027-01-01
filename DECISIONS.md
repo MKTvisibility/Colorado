@@ -120,3 +120,5 @@ Use Durango (and Loving Longmont) as the editorial design reference for every Lo
 2026-12-31 — Avoid repeated hearts: the statewide support-local banner now uses the LovingColorado.org wordmark alone, without an emblem. Keep the Colorado flag-heart beside town names and in the footer.
 
 2026-12-31 — Use bold editorial typography for the shared support-local masthead: prominent white Georgia LovingColorado.org wordmark, signature teal sweep beneath, and smaller two-line slogan. No heart in this banner; existing town-name and footer hearts remain.
+
+2026-12-31 — The statewide homepage event preview is derived from the dated statewide events list (`#upcoming-business-events`), limited to four rows; dates expire after the last scheduled day in America/Denver. Never maintain an independent fixed week of featured events. On fetch failure, use only still-valid fallback entries; do not invent replacement dates. Town date filters retain existing local limits and search.

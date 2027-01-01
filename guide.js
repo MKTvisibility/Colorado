@@ -121,4 +121,12 @@ Promise.allSettled([get('/assets/network-search-index.json'),get('/directory.jso
 });
 
 /* Load the shared event layout only on town event pages. */
-if(/-events\.html$/.test(location.pathname)&&document.querySelector('main.town-edition-detail')){const s=document.createElement('script');s.src='/assets/town-events-layout.js?v=20261229-v3';document.head.append(s);}
+if(/-events\.html$/.test(location.pathname)&&document.querySelector('main.town-edition-detail')){const s=document.createElement('script');s.src='/assets/town-events-layout.js?v=20261231-expiry';document.head.append(s);}
+
+/* Expiry safety net for dated town event cards and homepage rows. Keep local limits and filters intact. */
+(()=>{const dated=[...document.querySelectorAll('[data-town-until],[data-event-until]')];if(!dated.length)return;
+const clock=new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',year:'numeric',month:'2-digit',day:'2-digit'});
+const expire=()=>{const p=Object.fromEntries(clock.formatToParts(new Date()).map(x=>[x.type,x.value])),day=p.year+'-'+p.month+'-'+p.day;
+for(const row of document.querySelectorAll('[data-town-until],[data-event-until]')){const until=row.dataset.townUntil||row.dataset.eventUntil;if(/^\d{4}-\d{2}-\d{2}$/.test(until)&&until<day)row.hidden=true;}
+document.querySelectorAll('[data-town-events-empty]').forEach(n=>{const scope=n.closest('.te-events,.local-event-empty,.town-local-content')||document;const rows=[...scope.querySelectorAll('[data-town-until],[data-event-until]')];if(rows.length)n.hidden=rows.some(r=>!r.hidden);});
+};expire();window.addEventListener('pageshow',expire);document.addEventListener('visibilitychange',()=>{if(!document.hidden)expire();});})();

@@ -12,8 +12,7 @@
   const dateRE=/\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d{1,2}\b/i;
   const suffixRE=/\s*[·•]\s*((?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?\s+\d[\s\S]*)$/i;
   const fmt=d=>{try{return new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));}catch{return d;}};
-  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Denver',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
-  const today=parts.year+'-'+parts.month+'-'+parts.day;
+  const today=()=>{const parts=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Denver',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return parts.year+'-'+parts.month+'-'+parts.day;};
   const themeRules=[
     [/\b(book club|book discussion|storytime|story time|reading|literary|bookshop)\b/i,'allensparkbookclub'],
     [/\b(concert|live music|acoustic|band|musical performance|music festival|recital)\b/i,'thetemptations'],
@@ -137,7 +136,7 @@
       if(date)card.append(make('div','lc-event-meta',date));
       const h=make('h3','');h.append(dest(title,''));card.append(h);
       for(const p of body){p.removeAttribute('style');card.append(p);}
-      card.append(dest('Event details','lc-event-details'));card.hidden=!!until&&until<today;
+      card.append(dest('Event details','lc-event-details'));card.hidden=!!until&&until<today();
       node.remove();grid.append(card);cards.push(card);
     }
     for(const w of wrappers)if(!w.children.length&&!w.textContent.trim())w.remove();
@@ -193,7 +192,7 @@
     const count=make('p','lc-event-count');count.setAttribute('role','status');
     const empty=make('p','lc-event-no-results','No upcoming events match your search.');empty.hidden=true;
     intro.before(note,filter,count,empty);
-    const update=()=>{let n=0;const q=normalize(input.value);for(const card of cards){const d=card.dataset.townUntil||card.dataset.eventUntil||'';card.hidden=(!!d&&d<today)||(!normalize(card.textContent).includes(q));if(!card.hidden)n++;}count.textContent=n+' '+(n===1?'event':'events');empty.hidden=n>0;};
-    filter.addEventListener('submit',e=>e.preventDefault());filter.addEventListener('reset',e=>{e.preventDefault();input.value='';update();input.focus();});input.addEventListener('input',update);update();
+    const update=()=>{let n=0;const q=normalize(input.value);for(const card of cards){const d=card.dataset.townUntil||card.dataset.eventUntil||'';card.hidden=(!!d&&d<today())||(!normalize(card.textContent).includes(q));if(!card.hidden)n++;}count.textContent=n+' '+(n===1?'event':'events');empty.hidden=n>0;};
+    filter.addEventListener('submit',e=>e.preventDefault());filter.addEventListener('reset',e=>{e.preventDefault();input.value='';update();input.focus();});input.addEventListener('input',update);window.addEventListener('pageshow',update);document.addEventListener('visibilitychange',()=>{if(!document.hidden)update();});setInterval(update,60000);update();
   }
 })();

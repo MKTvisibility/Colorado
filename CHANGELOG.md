@@ -463,3 +463,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-31 — Verified the live support-local banner displays the wordmark without a heart. Updated the shared navigation cache version on home pages and the existing masthead audit so public community pages pick up that change rather than cached scripts. No visual/content changes.
 
 2026-12-31 — Approved bold editorial support-local masthead: larger white LovingColorado.org wordmark, teal signature sweep and smaller two-line slogan. Kept the existing imagery, desktop height, mobile stacking and banner exclusions; updated shared loader cache identifier and main entry pages.
+
+2026-12-31 — Fixed the statewide homepage's independently hard-coded upcoming-events panel: it now draws up to four non-expired dated events from `events.html`, with a date-filtered static fallback. Restored the still-running Blossoms of Light listing from Denver's current calendar, with labeled theme art; tightened town date filtering and rollover checks. No changes to annual resource listings or homepage layout.
