@@ -439,3 +439,6 @@ Reconciled network search metadata with current public Longmont profile facts an
 2026-12-31 — Loving Mead: the first homepage spotlight uses the owner-approved enchanted-garden composite at `assets/authors/kirsten-donner/mead-spotlight-storybook.webp`; existing responsive card, live text and complimentary profile link retained. The Meet the Makers card is unchanged. Future spotlight rotation is not activated.
 
 2026-12-31 — Statewide support-local banner and compact footer now use the same `assets/colorado-flag-heart.svg`, with the corrected C and gold circle. `assets/headers/lc-support-local.js` and `assets/network-navigation.js` syntax checks passed; live desktop/mobile rendering to verify after deployment. Existing banner eligibility and archived/preview exclusions preserved.
+
+## 2026-12-31 — Compact Mead mug feature
+- Replaced the tall flat artwork display on `mead.html` with a landscape, single-mug illustrative product mockup at `assets/town-mugs/mead-mug-kitchen.webp`. Preserved the approved flat art file, Tally design-image prefill and request button. Existing shared responsive slim-card styling and author spotlight are unchanged. Public rendering and production print fit are separate checks.

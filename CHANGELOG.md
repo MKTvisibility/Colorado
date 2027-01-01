@@ -446,3 +446,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-31 — Updated the top 16:9 Loving Mead author spotlight with the approved enchanted woodland artwork featuring Kirsten Pederson Donner and her storybook characters. Preserved the card link, live text overlay, mobile aspect ratio, and lower directory section.
 
 2026-12-31 — Standardized the LovingColorado.org support-local masthead and footer on the same approved red-heart/Colorado-flag emblem. Correctly proportioned red C with an unbroken gold disk, no arrow; Georgia white wordmark and spacing. Preserved the slogan, photos, responsive banner layout and footer links. Both scripts passed JavaScript syntax validation.
+
+## 2026-12-31 — Compact Mead mug feature
+- Replaced the tall flat artwork display on `mead.html` with a landscape, single-mug illustrative product mockup at `assets/town-mugs/mead-mug-kitchen.webp`. Preserved the approved flat art file, Tally design-image prefill and request button. Existing shared responsive slim-card styling and author spotlight are unchanged. Public rendering and production print fit are separate checks.
