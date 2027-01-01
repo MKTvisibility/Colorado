@@ -4,19 +4,19 @@
   "site": "colorado",
   "scanned": 3642,
   "status_counts": {
-    "verified-static": 3443,
+    "verified-static": 3437,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
-    "approved-custom-masthead": 10,
+    "approved-custom-masthead": 16,
     "excluded-partner-microsite": 11,
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 116,
-    "community": 1182,
+    "farm": 114,
+    "community": 1181,
     "events": 775,
-    "history": 502,
+    "history": 501,
     "pets": 2,
     "education": 10,
     "arts": 235,
@@ -25,12 +25,12 @@
     "outdoors": 239,
     "shopping": 111,
     "auto": 10,
-    "professional": 20,
+    "professional": 19,
     "wellness": 12,
     "photography": 13,
-    "custom-video": 7,
+    "custom-video": 13,
     "general": 1,
-    "authors": 7,
+    "authors": 6,
     "custom-book": 2,
     "custom-concert": 1
   },
@@ -9470,9 +9470,8 @@
       "classification": "town-home"
     },
     "previews/4-eagle-ranch-7f32c9b6d4.html": {
-      "status": "verified-static",
-      "theme": "farm",
-      "classification": "profile-name"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "pritchett-community.html": {
       "status": "verified-static",
@@ -11563,9 +11562,8 @@
       "classification": "profile-name"
     },
     "profile-central-city-opera.html": {
-      "status": "verified-static",
-      "theme": "history",
-      "classification": "profile-description"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "profile-chatfield-state-park.html": {
       "status": "verified-static",
@@ -12613,9 +12611,8 @@
       "classification": "profile-name"
     },
     "profile-cripple-creek-aspen-mine-center-gift-shop.html": {
-      "status": "verified-static",
-      "theme": "community",
-      "classification": "profile-description"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "profile-cripple-creek-butte-theater.html": {
       "status": "verified-static",
@@ -14106,9 +14103,8 @@
       "classification": "reviewed-override"
     },
     "profile-fort-collins-copyco-quality-printing.html": {
-      "status": "verified-static",
-      "theme": "professional",
-      "classification": "profile-name"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "profile-frederick-flour-and-flower.html": {
       "status": "verified-static",
@@ -14991,9 +14987,8 @@
       "classification": "profile-name"
     },
     "profile-wolcott-4-eagle-ranch.html": {
-      "status": "verified-static",
-      "theme": "farm",
-      "classification": "profile-name"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "profile-wolcott-vines-at-vail-winery.html": {
       "status": "verified-static",
@@ -16999,9 +16994,8 @@
       "status": "redirect"
     },
     "upgrade/kirsten-pederson-donner-video.html": {
-      "status": "verified-static",
-      "theme": "authors",
-      "classification": "description-or-general"
+      "status": "approved-custom-masthead",
+      "theme": "custom-video"
     },
     "upgrade/kirsten-pederson-donner.html": {
       "status": "verified-static",
