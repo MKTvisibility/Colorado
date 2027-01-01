@@ -432,3 +432,6 @@ Reconciled network search metadata with current public Longmont profile facts an
 
 ## 2026-12-31 — Footer identity
 - Shared public footer now uses the approved flag-heart vector and wider spacing in `assets/network-navigation.js`. No header, favicon, navigation or archived-page changes. JavaScript syntax checked. Check the deployed footer on desktop and mobile; existing shared-footer eligibility rules remain unchanged.
+
+## 2026-12-31 — Mead souvenir mug
+- Added the vivid request-only Mead artwork at `assets/town-mugs/mead-cup-artwork.webp` and updated the slim mug card on `mead.html`. The 36-item live Printify catalog was checked; no Mead product was listed. The Tally request is prefilled with Mead and the artwork URL. Existing products and Kirsten’s spotlight are unchanged. Sources: https://www.meadhistoricalsociety.org/mead.html and https://www.historichighlandlakeinc.org/highland-lake-church. Verify Pages deployment, artwork and responsive card after publication; print area has not been validated.
