@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3655,
+  "scanned": 3657,
   "status_counts": {
-    "verified-static": 3450,
+    "verified-static": 3452,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -13,10 +13,10 @@
     "approved-home-reference": 1
   },
   "themes": {
-    "farm": 114,
+    "farm": 115,
     "community": 1181,
     "events": 776,
-    "history": 502,
+    "history": 503,
     "pets": 3,
     "education": 10,
     "arts": 239,
@@ -14114,6 +14114,11 @@
       "theme": "events",
       "classification": "profile-name"
     },
+    "profile-fairplay-eagle-rock-ranch-mercantile.html": {
+      "status": "verified-static",
+      "theme": "farm",
+      "classification": "profile-name"
+    },
     "profile-fairplay-open-range-studio.html": {
       "status": "verified-static",
       "theme": "photography",
@@ -14123,6 +14128,11 @@
       "status": "verified-static",
       "theme": "professional",
       "classification": "profile-category-or-general"
+    },
+    "profile-fairplay-south-park-city-museum.html": {
+      "status": "verified-static",
+      "theme": "history",
+      "classification": "profile-name"
     },
     "profile-farm-fusion.html": {
       "status": "verified-static",
