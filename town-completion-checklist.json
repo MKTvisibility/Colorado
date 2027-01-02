@@ -13551,7 +13551,9 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": "town-content-progress.json",
+      "researchPassStatus": "Partial sourced content pass; artwork and full QA pending"
     },
     {
       "town": "estes-park",

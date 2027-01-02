@@ -4593,5 +4593,52 @@
       "eventDatesVerified": 8
     }
   ],
-  "updated": "2027-01-02"
+  "updated": "2027-01-02",
+  "inProgress": {
+    "town": "Erie",
+    "date": "2027-01-02",
+    "status": "Partial sourced research pass: town pages and three canonical profiles committed; remaining artwork and QA follow-up pending",
+    "story": "erie-community.html#wise-homestead-story",
+    "storySources": [
+      "https://www.eriehistoricalsociety.org/erie-wise-homestead-museum/",
+      "https://www.erieco.gov/239/History"
+    ],
+    "historySources": [
+      "https://www.erieco.gov/239/History",
+      "https://www.eriehistoricalsociety.org/erie-wise-homestead-museum/"
+    ],
+    "storyImage": "assets/town-content/erie-wise-homestead-illustration.svg",
+    "newProfiles": [
+      "profile-erie-three-magpies-toy-shop.html",
+      "profile-erie-briggs-street-books-music.html",
+      "profile-erie-historical-society-wise-homestead.html"
+    ],
+    "eventDatesVerified": 4,
+    "eventDates": [
+      [
+        "2027-01-06",
+        "Threads"
+      ],
+      [
+        "2027-01-20",
+        "Threads"
+      ],
+      [
+        "2027-01-27",
+        "Swoon Society Book Club"
+      ],
+      [
+        "2027-01-01–2027-01-31",
+        "Random Reads Fiction Challenge"
+      ]
+    ],
+    "eventSources": [
+      "https://highplains.libcal.com/calendar/hpld/erie_threads_2027",
+      "https://www.eventbrite.com/e/the-swoon-society-book-club-january-2027-tickets-2007183972293",
+      "https://highplains.libcal.com/calendar/hpld/RandomReads2027"
+    ],
+    "artworkStatus": "Existing request-only placeholder retained; no matching repository asset found; Library/catalog and provider proof pending.",
+    "mediaReview": "Three Magpies official storefront website shows branding and merchandise imagery; Briggs Street official About page includes team images; Wise Homestead official pages show museum images. No explicit reuse permission established; no copied images or logos. Exact usable file dimensions and licensed originals not established.",
+    "followUp": "Colorado directory, supplemental network index, sitemap and Longmont source directory/sitemap checked for duplicates; direct live domain access unavailable. Briggs Street email from public local business collective; official contact page has form and phone. Cor Arts site says coming soon early 2027; withheld pending opening. Finish mug verification, review history layout/map, additional independent business sourcing, actual live desktop/mobile QA, authorized logo/photos and auditor sync. No completion increment for Erie."
+  }
 }
