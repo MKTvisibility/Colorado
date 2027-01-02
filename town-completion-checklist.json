@@ -13626,7 +13626,18 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": {
+        "date": "2027-01-02",
+        "profiles": [
+          "profile-evergreen-the-evergreen-gallery.html",
+          "profile-evergreen-shadow-mountain-gallery.html",
+          "profile-evergreen-center-for-the-arts-evergreen.html"
+        ],
+        "eventDatesVerified": 4,
+        "story": "evergreen-community.html#hiwan-story",
+        "followUp": "Live public site and Longmont live directory retrieval unavailable; duplicate checks used Colorado directory, supplemental index and both sitemaps. Official art/product imagery and gallery branding visible, but third-party reuse rights and usable original image dimensions not established; no business imagery copied. No matching Evergreen mug asset found in repository tree or Library title search; Printify public catalog unavailable and artwork workflow status not independently reconfirmed. Existing request section retained. Live desktop/mobile, authorized media, matching mug and auditor sync remain pending."
+      }
     },
     {
       "town": "fairplay",

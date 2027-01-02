@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "order": "Alphabetical by town",
-  "next": "Evergreen",
-  "completedResearchPasses": 118,
+  "next": "Fairplay",
+  "completedResearchPasses": 119,
   "towns": [
     {
       "town": "Agate",
@@ -4697,6 +4697,50 @@
       "artworkStatus": "Existing request-only placeholder retained; no matching repository or Library artwork established; catalog inaccessible.",
       "mediaReview": "Alma Strings official homepage branding and repair before/after images; Moffat Glass official team and work gallery. Reuse permission and original dimensions not established; no assets copied.",
       "followUp": "Live website retrieval and desktop/mobile QA unavailable; auditor editing skill unavailable. No matching Evans mug established in repository or Library title search; Printify catalog inaccessible; separate artwork workflow paused. Existing request-only section preserved. Official logos and business photos lack verified reuse authorization and original dimensions; text-only profiles. Additional candidates deferred where public email or current official access incomplete. Colorado and Loving Longmont repository directories/search records checked for duplicates; live directory checks unavailable."
+    },
+    {
+      "town": "Evergreen",
+      "date": "2027-01-02",
+      "status": "Initial sourced research pass, six town pages, two independent galleries and one nonprofit, four dated events and original conceptual illustration; final QA pending",
+      "story": "evergreen-community.html#hiwan-story",
+      "storySources": [
+        "https://www.jeffco.us/1251/Hiwan-Heritage-Park/"
+      ],
+      "historySources": [
+        "https://www.jeffco.us/1251/Hiwan-Heritage-Park/"
+      ],
+      "storyImage": "assets/town-content/evergreen-hiwan-illustration.svg",
+      "newProfiles": [
+        "profile-evergreen-the-evergreen-gallery.html",
+        "profile-evergreen-shadow-mountain-gallery.html",
+        "profile-evergreen-center-for-the-arts-evergreen.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventDates": [
+        [
+          "2027-01-08",
+          "Kids Night Out: PJ’s & Party Hats"
+        ],
+        [
+          "2027-01-09",
+          "Ice Fishing Clinic"
+        ],
+        [
+          "2027-01-16",
+          "Fishing 101 Clinic"
+        ],
+        [
+          "2027-01-30–2027-01-31",
+          "Evergreen Pond Hockey Championship"
+        ]
+      ],
+      "eventSources": [
+        "https://www.evergreenrecreation.com/calendar?month=2027-01",
+        "https://www.evergreenrecreation.com/2027-01-30-pond-hockey-championship-2027"
+      ],
+      "artworkStatus": "Existing request-only placeholder retained; no matching artwork confirmed, catalog inaccessible.",
+      "mediaReview": "Evergreen Gallery artist work and storefront branding; Shadow Mountain Gallery artwork and homepage picture; Center for the Arts Evergreen official website imagery and branding. Rights and original dimensions not established; no images reused.",
+      "followUp": "Live public site and Longmont live directory retrieval unavailable; duplicate checks used Colorado directory, supplemental index and both sitemaps. Official art/product imagery and gallery branding visible, but third-party reuse rights and usable original image dimensions not established; no business imagery copied. No matching Evergreen mug asset found in repository tree or Library title search; Printify public catalog unavailable and artwork workflow status not independently reconfirmed. Existing request section retained. Live desktop/mobile, authorized media, matching mug and auditor sync remain pending."
     }
   ],
   "updated": "2027-01-02"
