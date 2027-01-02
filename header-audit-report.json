@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3645,
+  "scanned": 3648,
   "status_counts": {
-    "verified-static": 3440,
+    "verified-static": 3443,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -15,15 +15,15 @@
   "themes": {
     "farm": 114,
     "community": 1181,
-    "events": 775,
-    "history": 501,
+    "events": 776,
+    "history": 502,
     "pets": 2,
     "education": 10,
     "arts": 236,
     "trades": 19,
     "food": 192,
     "outdoors": 239,
-    "shopping": 111,
+    "shopping": 112,
     "auto": 10,
     "professional": 19,
     "wellness": 12,
@@ -14046,6 +14046,21 @@
     "profile-englewood-nkollectiv.html": {
       "status": "verified-static",
       "theme": "arts",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-erie-briggs-street-books-music.html": {
+      "status": "verified-static",
+      "theme": "events",
+      "classification": "profile-name"
+    },
+    "profile-erie-historical-society-wise-homestead.html": {
+      "status": "verified-static",
+      "theme": "history",
+      "classification": "profile-name"
+    },
+    "profile-erie-three-magpies-toy-shop.html": {
+      "status": "verified-static",
+      "theme": "shopping",
       "classification": "explicit-profile-tag"
     },
     "profile-estes-park-aerial-tram.html": {
