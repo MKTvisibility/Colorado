@@ -4526,7 +4526,7 @@
   "inProgress": {
     "town": "Englewood",
     "date": "2027-01-01",
-    "status": "Partial pass: two independently sourced profiles, community story and three verified events prepared for publication; do not advance until remaining review.",
+    "status": "Partial pass: two existing new profiles retained; follow-up history, community and attractions updated; remaining review pending",
     "newProfiles": [
       "profile-englewood-mutiny-comics-coffee.html",
       "profile-englewood-mango-tree-coffee.html"
@@ -4554,7 +4554,16 @@
     "eventSources": [
       "https://www.easel-co.com/secondsaturdays"
     ],
-    "artworkStatus": "Existing request placeholder retained; matching artwork and Printify status still need verification",
-    "followUp": "Verify live pages and desktop/mobile rendering; photo rights and cup artwork still pending; sync Bridge inventory."
+    "artworkStatus": "No matching repository path or exact Library search match established. Separate cup automation is paused; live Printify catalog inaccessible. Retain current request placeholder.",
+    "followUp": "Check direct live URLs, mobile/desktop, official media permissions, matching artwork and Printify catalog, candidate duplicate checks, community illustration and auditor. No completion increment.",
+    "historySources": [
+      "https://www.englewoodco.gov/resources/community_information/history/index.php",
+      "https://www.englewoodco.gov/resources/community_information/history/chronology_of_englewood_s_history.php"
+    ],
+    "attractionSources": [
+      "https://www.englewoodco.gov/parks_recreation_library_golf/parks_recreation/parks/find_a_park/belleview_park.php",
+      "https://www.englewoodco.gov/parks_recreation_library_golf/parks_recreation/parks/englewood_farm_train_at_belleview_park/index.php"
+    ],
+    "mediaReview": "Official Mutiny and Mango Tree websites show brand/product or premises imagery; no permission established for reproduction. Both remain text-only. Gallery candidate NKollectiv identified from official website; deferred pending complete live duplicate check."
   }
 }
