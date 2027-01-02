@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3642,
+  "scanned": 3644,
   "status_counts": {
-    "verified-static": 3437,
+    "verified-static": 3439,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -21,7 +21,7 @@
     "education": 10,
     "arts": 235,
     "trades": 19,
-    "food": 190,
+    "food": 192,
     "outdoors": 239,
     "shopping": 111,
     "auto": 10,
@@ -14032,6 +14032,16 @@
       "status": "verified-static",
       "theme": "outdoors",
       "classification": "profile-description"
+    },
+    "profile-englewood-mango-tree-coffee.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "profile-name"
+    },
+    "profile-englewood-mutiny-comics-coffee.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "profile-name"
     },
     "profile-estes-park-aerial-tram.html": {
       "status": "redirect"
