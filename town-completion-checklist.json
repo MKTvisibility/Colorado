@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "reference": {
     "homepage": "aguilar.html",
     "design": "https://lovinglongmont.com/"
@@ -13528,7 +13528,9 @@
         "community": true
       },
       "checks": {},
-      "status": "pending"
+      "status": "pending",
+      "researchPass": "town-content-progress.json",
+      "researchPassStatus": "Initial content research pass recorded; full QA remains pending"
     },
     {
       "town": "erie",
