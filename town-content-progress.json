@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "order": "Alphabetical by town",
-  "next": "Erie",
-  "completedResearchPasses": 116,
+  "next": "Evans",
+  "completedResearchPasses": 117,
   "towns": [
     {
       "town": "Agate",
@@ -4591,54 +4591,70 @@
       "mediaReview": "Mutiny and Mango Tree current official websites reviewed; brand and product/premises imagery present. NKollectiv official site logo and EASEL gallery-interior photos identified; no permission established to reproduce any of these business assets, all three text-only. Original community illustration labeled as not depicting actual storefronts.",
       "storyImage": "assets/town-content/englewood-creative-corridor.svg",
       "eventDatesVerified": 8
+    },
+    {
+      "town": "Erie",
+      "date": "2027-01-02",
+      "status": "Initial sourced research pass recorded; media, matching mug and live QA outstanding",
+      "story": "erie-community.html#wise-homestead-story",
+      "storySources": [
+        "https://www.eriehistoricalsociety.org/erie-wise-homestead-museum/",
+        "https://www.erieco.gov/239/History",
+        "https://luvinarms.org/about/"
+      ],
+      "historySources": [
+        "https://www.erieco.gov/239/History",
+        "https://www.eriehistoricalsociety.org/erie-wise-homestead-museum/"
+      ],
+      "storyImage": "assets/town-content/erie-wise-homestead-illustration.svg",
+      "newProfiles": [
+        "profile-erie-three-magpies-toy-shop.html",
+        "profile-erie-briggs-street-books-music.html",
+        "profile-erie-historical-society-wise-homestead.html",
+        "profile-erie-fox-dog-coffee.html",
+        "profile-erie-luvin-arms-animal-sanctuary.html"
+      ],
+      "eventDatesVerified": 7,
+      "eventDates": [
+        [
+          "2027-01-06",
+          "Threads"
+        ],
+        [
+          "2027-01-20",
+          "Threads"
+        ],
+        [
+          "2027-01-27",
+          "Swoon Society Book Club"
+        ],
+        [
+          "2027-01-01–2027-01-31",
+          "Random Reads Fiction Challenge"
+        ],
+        [
+          "2027-01-03",
+          "Cow Cuddle Experience"
+        ],
+        [
+          "2027-01-09",
+          "Cocoa and Cuddles Tour"
+        ],
+        [
+          "2027-01-10",
+          "New Volunteer Orientation & Training"
+        ]
+      ],
+      "eventSources": [
+        "https://highplains.libcal.com/calendar/hpld/erie_threads_2027",
+        "https://www.eventbrite.com/e/the-swoon-society-book-club-january-2027-tickets-2007183972293",
+        "https://highplains.libcal.com/calendar/hpld/RandomReads2027",
+        "https://luvinarms.org/events-calendar/"
+      ],
+      "artworkStatus": "Existing request-only placeholder preserved. No Erie mug/cup artwork in current recursive repository tree; Library title search no matching file. Printify public store inaccessible; separate artwork workflow status not reverified; production proof pending.",
+      "mediaReview": "Three Magpies official storefront website shows branding and merchandise imagery; Briggs Street official About page includes team images; Wise Homestead official pages show museum images. No explicit reuse permission established; no copied images or logos. Exact usable file dimensions and licensed originals not established. FOX•DOG official story page includes family photography and branding; no reuse permission found. Luvin Arms official style guide shows a logo kit and official resident imagery, but explicit third-party publication rights and verified original image dimensions were not established; both profiles text-only.",
+      "followUp": "Erie initial content pass completed with five profiles and seven dated events. Public domain URL retrieval failed for both sites; Colorado and Longmont repository directories/sitemaps and statewide supplemental index checked for duplicate names. Live desktop/mobile QA, artwork/catalog, authorized media and auditor sync remain open. Three new sanctuary calendar entries use explicit expiry dates; homepage four-event preview retained. New search profiles are covered by directory.json. No business hours or badges added."
     }
   ],
-  "updated": "2027-01-02",
-  "inProgress": {
-    "town": "Erie",
-    "date": "2027-01-02",
-    "status": "Partial sourced research pass: town pages and three canonical profiles committed; remaining artwork and QA follow-up pending",
-    "story": "erie-community.html#wise-homestead-story",
-    "storySources": [
-      "https://www.eriehistoricalsociety.org/erie-wise-homestead-museum/",
-      "https://www.erieco.gov/239/History"
-    ],
-    "historySources": [
-      "https://www.erieco.gov/239/History",
-      "https://www.eriehistoricalsociety.org/erie-wise-homestead-museum/"
-    ],
-    "storyImage": "assets/town-content/erie-wise-homestead-illustration.svg",
-    "newProfiles": [
-      "profile-erie-three-magpies-toy-shop.html",
-      "profile-erie-briggs-street-books-music.html",
-      "profile-erie-historical-society-wise-homestead.html"
-    ],
-    "eventDatesVerified": 4,
-    "eventDates": [
-      [
-        "2027-01-06",
-        "Threads"
-      ],
-      [
-        "2027-01-20",
-        "Threads"
-      ],
-      [
-        "2027-01-27",
-        "Swoon Society Book Club"
-      ],
-      [
-        "2027-01-01–2027-01-31",
-        "Random Reads Fiction Challenge"
-      ]
-    ],
-    "eventSources": [
-      "https://highplains.libcal.com/calendar/hpld/erie_threads_2027",
-      "https://www.eventbrite.com/e/the-swoon-society-book-club-january-2027-tickets-2007183972293",
-      "https://highplains.libcal.com/calendar/hpld/RandomReads2027"
-    ],
-    "artworkStatus": "Existing request-only placeholder retained; no matching repository asset found; Library/catalog and provider proof pending.",
-    "mediaReview": "Three Magpies official storefront website shows branding and merchandise imagery; Briggs Street official About page includes team images; Wise Homestead official pages show museum images. No explicit reuse permission established; no copied images or logos. Exact usable file dimensions and licensed originals not established.",
-    "followUp": "Colorado directory, supplemental network index, sitemap and Longmont source directory/sitemap checked for duplicates; direct live domain access unavailable. Briggs Street email from public local business collective; official contact page has form and phone. Cor Arts site says coming soon early 2027; withheld pending opening. Finish mug verification, review history layout/map, additional independent business sourcing, actual live desktop/mobile QA, authorized logo/photos and auditor sync. No completion increment for Erie."
-  }
+  "updated": "2027-01-02"
 }
