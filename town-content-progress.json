@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "order": "Alphabetical by town",
-  "next": "Evans",
-  "completedResearchPasses": 117,
+  "next": "Evergreen",
+  "completedResearchPasses": 118,
   "towns": [
     {
       "town": "Agate",
@@ -4654,6 +4654,49 @@
       "artworkStatus": "Existing request-only placeholder preserved. No Erie mug/cup artwork in current recursive repository tree; Library title search no matching file. Printify public store inaccessible; separate artwork workflow status not reverified; production proof pending.",
       "mediaReview": "Three Magpies official storefront website shows branding and merchandise imagery; Briggs Street official About page includes team images; Wise Homestead official pages show museum images. No explicit reuse permission established; no copied images or logos. Exact usable file dimensions and licensed originals not established. FOX•DOG official story page includes family photography and branding; no reuse permission found. Luvin Arms official style guide shows a logo kit and official resident imagery, but explicit third-party publication rights and verified original image dimensions were not established; both profiles text-only.",
       "followUp": "Erie initial content pass completed with five profiles and seven dated events. Public domain URL retrieval failed for both sites; Colorado and Longmont repository directories/sitemaps and statewide supplemental index checked for duplicate names. Live desktop/mobile QA, artwork/catalog, authorized media and auditor sync remain open. Three new sanctuary calendar entries use explicit expiry dates; homepage four-event preview retained. New search profiles are covered by directory.json. No business hours or badges added."
+    },
+    {
+      "town": "Evans",
+      "date": "2027-01-02",
+      "status": "Initial sourced research pass; six town guides, two new profiles, four dated events, original illustration; live QA and media/artwork pending",
+      "story": "evans-community.html#riverside-story",
+      "storySources": [
+        "https://response.epa.gov/site/site_profile.aspx?site_id=8962",
+        "https://thkassoc.com/project/riverside-park/",
+        "https://www.evanscolorado.gov/parks-recreation-and-community/parks/"
+      ],
+      "storyImage": "assets/town-content/evans-riverside-illustration.svg",
+      "newProfiles": [
+        "profile-evans-alma-strings.html",
+        "profile-evans-moffat-glass.html"
+      ],
+      "eventDatesVerified": 4,
+      "eventDates": [
+        [
+          "2027-01-02",
+          "The Stitch Exchange"
+        ],
+        [
+          "2027-01-04",
+          "Kids Cafe: After School Snacks"
+        ],
+        [
+          "2027-01-22",
+          "English Conversation Hour"
+        ],
+        [
+          "2027-01-29",
+          "English Conversation Hour"
+        ]
+      ],
+      "eventSources": [
+        "https://highplains.libcal.com/calendar/",
+        "https://highplains.libcal.com/event/17284930",
+        "https://highplains.libcal.com/event/18140092"
+      ],
+      "artworkStatus": "Existing request-only placeholder retained; no matching repository or Library artwork established; catalog inaccessible.",
+      "mediaReview": "Alma Strings official homepage branding and repair before/after images; Moffat Glass official team and work gallery. Reuse permission and original dimensions not established; no assets copied.",
+      "followUp": "Live website retrieval and desktop/mobile QA unavailable; auditor editing skill unavailable. No matching Evans mug established in repository or Library title search; Printify catalog inaccessible; separate artwork workflow paused. Existing request-only section preserved. Official logos and business photos lack verified reuse authorization and original dimensions; text-only profiles. Additional candidates deferred where public email or current official access incomplete. Colorado and Loving Longmont repository directories/search records checked for duplicates; live directory checks unavailable."
     }
   ],
   "updated": "2027-01-02"
