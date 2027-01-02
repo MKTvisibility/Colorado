@@ -4522,20 +4522,23 @@
       "followUp": "Live Colorado and Longmont URL retrieval failed; checked Colorado directory, supplemental search index and Loving Longmont source sitemap for duplicates. No matching mug asset found in repository or exact-title Library search results; separate artwork automation and Printify inventory not accessible, so retained the existing request-only placeholder rather than risk duplication. Business and event photo permissions, print proof, mobile/desktop and deployment checks pending. Jones Pass contact page still displays 2025–26 season; county tourism calendar lists current series through Jan 14, 2027; confirm actual availability directly. Lewis Sweet Shop excluded because official homepage lists Superior as new location. Ground Control write capability unavailable; review notes untouched."
     }
   ],
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "inProgress": {
     "town": "Englewood",
-    "date": "2027-01-01",
-    "status": "Partial pass: two existing new profiles retained; follow-up history, community and attractions updated; remaining review pending",
+    "date": "2027-01-02",
+    "status": "Partial pass: three local profiles; additional gallery exhibitions and community illustration committed; final artwork and visual verification pending",
     "newProfiles": [
       "profile-englewood-mutiny-comics-coffee.html",
-      "profile-englewood-mango-tree-coffee.html"
+      "profile-englewood-mango-tree-coffee.html",
+      "profile-englewood-nkollectiv.html"
     ],
     "story": "englewood-community.html#south-broadway-story",
     "storySources": [
       "https://www.easel-co.com/secondsaturdays",
       "https://mutinycomics.com/pages/about-mutiny-comics-and-coffee",
-      "https://www.mangotreecoffee.org/about-us"
+      "https://www.mangotreecoffee.org/about-us",
+      "https://nkollectiv.com/",
+      "https://www.easel-co.com/"
     ],
     "eventDates": [
       [
@@ -4549,13 +4552,26 @@
       [
         "2027-03-13",
         "Second Saturday"
+      ],
+      [
+        "2026-12-03–2027-01-24",
+        "Winter Art Boutique"
+      ],
+      [
+        "2027-01-30–2027-03-07",
+        "More ArtMore"
+      ],
+      [
+        "2027-03-11–2027-04-04",
+        "Facade"
       ]
     ],
     "eventSources": [
-      "https://www.easel-co.com/secondsaturdays"
+      "https://www.easel-co.com/secondsaturdays",
+      "https://nkollectiv.com/exhibitions"
     ],
     "artworkStatus": "No matching repository path or exact Library search match established. Separate cup automation is paused; live Printify catalog inaccessible. Retain current request placeholder.",
-    "followUp": "Check direct live URLs, mobile/desktop, official media permissions, matching artwork and Printify catalog, candidate duplicate checks, community illustration and auditor. No completion increment.",
+    "followUp": "Public Colorado/Longmont direct URL checks unavailable; source town and statewide directories, network index, sitemap and Longmont directory, arts and sitemap checked for name variants and duplicates. NKollectiv official HTTPS gallery and host site, public contact and current exhibition calendar confirmed. Live publication and mobile/desktop QA, matching mug artwork and print provider catalog, authorized media and auditor sync pending. No completion increment.",
     "historySources": [
       "https://www.englewoodco.gov/resources/community_information/history/index.php",
       "https://www.englewoodco.gov/resources/community_information/history/chronology_of_englewood_s_history.php"
@@ -4564,6 +4580,8 @@
       "https://www.englewoodco.gov/parks_recreation_library_golf/parks_recreation/parks/find_a_park/belleview_park.php",
       "https://www.englewoodco.gov/parks_recreation_library_golf/parks_recreation/parks/englewood_farm_train_at_belleview_park/index.php"
     ],
-    "mediaReview": "Official Mutiny and Mango Tree websites show brand/product or premises imagery; no permission established for reproduction. Both remain text-only. Gallery candidate NKollectiv identified from official website; deferred pending complete live duplicate check."
+    "mediaReview": "Mutiny and Mango Tree current official websites reviewed; brand and product/premises imagery present. NKollectiv official site logo and EASEL gallery-interior photos identified; no permission established to reproduce any of these business assets, all three text-only. Original community illustration labeled as not depicting actual storefronts.",
+    "storyImage": "assets/town-content/englewood-creative-corridor.svg",
+    "eventDatesVerified": 6
   }
 }
