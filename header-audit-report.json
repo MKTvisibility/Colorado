@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3650,
+  "scanned": 3652,
   "status_counts": {
-    "verified-static": 3445,
+    "verified-static": 3447,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -25,7 +25,7 @@
     "outdoors": 239,
     "shopping": 112,
     "auto": 10,
-    "professional": 19,
+    "professional": 21,
     "wellness": 12,
     "photography": 13,
     "custom-video": 13,
@@ -14078,6 +14078,16 @@
     },
     "profile-estes-village.html": {
       "status": "redirect"
+    },
+    "profile-evans-alma-strings.html": {
+      "status": "verified-static",
+      "theme": "professional",
+      "classification": "profile-category-or-general"
+    },
+    "profile-evans-moffat-glass.html": {
+      "status": "verified-static",
+      "theme": "professional",
+      "classification": "profile-category-or-general"
     },
     "profile-factory-mine-gold-panning-experiences.html": {
       "status": "verified-static",
