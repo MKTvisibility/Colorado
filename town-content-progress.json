@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "order": "Alphabetical by town",
-  "next": "Fairplay",
-  "completedResearchPasses": 119,
+  "next": "Falcon",
+  "completedResearchPasses": 120,
   "towns": [
     {
       "town": "Agate",
@@ -4741,6 +4741,56 @@
       "artworkStatus": "Existing request-only placeholder retained; no matching artwork confirmed, catalog inaccessible.",
       "mediaReview": "Evergreen Gallery artist work and storefront branding; Shadow Mountain Gallery artwork and homepage picture; Center for the Arts Evergreen official website imagery and branding. Rights and original dimensions not established; no images reused.",
       "followUp": "Live public site and Longmont live directory retrieval unavailable; duplicate checks used Colorado directory, supplemental index and both sitemaps. Official art/product imagery and gallery branding visible, but third-party reuse rights and usable original image dimensions not established; no business imagery copied. No matching Evergreen mug asset found in repository tree or Library title search; Printify public catalog unavailable and artwork workflow status not independently reconfirmed. Existing request section retained. Live desktop/mobile, authorized media, matching mug and auditor sync remain pending."
+    },
+    {
+      "town": "Fairplay",
+      "date": "2027-01-02",
+      "status": "Initial sourced research pass; two profiles, seven dated events, story and original illustration; final QA pending",
+      "story": "fairplay-community.html#preservation-story",
+      "storySources": [
+        "https://www.southparkcity.org/about-us"
+      ],
+      "storyImage": "assets/town-content/fairplay-preservation-illustration.svg",
+      "newProfiles": [
+        "profile-fairplay-eagle-rock-ranch-mercantile.html",
+        "profile-fairplay-south-park-city-museum.html"
+      ],
+      "eventDatesVerified": 7,
+      "eventDates": [
+        [
+          "2027-02-20",
+          "Mountain Mardi Gras"
+        ],
+        [
+          "2027-06-25",
+          "TGIFairplay Concert"
+        ],
+        [
+          "2027-07-04",
+          "Independence Day Celebration"
+        ],
+        [
+          "2027-07-23–2027-07-25",
+          "78th Burro Days"
+        ],
+        [
+          "2027-08-03",
+          "National Night Out"
+        ],
+        [
+          "2027-09-18",
+          "Fairplay Fall Festival"
+        ],
+        [
+          "2027-12-04",
+          "A Real Colorado Christmas"
+        ]
+      ],
+      "eventSources": [
+        "https://www.fairplayco.us/172/Special-Events"
+      ],
+      "artworkStatus": "Existing request-only placeholder retained, no matching artwork confirmed.",
+      "followUp": "Official ranch branding and product/ranch photography and museum gallery photographs located; reuse permissions and original dimensions not established, no business media copied. Live Colorado and Longmont retrieval unavailable; source directories, search records and both sitemaps checked for duplicates. Existing mug request retained: no matching asset in town-mug folder or Library title results; Printify catalog unreachable, separate artwork schedule not reconfirmed. Live deployment, visual QA and auditor sync pending. Pottery candidate deferred: direct official site access and contact verification incomplete."
     }
   ],
   "updated": "2027-01-02"
