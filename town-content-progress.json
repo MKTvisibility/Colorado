@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "order": "Alphabetical by town",
-  "next": "Falcon",
-  "completedResearchPasses": 120,
+  "next": "Federal Heights",
+  "completedResearchPasses": 121,
   "towns": [
     {
       "town": "Agate",
@@ -4791,6 +4791,62 @@
       ],
       "artworkStatus": "Existing request-only placeholder retained, no matching artwork confirmed.",
       "followUp": "Official ranch branding and product/ranch photography and museum gallery photographs located; reuse permissions and original dimensions not established, no business media copied. Live Colorado and Longmont retrieval unavailable; source directories, search records and both sitemaps checked for duplicates. Existing mug request retained: no matching asset in town-mug folder or Library title results; Printify catalog unreachable, separate artwork schedule not reconfirmed. Live deployment, visual QA and auditor sync pending. Pottery candidate deferred: direct official site access and contact verification incomplete."
+    },
+    {
+      "town": "Falcon",
+      "date": "2027-01-02",
+      "status": "Initial sourced research pass; six guides, three sourced profiles, five dated events and original labeled rail-trail illustration; final QA pending",
+      "story": "falcon-community.html#rail-trail-story",
+      "storySources": [
+        "https://parks.elpasoco.com/parks-and-recreation/rock-island-regional-trail/"
+      ],
+      "historySources": [
+        "https://newfalconherald.com/the-day-falcon-had-a-parade/",
+        "https://newfalconherald.com/the-rock-island-railroad/",
+        "https://newfalconherald.com/falcon-and-its-railroad-history/",
+        "https://parks.elpasoco.com/parks-and-recreation/rock-island-regional-trail/",
+        "https://parks.elpasoco.com/parks-and-recreation/falcon-regional-park/",
+        "https://www.falcongardenclub.org/",
+        "https://exchangecluboffalcon.com/"
+      ],
+      "storyImage": "assets/town-content/falcon-rail-trail-illustration.svg",
+      "newProfiles": [
+        "profile-falcon-bogeys-and-brews.html",
+        "profile-falcon-exchange-club-of-falcon.html",
+        "profile-falcon-falcon-garden-club.html"
+      ],
+      "eventDatesVerified": 5,
+      "eventDates": [
+        [
+          "2027-01-05",
+          "Paws to Read"
+        ],
+        [
+          "2027-01-08",
+          "Lego Build"
+        ],
+        [
+          "2027-01-12",
+          "Toddler Time"
+        ],
+        [
+          "2027-01-14",
+          "Storytime"
+        ],
+        [
+          "2027-10-02–2027-10-03",
+          "18th Annual Falcon Craft Fair"
+        ]
+      ],
+      "eventSources": [
+        "https://ppld.librarymarket.com/event/paws-read-589047",
+        "https://ppld.librarymarket.com/event/lego-build-590094",
+        "https://ppld.librarymarket.com/event/toddler-time-581598",
+        "https://ppld.librarymarket.com/event/storytime-581734",
+        "https://exchangecluboffalcon.com/"
+      ],
+      "artworkStatus": "Existing request-only placeholder retained; matching artwork not confirmed.",
+      "followUp": "Live Colorado and Longmont retrieval unavailable; Colorado directory, supplemental index and Longmont repository directory and sitemap checked for duplicates. Bogeys official site shows simulator and program imagery; Exchange Club official site shows club/event photographs and branding; Garden Club official site includes garden project slideshow. Reuse authorization and usable originals/dimensions not verified; profiles are text-only. Roadrunner Bookshop deferred because official social pages were inaccessible and its official Bookshop storefront still describes the mobile operation; Ascent Brewery deferred for posted winter closure. No matching asset in repository town-mugs folder or Library title search; Printify catalog inaccessible and separate artwork automation paused, so existing request-only mug panel retained. Live deployment, responsive QA, matching artwork and auditor sync pending."
     }
   ],
   "updated": "2027-01-02"
