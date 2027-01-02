@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3652,
+  "scanned": 3655,
   "status_counts": {
-    "verified-static": 3447,
+    "verified-static": 3450,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -19,7 +19,7 @@
     "history": 502,
     "pets": 3,
     "education": 10,
-    "arts": 236,
+    "arts": 239,
     "trades": 19,
     "food": 193,
     "outdoors": 239,
@@ -14088,6 +14088,21 @@
       "status": "verified-static",
       "theme": "professional",
       "classification": "profile-category-or-general"
+    },
+    "profile-evergreen-center-for-the-arts-evergreen.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "profile-name"
+    },
+    "profile-evergreen-shadow-mountain-gallery.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-evergreen-the-evergreen-gallery.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
     },
     "profile-factory-mine-gold-panning-experiences.html": {
       "status": "verified-static",
