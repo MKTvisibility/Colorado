@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3644,
+  "scanned": 3645,
   "status_counts": {
-    "verified-static": 3439,
+    "verified-static": 3440,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -19,7 +19,7 @@
     "history": 501,
     "pets": 2,
     "education": 10,
-    "arts": 235,
+    "arts": 236,
     "trades": 19,
     "food": 192,
     "outdoors": 239,
@@ -14042,6 +14042,11 @@
       "status": "verified-static",
       "theme": "food",
       "classification": "profile-name"
+    },
+    "profile-englewood-nkollectiv.html": {
+      "status": "verified-static",
+      "theme": "arts",
+      "classification": "explicit-profile-tag"
     },
     "profile-estes-park-aerial-tram.html": {
       "status": "redirect"
