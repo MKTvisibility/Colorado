@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3648,
+  "scanned": 3650,
   "status_counts": {
-    "verified-static": 3443,
+    "verified-static": 3445,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -17,11 +17,11 @@
     "community": 1181,
     "events": 776,
     "history": 502,
-    "pets": 2,
+    "pets": 3,
     "education": 10,
     "arts": 236,
     "trades": 19,
-    "food": 192,
+    "food": 193,
     "outdoors": 239,
     "shopping": 112,
     "auto": 10,
@@ -14053,10 +14053,20 @@
       "theme": "events",
       "classification": "profile-name"
     },
+    "profile-erie-fox-dog-coffee.html": {
+      "status": "verified-static",
+      "theme": "food",
+      "classification": "profile-name"
+    },
     "profile-erie-historical-society-wise-homestead.html": {
       "status": "verified-static",
       "theme": "history",
       "classification": "profile-name"
+    },
+    "profile-erie-luvin-arms-animal-sanctuary.html": {
+      "status": "verified-static",
+      "theme": "pets",
+      "classification": "explicit-profile-tag"
     },
     "profile-erie-three-magpies-toy-shop.html": {
       "status": "verified-static",
