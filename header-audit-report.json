@@ -2,9 +2,9 @@
   "version": "20261229-static-four-panels-v2",
   "classification_revision": 3,
   "site": "colorado",
-  "scanned": 3657,
+  "scanned": 3660,
   "status_counts": {
-    "verified-static": 3452,
+    "verified-static": 3455,
     "redirect": 106,
     "non-community-template": 2,
     "excluded-archive": 69,
@@ -14,15 +14,15 @@
   },
   "themes": {
     "farm": 115,
-    "community": 1181,
+    "community": 1182,
     "events": 776,
     "history": 503,
     "pets": 3,
-    "education": 10,
+    "education": 11,
     "arts": 239,
     "trades": 19,
     "food": 193,
-    "outdoors": 239,
+    "outdoors": 240,
     "shopping": 112,
     "auto": 10,
     "professional": 21,
@@ -14133,6 +14133,21 @@
       "status": "verified-static",
       "theme": "history",
       "classification": "profile-name"
+    },
+    "profile-falcon-bogeys-and-brews.html": {
+      "status": "verified-static",
+      "theme": "outdoors",
+      "classification": "explicit-profile-tag"
+    },
+    "profile-falcon-exchange-club-of-falcon.html": {
+      "status": "verified-static",
+      "theme": "community",
+      "classification": "profile-description"
+    },
+    "profile-falcon-falcon-garden-club.html": {
+      "status": "verified-static",
+      "theme": "education",
+      "classification": "explicit-profile-tag"
     },
     "profile-farm-fusion.html": {
       "status": "verified-static",
