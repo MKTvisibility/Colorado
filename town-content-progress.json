@@ -4522,5 +4522,39 @@
       "followUp": "Live Colorado and Longmont URL retrieval failed; checked Colorado directory, supplemental search index and Loving Longmont source sitemap for duplicates. No matching mug asset found in repository or exact-title Library search results; separate artwork automation and Printify inventory not accessible, so retained the existing request-only placeholder rather than risk duplication. Business and event photo permissions, print proof, mobile/desktop and deployment checks pending. Jones Pass contact page still displays 2025–26 season; county tourism calendar lists current series through Jan 14, 2027; confirm actual availability directly. Lewis Sweet Shop excluded because official homepage lists Superior as new location. Ground Control write capability unavailable; review notes untouched."
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01",
+  "inProgress": {
+    "town": "Englewood",
+    "date": "2027-01-01",
+    "status": "Partial pass: two independently sourced profiles, community story and three verified events prepared for publication; do not advance until remaining review.",
+    "newProfiles": [
+      "profile-englewood-mutiny-comics-coffee.html",
+      "profile-englewood-mango-tree-coffee.html"
+    ],
+    "story": "englewood-community.html#south-broadway-story",
+    "storySources": [
+      "https://www.easel-co.com/secondsaturdays",
+      "https://mutinycomics.com/pages/about-mutiny-comics-and-coffee",
+      "https://www.mangotreecoffee.org/about-us"
+    ],
+    "eventDates": [
+      [
+        "2027-01-09",
+        "Second Saturday"
+      ],
+      [
+        "2027-02-13",
+        "Second Saturday"
+      ],
+      [
+        "2027-03-13",
+        "Second Saturday"
+      ]
+    ],
+    "eventSources": [
+      "https://www.easel-co.com/secondsaturdays"
+    ],
+    "artworkStatus": "Existing request placeholder retained; matching artwork and Printify status still need verification",
+    "followUp": "Verify live pages and desktop/mobile rendering; photo rights and cup artwork still pending; sync Bridge inventory."
+  }
 }
